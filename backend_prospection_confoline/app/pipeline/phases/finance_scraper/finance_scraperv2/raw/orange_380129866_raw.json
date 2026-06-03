@@ -1,0 +1,1982 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/orange-380129866",
+    "scraped_at": "2026-03-31T17:22:12.025550+00:00",
+    "match_score": 60,
+    "match_detail": "nom exact +40",
+    "match_level": "⚠️ Moyen"
+  },
+  "identite": {
+    "company_name_raw": "ORANGE",
+    "main_bloc_pairs": {
+      "Adresse ": "111 QUAI DU PRESIDENT ROOSEVELT, 92130 ISSY-LES-MOULINEAUX",
+      "Activité ": "Télécommunications filaires",
+      "Effectif ": "Plus de 10 000 salariés",
+      "Création ": "01/01/1991",
+      "Dirigeants ": "CHAUSSONEAUX Pierre"
+    },
+    "siren_raw": "380 129 866",
+    "siret_raw": "380 129 866 48625",
+    "vat_raw": "FR89380129866",
+    "naf_raw": "9500M",
+    "capital_raw": "10 640 226 396,00 €",
+    "legal_form_raw": "SA à conseil d'administration (s.a.i.)",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Plus de 10 000 salariés",
+    "adresse_raw": "111 QUAI DU PRESIDENT ROOSEVELT, 92130 ISSY-LES-MOULINEAUX",
+    "activite_raw": "Télécommunications filaires"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "CHAUSSONEAUX Pierre",
+        "Administrateur",
+        "38 ans - 04/1987",
+        "Depuis le 11/01/2026",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/pierre_chaussoneaux_1987-04\"> CHAUSSONEAUX Pierre </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 38 ans - 04/1987 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 11/01/2026 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</"
+    },
+    {
+      "parts_raw": [
+        "Grapinet Gilles",
+        "Administrateur",
+        "62 ans - 07/1963",
+        "Depuis le 13/06/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/gilles_grapinet_1963-07\"> Grapinet Gilles </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 62 ans - 07/1963 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 13/06/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a"
+    },
+    {
+      "parts_raw": [
+        "Nguer Momar",
+        "Administrateur",
+        "69 ans - 07/1956",
+        "Depuis le 13/06/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/momar_nguer_1956-07\"> Nguer Momar </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 69 ans - 07/1956 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 13/06/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div cl"
+    },
+    {
+      "parts_raw": [
+        "Fornaro Celine",
+        "Autre",
+        "49 ans - 10/1976",
+        "Depuis le 04/05/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/celine_fornaro_1976-10\"> Fornaro Celine </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span> 49 ans - 10/1976 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 04/05/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div class"
+    },
+    {
+      "parts_raw": [
+        "Aschenbroich Jacques",
+        "Président du conseil d'administration, Administrateur",
+        "71 ans - 06/1954",
+        "Depuis le 03/06/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jacques_aschenbroich_1954-06\"> Aschenbroich Jacques </a></div><span class=\"qualite\"> Président du conseil d'administration, Administrateur </span><div class=\"age-siren\"><span> 71 ans - 06/1954 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 03/06/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: "
+    },
+    {
+      "parts_raw": [
+        "BEAULIEU Valerie",
+        "(James)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Administrateur",
+        "58 ans - 05/1967",
+        "Depuis le 03/06/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/valerie_james_1967-05\"> BEAULIEU Valerie <span class=\"personne-nom-usage\"> (James) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 58 ans - 05/1967 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 03/06/2022 </span><div class=\"notification\"><a class=\"short-label button"
+    },
+    {
+      "parts_raw": [
+        "Heydemann Christel",
+        "Directeur général, Administrateur",
+        "51 ans - 10/1974",
+        "Depuis le 20/04/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/christel_heydemann_1974-10\"> Heydemann Christel </a></div><span class=\"qualite\"> Directeur général, Administrateur </span><div class=\"age-siren\"><span> 51 ans - 10/1974 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 20/04/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"><"
+    },
+    {
+      "parts_raw": [
+        "Gimeno Vincent",
+        "Autre",
+        "60 ans - 03/1966",
+        "Depuis le 12/01/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/vincent_gimeno_1966-03\"> Gimeno Vincent </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span> 60 ans - 03/1966 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 12/01/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div class"
+    },
+    {
+      "parts_raw": [
+        "DELOITTE & ASSOCIES",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "572028041",
+        "Depuis le 31/05/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"deloitte-associes-572028041\"> DELOITTE &amp; ASSOCIES </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"deloitte-associes-572028041\">572028041</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 31/05/2021 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"mar"
+    },
+    {
+      "parts_raw": [
+        "BEAS",
+        "Commissaire aux comptes suppléant",
+        "SIREN :",
+        "315172445",
+        "Depuis le 31/05/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"beas-315172445\"> BEAS </a></div><span class=\"qualite\"> Commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"beas-315172445\">315172445</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 31/05/2021 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>S"
+    },
+    {
+      "parts_raw": [
+        "Sanchez Frederic",
+        "Administrateur",
+        "66 ans - 03/1960",
+        "Depuis le 19/05/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/frederic_sanchez_1960-03\"> Sanchez Frederic </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 66 ans - 03/1960 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 19/05/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span><"
+    },
+    {
+      "parts_raw": [
+        "Heilbronner Anne",
+        "Administrateur",
+        "57 ans - 01/1969",
+        "Depuis le 21/05/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/anne_heilbronner_1969-01\"> Heilbronner Anne </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 57 ans - 01/1969 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 21/05/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span><"
+    },
+    {
+      "parts_raw": [
+        "Crozier Sebastien",
+        "Autre",
+        "58 ans - 01/1968",
+        "Depuis le 03/12/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/sebastien_crozier_1968-01\"> Crozier Sebastien </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span> 58 ans - 01/1968 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 03/12/2017 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div"
+    },
+    {
+      "parts_raw": [
+        "Bompard Alexandre",
+        "Administrateur",
+        "53 ans - 10/1972",
+        "1 alerte detectée",
+        "Depuis le 07/12/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/alexandre_bompard_1972-10\"> Bompard Alexandre </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 53 ans - 10/1972 </span></div><span><span data-v-41ca5c38=\"\" plain=\"\"> 1 alerte detectée </span><div class=\"el-overlay\" style=\"z-index: 2034; display: none;\"><div aria-describedby=\"el-id-9634-171\" aria-labelledby=\"el-id-9634-170\" aria-modal=\"true\" class=\"el-overlay-dialog\" role=\"d"
+    },
+    {
+      "parts_raw": [
+        "SALUSTRO REYDEL",
+        "Commissaire aux comptes suppléant",
+        "SIREN :",
+        "652044371",
+        "Depuis le 23/06/2015",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"salustro-reydel-652044371\"> SALUSTRO REYDEL </a></div><span class=\"qualite\"> Commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"salustro-reydel-652044371\">652044371</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 23/06/2015 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7"
+    },
+    {
+      "parts_raw": [
+        "KPMG S.A",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "775726417",
+        "Depuis le 23/06/2015",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"kpmg-sa-775726417\"> KPMG S.A </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"kpmg-sa-775726417\">775726417</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 23/06/2015 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"><"
+    },
+    {
+      "parts_raw": [
+        "Lange Anne",
+        "(Castillon)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Autre",
+        "57 ans - 05/1968",
+        "Depuis le 27/05/2015",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/anne_castillon_1968-05\"> Lange Anne <span class=\"personne-nom-usage\"> (Castillon) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span> 57 ans - 05/1968 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 27/05/2015 </span><div class=\"notification\"><a class=\"short-label button-white-gre"
+    },
+    {
+      "parts_raw": [
+        "Bpifrance Participations",
+        "Administrateur",
+        "SIREN :",
+        "509584074",
+        "Depuis le 15/05/2013",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"bpifrance-participations-509584074\"> Bpifrance Participations </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span>SIREN : <a href=\"bpifrance-participations-509584074\">509584074</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 15/05/2013 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-"
+    },
+    {
+      "parts_raw": [
+        "Vallee Magali",
+        "Ancien autre",
+        "54 ans - 01/1972",
+        "Du 12/01/2022 au 11/01/2026",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/magali_vallee_1972-01\"> Vallee Magali </a></div><span class=\"qualite\"> Ancien autre </span><div class=\"age-siren\"><span> 54 ans - 01/1972 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 12/01/2022 au 11/01/2026 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</"
+    },
+    {
+      "parts_raw": [
+        "Chatelier Thierry",
+        "Ancien autre",
+        "50 ans - 05/1975",
+        "Du 02/08/2022 au 31/05/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/thierry_chatelier_1975-05\"> Chatelier Thierry </a></div><span class=\"qualite\"> Ancien autre </span><div class=\"age-siren\"><span> 50 ans - 05/1975 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 02/08/2022 au 31/05/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>"
+    },
+    {
+      "parts_raw": [
+        "Severino Jean-Michel",
+        "Ancien administrateur",
+        "68 ans - 09/1957",
+        "Du 06/03/2017 au 16/06/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jean-michel_severino_1957-09\"> Severino Jean-Michel </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 68 ans - 09/1957 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/03/2017 au 16/06/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1"
+    },
+    {
+      "parts_raw": [
+        "Ramanantsoa Bernard",
+        "Ancien administrateur",
+        "77 ans - 11/1948",
+        "Du 06/03/2017 au 16/06/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/bernard_ramanantsoa_1948-11\"> Ramanantsoa Bernard </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 77 ans - 11/1948 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/03/2017 au 16/06/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px"
+    },
+    {
+      "parts_raw": [
+        "Fernandez Ramon",
+        "Ancien directeur général délégué",
+        "58 ans - 06/1967",
+        "Du 06/03/2017 au 17/02/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/ramon_fernandez_1967-06\"> Fernandez Ramon </a></div><span class=\"qualite\"> Ancien directeur général délégué </span><div class=\"age-siren\"><span> 58 ans - 06/1967 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/03/2017 au 17/02/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: "
+    },
+    {
+      "parts_raw": [
+        "Dalboussière Laurence",
+        "Ancien administrateur",
+        "61 ans - 07/1964",
+        "Du 01/07/2020 au 02/08/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/laurence_dalboussiere_1964-07\"> Dalboussière Laurence </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 61 ans - 07/1964 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 01/07/2020 au 02/08/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top:"
+    },
+    {
+      "parts_raw": [
+        "RICHARD Stéphane",
+        "Ancien président du conseil d'administration, Directeur général",
+        "64 ans - 08/1961",
+        "1 alerte detectée",
+        "Du 17/06/2021 au 03/06/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/stephane_richard_1961-08\"> RICHARD Stéphane </a></div><span class=\"qualite\"> Ancien président du conseil d'administration, Directeur général </span><div class=\"age-siren\"><span> 64 ans - 08/1961 </span></div><span><span data-v-41ca5c38=\"\" plain=\"\"> 1 alerte detectée </span><div class=\"el-overlay\" style=\"z-index: 2057; display: none;\"><div aria-describedby=\"el-id-9634-217\" aria-labelledby=\"el-id-9634-21"
+    },
+    {
+      "parts_raw": [
+        "Pellissier Gervais",
+        "Ancien directeur général délégué",
+        "66 ans - 05/1959",
+        "Du 06/03/2017 au 03/06/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/gervais_pellissier_1959-05\"> Pellissier Gervais </a></div><span class=\"qualite\"> Ancien directeur général délégué </span><div class=\"age-siren\"><span> 66 ans - 05/1959 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/03/2017 au 03/06/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin"
+    },
+    {
+      "parts_raw": [
+        "Hasle Helle",
+        "(Kristoffersen)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien administrateur",
+        "61 ans - 04/1964",
+        "Du 06/03/2017 au 03/06/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/helle_kristoffersen_1964-04\"> Hasle Helle <span class=\"personne-nom-usage\"> (Kristoffersen) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 61 ans - 04/1964 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/03/2017 au 03/06/2022 </span><div class=\"notification"
+    },
+    {
+      "parts_raw": [
+        "Jolys Fabrice",
+        "Ancien administrateur",
+        "52 ans - 10/1973",
+        "Du 30/01/2018 au 12/01/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/fabrice_jolys_1973-10\"> Jolys Fabrice </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 52 ans - 10/1973 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 30/01/2018 au 12/01/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span"
+    },
+    {
+      "parts_raw": [
+        "Ollier René",
+        "Ancien administrateur",
+        "65 ans - 08/1960",
+        "Du 30/01/2018 au 12/01/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/rene_ollier_1960-08\"> Ollier René </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 65 ans - 08/1960 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 30/01/2018 au 12/01/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Sui"
+    },
+    {
+      "parts_raw": [
+        "VERNET-GARNIER Claire",
+        "(GARNIER)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien administrateur",
+        "42 ans - 02/1984",
+        "Du 25/11/2020 au 04/06/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/claire_garnier_1984-02\"> VERNET-GARNIER Claire <span class=\"personne-nom-usage\"> (GARNIER) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 42 ans - 02/1984 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 25/11/2020 au 04/06/2021 </span><div class=\"notification\""
+    },
+    {
+      "parts_raw": [
+        "ERNST & YOUNG AUDIT",
+        "Ancien commissaire aux comptes titulaire",
+        "SIREN :",
+        "344366315",
+        "Du 06/03/2017 au 31/05/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"ernst-young-audit-344366315\"> ERNST &amp; YOUNG AUDIT </a></div><span class=\"qualite\"> Ancien commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"ernst-young-audit-344366315\">344366315</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/03/2017 au 31/05/2021 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"fa"
+    },
+    {
+      "parts_raw": [
+        "AUDITEX",
+        "Ancien commissaire aux comptes suppléant",
+        "SIREN :",
+        "377652938",
+        "Du 06/03/2017 au 31/05/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"auditex-377652938\"> AUDITEX </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"auditex-377652938\">377652938</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/03/2017 au 31/05/2021 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px;"
+    },
+    {
+      "parts_raw": [
+        "Dantoine Helene",
+        "Ancien administrateur",
+        "54 ans - 07/1971",
+        "Du 23/04/2019 au 25/11/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/helene_dantoine_1971-07\"> Dantoine Helene </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 54 ans - 07/1971 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 23/04/2019 au 25/11/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><"
+    },
+    {
+      "parts_raw": [
+        "Charry Philippe",
+        "Ancien administrateur",
+        "68 ans - 01/1958",
+        "Du 07/08/2019 au 01/07/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/philippe_charry_1958-01\"> Charry Philippe </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 68 ans - 01/1958 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 07/08/2019 au 01/07/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><"
+    },
+    {
+      "parts_raw": [
+        "FILIPPI Charles",
+        "Ancien administrateur",
+        "73 ans - 08/1952",
+        "Du 06/03/2017 au 01/07/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/charles_filippi_1952-08\"> FILIPPI Charles </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 73 ans - 08/1952 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/03/2017 au 01/07/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><"
+    },
+    {
+      "parts_raw": [
+        "Marino Luc",
+        "Ancien administrateur",
+        "62 ans - 02/1964",
+        "Du 12/06/2018 au 07/08/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/luc_marino_1964-02\"> Marino Luc </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 62 ans - 02/1964 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 12/06/2018 au 07/08/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivr"
+    },
+    {
+      "parts_raw": [
+        "Paquet Parimouna",
+        "(Sepehri)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien administrateur",
+        "62 ans - 04/1963",
+        "Du 06/03/2017 au 06/06/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/parimouna_sepehri_1963-04\"> Paquet Parimouna <span class=\"personne-nom-usage\"> (Sepehri) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 62 ans - 04/1963 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/03/2017 au 06/06/2019 </span><div class=\"notification\"><"
+    },
+    {
+      "parts_raw": [
+        "Muniesa Lucie",
+        "Ancien administrateur",
+        "51 ans - 02/1975",
+        "Du 06/03/2017 au 23/04/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/lucie_muniesa_1975-02\"> Muniesa Lucie </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 51 ans - 02/1975 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/03/2017 au 23/04/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span"
+    },
+    {
+      "parts_raw": [
+        "Louette Pierre",
+        "Ancien directeur général délégué",
+        "63 ans - 12/1962",
+        "Du 06/03/2017 au 04/07/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/pierre_louette_1962-12\"> Louette Pierre </a></div><span class=\"qualite\"> Ancien directeur général délégué </span><div class=\"age-siren\"><span> 63 ans - 12/1962 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/03/2017 au 04/07/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1p"
+    },
+    {
+      "parts_raw": [
+        "Marcy Hélène",
+        "Ancien administrateur",
+        "66 ans - 06/1959",
+        "Du 06/03/2017 au 12/06/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/helene_marcy_1959-06\"> Marcy Hélène </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 66 ans - 06/1959 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/03/2017 au 12/06/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>S"
+    },
+    {
+      "parts_raw": [
+        "GUILLOT Daniel",
+        "Ancien administrateur",
+        "69 ans - 10/1956",
+        "Du 06/03/2017 au 30/01/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/daniel_guillot_1956-10\"> GUILLOT Daniel </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 69 ans - 10/1956 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/03/2017 au 30/01/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><sp"
+    },
+    {
+      "parts_raw": [
+        "COINAUD Ghislaine",
+        "(MILANOWSKI)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien administrateur",
+        "70 ans - 01/1956",
+        "Du 06/03/2017 au 30/01/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/ghislaine_milanowski_1956-01\"> COINAUD Ghislaine <span class=\"personne-nom-usage\"> (MILANOWSKI) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 70 ans - 01/1956 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/03/2017 au 30/01/2018 </span><div class=\"notifica"
+    },
+    {
+      "parts_raw": [
+        "Bertho Daniel",
+        "Ancien administrateur",
+        "69 ans - 04/1956",
+        "Du 06/03/2017 au 30/01/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/daniel_bertho_1956-04\"> Bertho Daniel </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 69 ans - 04/1956 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/03/2017 au 30/01/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span"
+    },
+    {
+      "parts_raw": [
+        "DURAN José",
+        "Ancien administrateur",
+        "61 ans - 11/1964",
+        "Du 06/03/2017 au 14/08/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jose_duran_1964-11\"> DURAN José </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 61 ans - 11/1964 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/03/2017 au 14/08/2017 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivr"
+    },
+    {
+      "parts_raw": [
+        "BESNIER Stéphanie",
+        "Ancien administrateur, Autre",
+        "49 ans - 03/1977",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/stephanie_besnier_1977-03\"> BESNIER Stéphanie </a></div><span class=\"qualite\"> Ancien administrateur, Autre </span><div class=\"age-siren\"><span> 49 ans - 03/1977 </span></div></span><span class=\"dirigeant-right\"><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div class=\"el-overlay"
+    },
+    {
+      "parts_raw": [
+        "GIE DES COMMERCANTS DU MONT GAILLARD",
+        "Membre",
+        "SIREN :",
+        "300261286",
+        "Depuis le 03/04/2012",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-des-commercants-du-mont-gaillard-300261286\" rel=\"nofollow\" title=\"GIE DES COMMERCANTS DU MONT GAILLARD\"> GIE DES COMMERCANTS DU MONT GAILLARD </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-des-commercants-du-mont-gaillard-300261286\">300261286</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 03/04/2012 </span><div class=\"notification\"><"
+    },
+    {
+      "parts_raw": [
+        "GPT COMMERCANTS CTRE COMME REG POLYGONE",
+        "Membre",
+        "SIREN :",
+        "305817702",
+        "Depuis le 30/03/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gpt-commercants-ctre-comme-reg-polygone-305817702\" rel=\"nofollow\" title=\"GPT COMMERCANTS CTRE COMME REG POLYGONE\"> GPT COMMERCANTS CTRE COMME REG POLYGONE </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gpt-commercants-ctre-comme-reg-polygone-305817702\">305817702</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 30/03/2017 </span><div class=\"not"
+    },
+    {
+      "parts_raw": [
+        "GIE DU CENTRE COMMERCIAL DU BOIS CANY",
+        "Membre",
+        "SIREN :",
+        "306523671",
+        "Depuis le 31/10/2001",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-du-centre-commercial-du-bois-cany-306523671\" rel=\"nofollow\" title=\"GIE DU CENTRE COMMERCIAL DU BOIS CANY\"> GIE DU CENTRE COMMERCIAL DU BOIS CANY </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-du-centre-commercial-du-bois-cany-306523671\">306523671</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 31/10/2001 </span><div class=\"notificatio"
+    },
+    {
+      "parts_raw": [
+        "GIE DU CENTRE COMMERCIAL ITALIE 2",
+        "Membre",
+        "SIREN :",
+        "306551268",
+        "Depuis le 08/04/2010",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-du-centre-commercial-italie-2-306551268\" rel=\"nofollow\" title=\"GIE DU CENTRE COMMERCIAL ITALIE 2\"> GIE DU CENTRE COMMERCIAL ITALIE 2 </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-du-centre-commercial-italie-2-306551268\">306551268</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 08/04/2010 </span><div class=\"notification\"><a class=\"sho"
+    },
+    {
+      "parts_raw": [
+        "GPT COMMERCANT CTRE REG 3 FONTAINES CERG",
+        "Membre",
+        "SIREN :",
+        "308326545",
+        "Depuis le 08/09/2014",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gpt-commercant-ctre-reg-3-fontaines-cerg-308326545\" rel=\"nofollow\" title=\"GPT COMMERCANT CTRE REG 3 FONTAINES CERG\"> GPT COMMERCANT CTRE REG 3 FONTAINES CERG </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gpt-commercant-ctre-reg-3-fontaines-cerg-308326545\">308326545</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 08/09/2014 </span><div class="
+    },
+    {
+      "parts_raw": [
+        "GIE CCR CRETEIL",
+        "Membre",
+        "SIREN :",
+        "308331750",
+        "Depuis le 03/09/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-ccr-creteil-308331750\" rel=\"nofollow\" title=\"GIE CCR CRETEIL\"> GIE CCR CRETEIL </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-ccr-creteil-308331750\">308331750</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 03/09/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margi"
+    },
+    {
+      "parts_raw": [
+        "EXPLOITATION PARKING DU CENTRE ST SEVER",
+        "Membre",
+        "SIREN :",
+        "313609802",
+        "Depuis le 28/09/1998",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"exploitation-parking-du-centre-st-sever-313609802\" rel=\"nofollow\" title=\"EXPLOITATION PARKING DU CENTRE ST SEVER\"> EXPLOITATION PARKING DU CENTRE ST SEVER </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"exploitation-parking-du-centre-st-sever-313609802\">313609802</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 28/09/1998 </span><div class=\"not"
+    },
+    {
+      "parts_raw": [
+        "GROUPEMENT DES COMMERCANTS DU CENTRE COMMERCIAL REGIONAL GRAND VAR",
+        "Membre",
+        "SIREN :",
+        "314370099",
+        "Depuis le 15/12/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"groupement-des-commercants-du-centre-commercial-regional-grand-var-314370099\" rel=\"nofollow\" title=\"GROUPEMENT DES COMMERCANTS DU CENTRE COMMERCIAL REGIONAL GRAND VAR\"> GROUPEMENT DES COMMERCANTS DU CENTRE COMMERCIAL REGIONAL GRAND VAR </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"groupement-des-commercants-du-centre-commercial-regional-grand-var-314370099\">314370099</a></spa"
+    },
+    {
+      "parts_raw": [
+        "GIE LE HASTINGS",
+        "Membre",
+        "SIREN :",
+        "325868073",
+        "Depuis le 24/06/2011",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-le-hastings-325868073\" rel=\"nofollow\" title=\"GIE LE HASTINGS\"> GIE LE HASTINGS </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-le-hastings-325868073\">325868073</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 24/06/2011 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margi"
+    },
+    {
+      "parts_raw": [
+        "GIE LA MADELEINE CARREFOUR",
+        "Membre",
+        "SIREN :",
+        "334686854",
+        "Depuis le 29/03/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-la-madeleine-carrefour-334686854\" rel=\"nofollow\" title=\"GIE LA MADELEINE CARREFOUR\"> GIE LA MADELEINE CARREFOUR </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-la-madeleine-carrefour-334686854\">334686854</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 29/03/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" "
+    },
+    {
+      "parts_raw": [
+        "GROUPEMENT CENTRE COMMER L ISLE D ABEAU",
+        "Membre",
+        "SIREN :",
+        "340156892",
+        "Depuis le 25/06/2012",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"groupement-centre-commer-l-isle-d-abeau-340156892\" rel=\"nofollow\" title=\"GROUPEMENT CENTRE COMMER L ISLE D ABEAU\"> GROUPEMENT CENTRE COMMER L ISLE D ABEAU </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"groupement-centre-commer-l-isle-d-abeau-340156892\">340156892</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 25/06/2012 </span><div class=\"not"
+    },
+    {
+      "parts_raw": [
+        "GIE COMMER CENT CIAL PARIDIS NANTES",
+        "Membre",
+        "SIREN :",
+        "340722651",
+        "Depuis le 10/04/1987",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-commer-cent-cial-paridis-nantes-340722651\" rel=\"nofollow\" title=\"GIE COMMER CENT CIAL PARIDIS NANTES\"> GIE COMMER CENT CIAL PARIDIS NANTES </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-commer-cent-cial-paridis-nantes-340722651\">340722651</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 10/04/1987 </span><div class=\"notification\"><a cl"
+    },
+    {
+      "parts_raw": [
+        "GPT EXPLOIT CTRE CIAL ESPACE ST QUENTIN",
+        "Membre",
+        "SIREN :",
+        "343990800",
+        "Depuis le 29/10/2010",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gpt-exploit-ctre-cial-espace-st-quentin-343990800\" rel=\"nofollow\" title=\"GPT EXPLOIT CTRE CIAL ESPACE ST QUENTIN\"> GPT EXPLOIT CTRE CIAL ESPACE ST QUENTIN </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gpt-exploit-ctre-cial-espace-st-quentin-343990800\">343990800</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 29/10/2010 </span><div class=\"not"
+    },
+    {
+      "parts_raw": [
+        "GIE CTRE CIAL ATLANTIS LE CENTRE",
+        "Membre",
+        "SIREN :",
+        "349600122",
+        "Depuis le 28/11/2014",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-ctre-cial-atlantis-le-centre-349600122\" rel=\"nofollow\" title=\"GIE  CTRE CIAL ATLANTIS LE CENTRE\"> GIE CTRE CIAL ATLANTIS LE CENTRE </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-ctre-cial-atlantis-le-centre-349600122\">349600122</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 28/11/2014 </span><div class=\"notification\"><a class=\"short-"
+    },
+    {
+      "parts_raw": [
+        "GIE DU CENTRE COMMERCIAL PORTES TAVERNY",
+        "Membre",
+        "SIREN :",
+        "377969787",
+        "Depuis le 13/03/2015",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-du-centre-commercial-portes-taverny-377969787\" rel=\"nofollow\" title=\"GIE DU CENTRE COMMERCIAL PORTES TAVERNY\"> GIE DU CENTRE COMMERCIAL PORTES TAVERNY </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-du-centre-commercial-portes-taverny-377969787\">377969787</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 13/03/2015 </span><div class=\"not"
+    },
+    {
+      "parts_raw": [
+        "ORANGE CARAIBE",
+        "Administrateur",
+        "SIREN :",
+        "379984891",
+        "Depuis le 23/04/2013",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"orange-caraibe-379984891\" rel=\"nofollow\" title=\"ORANGE CARAIBE\"> ORANGE CARAIBE </a></div><span class=\"qualite\">Administrateur</span><div class=\"age-siren\"><span>SIREN : <a href=\"orange-caraibe-379984891\">379984891</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 23/04/2013 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"m"
+    },
+    {
+      "parts_raw": [
+        "GIE BANQUE TELECOM",
+        "Membre",
+        "SIREN :",
+        "380862680",
+        "Depuis le 04/05/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-banque-telecom-380862680\" rel=\"nofollow\" title=\"GIE BANQUE TELECOM\"> GIE BANQUE TELECOM </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-banque-telecom-380862680\">380862680</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 04/05/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" "
+    },
+    {
+      "parts_raw": [
+        "EURECOM",
+        "Membre",
+        "SIREN :",
+        "383181575",
+        "Depuis le 06/01/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"eurecom-383181575\" rel=\"nofollow\" title=\"EURECOM\"> EURECOM </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"eurecom-383181575\">383181575</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 06/01/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\">"
+    },
+    {
+      "parts_raw": [
+        "GIE COMMERCANT CENTRE COMMERCIAL BERCY 2",
+        "Membre",
+        "SIREN :",
+        "383869039",
+        "Depuis le 03/09/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-commercant-centre-commercial-bercy-2-383869039\" rel=\"nofollow\" title=\"GIE COMMERCANT CENTRE COMMERCIAL BERCY 2\"> GIE COMMERCANT CENTRE COMMERCIAL BERCY 2 </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-commercant-centre-commercial-bercy-2-383869039\">383869039</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 03/09/2016 </span><div class="
+    },
+    {
+      "parts_raw": [
+        "GIE COMMERCANTS CTRE CIAL GEANT LANESTER",
+        "Membre",
+        "SIREN :",
+        "390267490",
+        "Depuis le 27/02/2006",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-commercants-ctre-cial-geant-lanester-390267490\" rel=\"nofollow\" title=\"GIE COMMERCANTS CTRE CIAL GEANT LANESTER\"> GIE COMMERCANTS CTRE CIAL GEANT LANESTER </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-commercants-ctre-cial-geant-lanester-390267490\">390267490</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 27/02/2006 </span><div class="
+    },
+    {
+      "parts_raw": [
+        "PREVENTION TELECOMMUNICATIONS-PREVENTEL",
+        "Administrateur, Membre",
+        "SIREN :",
+        "409875911",
+        "Depuis le 01/07/2013",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"prevention-telecommunications-preventel-409875911\" rel=\"nofollow\" title=\"PREVENTION TELECOMMUNICATIONS-PREVENTEL\"> PREVENTION TELECOMMUNICATIONS-PREVENTEL </a></div><span class=\"qualite\">Administrateur, Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"prevention-telecommunications-preventel-409875911\">409875911</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/07/2013 </span"
+    },
+    {
+      "parts_raw": [
+        "ORANGEPORTEAPORTE",
+        "Associé unique",
+        "SIREN :",
+        "434349213",
+        "Depuis le 20/03/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"orangeporteaporte-434349213\" rel=\"nofollow\" title=\"ORANGEPORTEAPORTE\"> ORANGEPORTEAPORTE </a></div><span class=\"qualite\">Associé unique</span><div class=\"age-siren\"><span>SIREN : <a href=\"orangeporteaporte-434349213\">434349213</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 20/03/2019 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-be"
+    },
+    {
+      "parts_raw": [
+        "EGP ENTITE DE GESTION DE LA PORTABILITE",
+        "Administrateur, Membre",
+        "SIREN :",
+        "489859249",
+        "Depuis le 01/07/2013",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"egp-entite-de-gestion-de-la-portabilite-489859249\" rel=\"nofollow\" title=\"EGP ENTITE DE GESTION DE LA PORTABILITE\"> EGP ENTITE DE GESTION DE LA PORTABILITE </a></div><span class=\"qualite\">Administrateur, Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"egp-entite-de-gestion-de-la-portabilite-489859249\">489859249</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/07/2013 </span"
+    },
+    {
+      "parts_raw": [
+        "ORANGE PORTAILS",
+        "Membre",
+        "SIREN :",
+        "497551804",
+        "Depuis le 06/02/2007",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"orange-portails-497551804\" rel=\"nofollow\" title=\"ORANGE PORTAILS\"> ORANGE PORTAILS </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"orange-portails-497551804\">497551804</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 06/02/2007 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margi"
+    },
+    {
+      "parts_raw": [
+        "ARTICLE 1",
+        "Administrateur",
+        "SIREN :",
+        "499381812",
+        "Depuis le 01/01/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"article-1-499381812\" rel=\"nofollow\" title=\"ARTICLE 1\"> ARTICLE 1 </a></div><span class=\"qualite\">Administrateur</span><div class=\"age-siren\"><span>SIREN : <a href=\"article-1-499381812\">499381812</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/01/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; ma"
+    },
+    {
+      "parts_raw": [
+        "GIE DU CENTRE COMMERCIAL GEANT CORNOUAILLE",
+        "Membre",
+        "SIREN :",
+        "539760892",
+        "Depuis le 30/03/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-du-centre-commercial-geant-cornouaille-539760892\" rel=\"nofollow\" title=\"GIE DU CENTRE COMMERCIAL GEANT CORNOUAILLE\"> GIE DU CENTRE COMMERCIAL GEANT CORNOUAILLE </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-du-centre-commercial-geant-cornouaille-539760892\">539760892</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 30/03/2017 </span><di"
+    },
+    {
+      "parts_raw": [
+        "GIE DES COMMERCANTS VELIZY 2",
+        "Membre",
+        "SIREN :",
+        "729900118",
+        "Depuis le 03/09/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-des-commercants-velizy-2-729900118\" rel=\"nofollow\" title=\"GIE DES COMMERCANTS VELIZY 2\"> GIE DES COMMERCANTS VELIZY 2 </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-des-commercants-velizy-2-729900118\">729900118</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 03/09/2016 </span><div class=\"notification\"><a class=\"short-label button-whit"
+    },
+    {
+      "parts_raw": [
+        "GROUP COM CENT COM REG ROSNY 2",
+        "Membre",
+        "SIREN :",
+        "733000442",
+        "Depuis le 27/09/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"group-com-cent-com-reg-rosny-2-733000442\" rel=\"nofollow\" title=\"GROUP COM CENT COM REG ROSNY 2\"> GROUP COM CENT COM REG ROSNY 2 </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"group-com-cent-com-reg-rosny-2-733000442\">733000442</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 27/09/2016 </span><div class=\"notification\"><a class=\"short-label but"
+    },
+    {
+      "parts_raw": [
+        "PORTAIL CARAIBE",
+        "Membre",
+        "SIREN :",
+        "752696369",
+        "Depuis le 15/02/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"portail-caraibe-752696369\" rel=\"nofollow\" title=\"PORTAIL CARAIBE\"> PORTAIL CARAIBE </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"portail-caraibe-752696369\">752696369</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 15/02/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margi"
+    },
+    {
+      "parts_raw": [
+        "GROUPEMENT DU CENTRE COMMERCIAL CORA HOUDEMONT",
+        "Membre",
+        "SIREN :",
+        "773900089",
+        "Depuis le 28/06/2005",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"groupement-du-centre-commercial-cora-houdemont-773900089\" rel=\"nofollow\" title=\"GROUPEMENT DU CENTRE COMMERCIAL CORA HOUDEMONT\"> GROUPEMENT DU CENTRE COMMERCIAL CORA HOUDEMONT </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"groupement-du-centre-commercial-cora-houdemont-773900089\">773900089</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 28/06"
+    },
+    {
+      "parts_raw": [
+        "GIE COMMERCAN CTRE COMME REG BELLE EPINE",
+        "Membre",
+        "SIREN :",
+        "785780594",
+        "Depuis le 20/02/2014",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-commercan-ctre-comme-reg-belle-epine-785780594\" rel=\"nofollow\" title=\"GIE COMMERCAN CTRE COMME REG BELLE EPINE\"> GIE COMMERCAN CTRE COMME REG BELLE EPINE </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-commercan-ctre-comme-reg-belle-epine-785780594\">785780594</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 20/02/2014 </span><div class="
+    },
+    {
+      "parts_raw": [
+        "CENTRE COMMERCIAL PLEIN SUD",
+        "Membre",
+        "SIREN :",
+        "871300034",
+        "Depuis le 16/04/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"centre-commercial-plein-sud-871300034\" rel=\"nofollow\" title=\"CENTRE COMMERCIAL PLEIN SUD\"> CENTRE COMMERCIAL PLEIN SUD </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"centre-commercial-plein-sud-871300034\">871300034</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 16/04/2019 </span><div class=\"notification\"><a class=\"short-label button-white-bl"
+    },
+    {
+      "parts_raw": [
+        "FRANCE SPORT EXPERTISE",
+        "Administrateur, Membre",
+        "SIREN :",
+        "884349754",
+        "Depuis le 28/11/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"france-sport-expertise-884349754\" rel=\"nofollow\" title=\"FRANCE SPORT EXPERTISE\"> FRANCE SPORT EXPERTISE </a></div><span class=\"qualite\">Administrateur, Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"france-sport-expertise-884349754\">884349754</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 28/11/2019 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" "
+    },
+    {
+      "parts_raw": [
+        "FRANCETEL",
+        "Administrateur",
+        "SIREN :",
+        "303996177",
+        "Depuis le 08/04/1997",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"francetel-303996177\" rel=\"nofollow\" title=\"FRANCETEL\"> FRANCETEL </a></div><span class=\"qualite\">Administrateur</span><div class=\"age-siren\"><span>SIREN : <a href=\"francetel-303996177\">303996177</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 08/04/1997 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; ma"
+    },
+    {
+      "parts_raw": [
+        "D.F.T. SNC",
+        "Associé unique",
+        "SIREN :",
+        "417710191",
+        "Depuis le 19/07/2015",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"dft-snc-417710191\" rel=\"nofollow\" title=\"D.F.T. SNC\"> D.F.T. SNC </a></div><span class=\"qualite\">Associé unique</span><div class=\"age-siren\"><span>SIREN : <a href=\"dft-snc-417710191\">417710191</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 19/07/2015 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; marg"
+    },
+    {
+      "parts_raw": [
+        "GIE CHAMNORD",
+        "Membre",
+        "SIREN :",
+        "303543128",
+        "Depuis le 03/09/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-chamnord-303543128\" rel=\"nofollow\" title=\"GIE CHAMNORD\"> GIE CHAMNORD </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-chamnord-303543128\">303543128</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 03/09/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px"
+    },
+    {
+      "parts_raw": [
+        "GIE COMMERCANT CTRE COMMERCIAL FOND JAUD",
+        "Membre",
+        "SIREN :",
+        "319060976",
+        "Du 30/03/2017 au 05/05/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-commercant-ctre-commercial-fond-jaud-319060976\" rel=\"nofollow\" title=\"GIE COMMERCANT CTRE COMMERCIAL FOND JAUD\"> GIE COMMERCANT CTRE COMMERCIAL FOND JAUD </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-commercant-ctre-commercial-fond-jaud-319060976\">319060976</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 30/03/2017 au 05/05/2017 </sp"
+    },
+    {
+      "parts_raw": [
+        "GPT CTRE COMMERCES LOISIRS QUATRE TEMPS",
+        "Membre",
+        "SIREN :",
+        "319762878",
+        "Du 23/09/2016 au 31/07/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gpt-ctre-commerces-loisirs-quatre-temps-319762878\" rel=\"nofollow\" title=\"GPT CTRE COMMERCES LOISIRS QUATRE TEMPS\"> GPT CTRE COMMERCES LOISIRS QUATRE TEMPS </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gpt-ctre-commerces-loisirs-quatre-temps-319762878\">319762878</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 23/09/2016 au 31/07/2017 </span><"
+    },
+    {
+      "parts_raw": [
+        "GROUPEMENT D'INTERET ECONOMIQUE DES COMMERCANTS DU CENTRE COMMERCIAL LE PHARE DE L'EUROPE DE BREST",
+        "Membre",
+        "SIREN :",
+        "320190549",
+        "Du 29/03/2017 au 08/09/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"groupement-dinteret-economique-des-commercants-du-centre-commercial-le-phare-de-leurope-de-brest-320190549\" rel=\"nofollow\" title=\"GROUPEMENT D'INTERET ECONOMIQUE DES COMMERCANTS DU CENTRE COMMERCIAL LE PHARE DE L'EUROPE DE BREST\"> GROUPEMENT D'INTERET ECONOMIQUE DES COMMERCANTS DU CENTRE COMMERCIAL LE PHARE DE L'EUROPE DE BREST </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a h"
+    },
+    {
+      "parts_raw": [
+        "GROUPEMENT DU CENTRE COMMERCIAL VALDOLY",
+        "Membre",
+        "SIREN :",
+        "329780639",
+        "Du 25/01/2016 au 06/08/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"groupement-du-centre-commercial-valdoly-329780639\" rel=\"nofollow\" title=\"GROUPEMENT DU CENTRE COMMERCIAL VALDOLY\"> GROUPEMENT DU CENTRE COMMERCIAL VALDOLY </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"groupement-du-centre-commercial-valdoly-329780639\">329780639</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 25/01/2016 au 06/08/2019 </span><"
+    },
+    {
+      "parts_raw": [
+        "ISSORIA - CARREFOUR ISSOIRE",
+        "Membre",
+        "SIREN :",
+        "348077546",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"issoria-carrefour-issoire-348077546\" rel=\"nofollow\" title=\"ISSORIA - CARREFOUR ISSOIRE\"> ISSORIA - CARREFOUR ISSOIRE </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"issoria-carrefour-issoire-348077546\">348077546</a></span></div></span><span class=\"dirigeant-right\"><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"ma"
+    },
+    {
+      "parts_raw": [
+        "GIE COMMERCANTS CCIAL CARREFOUR FOUGERES",
+        "Membre",
+        "SIREN :",
+        "388088940",
+        "Du 03/09/2016 au 13/05/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-commercants-ccial-carrefour-fougeres-388088940\" rel=\"nofollow\" title=\"GIE COMMERCANTS CCIAL CARREFOUR FOUGERES\"> GIE COMMERCANTS CCIAL CARREFOUR FOUGERES </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-commercants-ccial-carrefour-fougeres-388088940\">388088940</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 03/09/2016 au 13/05/2023 </sp"
+    },
+    {
+      "parts_raw": [
+        "GIE COMMERCANTS CTRE COM GEANT ALBERTVIL",
+        "Membre",
+        "SIREN :",
+        "390656734",
+        "Du 02/09/2014 au 03/09/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-commercants-ctre-com-geant-albertvil-390656734\" rel=\"nofollow\" title=\"GIE COMMERCANTS CTRE COM GEANT ALBERTVIL\"> GIE COMMERCANTS CTRE COM GEANT ALBERTVIL </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-commercants-ctre-com-geant-albertvil-390656734\">390656734</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 02/09/2014 au 03/09/2019 </sp"
+    },
+    {
+      "parts_raw": [
+        "MOODY'S ESG SOLUTIONS FRANCE",
+        "Administrateur",
+        "SIREN :",
+        "443055215",
+        "Du 07/04/2016 au 17/04/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"moodys-esg-solutions-france-443055215\" rel=\"nofollow\" title=\"MOODY'S ESG SOLUTIONS FRANCE\"> MOODY'S ESG SOLUTIONS FRANCE </a></div><span class=\"qualite\">Administrateur</span><div class=\"age-siren\"><span>SIREN : <a href=\"moodys-esg-solutions-france-443055215\">443055215</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 07/04/2016 au 17/04/2019 </span><div class=\"notification\"><a class=\"sho"
+    },
+    {
+      "parts_raw": [
+        "GROUPEMENT DES COMMERCANTS DU CENTRE COMMERCIAL E. LECLERC OSNY",
+        "Membre",
+        "SIREN :",
+        "502545569",
+        "Du 04/03/2016 au 14/01/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"groupement-des-commercants-du-centre-commercial-e-leclerc-osny-502545569\" rel=\"nofollow\" title=\"GROUPEMENT DES COMMERCANTS DU CENTRE COMMERCIAL E. LECLERC OSNY\"> GROUPEMENT DES COMMERCANTS DU CENTRE COMMERCIAL E. LECLERC OSNY </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"groupement-des-commercants-du-centre-commercial-e-leclerc-osny-502545569\">502545569</a></span></div"
+    },
+    {
+      "parts_raw": [
+        "GROUPEMENT DES COMMERCANTS DU CENTRE COMMERCIAL POLYGONE BEZIERS",
+        "Membre",
+        "SIREN :",
+        "524830163",
+        "Du 11/07/2016 au 06/04/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"groupement-des-commercants-du-centre-commercial-polygone-beziers-524830163\" rel=\"nofollow\" title=\"GROUPEMENT DES COMMERCANTS DU CENTRE COMMERCIAL POLYGONE BEZIERS\"> GROUPEMENT DES COMMERCANTS DU CENTRE COMMERCIAL POLYGONE BEZIERS </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"groupement-des-commercants-du-centre-commercial-polygone-beziers-524830163\">524830163</a></span"
+    },
+    {
+      "parts_raw": [
+        "SOFTWARE REPUBLIQUE",
+        "Membre",
+        "SIREN :",
+        "910102896",
+        "Du 07/02/2022 au 07/10/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"software-republique-910102896\" rel=\"nofollow\" title=\"SOFTWARE REPUBLIQUE\"> SOFTWARE REPUBLIQUE </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"software-republique-910102896\">910102896</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 07/02/2022 au 07/10/2025 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i cl"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n24,7M",
+      "CA (%)\n-0,9",
+      "CA)\n-233",
+      "CA)\n-35,4",
+      "CA)\n-197",
+      "CA (j)\n6",
+      "CA (%)\n26,8",
+      "CA (%)\n55,5"
+    ],
+    "resultat_lines": [
+      "Résultat net\nEffectif",
+      "Résultat net (€)\n2,79M",
+      "Résultat net (€)\n2,9Mds",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n6,36M",
+      "EBITDA (%)\n25,8",
+      "EBITDA)\n3,5",
+      "EBITDA - EBE (€)\n13Mds",
+      "EBITDA (%)\n32,3",
+      "EBITDA)\n2,5",
+      "EBER 75116 PARIS DEMPAR 1 38 113,00 421 088 030 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 38 AVENUE KLEBER 75116 PARIS DNCA FINANCE 1 634 319,43 432 518 041 R.C.S. PARIS Société anonyme 19 PLACE VENDOME 75001 PARIS DOCKS DES PETROLES D'AMBES 748 170,00 585 420 078  R.C.S. BORDEAUX Société anonyme 33530 BASSENS DOMIA GROUP 14 329 359,16 349 367 557 R.C.S. PARIS Société anonyme 7 RUE DE LA BAUME 75008 PARIS DOMOFINANCE 53 000 010,00 450 275 490 R.C.S. PARIS Société anonyme 1 BOULEVARD HAUSSMANN 75009 PARIS DON'T NOD ENTERTAINMENT 168 853,52 504 161 902  R.C.S. PARIS Société anonyme PARC DU PONT DE FLANDRE \"LE BEAUVAISIS\" 11 RUE DE CAMBRAI 75019 PARIS DRALUX SA 38 000,00 562 109 983  R.C.S. PARIS Société anonyme à Conseil d'Administration 21 RUE CLÉMENT MAROT 75008 PARIS DRONE VOLT 14 453 559,84 531 970 051 R.C.S. BOBIGNY Société anonyme 14 RUE DE LA PERDRIX 93420 VILLEPINTE EBIZCUSS.COM en liquidation judiciaire 1 504 381,30 388 081 390 R.C.S. PARIS Société anonyme 115 RUE CARDINET 75017 PARIS ECOMIAM 676 337,60 512 944 745  R.C.S. QUIMPER Société anonyme à Conseil d'Administration 161 ROUTE DE BREST 29000 QUIMPER ECRINVEST 12 37 000,00 501 158 935 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 13 37 000,00 501 053 045 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 19 37 000,00 501 081 848 R.C.S.PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 22 37 000,00 823 892 781 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 23 37 000,00 823 892 120 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 24 37 000,00 833 685 241 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 27 37 000,00 904 670 734 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 28 37 000,00 904 767 647 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS EDAP TMS 4 818 480,03 316 488 204 R.C.S. LYON Société anonyme 4 RUE DU DAUPHINÉ - PARC D'ACTIVITE LA POUDRETTE LAMARTINE 69120 VAULX EN VELIN EDF 1 942 983 572,50 552 081 317  R.C.S. PARIS Société anonyme 22-30 AVENUE DE WAGRAM 75008 PARIS EDITIONS DU SIGNE 1 425 000,00 343 433 678 R.C.S. STRASBOURG Société anonyme 1 RUE ALFRED KASTLER 67201 ECKBOLSHEIM EGIS PARTENAIRES 121 805 400,00 905 239 687 R.C.S. VERSAILLES Société par actions simplifiée à associé unique (SASU) 15 AVENUE DU CENTRE 78280 GUYANCOURT EIFFAGE 392 000 000,00 709 802 094  R.C.S. VERSAILLES Société anonyme 3/7 PLACE DE L'EUROPE 78140 VÉLIZY-VILLACOUBLAY ELECTRICITE DE STRASBOURG 71 693 860,00 558 501 912  R.C.S. STRASBOURG Société anonyme 26 BOULEVARD DU PRÉSIDENT WILSON 67000 STRASBOURG ELIOR GROUP 1 727 135,07 408 168 003  R.C.S. NANTERRE Société anonyme 9-11 ALLÉE DE L'ARCHE 92032 PARIS LA DÉFENSE CEDEX ELIS 230 147 257,00 499 668 440  R.C.S. NANTERRE Société anonyme 5 BOULEVARD LOUIS LOUCHEUR 92210 SAINT-CLOUD ELITHIS GROUPE 3 711 240,00 885 215 210 R.C.S. DIJON Société par actions simplifiée TOUR ELITHIS 1 C BOULEVARD DE CHAMPAGNE - 21000 DIJON EMERIA EUROPE 54 188 867,20 424 641 066 R.C.S. NANTERRE Société anonyme 13 AVENUE LEBRUN 92160 ANTONY EMPYREE 321 392,00 410 293 492 R.C.S. PARIS Société par actions simplifiée à associé unique 1 BOULEVARD HAUSSMANN 75009 PARIS ENENSYS TECHNOLOGIES 1 942 843,75 452 854 326 R.C.S. RENNES Société anonyme 4A RUE DES BUTTES 35510 CESSON-SEVIGNE ENERGISME 846 732,60 452 659 782 R.C.S. NANTERRE Société anonyme 88 AVENUE DE GENERAL LECLERC 92100 BOULOGNE BILLANCOURT ENTEROME 7 709 392,12 508 580 289  R.C.S. PARIS Société anonyme 94-96 AVENUE LEDRU-ROLLIN 75011 PARIS ENTREPARTICULIERS.COM 354 045,00 433 503 851 R.C.S. PARIS Société anonyme 20 RUE CAMBON 75001 PARIS ENTREPRENDRE 257 801,46 403 216 617 R.C.S. NANTERRE Société anonyme 53 RUE DU CHEMIN VERT 92100 BOULOGNE BILLANCOURT EO2 2 551 209,00 493 169 932 R.C.S. NANTERRE Société anonyme 36 RUE PIERRE BROSSOLETTE 92240 MALAKOFF EOL 4 287 000,00 843 243 361 R.C.S. VANNES Société anonyme KERLUREC - 56450 THEIX-NOYALO EPISKIN 13 608 807,00 412 127 565  R.C.S. LYON Société anonyme à Conseil d'Administration 4 RUE ALEXANDER FLEMING 69366 LYON EQUASENS 3 034 825,00 403 561 137  R.C.S. NANCY Société anonyme TECHNOPOLE DE NANCY BRABOIS-5, ALLÉE DE SAINT-CLOUD 54600 VILLERS-LÈS-NANCY ERAMET 87 702 893,35 632 045 381  R.C.S. PARIS Société anonyme 10 BOULEVARD DE GRENELLE 75015 PARIS ERIM PARTICIPATIONS 112 500,00 387 740 210 R.C.S. NANTERRE Société anonyme TOUR MAJUNGA-LA DÉFENSE 9 - 6 PLACE DE LA PYRAMIDE 92800 PUTEAUX EROLD 614 403,80 412 001 547 R.C.S. PARIS Société anonyme 93 RUE DE LA VICTOIRE 75009 PARIS ESKER 11 971 480,00 331 518 498  R.C.S. LYON Société anonyme à Directoire et Conseil de Surveillance 113 BOULEVARD DE LA BATAILLE DE STALINGRAD 69100 VILLEURBANNE ESSILOR LUXOTTICA 80 576 519,40 712 049 618  R.C.S. CRETEIL Société anonyme 147 RUE DE PARIS 94220 CHARENTON-LE-PONT ETABLISSEMENTS MAUREL & PROM 154 971 408,90 457 202 331 R.C.S. PARIS Société anonyme 51 RUE D'ANJOU 75008 PARIS ETABLISSEMENTS PEUGEOT FRERES 10 839 200,00 875 750 317 R.C.S. NANTERRE Société anonyme 66 AVENUE CHARLES DE GAULLE 92200 NEUILLY-SUR-SEINE ETOILE GESTION 29 000 010,00 784 393 688 R.C.S. PARIS Société anonyme 91-93 BOULEVARD PASTEUR 75015 PARIS ETS PERRET 17 163 319,62 340 596 147 R.C.S. NIMES Société anonyme CHEMIN DES LIMITES L'ETANG NORD - 30330 TRESQUES EULER HERMES GROUP 13 645 323,20 552 040 594  R.C.S. NANTERRE Société par actions simplifiée 1 PLACE DES SAISONS 92048 PARIS LA DÉFENSE CEDEX EURAZEO 241 634 825,21 692 030 992  R.C.S. PARIS Société européenne 1 RUE GEORGES BERGER 75017 PARIS EURO SECURED NOTES ISSUER 300,00 801 199 027 R.C.S. PARIS Société par actions simplifiée à capital variable 3 AVENUE DE L'OPÉRA 75001 PARIS EUROAPI 94 549 488,00 890 974 413  R.C.S. PARIS Société anonyme 15 RUE TRAVERSIÈRE 75012 PARIS EUROFINS-CEREP 75 660,00 353 189 848  R.C.S. POITIERS Société anonyme LE BOIS L'EVÊQUE 86600 CELLE-LÉVESCAULT EUROGERM 431 502,10 349 927 012 R.C.S. DIJON Société anonyme PARC D'ACTIVITÉ DU BOIS GUILLAUME - 2 RUE CHAMP DORÉ 21850 SAINT APOLLINAIRE EUROLAND CORPORATE 634 613,70 422 760 371 R.C.S. PARIS Société anonyme 17 AVENUE GEORGES V 75008 PARIS EUROMEDIS GROUPE 6 017 476,00 407 535 517 R.C.S. BEAUVAIS Société anonyme Z.A de la Tuilerie - ZONE INDUSTRIELLE 60290 NEUILLY sous CLERMONT EUROPACORP 41 862 290,22 384 824 041 R.C.S. BOBIGNY Société anonyme 20 RUE AMPERE 93200 SAINT-DENIS EUROPCAR MOBILITY GROUP 50 156 400,81 489 099 903 R.C.S. PARIS Société anonyme à Conseil d'Administration 13 TER BOULEVARD BERTHIER 75017 PARIS EUROPLASMA 4 087 578,06 384 256 095 R.C.S. MONT DE MARSAN Société anonyme 471 ROUTE DE CANTEGRIT EST - ZONE ARTISANALE DE CANTEGRIT EST 40110 MORCENX LA NOUVELLE EVERITE S.A. 7 333 886,00 542 100 169 R.C.S. NANTERRE Société anonyme 12 PLACE DE L'IRIS TOUR SAINT-GOBAIN 92400 COURBEVOIE EXCLUSIVE NETWORKS 1 001 234,00 401 196 464 R.C.S. NANTERRE Société par actions simplifiée à associé unique 20 QUAI DU POINT DU JOUR 92100 BOULOGNE-BILLANCOURT EXTENDAM PME INVEST 4 999,00 828 879 493 R.C.S PARIS Société par actions simplifiée 79 RUE DE LA BOETIE 75008 PARIS F. MARC DE LACHARRIERE (FIMALAC) 109 651 080,00 542 044 136 R.C.S. PARIS SE - Societas Europaea (Société Européenne) 97 RUE DE LILLE 75007 PARIS F.I.E.B.M 2 913 300,39 069 805 539 R.C.S. AIX-EN-PROVENCE Société anonyme 5 AVENUE DRAÏO DE LA MAR 13620 CARRY LE ROUET FAURECIA 1 379 625 380,00 542 005 376 R.C.S. NANTERRE SE - Societas Europaea (Société Européenne) 23-27 AVENUE DES CHAMPS PIERREUX 92000 NANTERRE FAYENCERIES DE SARREGUEMINES 4 582 625,00 562 047 605 R.C.S. PARIS Société anonyme 5 RUE HELDER 75009 PARIS FD 251 900,00 444 690 465 R.C.S. SAINT-ETIENNE Société anonyme 76 AVENUE ALBERT RAIMOND 42270 SAINT-PRIEST-EN-JAREZ FIGEAC AERO 4 967 165,28 349 357 343 R.C.S. CAHORS Société anonyme ZI DE L'AIGUILLE 46100 FIGEAC FINAMUR 227 221 164,00 340 446 707 R.C.S. NANTERRE Société anonyme 12 PLACES DES ETATS UNIS - CS 30002 92548 MONTROUGE Cedex FINANCIERE DE STRASBOURG 106 755 998,00 842 195 349 R.C.S. NANTERRE Société par actions simplifiée à associé unique (SASU) 109-111 RUE VICTOR HUGO 92300 LEVALLOIS-PERRET FINANCIERE DES ITALIENS 412 040 000,00 422 994 954 R.C.S. PARIS Société par actions simplifiée à associé unique 41 AVENUE DE L'OPÉRA 75002 PARIS FINATIS 84 646 545,00 712 039 163 R.C.S. PARIS Société anonyme GROUPE EURIS - 83, RUE DU FAUBOURG SAINT HONORÉ 75008 PARIS FINAXO ENVIRONNEMENT 362 224,60 398 296 483 R.C.S. REIMS Société anonyme 12 ALLEES DES MISSIONS 51170 FISMES FININVEST 4 650 510,00 672 010 527 R.C.S. NANTERRE Société anonyme 12 PLACE DES ETATS-UNIS - CS 70052 92547 MONTROUGE CEDEX FLANDRES CONTENTIEUX S.A. 119 136,00 885 580 118 R.C.S. PARIS Société anonyme 38 AVENUE KLEBER 75116 PARIS FNAC DARTY 26 871 853,00 055 800 296 R.C.S. CRETEIL Société anonyme 9 RUE DES BATEAUX LAVOIRS - ZAC PORT D'IVRY 94200 IVRY SUR SEINE FOCUS ENTERTAINMENT 7 785 811,20 399 856 277 R.C.S. PARIS Société par actions simplifiée 11 rue Cambrai - Parc de Flandre Le Beauvaisis 75019 PARIS FONCIERE 7 INVESTISSEMENT 1 120 000,00 486 820 152 R.C.S. PARIS Société anonyme 55 RUE PIERRE CHARRON 75008 PARIS FONCIERE ELYSEES 14 043 260,00 712 039 023 R.C.S. PARIS Société par actions simplifiée 38 AVENUE KLEBER 75116 PARIS FONCIERE EURIS 148 699 245,00 702 023 508 R.C.S. PARIS Société anonyme 83 RUE DU FAUBOURG SAINT-HONORÉ - 75008 PARIS FONCIERE INEA 156 003 141,20 420 580 508 R.C.S. NANTERRE Société anonyme 7 RUE DE FOSSE BLANC 92230 GENNEVILLIERS FONCIERE KUPKA 10 000 000,00 351 465 935 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS FONCIERE PARIS OPERA 9 999 904,98 382 268 613 R.C.S. PARIS Société anonyme 42 AVENUE GEORGE V 75008 PARIS FONCIERE WAGRAM 4 306 155,00 562 012 724 R.C.S. NANTERRE Société par actions simplifiée TOUR MAJUNGA-LA DÉFENSE 9 - 6 PLACE DE LA PYRAMIDE 92800 PUTEAUX FORCES MOTRICES DU FORON 80 000,00 605 721 083 R.C.S. ANNECY Société anonyme 20 RUE DU MARTINET - BP 82 74950 SCIONZIER FOUNTAINE PAJOT 1 916 958,00 307 309 898  R.C.S. LA ROCHELLE Société anonyme ZONE INDUSTRIELLE 17290 AIGREFEUILLE-D'AUNIS FRANCLIM 150 000,00 395 354 418 R.C.S. CRETIEL Société par actions simplifiée à associé unique (SASU) 20 AVENUE DE PARIS 94800 VILLEJUIF FREELANCE.COM 4 494 356,32 384 174 348 R.C.S. NANTERRE Société anonyme 1 PARVIS DE LA DEFENSE 92800 PUTEAUX FRENCH BEE 10 960 390,00 520 168 030 R.C.S. LA ROCHE Société par actions simplifiée ACTIPOLE 85 BELLEVILLE-SUR-VIE - 85170 BELLEVIGNY FUCHS LUBRIFIANT FRANCE 12 032 287,50 403 144 355 R.C.S. NANTERRE Société anonyme 1 RUE LAVOISIER 92000 NANTERRE FUNDQUEST ADIVSOR 3 000 000,00 398 663 401 R.C.S. PARIS Société par actions simplifiée à associé unique 1 BOULEVARD HAUSSMANN 75009 PARIS GALIMMO 25 927 356,00 784 364 150  R.C.S. PARIS Société en Commandite par Actions - SCA - 37 RUE DE LA VICTOIRE 75009 PARIS GAUMONT 24 959 384,00 562 018 002  R.C.S. NANTERRE Société anonyme 30 AVENUE CHARLES DE GAULLE 92200 NEUILLY-SUR-SEINE GAZTRANSPORT & TECHNIGAZ 370 783,57 662 001 403  R.C.S. VERSAILLES Société anonyme 1 ROUTE DE VERSAILLES 78470 SAINT-RÉMY-LÈS-CHEVREUSE GECI INTERNATIONAL 1 729 772,97 326 300 969 R.C.S. PARIS Société anonyme 37 - 39 RUE BOISSIERE 75016 PARIS GENERIX GROUP 11 351 931,50 377 619 150 R.C.S LILLE METROPOLE Société anonyme 2 RUE DES PEUPLIERS - L'ARTEPARC DE LILLE-LESQUIN 59810 LESQUIN GENFIT 12 453 872,25 424 341 907  R.C.S. LILLE METROPOLE Société anonyme 885 AVENUE EUGÈNE AVINÉE PARC EURASANTÉ 59120 LOOS GENOWAY 5 451 954,00 422 123 125 R.C.S. LYON Société anonyme 31 RUE SAINT JEAN DE DIEU 69007 LYON GENSIGHT BIOLOGICS 1 158 389,78 751 164 757  R.C.S. PARIS Société anonyme 74 RUE DU FAUBOURG SAINT-ANTOINE 75012 PARIS GÉRARD PERRIER INDUSTRIE 1 986 574,00 349 315 143 R.C.S. LYON Société anonyme 160 RUE DE NORVEGE - AIRPARC - LYON SAINT EXUPERY AEROPORT 69124 COLOMBIER-SAUGNIEU GIAC 2 940 944,00 622 003 267 R.C.S. PARIS Société anonyme 30 AVENUE FRANKLIN D. ROOSEVELT 75008 PARIS GIFI 32 332 470,00 347 410 011 R.C.S. AGEN Société anonyme ZONE INDUSTRIELLE LA BOULBENE - BP 40 47300 VILLENEUVE SUR LOT GIRIC 152 500,00 309 360 477 R.C.S. NANTERRE Société par actions simplifiée 9 QUAI DU PRESIDENT PAUL DOUMER 92400 COURBEVOIE GOLD BY GOLD 269 446,20 384 229 756 R.C.S. PARIS Société anonyme 111 AVENUE VICTOR HUGO 75116 PARIS GRANDE ARMEE INVESTISSEMENT (G.A.I) 553 200,00 388 261 794 R.C.S. PARIS Société anonyme 35 RUE DU LOUVRE 75002 PARIS GRENOBLOISE D ELECTRONIQUE ET D AUTOMATISMES 2 393 694,23 071 501 803 R.C.S. GRENOBLE Société anonyme CHEMIN MALACHER 38240 MEYLAN GROUPE BERKEM 39 791 306,25 820 941 490 R.C.S. BORDEAUX Société anonyme 20 RUE JEAN DUVERT 33290 BLANQUEFORT GROUPE CARNIVOR 8 964 246,13 394 275 028 R.C.S. TOULON Société anonyme MAISON DE LA BOUCHERIE - QTIER LAGOUBRAN 83200 TOULON GROUPE CIOA 1 500 000,00 423 079 540 R.C.S. TOULON Société anonyme AVENUE DE L'UNIVERSITE - IMMEUBLE LE NOBEL 83160 LA VALETTE-DU-VAR GROUPE CONFLUENT 6 707 585,00 814 633 236 R.C.S. NANTES Société par actions simplifiée 4 RUE ERIC TABARLY 44277 NANTES CEDEX GROUPE CRIT 4 050 000,00 622 045 383 R.C.S. PARIS Société anonyme 6 RUE TOULOUSE LAUTREC 75017 PARIS GROUPE FLO 38 257 860,00 349 763 375 R.C.S. NANTERRE Société anonyme 5-6 PLACE DE L'IRIS - TOUR MANHATTAN 92400 COURBEVOIE GROUPE GORGE 17 424 747,00 348 541 186 R.C.S. NANTERRE Société anonyme 30 RUE GRAMONT 75002 PARIS GROUPE GUILLIN 11 487 825,00 349 846 303 R.C.S. BESANCON Société anonyme GROUPE GUILLIN - AV MAL LATTRE TASSIGNY ZI 25290 ORNANS GROUPE OKWIND 8 232 426,00 824 331 045 R.C.S. RENNES Société par actions simplifiée ZONE DU HAUT MONTIGNÉ 35370 TORCÉ GROUPE PAROT 10 267 806,40 349 214 825 R.C.S. BORDEAUX Société anonyme ZAC DE FIEUSAL RUE DE FIEUSAL 33520 BRUGES GROUPE PIZZORNO ENVIRONNEMENT 21 416 000,00 429 574 395 R.C.S. DRAGUIGNAN Société anonyme 109 RUE JEAN AICARD 83300 DRAGUIGNAN GROUPE SFPI 89 386 111,80 393 588 595 R.C.S. PARIS Société anonyme 20 RUE DE L'ARC DE TRIOMPHE 75017 PARIS GROUPE TERA 827 848,50 789 680 485 R.C.S. GRENOBLE Société par actions simplifiée 628 RUE CHARLES DE GAULLE 38920 CROLLES GUERBET 12 641 115,00 308 491 521  R.C.S. BOBIGNY Société anonyme 15 RUE DES VANESSES 93420 VILLEPINTE BP 57400 95943 ROISSY CDG CEDEX GUILLEMOT CORPORATION 11 771 359,60 B 414 196 758 R.C.S RENNES Société anonyme GUILLEMOT CORPORATION SA - Place du Granier 35135 CHANTEPIE HACHETTE FILIPACCHI PRESSE 201 478 800,00 582 101 424 R.C.S. NANTERRE Société anonyme 3 / 9 AVENUE ANDRE MALRAUX - IMMEUBLE SEXTANT - 92300 LEVALLOIS PERRET HAUVOIE 2 200 104,00 829 614 742 R.C.S. PARIS Société par actions simplifiée 12 COURS CHARLEMAGNE 69002 LYON HERMES INTERNATIONAL 53 840 400,12 572 076 396  R.C.S. PARIS Société en Commandite par Actions - SCA - 24 RUE DU FG SAINT-HONORE 75008 PARIS HI CAB 243 813,15 530 869 171 R.C.S. NANTERRE Société anonyme 1 PLACE PAUL VERLAINE 92100 BOULOGNE-BILLANCOURT HIGH CO 10 227 701,50 353 113 566 R.C.S. AIX-EN-PROVENCE Société anonyme 365 AVENUE ARCHIMEDE 13799 AIX-EN-PROVENCE HIPAY GROUP 19 843 896,00 810 246 421 R.C.S. PARIS Société anonyme 94 RUE DE VILLIERS - 92300 LEVALLOIS-PERRET HOFFMANN GREEN CEMENT TECHNOLOGIES 14 636 693,00 809 705 304  R.C.S. LA ROCHE-SUR-YON Société anonyme à Directoire et Conseil de Surveillance 6 LA BRETAUDIÈRE CHAILLÉ-SOUS-LES-ORMEAUX 85310 RIVES DE L'YON HOLDING CAPITAL FRANCE 2017 21 220 592,00 825 395 742 R.C.S. PARIS Société anonyme 79 RUE DE LA BOETIE 75008 PARIS HOLDING NOVAXIA ISF 2015 9 687 502,00 811 381 581 R.C.S. PARIS Société par actions simplifiée 1 / 3 RUE DES ITALIENS 75009 PARIS HOLY DIS 501 342,00 348 366 535 R.C.S. NANTERRE Société anonyme HOLY DIS - 14 RUE DE MANTES 92700 COLOMBES HOME CONCEPT FRANCE 9 286 000,00 791 827 181 R.C.S. CRETEIL Société anonyme 38 BOULEVARD DE VINCENNES 94120 FONTENAY-SOUS-BOIS HOPENING 360 478,50 349 611 921 R.C.S. NANTERRE Société anonyme 4 RUE BERNARD PALISSY 92800 PUTEAUX HOTEL DES ECRINS 3 525 923,00 802 608 604 R.C.S. GRENOBLE Société par actions simplifiée 116 COURS DE LA LIBERATION 38100 GRENOBLE HOTEL ERMITAGE 3 644 278,00 802 073 726 R.C.S. VERSAILLES Société par actions simplifiée 11 AVENUE DES LOGES 78100 SAINT-GERMAIN-EN-LAYE HOTEL JOFFRE 2 499 310,00 792 869 976 R.C.S. MULHOUSE Société par actions simplifiée 4 PLACE DU GENERAL DE GAULLE 68100 MULHOUSE HSBC ASSURANCES VIE FRANCE 115 200 000,00 338 075 062 R.C.S. NANTERRE Société anonyme 110 ESPLANADE DU GENERAL DE GAULLE - IMMEUBLE COEUR DEFENSE 92400 COURBEVOIE HSBC CONTINENTAL EUROPE 1 062 332 775,00 775 670 284 R.C.S. PARIS Société anonyme 38 AVENUE KLÉBER 75116 PARIS HSBC EPARGNE ENTREPRISE 31 000 000,00 672 049 525 R.C.S. NANTERRE Société anonyme 110 ESPLANADE DU GENERAL DE GAULLE - IMMEUBLE COEUR DEFENSE 92400 COURBEVOIE HSBC FACTORING (FRANCE) 9 240 000,00 414 141 846 R.C.S. PARIS Société anonyme 38 AVENUE KLÉBER 75116 PARIS HSBC GLOBAL ASSET MANAGEMENT (FRANCE) 8 050 320,00 421 345 489 R.C.S. NANTERRE Société anonyme COEUR DEFENSE - 110 ESPLANADE DU GENERAL DE GAULLE - LA DEFENSE 4 92400 COURBEVOIE HSBC LEASING (FRANCE) 168 527 700,00 414 885 202 R.C.S. PARIS Société anonyme 38 AVENUE KLÉBER 75116 PARIS HSBC REAL ESTATE LEASING (FRANCE) 38 255 112,72 420 933 665 R.C.S. PARIS Société anonyme 38 AVENUE KLÉBER 75116 PARIS HSBC REIM (FRANCE) 230 000,00 722 028 206 R.C.S. NANTERRE Société anonyme 110 ESPLANADE DU GENERAL DE GAULLE - IMMEUBLE COEUR DEFENSE 92400 COURBEVOIE HSBC SERVICES (FRANCE) 2 045 984,50 572 216 067 R.C.S. PARIS Société anonyme 38 AVENUE KLÉBER 75116 PARIS HSBC SFH (FRANCE) 113 250 000,00 480 034 917 R.C.S. NANTERRE Société anonyme 110 ESPLANADE DU GENERAL DE GAULLE - IMMEUBLE COEUR DEFENSE 92400 COURBEVOIE HUMENSIS 642 978,30 791 917 230  R.C.S. PARIS Société anonyme 170 BIS BOULEVARD DU MONTPARNASSE 75680 PARIS CEDEX 14 HYBRIGENICS SA 2 737 435,04 415 121 854 R.C.S. PARIS Société anonyme 9 AVENUE DU CANAL PHILIPPE LAMOUR 30660 GALLARGUES-LE-MONTUEUX HYDRO EXPLOITATIONS 1 968 000,00 775 554 595 R.C.S. PARIS Société anonyme 9 AVENUE BUGEAUD - CHEZ OPPORTUNITES 75116 PARIS HYDROGENE DE FRANCE 2 744 290,80 789 585 956 R.C.S. BORDEAUX Société anonyme 20 RUE JEAN JAURES 33310 MORMONT HYPNOS 6 791 578,00 810 548 123 R.C.S. EVRY Société par actions simplifiée 3 RUE DU RIO SALADO - ZONE D'ACTIVITE DE COURTABOEUF 91940 LES ULIS I.CERAM 590 914,00 487 597 569 R.C.S LIMOGES Société anonyme 1 RUE COLUMBIA - PARC d'ESTER - 87280 LIMOGES I2S 1 334 989,54 315 387 688 R.C.S. BORDEAUX Société anonyme 28-30 RUE JEAN PERRIN - 33608 PESSAC CEDEX ID LOGISTICS GROUP 2 843 079,50 439 418 922 R.C.S. TARASCON Société anonyme 55 CHEMIN DES ENGRANAUDS 13660 ORGON IDES INVESTISSEMENTS SA 47 162 560,00 327 645 057 R.C.S. PARIS Société anonyme 22 RUE JOUBERT 75009 PARIS IDI 51 423 020,90 328 479 753 R.C.S. PARIS Société en Commandite par Actions - SCA - 18 AVENUE MATIGNON 75008 PARIS IDINVEST EXPANSION 2015 10 411 000,00 810 668 129 R.C.S. PARIS Société anonyme 117 AVENUE DES CHAMPS ELYSEES 75008 PARIS IDINVEST EXPANSION 2016 17 706 000,00 818 911 414 R.C.S. PARIS Société anonyme 117 AVENUE DES CHAMPS ELYSEES 75008 PARIS IDINVEST EXPANSION 2017 20 922 400,00 828 343 566 R.C.S. PARIS Société anonyme 117 AVENUE DES CHAMPS ELYSEES 75008 PARIS IDRI/SORIDEC 60 944 000,00 321 969 297 R.C.S. TOULOUSE Société anonyme 18 PLACE DOMINIQUE MARTIN DUPUY - HOTEL MAZARES - 31000 TOULOUSE IDSUD 5 508 858,00 057 804 783 R.C.S. MARSEILLE Société anonyme 3 PLACE DU GENERAL DE GAULLE 13001 MARSEILLE IGE+ XAO 5 021 866,85 338 514 987 R.C.S. TOULOUSE Société anonyme 16 BOULEVARD DEODAT DE SEVERAC 31770 COLOMIERS IKONISYS 18 963 454,00 899 843 239 R.C.S. PARIS Société anonyme 62 RUE CAUMARTIN 75009 PARIS IMERYS SA 169 881 910,00 562 008 151 R.C.S. PARIS Société anonyme 43 QUAI DE GRENELLE 75015 PARIS IMMERSION 634 145,00 394 879 308 R.C.S. BORDEAUX Société anonyme 3 RUE RAYMOND LAVIGNE 33100 BORDEAUX IMMO BLOCKCHAIN 7 866 712,00 824 187 579 R.C.S. NANTERRE Société anonyme 8, rue Barthélémy d’Anjou – 92100 BOULOGNE-BILLANCOURT IMMOBILIERE DASSAULT SA 41 075 295,50 783 989 551  R.C.S. PARIS Société anonyme 9 ROND POINT DES CHAMPS ELYSEES - MARCEL DASSAULT 75008 PARIS IMMOBILIERE NATIXIS 987 498,00 351 448 758 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS IMMOFI CACIB 9 150 000,00 378 650 212 R.C.S. NANTERRE Société anonyme 12 PLACE DES ETATS UNIS - 92120 MONTROUGE IMPALA SAS 5 116 925,00 562 004 614 R.C.S. PARIS Société par actions simplifiée 4 RUE EULER - 75008 PARIS IMPLANET 311 808,38 493 845 341 R.C.S. BORDEAUX Société anonyme TECHNOPOLE BORDEAU MONTESQUIEU - ALLEE F. MAGENDIE 33650 MARTILLAC INETUM 134 695 416,00 385 365 713 R.C.S. BOBIGNY Société anonyme GFI INFORMATIQUE - 145 BOULEVARD VICTOR HUGO 93400 SAINT OUEN SUR SEINE INNELEC MULTIMEDIA 4 605 456,06 327 948 626 R.C.S. BOBIGNY Société anonyme Centre d'activité de l'Ourcq - 45 rue Delizy 93692 PANTIN Cedex INTEXA 1 619 200,00 340 453 463  R.C.S. SAINT-ETIENNE Société anonyme à Conseil d'Administration 1 COURS ANTOINE GUICHARD 42000 SAINT-ÉTIENNE INVEST ALPHA 240 000,00 352 784 151 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVEST DELTA 248 000,00 352 784 060 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 3 38 500,00 434 271 060 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 6 690 922,00 440 143 451 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 68 50 000,00 501 394 969 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 75 50 000,00 823 893 201 R.C.S. PARIS Société à Responsabilité Limitée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 76 50 000,00 823 892 237 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 77 37 000,00 823 892 419 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 78 37 000,00 904 578 184 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 79 37 000,00 904 578 242 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIPHARM 11 200 000,00 351 419 254 R.C.S. NANCY Société anonyme 5 ALLÉE DE SAINT-CLOUD 54600 VILLERS-LES-NANCY IPC PETROLEUM France 25 827 825,00 572 199 164  R.C.S. REIMS Société anonyme MACLAUNAY 51210 MONTMIRAIL ISEROISE 444 100,00 810 506 337 R.C.S. PARIS Société par actions simplifiée 9 RUE DE TEHERAN 75008 PARIS IT LINK 882 173,00 412 460 354 R.C.S. CRETEIL Société anonyme 67 AVENUE DE FONTAINEBLE 94270 LE KREMLIN-BICETRE ITESOFT 368 029,68 330 265 323 R.C.S. NIMES Société anonyme Parc d'Andron, le Sequoia - 30470 AIMARGUES IVALIS 262 076,60 381 503 531 R.C.S. VERSAILLES Société anonyme 60 AVENUE DU CENTRE 78180 MONTIGNY-LE-BRETONNEUX JACQUES BOGART SA 1 194 750,10 304 396 047 R.C.S. PARIS Société anonyme 76-78 AVENUE DES CHAMPS ELYSÉES 75008 PARIS JC DECAUX SA 3 245 684,82 307 570 747 R.C.S. VERSAILLES Société anonyme SAINTE APPOLINE 78370 PLAISIR KALRAY 61 381 870,00 507 620 557  R.C.S. GRENOBLE Société anonyme à Directoire et Conseil de Surveillance 180 AVENUE DE L'EUROPE IMMEUBLE LE SUN 38330 MONTBONNOT-SAINT-MARTIN KAUFMAN & BROAD S.A. 5 619 385,72 702 022 724 R.C.S. NANTERRE Société anonyme 127 AVENUE CHARLES DE GAULLE 92000 NEUILLY SUR SEINE KEDI ENGINE FINANCE 4 350 000,00 789 915 501  R.C.S. PARIS Société par actions simplifiée à associé unique 16 RUE DE HANOVRE 75002 PARIS KERLINK 2 008 631,79 477 840 441 R.C.S RENNES Société par actions simplifiée 1 Rue Jacqueline Auriol - 35235 THORIGNE-FOUILLARD KEYRUS 4 319 467,50 400 149 647 R.C.S. NANTERRE Société anonyme 155 rue Anatole France - 92593 LEVALLOIS PERRET CEDEX KKO INTERNATIONAL 12 197 691,30 841 862 287 R.C.S. PARIS Société anonyme 9 AVENUE BUGEAUD 75116 PARIS KONE 10 410 015,00 592 052 302 R.C.S. NICE Société anonyme ZAC DE L'ARENAS - BAT. AEROPOLE - 455 PROMENADE DES ANGLAIS 06200 NICE KORIAN 532 526 030,00 447 800 475 R.C.S. PARIS Société anonyme 21-25 RUE DE BLAZAC 75008 PARIS KUMULUS VAPE 144 843,30 752 371 237 R.C.S. LYON Société anonyme 21 RUE MARCEL MERIEUX - 69960 CORBAS LA BANQUE POSTALE IMAGE 10 6 000 000,00 818 270 282 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA BANQUE POSTALE IMAGE 11 6 000 000,00 827 647 173 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA BANQUE POSTALE IMAGE 12 6 000 000,00 835 190 885 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA BANQUE POSTALE IMAGE 13 5 370 000,00 848 181 376 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA BANQUE POSTALE IMAGE 14 5 400 000,00 881 597 611 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA BANQUE POSTALE IMAGE 15 4 500 000,00 895 024 420 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA BANQUE POSTALE IMAGE 16 4 000 000,00 910 389 162 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA CHAUSSERIA 1 830 020,87 660 800 798  R.C.S. PARIS Société anonyme 68 RUE DE PASSY 75016 PARIS LA CONSTRUCTION FRANCAISE 1 950 150,00 622 042 380 R.C.S. NANTERRE Société anonyme TOUR MAJUNGA-LA DÉFENSE 9 - 6 PLACE DE LA PYRAMIDE 92800 PUTEAUX LA FONCIERE VERTE 9 450 811,50 552 051 302 R.C.S. PARIS Société anonyme 7 rue du Docteur LANCEREAUX 75008 PARIS LA FRANCAISE DES JEUX 76 400 000,00 315 065 292 R.C.S. NANTERRE Société anonyme d'économie mixte 3-7 QUAI DU POINT DU JOUR 92100 BOULOGNE-BILLANCOURT LA POSTE 5 364 851 364,00 356 000 000 R.C.S. PARIS Etablissement Public (EPIC) 44 BOULEVARD DE VAUGIRARD 75015 PARIS LA SAVONNERIE DE NYONS 225 500,00 750 286 379 R.C.S. ROMANS Société anonyme ZAC LES LAURONS II - 26110 NYONS LAFARGE 1 160 623 852,00 542 105 572  R.C.S. NANTERRE Société anonyme 14-16 BOULEVARD GARIBALDI 92130 ISSY LES MOULINEAUX LAFUMA 56 885 352,00 380 192 807 R.C.S. ANNECY Société anonyme 3 Impasse des Prairies - 74940 ANNECY LE VIEUX LAGUNE 369 219,57 318 045 069 R.C.S. PARIS Société par actions simplifiée 9 RUE DE L'AMIRAL-HAMELIN 75116 PARIS LAIROISE DE PARTICIPATIONS 10 040 000,00 420 711 715 R.C.S. PARIS Société anonyme 1 BOULEVARD HAUSSMANN 75009 PARIS LARGO 71 005,96 821 173 572 R.C.S. NANTES Société anonyme 4 RUE JEAN MERMOZ 44980 SAINTE LUCE SUR LOIRE LATECOERE 23 686 238,00 572 050 169 R.C.S. TOULOUSE Société anonyme 135 RUE DE PERIOLE - BP 25 211 31079 TOULOUSE CEDEX LAURENT PERRIER 44 200 815,83 351 306 022  R.C.S. REIMS Société par actions simplifiée 32 AVENUE DE CHAMPAGNE 51150 TOURS-SUR-MARNE LCA 1 829 388,00 349 093 427  R.C.S. NANTERRE Société anonyme à Conseil d'Administration 11 RUE S.DE ROTHSCHILD 92150 SURESNES LCL EMISSIONS 2 225 008,00 529 234 940 R.C.S. PARIS Société anonyme 91 -93 BOULEVARD PASTEUR 75015 PARIS LE PRINTEMPS IMMOBILIER 56 220 832,80 491 379 764 R.C.S. PARIS Société anonyme 102 RUE DE PROVENCE 75009 PARIS LEASE EXPANSION 1 580 000,00 352 613 103 R.C.S. PARIS Société anonyme 50 AVENUE PIERRE MENDES FRANCE 75013 PARIS LEPALAIS 3 000 117,00 829 614 890 R.C.S. ANNECY Société par actions simplifiée 13 RUE PERRIERE 74000 ANNECY LHYFE 479 004,48 850 415 290 R.C.S. NANTES Société par actions simplifiée 30 RUE JEAN JAURÈS 44000 NANTES LINEDATA SERVICES 6 060 807,00 414 945 089 R.C.S. NANTERRE Société anonyme 27 RUE D'ORLÉANS 92200 NEUILLY SUR SEINE LISI 21 645\nBulletin BALO n°36 du 24/03/2023, affaire n°2300644"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n39,2M",
+      "fonds propres (%)\n7,1",
+      "Fonds propres (€)\n35,2Mds",
+      "fonds propres (%)\n8,3",
+      "capitaux propres où elles sont prélevées ainsi que la date de jouissance des actions ainsi créées   ; s’il le juge opportun, imputer les frais des augmentations de capital sur le montant des primes afférentes à ces augmentations et prélever sur ce montant les sommes nécessaires pour porter la réserve légale au dixième du nouveau capital après chaque augmentation   ; et prendre toute mesure pour la réalisation des augmentations de capital, procéder aux formalités consécutives à celles-ci, notamment celles relatives à l’admission aux négociations des titres créés, et apporter aux statuts les modifications corrélatives à ces augmentations de capital, et généralement faire le nécessaire. Il est mis fin, avec effet immédiat, pour la fraction non utilisée, à la délégation donnée par l’Assemblée générale mixte du 21 mai 2025 par sa vingt-cinquième résolution. Dix-septième résolution Autorisation au Conseil d’administration, à l’effet de réduire le capital par annulation d’actions L’Assemblée générale, statuant aux conditions de quorum et de majorité requises pour les Assemblées générales extraordinaires, après avoir pris connaissance du rapport du Conseil d’administration et du rapport spécial des Commissaires aux comptes, délègue, pour une durée de 18 mois, au Conseil d’administration tous pouvoirs à l’effet de procéder à l’annulation, en une ou plusieurs fois, dans la limite de 10   % du capital de la Société par périodes de 24 mois, de tout ou partie des actions de la Société acquises dans le cadre du programme d’achat d’actions autorisé par la treizième résolution soumise à la présente Assemblée générale ou encore de programmes d’achat d’actions autorisés antérieurement ou postérieurement à la date de la présente Assemblée générale   ; décide que l’excédent du prix d’achat des actions sur leur valeur nominale sera imputé sur le poste « Primes d’émission » ou sur tout poste de réserves disponibles, y compris la réserve légale, celle-ci dans la limite de 10   % de la réduction de capital réalisée   ; délègue au Conseil d’administration tous pouvoirs, avec faculté de délégation dans les conditions légales, pour procéder à la réduction de capital résultant de l’annulation des actions et à l’imputation précitée, ainsi que pour modifier en conséquence les statuts, accomplir toutes formalités légales ou administratives et, plus généralement, faire tout ce qui est utile ou nécessaire en vue de la mise en œuvre de la présente autorisation. Il est mis fin, avec effet immédiat, pour la fraction non utilisée, à la délégation donnée par l’Assemblée générale mixte du 21 mai 2025 par sa vingt-septième résolution. Dix-huitième résolution Pouvoirs pour formalités L’Assemblée générale confère tous pouvoirs au porteur d’un original, d’une copie ou d’un extrait du procès-verbal de la présente Assemblée générale en vue de l’accomplissement de toutes les formalités légales ou administratives et faire tous dépôts et publicité prévus par la législation en vigueur. *** Modalités de participation à l’ Assemblée générale mixte Formalités préalables à effectuer pour participer à l’ Assemblée générale mixte Tout actionnaire, quel que soit le nombre d’actions qu’il possède, a le droit de participer à l’ Assemblée générale mixte . Il peut y assister en personne mais également voter par correspondance ou se faire représenter en donnant pouvoir au Président, à son conjoint ou partenaire avec lequel a été conclu un pacte civil de solidarité, à un autre actionnaire, ou à toute autre personne (physique ou morale) de son choix dans les conditions prescrites à l’article L. 22-10-39 du Code de commerce ou encore sans indication de mandataire. Il est précisé que pour toute procuration donnée par un actionnaire sans indication de mandataire, le Président de l'Assemblée générale mixte émettra un vote favorable à l'adoption des projets de résolution présentés ou agréés par le Conseil d’administration et un vote défavorable à l'adoption de tous les autres projets de résolution. Pour émettre tout autre vote, l’actionnaire doit faire le choix d’un mandataire qui accepte de voter dans le sens indiqué par le mandant. Toutefois, conformément à l’article R. 22-10-28 du Code de commerce, ne pourront participer à l’Assemblée générale mixte que les seuls actionnaires qui auront justifié de leur qualité par l’inscription en compte de leurs titres soit à leur nom, soit au nom de l’intermédiaire inscrit pour leur compte, au cinquième jour ouvré précédant l’Assemblée générale mixte à zéro heure (heure de Paris) : s’il s’agit d’actions détenues au nominatif : dans les comptes de titres nominatifs tenus par la Société (ou de son mandataire, Uptevia ), s’il s’agit d'actions détenues au porteur : dans les comptes de titres tenus par leur intermédiaire habilité. Les intermédiaires habilités délivreront alors une attestation de participation (le cas échéant par voie électronique), en annexe, selon le cas, du formulaire de vote par correspondance, de la procuration de vote ou de la demande de carte d’admission établie au nom de l’actionnaire ou pour le compte de l’actionnaire représenté par l’intermédiaire inscrit. Une attestation est également délivrée à l’actionnaire souhaitant participer physiquement à l’ Assemblée générale mixte et qui n’a pas reçu sa carte d’admission le cinquième jour ouvré précéd a nt l’ Assemblée générale mixte à zéro heure ( heure de Paris ) . L’ Assemblée générale mixte étant fixée au mardi 19 mai 202 6 , la date limite que constitue le cinquième jour ouvré précité sera le mardi 12 mai 2026 à zéro heure ( heure de Paris ) . Il est précisé qu’en application de l’article R. 22-10-28 du Code de commerce, tout actionnaire peut céder à tout moment avant l’Assemblée générale mixte tout ou partie de ses actions, après avoir exprimé son vote par correspondance, envoyé un pouvoir ou demandé une carte d’admission ou une attestation de participation. Dans cette hypothèse : Si la cession intervient avant le cinquième jour ouvré précédant l’ Assemblée générale mixte à zéro heure, heure de Paris, la Société invalide ou modifie en conséquence, selon le cas, le vote par correspondance, le pouvoir, la carte d’admission ou l’attestation de participation ; Si la cession intervient après zéro heure (heure de Paris) le cinquième jour ouvré préc édant l’ Assemblée générale mixte , elle n’a pas à être notifiée par l'établissement teneur du compte ou prise en compte par la Société, nonobstant toute convention contraire. Les intermédiaires inscrits pour le compte des actionnaires n’ayant pas leur domicile sur le territoire français et bénéficiaires d’un mandat général de gestion des titres peuvent transmettre ou émettre sous leur signature les votes des propriétaires d’actions. Ils acceptent de fournir la liste des propriétaires non-résidents des actions auxquelles ces droits de vote sont attachés ainsi que la quantité d'actions détenues par chacun d'eux conformément aux dispositions de l’article L. 228-3-2 du C ode de commerce. Mode de participation à l’ Assemblée générale mixte Uptevia est le mandataire de la Société pour les comptes de titres nominatifs. Pour toute correspondance, ses coordonnées sont les suivantes : Uptevia – Service Assemblées générales 90 – 110 Esplanade du Général de Gaulle – 92931 Paris La Défense Cedex 1° - Participation en personne à l’ Assemblée générale mixte : Les actionnaires désirant assister physiquement à l’ Assemblée g énérale mixte pourront demander une carte d’admission de la façon suivante : 1.1 Demande de carte d’admission par voie postale - Pour l’ actionnaire détenant de s actions au nominatif  : faire parvenir sa demande de carte d’admission avant le lundi 18 mai 202 6 à 15 heures (heure de Paris) , à Uptevia , ou se présenter le jour de l’ Assemblée générale mixte muni d’une pièce d’identité. - Pour l’ actionnaire détenant des actions au porteur   : demander à l’intermédiaire habilité qui assure la gestion de son compte- titres, qu'une carte d'admission lui soit adressée . Uptevia , devra rece voir la demande de l’intermédiaire habilité avant le lundi 18 mai 202 6 à 15 heures (heure de Paris) . Dans tous les cas, si les demandes de carte sont parvenues à Uptevia , après le mercredi 13 mai 2026 , l ’actionnaire devra s’adresser à l’accueil le jour de l’ Assemblée générale mixte . 1.2 Demande de carte d’admission par voie électronique Les actionnaires souhaitant participer en personne à l’ Assemblée générale mixte peuvent également demander une carte d’admission par voie électronique selon les modalités suivantes : Pour l’actionnaire détenant des actions au nominatif : Pour l ’ actionnaire au nominatif pur : il pourr a accéder au site de vote via son Espace Actionnaire à l’adresse https://www.investors.uptevia.com/ L ’ actionnaire au nominatif pur devr a se connecter à son Espace Actionnaire avec se s codes d’accès habituels. Après s’être connecté à son Espace Actionnaire, il devr a suivre les indications données à l’écran afin d’accéder au site VOTACCESS et demander une carte d’admission. Pour l ’ actionnaire au nominatif administré : il pourr a accéder au site de vote via le site VoteAG ( https://www.voteag.com/ ). L’actionnaire au nominatif administré devra se connecter à VoteAG avec les codes temporaires transmis sur le Formulaire unique de vote ou sur la convocation électronique. Une fois sur la page d’accueil du site, il devra suivre les indications à l’écran afin d’accéder au site VOTACCESS et demander une carte d’admission. Pour l’ actionnaire détenant des actions au porteur : Il appartient à l’actionnaire au porteur de se renseigner afin de savoir si son établissement teneur de compte est connecté ou non au site VOTACCESS et, le cas échéant, si cet accès est soumis à des conditions particulières d’utilisation . Il est précisé que seuls les actionnaires au porteur dont l’établissement teneur de compte a adhéré au site VOTACCESS pourront faire leur demande de carte d’admission en ligne . Si l’établissement teneur de compte de l’actionnaire est connecté au site VOTACCESS , l’actionnaire devra s’identifier sur le portail internet de son établissement teneur de compte avec ses codes d’accès habituels. Il devra ensuite cliquer sur l’icône qui apparaît sur la ligne correspondant à ses actions Orange et suivre les indications données à l’écran afin d’accéder au site VOTACCESS et demander une carte d’admission. 1.3 Participation à l’ Assemblée générale mixte en l’absence de carte d’admission Si un actionnaire souhaitant assister à l’ Assemblée générale mixte n’a pas demandé ou reçu de carte d’admission dans les temps : Pour l’actionnaire détenant des actions au nominatif  : il pourra participer à l’ Assemblée générale mixte sur simple présentation d’une pièce d’identité . Pour l’actionnaire détenant des actions au porteur  : il pourra participer à l’ Assemblée générale mixte sur présentation d’une attestation de participation établie par son intermédiaire financier et d’une pièce d’identité. 2° - Vote par correspo ndance ou par procuration / révocation d’un mandataire 2.1 Vote par voie postale Les actionnaires n’assistant pas physiquement à cette Assemblée générale mixte et souhaitant voter par correspondance ou être représentés en donnant pouvoir au Président de l’ Assemblée générale mixte ou à un mandataire pourront : - Pour l’ actionnaire détenant des actions au nominatif   : renvoyer le F ormulaire unique de vote par correspondance ou par procuration, qui lui sera adressé avec la convocation, à l’adresse suivante : Uptevia – Service Assemblées générales 90 – 110 Esplanade du Général de Gaulle – 92931 Paris La Défense Cedex - Pour l’ actionnaire détenant des actions au porteur  : demander le F ormulaire unique de vote par correspondance ou par procuration auprès de l’intermédiaire habilité qui assure la gestion de son compte-titres , à compter de la date de convocation de l’ Assemblée générale mixte . La demande d’envoi du formulaire doit être reçue par la Société six jours au moins a vant l’ Assemblée générale mixte , soit le mercredi 13 mai 2026 au plus tard . Une fois complété par l’actionnaire de ses nom, prénom, adresse ainsi que de ceux du ma n dataire et signé , ce formulaire sera à retourner à l’établissement teneur de compte qui l’accompagnera d’une attestation de participation et l’adressera à Uptevia . Pour être pris en compte, les formulaires de vote par correspondance devront être reçus par la Société ou Uptevia , au plus tard la veille de l’ Assemblée générale mixte à 15 heures (heure de Paris) , soit le lundi 18 mai 202 6 . L’actionnaire peut révoquer son mandataire dans les mêmes formes que celles de sa nomination, par écrit, à l’attention de Uptevia à l’adresse ci-dessus. Pour désigner un nouveau mandataire, l’actionnaire devra demander un nouveau F ormulaire unique de vote en suivant la procédure mentionnée ci-dessus et en mentionnant « Changement de Mandataire ». Les procurations, révocations de mandataires ou nouvelles désignation s après révocation exprimées par voie papier devront être réceptionnées au plus tard la veille de l’ Assemblée générale mixte à 15 h eures (heure de Paris) , soit le lundi 18 mai 202 6 . 2.2 Vote par voie électronique Les actionnaires ont également la possibilité de transmettre leurs instructions de vote, et désigner ou révoquer un mandataire par Internet avant l’ Assemblée générale mixte , sur le site VOTACCESS , dans les conditions décrites ci-après : - P our l’ actionnaire détenant des actions au nominatif  : Pour l ’ actionnaire au nominatif pur : il pourr a accéder au site de vote via son Espace Actionnaire à l’adresse ( https://www.investors.uptevia.com/ ). L’actionnaire au nominatif pur devra se connecter à son Espace Actionnaire avec ses codes d’accès habituels. Après s’être connecté à son Espace Actionnair e , il devr a suivre les indications données à l’écran afin d’accéder au site VOTACCESS et voter, ou désigner ou révoquer un mandataire. Pour l’ actionnaire au nominatif administré : il pourr a accéder au site de vote via le site VoteAG ( https://www.voteag.com/ ). L ’ actionnaire au nominatif administré devr a se connecter à VoteAG avec les codes temporaires transmis sur le Formulaire unique de vote ou sur la convocation électronique. Une fois sur la page d’accueil du site, il devr a suivre les indications à l’écran afin d’accéder au site VOTACCESS et voter ou désigner ou révoquer un mandataire. - Pour l’ actionnaire détenant des actions au porteur  : Il appartient à l’actionnaire au porteur de se renseigner afin de savoir si son établissement teneur de compte est connecté ou non au site VOTACCESS et, le cas échéant, si cet accès est soumis à des conditions d’utilisation particulières. Il est précisé que seuls les actionnaires au porteur dont l’établissement teneur de compte a adhéré au site VOTACCESS pourront voter en ligne ou désigner et révoquer un mandataire par Internet . Si l’établissement teneur de compte de l’actionnaire est connecté au site VOTACCESS , l’actionnaire dev ra s’identifier sur le portail I nternet de son établissement teneur de compte avec ses codes d’accès habituels. Il devra ensuite cliquer sur l’icône qui apparait sur la ligne correspondant à ses actions Orange et suivre les indications données à l’écran afin d’accéder au site VOTACCESS et voter ou désigner ou révoquer un mandataire. Si l’établissement teneur de compte de l’actionnaire n’est pas connecté au site VOTACCESS, il est précisé que la notification de la désignation et de la révocation d’un mandataire peut toutefois être effectuée par voie électronique conformément aux dispositions de l'article R. 22-10-24 du Code de commerce, selon les modalités suivantes : l’actionnaire devra envoyer un courriel à l’adresse ct-mandataires-assemblees@uptevia.com Ce courrier électronique devra obligatoirement contenir les informations suivantes : nom de la Société concernée, date de l’ Assemblée générale mixte , nom, prénom, adresse, références bancaires du mandant ainsi que les nom, prénom et si possible l’adresse du mandataire . l’actionnaire devra obligatoirement demander à son intermédiaire financier qui assure la gestion de son compte- titre s d’envoyer une confirmation écrite à Uptevia (adresse ci-dessus). Seules les notifications de désignation ou révocation de mandats pourront être adressées à l’adresse électronique susvisée, toute autre demande ou notification portant sur un autre objet ne pourra être prise en compte et/ou traitée. Afin que les désignations ou révocations de mandats exprimées par voie électronique puissent être valablement prises en compte, les confirmations devront être réceptionnées au plus tard la veille de l’ Assemblée générale mixte à 15 heures (heure de Paris) , soit le lundi 18 mai 202 6 . Le site VOTACCESS sera ouvert à compter du 27 avril 202 6 . La possibilité de voter par Internet avant l’ Assemblée g énérale mixte prendra fin la veille de la réunion, soit le lundi 18 mai 202 6 à 15 heures ( heure de Paris ) . Toutefois, afin d'éviter tout engorgement éventuel du site VOTACCESS , il est recommandé aux actionnaires de ne pas attendre la veille de l' Assemblée générale mixte pour voter. Conformément à l’article R. 22- 10-28, III. du Code de commerce, il est précisé que l'actionnaire qui a déjà exprimé son vote à distance, envoyé un pouvoir ou demandé sa carte d'admission à l’ A ssemblée générale mixte , éventuellement accompagné d’une attestation de participation, ne peut plus choisir un autre mode de participation. Demande d’inscription à l’ordre du jour et questions écrites Demande d’inscription de points à l’ordre du jour ou de projets de résolution  : Un ou plusieurs actionnaires représentant au moins la fraction du capital prévue par les dispositions légales et réglementaires applicables, peuvent requérir, pendant les 20 jours suivant la publication du présent avis de réunion , l’inscription de points à l’ordre du jour ou de projets de résolution dans les conditions prévues aux articles L. 225-105, R. 225-71, R. 225-73 et R . 22-10-22 du Code de c ommerce. Les demandes d’inscription de points à l’ordre du jour motivées ou de projets de résolution doivent être adressées au siège social de la Société, 111 quai du Président Roosevelt , 92130 Issy-les-Moulineaux , à l’attention de la Direction Juridique Sociétés, par lettre recommandée avec demande d’avis de réception ou par courriel à l’adresse électronique assemblee.generale@orange.com , au plus tard le jeudi 19 mars 202 6 à minuit (heure de Paris). La demande doit être accompagnée : du ou des points à mettre à l’ordre du jour ainsi que de sa motivation, ou du texte du ou des projets de résolution, qui peuvent être assortis en application de l’article R. 225-71 du Code de commerce d’un bref exposé des motifs et, le cas échéant, des renseignements prévus au 5° de l’article R. 225-83 du Code de commerce, et d’une attestation d’inscription en compte qui justifie de la possession ou de la représentation par les auteurs de la demande de la fraction du capital exigée par l’article R. 225-71 du Code de commerce. En outre, l’examen par l’Assemblée générale mixte des points à l’ordre du jour ou de projets de résolution déposés par les actionnaires est subordonné à la transmission, par les auteurs, d’une nouvelle attestation j\nBulletin BALO n°25 du 27/02/2026, affaire n°2600372",
+      "capitaux propres où elles sont prélevées ainsi que la date de jouissance des actions ainsi créées ; s’il le juge opportun, imputer les frais des augmentations de capital sur le montant des primes afférentes à ces augmentations et prélever sur ce montant les sommes nécessaires pour porter la réserve légale au dixième du nouveau capital après chaque augmentation ; et prendre toute mesure pour la réalisation des augmentations de capital, procéder aux formalités consécutives à celles-ci, notamment celles relatives à l’admission aux négociations des titres créés, et apporter aux statuts les modifications corrélatives à ces augmentations de capital, et généralement faire le nécessaire. Il est mis fin, avec effet immédiat, pour la fraction non utilisée, à la délégation donnée par l’Assemblée générale mixte du 23 mai 2023 par sa vingt-huitième résolution. Dix-neuvième résolution Autorisation au Conseil d’administration, à l’effet de réduire le capital par annulation d’actions L’Assemblée générale, statuant aux conditions de quorum et de majorité requises pour les Assemblées générales extraordinaires, après avoir pris connaissance du rapport du Conseil d’administration et du rapport spécial des Commissaires aux comptes, délègue, pour une durée de 18 mois, au Conseil d’administration tous pouvoirs à l’effet de procéder à l’annulation, en une ou plusieurs fois, dans la limite de 10 % du capital de la Société par périodes de 24 mois, de tout ou partie des actions de la Société acquises dans le cadre des programmes d’achat d’actions autorisés par la seizième résolution soumise à la présente Assemblée générale ou encore de programmes d’achat d’actions autorisés antérieurement ou postérieurement à la date de la présente Assemblée générale ; décide que l’excédent du prix d’achat des actions sur leur valeur nominale sera imputé sur le poste « Primes d’émission » ou sur tout poste de réserves disponibles, y compris la réserve légale, celle-ci dans la limite de 10 % de la réduction de capital réalisée ; délègue au Conseil d’administration tous pouvoirs, avec faculté de délégation dans les conditions légales, pour procéder à la réduction de capital résultant de l’annulation des actions et à l’imputation précitée, ainsi que pour modifier en conséquence les statuts, accomplir toutes formalités légales ou administratives et, plus généralement, faire tout ce qui est utile ou nécessaire en vue de la mise en œuvre de la présente autorisation. Il est mis fin, avec effet immédiat, pour la fraction non utilisée, à la délégation donnée par l’Assemblée générale mixte du 23 mai 2023 par sa trentième résolution. Vingtième résolution Pouvoirs pour formalités L’Assemblée générale confère tous pouvoirs au porteur d’un original, d’une copie ou d’un extrait du procès-verbal de la présente Assemblée générale en vue de l’accomplissement de toutes les formalités légales ou administratives et faire tous dépôts et publicité prévus par la législation en vigueur. *** Modalités de participation à l’ Assemblée générale Formalités préalables à effectuer pour participer à l’ Assemblée générale Tout actionnaire, quel que soit le nombre d’actions qu’il possède, a le droit de participer à l’ Assemblée générale . Il peut y assister en personne mais également voter par correspondance ou se faire représenter en donnant pouvoir au Président, à son conjoint ou partenaire avec lequel a été conclu un pacte civil de solidarité, à un autre actionnaire, ou à toute autre personne (physique ou morale) de son choix dans les conditions prescrites à l’article L. 22-10-39 du Code de commerce ou encore sans indication de mandataire. Il est précisé que pour toute procuration donnée par un actionnaire sans indication de mandataire, le Président de l'Assemblée générale émettra un vote favorable à l'adoption des projets de résolution présentés ou agréés par le Conseil d’administration et un vote défavorable à l'adoption de tous les autres projets de résolution. Pour émettre tout autre vote, l’actionnaire doit faire le choix d’un mandataire qui accepte de voter dans le sens indiqué par le mandant. Toutefois, conformément à l’article R. 22-10-28 du Code de commerce, ne pourront participer à l’Assemblée générale que les seuls actionnaires qui auront justifié de leur qualité par l’inscription en compte de leurs titres soit à leur nom, soit au nom de l’intermédiaire inscrit pour leur compte, au deuxième jour ouvré précédant l’Assemblée générale à zéro heure (heure de Paris) : s’il s’agit d’actions détenues au nominatif : dans les comptes de titres nominatifs tenus par la Société (ou de son mandataire, Uptevia ), s’il s’agit d'actions détenues au porteur : dans les comptes de titres tenus par leur intermédiaire habilité. Les intermédiaires habilités délivreront alors une attestation de participation (le cas échéant par voie électronique), en annexe, selon le cas, du formulaire de vote par correspondance, de la procuration de vote ou de la demande de carte d’admission établie au nom de l’actionnaire ou pour le compte de l’actionnaire représenté par l’intermédiaire inscrit. Une attestation est également délivrée à l’actionnaire souhaitant participer physiquement à l’ Assemblée générale et qui n’a pas reçu sa carte d’admission le deuxième jour ouvré précéd a nt l’ Assemblée générale à zéro heure ( heure de Paris ) . L’ Assemblée générale étant fixée au mercredi 2 2 mai 202 4 , la date limite que constitue le deuxième jour ouvré précité sera le lundi 20 mai 202 4 à zéro heure ( heure de Paris ) . Il est précisé qu’en application de l’article R. 22-10-28 du Code de commerce, tout actionnaire peut céder à tout moment avant l’Assemblée générale tout ou partie de ses actions, après avoir exprimé son vote par correspondance, envoyé un pouvoir ou demandé une carte d’admission ou une attestation de participation. Dans cette hypothèse : Si la cession intervient avant le deuxième jour ouvré précédant l’ Assemblée générale à zéro heure, heure de Paris, la Société invalide ou modifie en conséquence, selon le cas, le vote par correspondance, le pouvoir, la carte d’admission ou l’attestation de participation ; Si la cession intervient après zéro heure (heure de Paris) le deuxième jour ouvré préc édant l’ Assemblée générale , elle n’a pas à être notifiée par l'établissement teneur du compte ou prise en compte par la Société, nonobstant toute convention contraire. Les intermédiaires inscrits pour le compte des actionnaires n’ayant pas leur domicile sur le territoire français et bénéficiaires d’un mandat général de gestion des titres peuvent transmettre ou émettre sous leur signature les votes des propriétaires d’actions. Ils acceptent de fournir la liste des propriétaires non-résidents des actions auxquelles ces droits de vote sont attachés ainsi que la quantité d'actions détenues par chacun d'eux conformément aux dispositions de l’article L. 228-3-2 du C ode de commerce. Mode de participation à l’ Assemblée générale Uptevia est le mandataire de la Société pour les comptes de titres nominatifs. Pour toute correspondance, ses coordonnées sont les suivantes : Uptevia 90 – 110 Esplanade du Général de Gaulle – 92931 Paris La Défense Cedex 1° - Participation en personne à l’ Assemblée générale : Les actionnaires désirant assister physiquement à l’ Assemblée g énérale pourront demander une carte d’admission de la façon suivante : 1.1 Demande de carte d’admission par voie postale - Pour l’ actionnaire détenant de s actions au nominatif  : faire parvenir sa demande de carte d’admission avant le mardi 2 1 mai 202 4 à 15 heures (heure de Paris) , à Uptevia , ou se présenter le jour de l’ Assemblée générale muni d’une pièce d’identité. - Pour l’ actionnaire détenant des actions au porteur   : demander à l’intermédiaire habilité qui assure la gestion de son compte- titres, qu'une carte d'admission lui soit adressée . Uptevia , devra rece voir la demande de l’intermédiaire habilité avant le mardi 2 1 mai 202 4 à 15 heures (heure de Paris) . Dans tous les cas, si les demandes de carte sont parvenues à Uptevia , après le vendredi 1 7 mai 202 4 , l ’actionnaire devra s’adresser à l’accueil le jour de l’ Assemblée générale . 1.2 Demande de carte d’admission par voie électronique Les actionnaires souhaitant participer en personne à l’ Assemblée générale peuvent également demander une carte d’admission par voie électronique selon les modalités suivantes : - Pour l’ actionnaire détenant des actions au nominatif  : il convient de faire sa demande en l igne sur le site sécurisé VOTACCESS accessible via le site Internet Planetshares dont l’adresse est la suivante : https:// planetshares.uptevia.pro.fr Les titulaires d’actions au nominatif pur devront se connecter au site Internet Planetshares avec leurs codes d’accès habituels. Les titulaires d’actions au nominatif administré recevront un courrier de convocation leur indiquant notamment leur identifiant. Cet identifiant leur permettra d’accéder au site Internet Planetshares . Dans le cas où l’actionnaire n’est plus en possession de son identifiant et/ou mot de passe, il peut contacter le numéro vert 0 800 05   10   10 mis à sa disposition. Après s’être connecté, l’actionnaire au nominatif devra suivre les indications données à l’écran afin d’accéder au site VOTACCESS et demander sa carte d'admission . - Pour l’ actionnaire détenant des actions au porteur : Il appartient à l’actionnaire au porteur de se renseigner afin de savoir si son établissement teneur de compte est connecté ou non au site VOTACCESS et, le cas échéant, si cet accès est soumis à des conditions particulières d’utilisation . Il est précisé que seuls les actionnaires au porteur dont l’établissement teneur de compte a adhéré au site VOTACCESS pourront faire leur demande de carte d’admission en ligne . Si l’établissement teneur de compte de l’actionnaire est connecté au site VOTACCESS , l’actionnaire devra s’identifier sur le portail internet de son établissement teneur de compte avec ses codes d’accès habituels. Il devra ensuite cliquer sur l’icône qui apparaît sur la ligne correspondant à ses actions Orange et suivre les indications données à l’écran afin d’accéder au site VOTACCESS et demander une carte d’admission. 1.3 Participation à l’ Assemblée générale en l’absence de carte d’admission Si un actionnaire souhaitant assister à l’ Assemblée générale n’a pas demandé ou reçu de carte d’admission dans les temps : Pour l’actionnaire détenant des actions au nominatif  : il pourra participer à l’ Assemblée générale sur simple présentation d’une pièce d’identité . Pour l’actionnaire détenant des actions au porteur  : il pourra participer à l’ Assemblée générale sur présentation d’une attestation de participation établie par son intermédiaire financier et d’une pièce d’identité. 2° - Vote par correspo ndance ou par procuration / révocation d’un mandataire 2.1 Vote par voie postale Les actionnaires n’assistant pas physiquement à cette Assemblée générale et souhaitant voter par correspondance ou être représentés en donnant pouvoir au Président de l’ Assemblée générale ou à un mandataire pourront : - Pour l’ actionnaire détenant des actions au nominatif   : renvoyer le formulaire unique de vote par correspondance ou par procuration, qui lui sera adressé avec la convocation, à l’adresse suivante : Uptevia 90 – 110 Esplanade du Général de Gaulle – 92931 Paris La Défense Cedex - Pour l’ actionnaire détenant des actions au porteur  : demander le formulaire unique de vote par correspondance ou par procuration auprès de l’intermédiaire habilité qui assure la gestion de son compte-titres , à compter de la date de convocation de l’ Assemblée générale . La demande d’envoi du formulaire doit être reçue par la Société six jours au moins a vant l’ Assemblée générale , soit le jeudi 1 6 mai 202 4 au plus tard . Une fois complété par l’actionnaire de ses nom, prénom, adresse ainsi que de ceux du ma n dataire et signé , ce formulaire sera à retourner à l’établissement teneur de compte qui l’accompagnera d’une attestation de participation et l’adressera à Uptevia . Pour être pris en compte, les formulaires de vote par correspondance devront être reçus par la Société ou Uptevia , au plus tard la veille de l’ Assemblée générale à 15 heures (heure de Paris) , soit le mardi 2 1 mai 202 4. L’actionnaire peut révoquer son mandataire dans les mêmes formes que celles de sa nomination, par écrit, à l’attention de Uptevia à l’adresse ci-dessus. Pour désigner un nouveau mandataire, l’actionnaire devra demander un nouveau formulaire unique en suivant la procédure mentionnée ci-dessus et en mentionnant « Changement de Mandataire ». Les procurations, révocations de mandataires ou nouvelles désignation s après révocation exprimées par voie papier devront être réceptionnées au plus tard la veille de l’ Assemblée générale à 15 h eures (heure de Paris) , soit le mardi 2 1 mai 202 4 . 2.2 Vote par voie électronique Les actionnaires ont également la possibilité de transmettre leurs instructions de vote, et désigner ou révoquer un mandataire par Internet avant l’ Assemblée générale, sur le site VOTACCESS , dans les conditions décrites ci-après : - P our l’ actionnaire détenant des actions au nominatif  : Les titulaires d’actions détenues au nominatif pur ou administré qui souhaitent voter par Internet accéderont au site VOTACCESS via le site Internet Planetshares dont l ’ adresse est la suivante : https:// planetshares.uptevia.pro.fr Les titulaires d’actions détenues au nominatif pur devront se connecter au site Internet Planetshares avec leurs codes d’accès habituels. Les titulaires d’actions au nominatif administré recevront un courrier de convocation leur indiquant notamment leur identifiant. Cet identifiant leur permettra d’accéder au site Internet Planetshares . Dans le cas où l’actionnaire n’est plus en possession de son identifiant et/ou son mot de passe, il peut contacter le numéro vert 0 800 05   10   10 mis à sa disposition. Après s’être connecté, l’actionnaire au nominatif devra suivre les indications données à l’écran afin d’accéder au site VOTACCESS et voter, ou désigner ou révoquer un mandataire. - Pour l’ actionnaire détenant des actions au porteur  : Il appartient à l’actionnaire au porteur de se renseigner afin de savoir si son établissement teneur de compte est connecté ou non au site VOTACCESS et, le cas échéant, si cet accès est soumis à des conditions d’utilisation particulières. Il est précisé que seuls les actionnaires au porteur dont l’établissement teneur de compte a adhéré au site VOTACCESS pourront voter en ligne ou désigner et révoquer un mandataire par Internet . Si l’établissement teneur de compte de l’actionnaire est connecté au site VOTACCESS , l’actionnaire dev ra s’identifier sur le portail I nternet de son établissement teneur de compte avec ses codes d’accès habituels. Il devra ensuite cliquer sur l’icône qui apparait sur la ligne correspondant à ses actions Orange et suivre les indications données à l’écran afin d’accéder au site VOTACCESS et voter ou désigner ou révoquer un mandataire. Si l’établissement teneur de compte de l’actionnaire n’est pas connecté au site VOTACCESS, il est précisé que la notification de la désignation et de la révocation d’un mandataire peut toutefois être effectuée par voie électronique conformément aux dispositions de l'article R. 22-10-24 du Code de commerce, selon les modalités suivantes : l’actionnaire devra envoyer un courriel à l’adresse Paris_France_CTS_mandats@uptevia.pro.fr Ce courrier électronique devra obligatoirement contenir les informations suivantes : nom de la Société concernée, date de l’ Assemblée générale , nom, prénom, adresse, références bancaires du mandant ainsi que les nom, prénom et si possible l’adresse du mandataire . l’actionnaire devra obligatoirement demander à son intermédiaire financier qui assure la gestion de son compte- titre s d’envoyer une confirmation écrite à Uptevia (adresse ci-dessus). Seules les notifications de désignation ou révocation de mandats pourront être adressées à l’adresse électronique susvisée, toute autre demande ou notification portant sur un autre objet ne pourra être prise en compte et/ou traitée. Afin que les désignations ou révocations de mandats exprimées par voie électronique puissent être valablement prises en compte, les confirmations devront être réceptionnées au plus tard la veille de l’ Assemblée générale à 15 heures (heure de Paris) , soit le mardi 2 1 mai 202 4 . Le site VOTACCESS sera ouvert à compter du 30 avril 202 4 . La possibilité de voter par Internet avant l’ Assemblée g énérale prendra fin la veille de la réunion, soit le mardi 2 1 mai 202 4 à 15 heures ( heure de Paris ) . Toutefois, afin d'éviter tout engorgement éventuel du site VOTACCESS , il est recommandé aux actionnaires de ne pas attendre la veille de l' Assemblée générale pour voter. Conformément à l’article R. 22- 10-28, III. du Code de commerce, il est précisé que l'actionnaire qui a déjà exprimé son vote à distance, envoyé un pouvoir ou demandé sa carte d'admission à l’ A ssemblée générale, éventuellement accompagné d’une attestation de participation, ne peut plus choisir un autre mode de participation. Demande d’inscription à l’ordre du jour et questions écrites Demande d’inscription de points à l’ordre du jour ou de projets de résolution  : Un ou plusieurs actionnaires représentant au moins la fraction du capital prévue par les dispositions légales et réglementaires applicables, peuvent requérir, pendant les 20 jours suivant la publication du présent avis de réunion , l’inscription de points à l’ordre du jour ou de projets de résolution dans les conditions prévues aux articles L. 225-105, R. 225-71, R. 225-73 et R 22-10-22 du Code de c ommerce. Les demandes d’inscription de points à l’ordre du jour motivées ou de projets de résolution doivent être adressées au siège social de la Société, 111 quai du Président Roosevelt , 92130 Issy-les-Moulineaux , à l’attention de la Direction Juridique Sociétés, par lettre recommandée avec demande d’avis de réception ou par courriel à l’adresse électronique assemblee.generale@orange.com , au plus tard le dimanche 1 7 mars 202 4 à minuit (heure de Paris). La demande doit être accompagnée : du ou des points à mettre à l’ordre du jour ainsi que de sa motivation, ou du texte du ou des projets de résolution, qui peuvent être assortis en application de l’article R. 225-71 du Code de commerce d’un bref exposé des motifs et, le cas échéant, des renseignements prévus au 5° de l’article R. 225-83 du Code de commerce, et d’une attestation d’inscription en compte qui justifie de la possession ou de la représentation par les auteurs de la demande de la fraction du capital exigée par l’article R. 225-71 du Code de commerce. En outre, l’examen par l’Assemblée générale des points à l’ordre du jour ou de projets de résolution déposés par les actionnaires est subordonné à la transmission, par les auteurs, d’une nouvelle attestation justifiant de l’inscription en compte des titres dans les mêmes comptes au deuxième jour ouvré du dépositaire central précédant l’Assemblée générale , à zéro heure, heure de Paris (soit au lundi 20 mai 202 4 à zéro heure, heure de Paris). La liste des points ajoutés à l’ordre du jour et le texte des projets de résolution, présentés par des actionnaires dans les conditions prévues ci-dessus, seront publiés sur le site Internet de la Société, https://oran.ge/ag2024 , conformément à l’article R. 22-10-23 du Code de commerce. Dépôt de questions écrites : Conformément à l’article R. 225-84 du C ode de commerce, l’actionnaire qui souhaite poser des questions écrites peut, jusqu’au quatrième jour ouvré précédant la date de l’ Assemblée générale au plus tard (soit le mercredi 15 mai 202 4 à minuit, heure de Paris), adresser ses questions par lettre recommandée avec demande d’ avis de réception, au Président du Conseil d’administration, 111 quai du Président Roosevelt , 92130 Issy-les-Moulineaux , ou par courriel à l’adresse électroniqu e : assemblee.generale@orange.com , accompagnée, pour les titulaires d’actions au porteur, d’une attestation d’inscription en compte d’actionnaire. Il est précisé que les réponses aux questions écrites pourront être publiées directement sur le site Internet de la Société : https://www.orange.com/fr/assemblee-generale Droit de communication des actionnaires Les documents qui doivent être tenus à la disposition des actionnaires dans le cadre de cette Assemblée générale seront disponibles, au siège social de la Société, dans les conditions prévues par les dispositions légales et réglementaires applicables. En outre, seront publiés sur le site Internet de la Société https://oran.ge/ag2024 , tous les documents et informations prévus à l’article R. 22-10-23 du Code de commerce, au moins 21 jours avant la date de l’Assemblée générale. Le Conseil d’administration\nBulletin BALO n°25 du 26/02/2024, affaire n°2400346",
+      "capitaux propres où elles sont prélevées ainsi que la date de jouissance des actions ainsi créées   ; s’il le juge opportun, imputer les frais des augmentations\nBulletin BALO n°25 du 27/02/2023, affaire n°2300383",
+      "capitaux propres où elles sont prélevées ainsi que la date de jouissance des actions ainsi créées ; s’il le juge opportun, imputer les frais des augmentations de capital sur le montant des primes afférentes à ces augmentations et prélever sur ce montant les sommes nécessaires pour porter la réserve légale au dixième du nouveau capital après chaque augmentation ; et prendre toute mesure pour la réalisation des augmentations de capital, procéder aux formalités consécutives à celles-ci, notamment celles relatives à l’admission aux négociations des titres créés, et apporter aux statuts les modifications corrélatives à ces augmentations de capital, et généralement faire le nécessaire. Il est mis fin, avec effet immédiat, pour la fraction non utilisée, à la délégation donnée par l’Assemblée générale mixte du 18 mai 2021 par sa trente-deuxième résolution. VINGTIEME RESOLUTION Autorisation au Conseil d’administration, à l’effet de réduire le capital par annulation d’actions L’Assemblée générale, statuant aux conditions de quorum et de majorité requises pour les Assemblées générales extraordinaires, après avoir pris connaissance du rapport du Conseil d’administration et du rapport spécial des Commissaires aux comptes, délègue, pour une durée de 18 mois, au Conseil d’administration tous pouvoirs à l’effet de procéder à l’annulation, en une ou plusieurs fois, dans la limite de 10 % du capital de la Société par périodes de 24 mois, de tout ou partie des actions de la Société acquises dans le cadre des programmes d’achat d’actions autorisés par la quinzième résolution soumise à la présente Assemblée générale ou encore de programmes d’achat d’actions autorisés antérieurement ou postérieurement à la date de la présente Assemblée générale ; décide que l’excédent du prix d’achat des actions sur leur valeur nominale sera imputé sur le poste «   Primes d ’é mission   » ou sur tout poste de r é serves disponibles, y compris la r é serve l é gale, celle-ci dans la limite de 10   % de la r é duction de capital r é alis é e   ; délègue au Conseil d’administration tous pouvoirs, avec faculté de délégation dans les conditions légales, pour procéder à la réduction de capital résultant de l’annulation des actions et à l’imputation précitée, ainsi que pour modifier en conséquence les statuts. Il est mis fin, avec effet immédiat, pour la fraction non utilisée, à la délégation donnée par l’Assemblée générale mixte du 18 mai 2021 par sa trente-quatrième résolution. VINGT-ET-UNIEME RESOLUTION Pouvoirs pour formalités L’Assemblée générale confère tous pouvoirs au porteur d’un original, d’une copie ou d’un extrait du procès-verbal de la présente Assemblée générale en vue de l’accomplissement de toutes les formalités légales ou administratives et faire tous dépôts et publicité prévus par la législation en vigueur. *** Modalités de participation à l’ Assemblée générale Formalités préalables à effectuer pour participer à l’ Assemblée générale Tout actionnaire, quel que soit le nombre d’actions qu’il possède, a le droit de participer à l’ Assemblée générale . Il peut y assister en personne mais également voter par correspondance ou se faire représenter en donnant pouvoir au Président, à son conjoint ou partenaire avec lequel a été conclu un pacte civil de solidarité, à un autre actionnaire, ou à toute autre personne (physique ou morale) de son choix dans les conditions prescrites à l’article L. 22-10-39 du Code de commerce ou encore sans indication de mandataire. Il est précisé que pour toute procuration donnée par un actionnaire sans indication de mandataire, le Président de l'Assemblée générale émettra un vote favorable à l'adoption des projets de résolution présentés ou agréés par le Conseil d’administration et un vote défavorable à l'adoption de tous les autres projets de résolution. Pour émettre tout autre vote, l’actionnaire doit faire le choix d’un mandataire qui accepte de voter dans le sens indiqué par le mandant. Toutefois, conformément à l’article R. 22-10-28 du Code de commerce, ne pourront participer à l’Assemblée générale que les seuls actionnaires qui auront justifié de leur qualité par l’inscription en compte de leurs titres soit à leur nom, soit au nom de l’intermédiaire inscrit pour leur compte, au deuxième jour ouvré précédant l’Assemblée générale à zéro heure (heure de Paris) : s’il s’agit d’actions détenues au nominatif : dans les comptes de titres nominatifs tenus par la Société (ou de son mandataire, BNP Paribas Securities Services), s’il s’agit d'actions détenues au porteur : dans les comptes de titres tenus par leur intermédiaire habilité. Les intermédiaires habilités délivreront alors une attestation de participation (le cas échéant par voie électronique), en annexe, selon le cas, du formulaire de vote par correspondance, de la procuration de vote ou de la demande de carte d’admission établie au nom de l’actionnaire ou pour le compte de l’actionnaire représenté par l’intermédiaire inscrit. Une attestation est également délivrée à l’actionnaire souhaitant participer physiquement à l’ Assemblée générale et qui n’a pas reçu sa carte d’admission le deuxième jour ouvré précéd a nt l’ Assemblée générale à zéro heure ( heure de Paris ) . L’ Assemblée générale étant fixée au jeudi 19 mai 2022 , la date limite que constitue le deuxième jour ouvré précité sera le mardi 17 mai 2022 à zéro heure ( heure de Paris ) . Il est précisé qu’en application de l’article R. 22-10-28 du Code de commerce, tout actionnaire peut céder à tout moment avant l’Assemblée générale tout ou partie de ses actions, après avoir exprimé son vote par correspondance, envoyé un pouvoir ou demandé une carte d’admission ou une attestation de participation. Dans cette hypothèse : Si la cession intervient avant le deuxième jour ouvré précédant l’ Assemblée générale à zéro heure, heure de Paris, la Société invalide ou modifie en conséquence, selon le cas, le vote par correspondance, le pouvoir, la carte d’admission ou l’attestation de participation ; Si la cession intervient après zéro heure (heure de Paris) le deuxième jour ouvré préc édant l’ Assemblée , elle n’a pas à être notifiée par l'établissement teneur du compte ou prise en compte par la Société, nonobstant toute convention contraire. Les intermédiaires inscrits pour le compte des actionnaires n’ayant pas leur domicile sur le territoire français et bénéficiaires d’un mandat général de gestion des titres peuvent transmettre ou émettre sous leur signature les votes des propriétaires d’actions. Ils acceptent implicitement de respecter l’obligation de dévoiler l’actionnaire économique à l’émetteur conformément aux dispositions de l’article L. 228-3-2 du C ode de commerce. Mode de participation à l’ Assemblée générale BNP Paribas Securities Services est le mandataire de la Société pour les comptes de titres nominatifs. Pour toute correspondance, ses coordonnées sont les suivantes : BNP Paribas Securities Services, Service Assemblées g énérales – CTS Assemblées g énérales – Les Grands Moulins de Pantin 9, rue du Débarcadère – 93761 Pantin Cedex. 1° - Participation en personne à l’ Assemblée générale : Les actionnaires désirant assister physiquement à l’ Assemblée g énérale pourront demander une carte d’admission de la façon suivante : 1.1 Demande de carte d’admission par voie postale - Pour l’ actionnaire détenant de s actions au nominatif  : faire parvenir sa demande de carte d’admission avant le mercredi 18 mai 20 22 à 15 heures (heure de Paris) , à BNP Paribas Securities Services, Service Assemblées g énérales, ou se présenter le jour de l’ Assemblée générale directement au guichet spécialement prévu à cet effet muni d’une pièce d’identité. - Pour l’ actionnaire détenant des actions au porteur   : demander à l’intermédiaire habilité qui assure la gestion de son compte- titres, qu'une carte d'admission lui soit adressée. BNP Paribas Securities Services , Service Assemblés g énérales, devra rece voir la demande de l’intermédiaire habilité avant le mercredi 18 mai 2022 à 15 heures (heure de Paris) . Dans tous les cas, si les demandes de carte sont parvenues à BNP Paribas Securitie s Services , Service Assemblées g énérales, après le mardi 17 mai 2022 , l ’actionnaire devra s’adresser au guichet des « actionnaires sans carte » ou d es « actionnaires sans document  » le jour de l’ Assemblée générale . 1.2 Demande de carte d’admission par voie électronique Les actionnaires souhaitant participer en personne à l’ Assemblée générale peuvent également demander une carte d’admission par voie électronique selon les modalités suivantes : - Pour l’ actionnaire détenant des actions au nominatif  : il convient de faire sa demande en l igne sur le site sécurisé VOTACCESS accessible via le site Internet Planetshares dont l’adresse est la suivante : https://planetshares.bnpparibas.com . Les titulaires d’actions au nominatif pur devront se connecter au site Internet Planetshares avec leurs codes d’accès habituels. Les titulaires d’actions au nominatif administré recevront un courrier de convocation leur indiquant notamment leur identifiant. Cet identifiant leur permettra d’accéder au site Internet Planetshares . Dans le cas où l’actionnaire n’est plus en possession de son identifiant et/ou mot de passe, il peut contacter le numéro vert 0 800 05   10   10 mis à sa disposition. Après s’être connecté, l’actionnaire au nominatif devra suivre les indications données à l’écran afin d’accéder au site VOTACCESS et demander sa carte d'admission . - Pour l’ actionnaire détenant des actions au porteur : Il appartient à l’actionnaire au porteur de se renseigner afin de savoir si son établissement teneur de compte est connecté ou non au site VOTACCESS et, le cas échéant, si cet accès est soumis à des conditions particulières d’utilisation . Il est précisé que seuls les actionnaires au porteur dont l’établissement teneur de compte a adhéré au site VOTACCESS pourront faire leur demande de carte d’admission en ligne . Si l’établissement teneur de compte de l’actionnaire est connecté au site VOTACCESS , l’actionnaire devra s’identifier sur le portail internet de son établissement teneur de compte avec ses codes d’accès habituels. Il devra ensuite cliquer sur l’icône qui apparaît sur la ligne correspondant à ses actions Orange et suivre les indications données à l’écran afin d’accéder au site VOTACCESS et demander une carte d’admission. 1.3 Participation à l’ Assemblée générale en l’absence de carte d’admission Si un actionnaire souhaitant assister à l’ Assemblée générale n’a pas demandé ou reçu de carte d’admission dans les temps : Pour l’actionnaire détenant des actions au nominatif  : il pourra participer à l’ Assemblée générale sur simple présentation d’une pièce d’identité auprès du guichet prévu à cet effet, à l’accueil de l’ Assemblée générale .   Pour l’actionnaire détenant des actions au porteur  : il pourra participer à l’ Assemblée générale sur présentation d’une attestation de participation établie par son intermédiaire financier et d’une pièce d’identité auprès du guichet prévu à cet effe t , à l’accueil de l’ Assemblée générale . 2° - Vote par correspo ndance ou par procuration / révocation d’un mandataire 2.1 Vote par voie postale Les actionnaires n’assistant pas physiquement à cette Assemblée générale et souhaitant voter par correspondance ou être représentés en donnant pouvoir au Président de l’ Assemblée générale ou à un mandataire pourront : - Pour l’ actionnaire détenant des actions au nominatif   : renvoyer le formulaire unique de vote par correspondance ou par procuration, qui lui sera adressé avec la convocation, à l’adresse suivante : BNP Paribas Securities Services, Service Assemblées g énérales. - Pour l’ actionnaire détenant des actions au porteur  : demander le formulaire unique de vote par correspondance ou par procuration auprès de l’intermédiaire habilité qui assure la gestion de son compte-titres à compter de la date de convocation de l’ Assemblée générale . La demande d’envoi du formulaire doit être reçue par la Société six jours au moins a vant l’ Assemblée générale , soit le vendredi 13 mai 2022 au plus tard . Une fois complété par l’actionnaire de ses nom, prénom, adresse ainsi que de ceux du ma n dataire et signé , ce formulaire sera à retourner à l’établissement teneur de compte qui l’accompagnera d’une attestation de participation et l’adressera à BNP Paribas Securities Services, Service Assemblées g énérales. Pour être pris en compte, les formulaires de vote par correspondance devront être reçus par la Société ou BNP Paribas Securities Services, Service Assemblées g énérales , au plus tard la veille de l’ Assemblée générale à 15 heures (heure de Paris) , soit le mercredi 18 mai 2022 . L’actionnaire peut révoquer son mandataire dans les mêmes formes que celles de sa nomination, par écrit, à l’attention de BNP Paribas Securities Services à l’adresse ci-dessus. Pour désigner un nouveau mandataire, l’actionnaire devra demander un nouveau formulaire unique en suivant la procédure mentionnée ci-dessus et en mentionnant « Changement de Mandataire ». Les procurations, révocations de mandataires ou nouvelles désignation s après révocation exprimées par voie papier devront être réceptionnées au plus tard la veille de l’ Assemblée générale à 15 h eures (heure de Paris) , soit le mercredi 18 mai 2022 . 2.2 Vote par voie électronique Les actionnaires ont également la possibilité de transmettre leurs instructions de vote, et désigner ou révoquer un mandataire par Internet avant l’ Assemblée générale, sur le site VOTACCESS , dans les conditions décrites ci-après : - P our l’ actionnaire détenant des actions au nominatif  : Les titulaires d’actions détenues au nominatif pur ou administré qui souhaitent voter par Internet accéderont au site VOTACCESS via le site Internet Planetshares dont l ’ adresse est la suivante : https://planetshares.bnpparibas.com . Les titulaires d’actions détenues au nominatif pur devront se connecter au site Internet Planetshares avec leurs codes d’accès habituels. Les titulaires d’actions au nominatif administré recevront un courrier de convocation leur indiquant notamment leur identifiant. Cet identifiant leur permettra d’accéder au site Internet Planetshares . Dans le cas où l’actionnaire n’est plus en possession de son identifiant et/ou son mot de passe, il peut contacter le numéro vert 0 800 05   10   10 mis à sa disposition. Après s’être connecté, l’actionnaire au nominatif devra suivre les indications données à l’écran afin d’accéder au site VOTACCESS et voter, ou désigner ou révoquer un mandataire. - Pour l’ actionnaire détenant des actions au porteur  : Il appartient à l’actionnaire au porteur de se renseigner afin de savoir si son établissement teneur de compte est connecté ou non au site VOTACCESS et, le cas échéant, si cet accès est soumis à des conditions d’utilisation particulières. Il est précisé que seuls les actionnaires au porteur dont l’établissement teneur de compte a adhéré au site VOTACCESS pourront voter en ligne ou désigner et révoquer un mandataire par Internet . Si l’établissement teneur de compte de l’actionnaire est connecté au site VOTACCESS , l’actionnaire dev ra s’identifier sur le portail I nternet de son établissement teneur de compte avec ses codes d’accès habituels. Il devra ensuite cliquer sur l’icône qui apparait sur la ligne correspondant à ses actions Orange et suivre les indications données à l’écran afin d’accéder au site VOTACCESS et voter ou désigner ou révoquer un mandataire. Si l’établissement teneur de compte de l’actionnaire n’est pas connecté au site VOTACCESS, il est précisé que la notification de la désignation et de la révocation d’un mandataire peut toutefois être effectuée par voie électronique conformément aux dispositions de l'article R. 22-10-24 du Code de commerce, selon les modalités suivantes : l’actionnaire devra envoyer un courriel à l’adresse paris.bp2s.france.cts.mandats@bnpparibas.com . Ce courrier électronique devra obligatoirement contenir les informations suivantes : nom de la Société concernée, date de l’ Assemblée générale , nom, prénom, adresse, références bancaires du mandant ainsi que les nom, prénom et si possible l’adresse du mandataire . l’actionnaire devra obligatoirement demander à son intermédiaire financier qui assure la gestion de son compte- titre s d’envoyer une confirmation écrite à BNP Paribas Securities Services , Service Assemblées g énérales . Seules les notifications de désignation ou révocation de mandats pourront être adressées à l’adresse électronique susvisée, toute autre demande ou notification portant sur un autre objet ne pourra être prise en compte et/ou traitée. Afin que les désignations ou révocations de mandats exprimées par voie électronique puissent être valablement prises en compte, les confirmations devront être réceptionnées au plus tard la veille de l’ Assemblée générale à 15 heures (heure de Paris) , soit le mercredi 18 mai 2022. Le site VOTACCESS sera ouvert à compter du mercredi 2 7 avril 2022. La possibilité de voter par Internet avant l’ Assemblée g énérale prendra fin la veille de la réunion, soit le mercredi 18 mai 2022 à 15 heures ( heure de Paris ) . Toutefois, afin d'éviter tout engorgement éventuel du site VOTACCESS , il est recommandé aux actionnaires de ne pas attendre la veille de l' Assemblée générale pour voter. Conformément à l’article R. 22- 10-28, III. du Code de commerce, il est précisé que l'actionnaire qui a déjà exprimé son vote à distance, envoyé un pouvoir ou demandé sa carte d'admission à l’ A ssemblée générale, éventuellement accompagné d’une attestation de participation, ne peut plus choisir un autre mode de participation. Demande d’inscription à l’ordre du jour et questions écrites Demande d’inscription de points à l’ordre du jour ou de projets de résolution  : Un ou plusieurs actionnaires représentant au moins la fraction du capital prévue par les dispositions légales et réglementaires applicables, peuvent requérir, pendant les 20 jours suivant la publication du présent avis préalable, l’inscription de points à l’ordre du jour ou de projets de résolution dans les conditions prévues aux articles L. 225-105, R. 225-71, R. 225-73 et R 22-10-22 du Code de C ommerce. Les demandes d’inscription de points à l’ordre du jour motivées ou de projets de résolution doivent être adressées au siège social de la Société, 111 quai du Président Roosevelt 92130 Issy-les-Moulineaux , à l’attention de la Direction Juridique Sociétés, par lettre recommandée avec demande d’avis de réception ou par courriel à l’adresse électronique assemblee.generale@orange.com , au plus tard le dimanche 20 mars 202 2 à minuit (heure de Paris). La demande doit être accompagnée : du ou des points à mettre à l’ordre du jour ainsi que de sa motivation, ou du texte du ou des projets de résolution, qui peuvent être assortis en application de l’article R. 225-71 du Code de commerce d’un bref exposé des motifs et, le cas échéant, des renseignements prévus au 5° de l’article R. 225-83 du Code de commerce, et d’une attestation d’inscription en compte qui justifie de la possession ou de la représentation par les auteurs de la demande de la fraction du capital exigée par l’article R. 225-71 du Code de commerce. En outre, l’examen par l’Assemblée générale des points à l’ordre du jour ou de projets de résolution déposés par les actionnaires est subordonné à la transmission, par les auteurs, d’une nouvelle attestation justifiant de l’inscription en compte des titres dans les mêmes comptes au deuxième jour ouvré du dépositaire central précédant l’Assemblée générale , à zéro heure, heure de Paris (soit au mardi 17 mai 2022 à zéro heure, heure de Paris). La liste des points ajoutés à l’ordre du jour et le texte des projets de résolution, présentés par des actionnaires dans les conditions prévues ci-dessus, seront publiés sur le site Internet de la Société, https://oran.ge/ag2022 , conformément à l’article R. 22-10-23 du Code de commerce. Dépôt de questions écrites : Conformément à l’article R. 225-84 du C ode de commerce, l’actionnaire qui souhaite poser des questions écrites peut, jusqu’au quatrième jour ouvré précédant la date de l’ Assemblée générale au plus tard (soit le vendredi 13 mai 2022 à minuit, heure de Paris), adresser ses questions par lettre recommandée avec demande d’ avis de réception, au Président du Conseil d’administration, 111 quai du Président Roosevelt 92130 Issy-les-Moulineaux , ou par courriel à l’adresse électroniqu e : assemblee.generale@orange.com , accompagnée, pour les titulaires d’actions au porteur, d’une attestation d’inscription en compte d’actionnaire. Il est précisé que les réponses aux questions écrites pourront être publiées directement sur le site Internet de la Société : https://www.orange.com/fr/assemblee-generale Droit de communication des actionnaires Les documents qui doivent être tenus à la disposition des actionnaires dans le cadre de cette Assemblée générale seront disponibles, au siège social de la Société, dans les conditions prévues par les dispositions légales et réglementaires applicables. En outre, seront publiés sur le site Internet de la Société https://oran.ge/ag2022 , tous les documents et informations prévus à l’article R. 22-10-23 du Code de commerce, au moins 21 jours avant la date de l’Assemblée générale. Le Conseil d’ administration\nBulletin BALO n°25 du 28/02/2022, affaire n°2200354"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n31,6M",
+      "endettement (Gearing)\n0,6",
+      "Dettes financières (€)\n40,8Mds",
+      "endettement (Gearing)\n0,9",
+      "endettement, Caisse Régionale de\nDispositif :"
+    ],
+    "effectif_hist": [
+      "9411",
+      "2004",
+      "2400"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "ORANGE"
+      },
+      {
+        "year": "2023",
+        "context": "Création :"
+      },
+      {
+        "year": "2026",
+        "context": "Inscriptions à l'"
+      },
+      {
+        "year": "2024",
+        "context": "Voir plus"
+      },
+      {
+        "year": "2020",
+        "context": "1 label(s) enregistré(s)"
+      },
+      {
+        "year": "2026",
+        "context": "Établissement"
+      },
+      {
+        "year": "2026",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2026",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2026",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2026",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2026",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2026",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2025",
+        "context": "Établissement"
+      },
+      {
+        "year": "2020",
+        "context": "Voir sur la carte"
+      },
+      {
+        "year": "2025",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2025",
+        "context": "Nom commercial :"
+      },
+      {
+        "year": "2025",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2025",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2025",
+        "context": "Établissement"
+      },
+      {
+        "year": "2025",
+        "context": "Établissement"
+      },
+      {
+        "year": "2024",
+        "context": "Établissement"
+      },
+      {
+        "year": "2024",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2024",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2024",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2024",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2024",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2060",
+        "context": "Voir sur la carte"
+      },
+      {
+        "year": "2023",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2023",
+        "context": "Établissement secondaire"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "111 QUAI DU PRESIDENT ROOSEVELT, 92130 ISSY-LES-MOULINEAUX"
+        ],
+        [
+          "Activité :",
+          "Télécommunications filaires"
+        ],
+        [
+          "Effectif :",
+          "Plus de 10 000 salariés(donnée 2023)"
+        ],
+        [
+          "Création :",
+          "01/01/1991"
+        ],
+        [
+          "Dirigeants :",
+          "CHAUSSONEAUX Pierre,Grapinet Gilles,Nguer Momar,Fornaro Celine,Aschenbroich Jacques,BEAULIEU Valerie,Heydemann Christel,Gimeno Vincent,Sanchez Frederic, et5 autres."
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "380 129 866"
+        ],
+        [
+          "SIRET (siège) :",
+          "380 129 866 48625"
+        ],
+        [
+          "Numéro LEI :",
+          "969500MCOONR8990S771"
+        ],
+        [
+          "Forme juridique :",
+          "SA à conseil d'administration (s.a.i.)"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR89380129866"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de NANTERRE , le 17/01/1991 )"
+        ],
+        [
+          "",
+          "Voir 204 observations du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT"
+        ],
+        [
+          "Numéro RCS :",
+          "380 129 866 R.C.S. Nanterre"
+        ],
+        [
+          "Capital social :",
+          "10 640 226 396,00 €"
+        ]
+      ],
+      "row_count": 10
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Télécommunications filaires"
+        ],
+        [
+          "Code NAF ou APE :",
+          "61.10Z(Télécommunications filaires)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Télécommunications"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collective :",
+          "Télécommunications - IDCC 2148"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ],
+        [
+          "Inscriptions à l'ORIAS, sous le numéro 13001387:",
+          "Multi-mandataire en Opérations Bancaires et Services de Paiements (MOBSP) sans maniement de fonds :INSCRITdepuis le 08/11/2024Voir plus"
+        ]
+      ],
+      "row_count": 7
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "24,7M",
+          "22,3Mds",
+          "22,5Mds",
+          "22,7Mds"
+        ],
+        [
+          "Marge brute (€)",
+          "22,5M",
+          "22,7Mds",
+          "22,2Mds",
+          "23Mds"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "6,36M",
+          "6,34Mds",
+          "5,37Mds",
+          "6,86Mds"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "2,53M",
+          "2,56Mds",
+          "5,2Mds",
+          "2,93Mds"
+        ],
+        [
+          "Résultat net (€)",
+          "2,79M",
+          "2,04Mds",
+          "1,97Mds",
+          "-1,91Mds"
+        ],
+        [
+          "Croissance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "-0,9",
+          "-0,7",
+          "-0,9",
+          "0,4"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "91,1",
+          "102",
+          "98,6",
+          "102"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "25,8",
+          "28,4",
+          "23,9",
+          "30,2"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "10,2",
+          "11,5",
+          "23,1",
+          "12,9"
+        ],
+        [
+          "Gestion BFR",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "BFR (€)",
+          "-15,7M",
+          "-9,7Mds",
+          "-10,2Mds",
+          "-9,47Mds"
+        ],
+        [
+          "BFR exploitation (€)",
+          "-2,4M",
+          "-2,85Mds",
+          "-2,87Mds",
+          "-2,84Mds"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-13,3M",
+          "-6,86Mds",
+          "-7,3Mds",
+          "-6,62Mds"
+        ],
+        [
+          "BFR (j de CA)",
+          "-233",
+          "-159",
+          "-165",
+          "-152"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "-35,4",
+          "-46,5",
+          "-46,6",
+          "-45,8"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-197",
+          "-112",
+          "-119",
+          "-107"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "46,3",
+          "46,5",
+          "47,9",
+          "47"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "197",
+          "199",
+          "204",
+          "206"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "6",
+          "8,2",
+          "6,9",
+          "6,9"
+        ],
+        [
+          "Autonomie financière",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "6,62M",
+          "5,82Mds",
+          "2,15Mds",
+          "2,02Mds"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "26,8",
+          "26",
+          "9,6",
+          "8,9"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "-6,61M",
+          "-8,54Mds",
+          "-1,57Mds",
+          "-1,37Mds"
+        ],
+        [
+          "Couverture du BFR",
+          "0,4",
+          "0,9",
+          "0,2",
+          "0,1"
+        ],
+        [
+          "Trésorerie (€)",
+          "9,13M",
+          "6,35Mds",
+          "8,59Mds",
+          "8,9Mds"
+        ],
+        [
+          "Dettes financières (€)",
+          "31,6M",
+          "35,8Mds",
+          "37Mds",
+          "35,9Mds"
+        ],
+        [
+          "Capacité de remboursement",
+          "3,4",
+          "5,1",
+          "13,2",
+          "13,4"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "0,6",
+          "0,8",
+          "0,7",
+          "0,7"
+        ],
+        [
+          "Autonomie financière (%)",
+          "38,3",
+          "38,5",
+          "42,9",
+          "37,4"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "3,5",
+          "4,6",
+          "5,3",
+          "3,9"
+        ],
+        [
+          "Solvabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Couverture des dettes",
+          "3,9",
+          "3",
+          "3",
+          "3,2"
+        ],
+        [
+          "Fonds propres (€)",
+          "39,2M",
+          "38,1Mds",
+          "43,2Mds",
+          "37,2Mds"
+        ],
+        [
+          "Rentabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Marge nette (%)",
+          "11,3",
+          "9,1",
+          "8,8",
+          "-8,4"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "7,1",
+          "5,3",
+          "4,6",
+          "-5,1"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "2,7",
+          "2,1",
+          "2",
+          "-1,9"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "13,7M",
+          "12,3Mds",
+          "12,9Mds",
+          "13,4Mds"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "55,5",
+          "55,1",
+          "57,3",
+          "59,1"
+        ],
+        [
+          "Structure d'activité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "5,57M",
+          "5,56Mds",
+          "5,62Mds",
+          "6,63Mds"
+        ],
+        [
+          "Salaires / CA (%)",
+          "22,6",
+          "24,9",
+          "25",
+          "29,2"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "918K",
+          "894M",
+          "985M",
+          "971M"
+        ]
+      ],
+      "row_count": 45
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Performance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "40,3Mds",
+          "44,1Mds",
+          "43,5Mds",
+          "42,5Mds"
+        ],
+        [
+          "Marge brute (€)",
+          "41,2Mds",
+          "45Mds",
+          "44,5Mds",
+          "45,8Mds"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "13Mds",
+          "14,3Mds",
+          "13,5Mds",
+          "11,2Mds"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "5,12Mds",
+          "4,97Mds",
+          "4,8Mds",
+          "2,52Mds"
+        ],
+        [
+          "Résultat net (€)",
+          "2,9Mds",
+          "2,89Mds",
+          "2,62Mds",
+          "778M"
+        ],
+        [
+          "Croissance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "1,5",
+          "1,5",
+          "2,2",
+          "0,6"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "102",
+          "102",
+          "102",
+          "108"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "32,3",
+          "32,4",
+          "30,9",
+          "26,2"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "12,7",
+          "11,3",
+          "11",
+          "5,9"
+        ],
+        [
+          "Gestion BFR",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "BFR (€)",
+          "-11Mds",
+          "-17Mds",
+          "-6,42Mds",
+          "-53,2Mds"
+        ],
+        [
+          "BFR exploitation (€)",
+          "6,63Mds",
+          "-2,59Mds",
+          "-4,3Mds",
+          "-4,24Mds"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-17,6Mds",
+          "-14,4Mds",
+          "-2,13Mds",
+          "-49Mds"
+        ],
+        [
+          "BFR (j de CA)",
+          "-99,5",
+          "-141",
+          "-54",
+          "-457"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "60,1",
+          "-21,5",
+          "-36,1",
+          "-36,4"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-160",
+          "-119",
+          "-17,9",
+          "-421"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "52,9",
+          "49,7",
+          "52,9",
+          "51,8"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "0",
+          "184",
+          "227",
+          "228"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "7,2",
+          "9,5",
+          "8,8",
+          "8,2"
+        ],
+        [
+          "Autonomie financière",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "10,8Mds",
+          "12,2Mds",
+          "11,3Mds",
+          "9,42Mds"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "26,8",
+          "27,7",
+          "25,9",
+          "22,1"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "-2,21Mds",
+          "-11,4Mds",
+          "-419M",
+          "-44,6Mds"
+        ],
+        [
+          "Couverture du BFR",
+          "0,2",
+          "0,7",
+          "0,1",
+          "0,8"
+        ],
+        [
+          "Trésorerie (€)",
+          "8,77Mds",
+          "5,62Mds",
+          "6Mds",
+          "8,62Mds"
+        ],
+        [
+          "Dettes financières (€)",
+          "40,8Mds",
+          "36Mds",
+          "45,5Mds",
+          ""
+        ],
+        [
+          "Capacité de remboursement",
+          "3",
+          "2,5",
+          "3,5",
+          "-0,9"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "0,9",
+          "0,9",
+          "1,2",
+          "-0,3"
+        ],
+        [
+          "Autonomie financière (%)",
+          "33,9",
+          "31,9",
+          "29",
+          "29,9"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "2,5",
+          "2,1",
+          "2,9",
+          "-0,8"
+        ],
+        [
+          "Solvabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Couverture des dettes",
+          "2,5",
+          "2,8",
+          "2,1",
+          "-9,6"
+        ],
+        [
+          "Fonds propres (€)",
+          "35,2Mds",
+          "35,1Mds",
+          "31,8Mds",
+          "32,3Mds"
+        ],
+        [
+          "Rentabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Marge nette (%)",
+          "7,2",
+          "6,6",
+          "6",
+          "1,8"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "8,3",
+          "8,2",
+          "8,2",
+          "2,4"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "11,3",
+          "11,5",
+          "9,8",
+          "3"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "23,1Mds",
+          "24,8Mds",
+          "24,7Mds",
+          "24,5Mds"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "57,4",
+          "56,2",
+          "56,9",
+          "57,7"
+        ],
+        [
+          "Structure d'activité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "8,46Mds",
+          "9,02Mds",
+          "8,92Mds",
+          "11,8Mds"
+        ],
+        [
+          "Salaires / CA (%)",
+          "21",
+          "20,4",
+          "20,5",
+          "27,9"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "",
+          "1,79Mds",
+          "1,88Mds",
+          ""
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "row_count": 46
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "111 QUAI DU PRESIDENT ROOSEVELT92130 ISSY-LES-MOULINEAUX"
+        ]
+      ],
+      "row_count": 5
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n24,7M\n22,3Mds\n22,5Mds\n22,7Mds\nMarge brute (€)\n22,5M\n22,7Mds\n22,2Mds\n23Mds\nEBITDA - EBE (€)\n6,36M\n6,34Mds\n5,37Mds\n6,86Mds\nRésultat d'exploitation (€)\n2,53M\n2,56Mds\n5,2Mds\n2,93Mds\nRésultat net (€)\n2,79M\n2,04Mds\n1,97Mds\n-1,91Mds\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n-0,9\n-0,7\n-0,9\n0,4\nTaux de marge brute (%)\n91,1\n102\n98,6\n102\nTaux de marge d'EBITDA (%)\n25,8\n28,4\n23,9\n30,2\nTaux de marge opérationnelle (%)\n10,2\n11,5\n23,1\n12,9\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n-15,7M\n-9,7Mds\n-10,2Mds\n-9,47Mds\nBFR exploitation (€)\n-2,4M\n-2,85Mds\n-2,87Mds\n-2,84Mds\nBFR hors exploitation (€)\n-13,3M\n-6,86Mds\n-7,3Mds\n-6,62Mds\nBFR (j de CA)\n-233\n-159\n-165\n-152\nBFR exploitation (j de CA)\n-35,4\n-46,5\n-46,6\n-45,8\nBFR hors exploitation (j de CA)\n-197\n-112\n-119\n-107\nDélai de paiement clients (j)\n46,3\n46,5\n47,9\n47\nDélai de paiement fournisseurs (j)\n197\n199\n204\n206\nRatio des stocks / CA (j)\n6\n8,2\n6,9\n6,9\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n6,62M\n5,82Mds\n2,15Mds\n2,02Mds\nCapacité d'autofinancement / CA (%)\n26,8\n26\n9,6\n8,9\nFonds de roulement net global (€)\n-6,61M\n-8,54Mds\n-1,57Mds\n-1,37Mds\nCouverture du BFR\n0,4\n0,9\n0,2\n0,1\nTrésorerie (€)\n9,13M\n6,35Mds\n8,59Mds\n8,9Mds\nDettes financières (€)\n31,6M\n35,8Mds\n37Mds\n35,9Mds\nCapacité de remboursement\n3,4\n5,1\n13,2\n13,4\nRatio d'endettement (Gearing)\n0,6\n0,8\n0,7\n0,7\nAutonomie financière (%)\n38,3\n38,5\n42,9\n37,4\nTaux de levier (DFN/EBITDA)\n3,5\n4,6\n5,3\n3,9\nSolvabilité\n2024\n2023\n2022\n2021\nCouverture des dettes\n3,9\n3\n3\n3,2\nFonds propres (€)\n39,2M\n38,1Mds\n43,2Mds\n37,2Mds\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n11,3\n9,1\n8,8\n-8,4\nRentabilité sur fonds propres (%)\n7,1\n5,3\n4,6\n-5,1\nRentabilité économique (%)\n2,7\n2,1\n2\n-1,9\nValeur ajoutée (€)\n13,7M\n12,3Mds\n12,9Mds\n13,4Mds\nValeur ajoutée / CA (%)\n55,5\n55,1\n57,3\n59,1\nStructure d'activité\n2024\n2023\n2022\n2021\nSalaires et charges sociales (€)\n5,57M\n5,56Mds\n5,62Mds\n6,63Mds\nSalaires / CA (%)\n22,6\n24,9\n25\n29,2\nImpôts et taxes (€)\n918K\n894M\n985M\n971M\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n40,3Mds\n44,1Mds\n43,5Mds\n42,5Mds\nMarge brute (€)\n41,2Mds\n45Mds\n44,5Mds\n45,8Mds\nEBITDA - EBE (€)\n13Mds\n14,3Mds\n13,5Mds\n11,2Mds\nRésultat d'exploitation (€)\n5,12Mds\n4,97Mds\n4,8Mds\n2,52Mds\nRésultat net (€)\n2,9Mds\n2,89Mds\n2,62Mds\n778M\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n1,5\n1,5\n2,2\n0,6\nTaux de marge brute (%)\n102\n102\n102\n108\nTaux de marge d'EBITDA (%)\n32,3\n32,4\n30,9\n26,2\nTaux de marge opérationnelle (%)\n12,7\n11,3\n11\n5,9\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n-11Mds\n-17Mds\n-6,42Mds\n-53,2Mds\nBFR exploitation (€)\n6,63Mds\n-2,59Mds\n-4,3Mds\n-4,24Mds\nBFR hors exploitation (€)\n-17,6Mds\n-14,4Mds\n-2,13Mds\n-49Mds\nBFR (j de CA)\n-99,5\n-141\n-54\n-457\nBFR exploitation (j de CA)\n60,1\n-21,5\n-36,1\n-36,4\nBFR hors exploitation (j de CA)\n-160\n-119\n-17,9\n-421\nDélai de paiement clients (j)\n52,9\n49,7\n52,9\n51,8\nDélai de paiement fournisseurs (j)\n0\n184\n227\n228\nRatio des stocks / CA (j)\n7,2\n9,5\n8,8\n8,2\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n10,8Mds\n12,2Mds\n11,3Mds\n9,42Mds\nCapacité d'autofinancement / CA (%)\n26,8\n27,7\n25,9\n22,1\nFonds de roulement net global (€)\n-2,21Mds\n-11,4Mds\n-419M\n-44,6Mds\nCouverture du BFR\n0,2\n0,7\n0,1\n0,8\nTrésorerie (€)\n8,77Mds\n5,62Mds\n6Mds\n8,62Mds\nDettes financières (€)\n40,8Mds\n36Mds\n45,5Mds\nCapacité de remboursement\n3\n2,5\n3,5\n-0,9\nRatio d'endettement (Gearing)\n0,9\n0,9\n1,2\n-0,3\nAutonomie financière (%)\n33,9\n31,9\n29\n29,9\nTaux de levier (DFN/EBITDA)\n2,5\n2,1\n2,9\n-0,8\nSolvabilité\n2024\n2023\n2022\n2021\nCouverture des dettes\n2,5\n2,8\n2,1\n-9,6\nFonds propres (€)\n35,2Mds\n35,1Mds\n31,8Mds\n32,3Mds\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n7,2\n6,6\n6\n1,8\nRentabilité sur fonds propres (%)\n8,3\n8,2\n8,2\n2,4\nRentabilité économique (%)\n11,3\n11,5\n9,8\n3\nValeur ajoutée (€)\n23,1Mds\n24,8Mds\n24,7Mds\n24,5Mds\nValeur ajoutée / CA (%)\n57,4\n56,2\n56,9\n57,7\nStructure d'activité\n2024\n2023\n2022\n2021\nSalaires et charges sociales (€)\n8,46Mds\n9,02Mds\n8,92Mds\n11,8Mds\nSalaires / CA (%)\n21\n20,4\n20,5\n27,9\nImpôts et taxes (€)\n1,79Mds\n1,88Mds\nChiffre d'affaires à l'export (€)\n0\n0\n0\n0\nComptes sociaux\nComptes consolidés"
+    ],
+    "id_finances": "Finances de ORANGE\nChiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n24,7M\n22,3Mds\n22,5Mds\n22,7Mds\nMarge brute (€)\n22,5M\n22,7Mds\n22,2Mds\n23Mds\nEBITDA - EBE (€)\n6,36M\n6,34Mds\n5,37Mds\n6,86Mds\nRésultat d'exploitation (€)\n2,53M\n2,56Mds\n5,2Mds\n2,93Mds\nRésultat net (€)\n2,79M\n2,04Mds\n1,97Mds\n-1,91Mds\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n-0,9\n-0,7\n-0,9\n0,4\nTaux de marge brute (%)\n91,1\n102\n98,6\n102\nTaux de marge d'EBITDA (%)\n25,8\n28,4\n23,9\n30,2\nTaux de marge opérationnelle (%)\n10,2\n11,5\n23,1\n12,9\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n-15,7M\n-9,7Mds\n-10,2Mds\n-9,47Mds\nBFR exploitation (€)\n-2,4M\n-2,85Mds\n-2,87Mds\n-2,84Mds\nBFR hors exploitation (€)\n-13,3M\n-6,86Mds\n-7,3Mds\n-6,62Mds\nBFR (j de CA)\n-233\n-159\n-165\n-152\nBFR exploitation (j de CA)\n-35,4\n-46,5\n-46,6\n-45,8\nBFR hors exploitation (j de CA)\n-197\n-112\n-119\n-107\nDélai de paiement clients (j)\n46,3\n46,5\n47,9\n47\nDélai de paiement fournisseurs (j)\n197\n199\n204\n206\nRatio des stocks / CA (j)\n6\n8,2\n6,9\n6,9\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n6,62M\n5,82Mds\n2,15Mds\n2,02Mds\nCapacité d'autofinancement / CA (%)\n26,8\n26\n9,6\n8,9\nFonds de roulement net global (€)\n-6,61M\n-8,54Mds\n-1,57Mds\n-1,37Mds\nCouverture du BFR\n0,4\n0,9\n0,2\n0,1\nTrésorerie (€)\n9,13M\n6,35Mds\n8,59Mds\n8,9Mds\nDettes financières (€)\n31,6M\n35,8Mds\n37Mds\n35,9Mds\nCapacité de remboursement\n3,4\n5,1\n13,2\n13,4\nRatio d'endettement (Gearing)\n0,6\n0,8\n0,7\n0,7\nAutonomie financière (%)\n38,3\n38,5\n42,9\n37,4\nTaux de levier (DFN/EBITDA)\n3,5\n4,6\n5,3\n3,9\nSolvabilité\n2024\n2023\n2022\n2021\nCouverture des dettes\n3,9\n3\n3\n3,2\nFonds propres (€)\n39,2M\n38,1Mds\n43,2Mds\n37,2Mds\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n11,3\n9,1\n8,8\n-8,4\nRentabilité sur fonds propres (%)\n7,1\n5,3\n4,6\n-5,1\nRentabilité économique (%)\n2,7\n2,1\n2\n-1,9\nValeur ajoutée (€)\n13,7M\n12,3Mds\n12,9Mds\n13,4Mds\nValeur ajoutée / CA (%)\n55,5\n55,1\n57,3\n59,1\nStructure d'activité\n2024\n2023\n2022\n2021\nSalaires et charges sociales (€)\n5,57M\n5,56Mds\n5,62Mds\n6,63Mds\nSalaires / CA (%)\n22,6\n24,9\n25\n29,2\nImpôts et taxes (€)\n918K\n894M\n985M\n971M\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n40,3Mds\n44,1Mds\n43,5Mds\n42,5Mds\nMarge brute (€)\n41,2Mds\n45Mds\n44,5Mds\n45,8Mds\nEBITDA - EBE (€)\n13Mds\n14,3Mds\n13,5Mds\n11,2Mds\nRésultat d'exploitation (€)\n5,12Mds\n4,97Mds\n4,8Mds\n2,52Mds\nRésultat net (€)\n2,9Mds\n2,89Mds\n2,62Mds\n778M\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n1,5\n1,5\n2,2\n0,6\nTaux de marge brute (%)\n102\n102\n102\n108\nTaux de marge d'EBITDA (%)\n32,3\n32,4\n30,9\n26,2\nTaux de marge opérationnelle (%)\n12,7\n11,3\n11\n5,9\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n-11Mds\n-17Mds\n-6,42Mds\n-53,2Mds\nBFR exploitation (€)\n6,63Mds\n-2,59Mds\n-4,3Mds\n-4,24Mds\nBFR hors exploitation (€)\n-17,6Mds\n-14,4Mds\n-2,13Mds\n-49Mds\nBFR (j de CA)\n-99,5\n-141\n-54\n-457\nBFR exploitation (j de CA)\n60,1\n-21,5\n-36,1\n-36,4\nBFR hors exploitation (j de CA)\n-160\n-119\n-17,9\n-421\nDélai de paiement clients (j)\n52,9\n49,7\n52,9\n51,8\nDélai de paiement fournisseurs (j)\n0\n184\n227\n228\nRatio des stocks / CA (j)\n7,2\n9,5\n8,8\n8,2\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n10,8Mds\n12,2Mds\n11,3Mds\n9,42Mds\nCapacité d'autofinancement / CA (%)\n26,8\n27,7\n25,9\n22,1\nFonds de roulement net global (€)\n-2,21Mds\n-11,4Mds\n-419M\n-44,6Mds\nCouverture du BFR\n0,2\n0,7\n0,1\n0,8\nTrésorerie (€)\n8,77Mds\n5,62Mds\n6Mds\n8,62Mds\nDettes financières (€)\n40,8Mds\n36Mds\n45,5Mds\nCapacité de remboursement\n3\n2,5\n3,5\n-0,9\nRatio d'endettement (Gearing)\n0,9\n0,9\n1,2\n-0,3\nAutonomie financière (%)\n33,9\n31,9\n29\n29,9\nTaux de levier (DFN/EBITDA)\n2,5\n2,1\n2,9\n-0,8\nSolvabilité\n2024\n2023\n2022\n2021\nCouverture des dettes\n2,5\n2,8\n2,1\n-9,6\nFonds propres (€)\n35,2Mds\n35,1Mds\n31,8Mds\n32,3Mds\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n7,2\n6,6\n6\n1,8\nRentabilité sur fonds propres (%)\n8,3\n8,2\n8,2\n2,4\nRentabilité économique (%)\n11,3\n11,5\n9,8\n3\nValeur ajoutée (€)\n23,1Mds\n24,8Mds\n24,7Mds\n24,5Mds\nValeur ajoutée / CA (%)\n57,4\n56,2\n56,9\n57,7\nStructure d'activité\n2024\n2023\n2022\n2021\nSalaires et charges sociales (€)\n8,46Mds\n9,02Mds\n8,92Mds\n11,8Mds\nSalaires / CA (%)\n21\n20,4\n20,5\n27,9\nImpôts et taxes (€)\n1,79Mds\n1,88Mds\nChiffre d'affaires à l'export (€)\n0\n0\n0\n0\nComptes sociaux\nComptes consolidés"
+  },
+  "full_text_length": 884049,
+  "full_text_preview": "Société ORANGE (380129866) : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nORANGE\n380 129 866\n·\nActive\nUne alerte enregistrée\nCotée en bourse\n(CAC 40)\nAdresse :\n111 QUAI DU PRESIDENT ROOSEVELT, 92130 ISSY-LES-MOULINEAUX\nActivité :\nTélécommunications filaires\nEffectif :\nPlus de 10 000 salariés\n(donnée 2023)\nCréation :\n01/01/1991\nDirigeants :\nCHAUSSONEAUX Pierre\n,\nGrapinet Gilles\n,\nNguer Momar\n,\nFornaro Celine\n,\nAschenbroich Jacques\n,\nBEAULIEU Valerie\n,\nHeydemann Christel\n,\nGimeno Vincent\n,\nSanchez Frederic\n, et\n5 autres\n.\nSuivre cette entreprise\nVoir les statuts\nVoir les comptes\nSolvabilité\nInformations juridiques de ORANGE\nSIREN :\n380 129 866\nSIRET (siège) :\n380 129 866 48625\nNuméro LEI "
+}

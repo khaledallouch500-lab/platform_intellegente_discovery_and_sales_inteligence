@@ -1,0 +1,239 @@
+[
+    {
+        "company_id": "2939898b-05e0-41ef-8443-9a769ea81846",
+        "company_name": "SQLI",
+        "website_url": "https://www.sqli.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/sqli",
+        "email": "contact@sqlimastering.fr",
+        "phone": "+33 XXX XXX XXX",
+        "address": "12 rue de la République, 75011 Paris",
+        "region": "Europe | MENA | ...",
+        "country": "France",
+        "services": [
+            "Le design UX/UI : la clé de la performance digitale",
+            "Avez-vous un projet ?"
+        ],
+        "partners": [
+            "SGS",
+            "Nestle",
+            "Miele",
+            "L'Oréal",
+            "LVMH",
+            "Carrefour",
+            "Diesel",
+            "ArcelorMittal"
+        ],
+        "clients": [
+            "Puratos",
+            "Dutch Flower Group",
+            "Alstom",
+            "iMSA",
+            "RTE"
+        ],
+        "team_members": null,
+        "founded_year": 1995,
+        "company_size": "2200",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Design UX/UI",
+            "Design Thinking",
+            "Accessibilité numérique",
+            "Interfaces intuitives",
+            "Parcours utilisateurs fluides",
+            "Contenus engageants",
+            "Stratégie digitale",
+            "Recherche utilisateur"
+        ]
+    },
+    {
+        "company_id": "e4bae386-4451-4850-8d99-8731310a5ad3",
+        "company_name": "OCTO TECHNOLOGY",
+        "website_url": "https://www.octo.com",
+        "logo_url": "https://www.octo.com/assets/logo.svg",
+        "linkedin_url": "https://www.linkedin.com/company/octo-technology",
+        "email": "contact@octo.com",
+        "phone": "+33 (0)1 58 56 10 00",
+        "address": "34 avenue de l’Opéra, 75002, Paris.Représenté par Olivier Roux, Président d’OCTO Technolo",
+        "region": "Europe | MENA | ...",
+        "country": "France",
+        "services": [
+            "CONSEIL",
+            "STRATÉGIE",
+            "DELIVERY",
+            "SOFTWARE ENGINEERING",
+            "CLOUD & PLATFORM",
+            "DATA & AI",
+            "ORGANISATION & CULTURE",
+            "PRODUCT & DESIGN",
+            "SUSTAINABLE"
+        ],
+        "partners": null,
+        "clients": [
+            "OCTO TECHNOLOGY"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Hubspot",
+            "Orejime"
+        ]
+    },
+    {
+        "company_id": "6e454e74-759f-429b-befa-9793ca0c0d4d",
+        "company_name": "Accenture",
+        "website_url": "https://www.accenture.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/accenture",
+        "email": "contact@accenture.com",
+        "phone": "+49 89 545 42000",
+        "address": "Werfstrasse 4, 8057 Zürich, Switzerland",
+        "region": "Europe",
+        "country": "Germany",
+        "services": [
+            "Cloud",
+            "Kundenservice",
+            "Cybersicherheit",
+            "Daten und Künstliche Intelligenz",
+            "Digital Engineering and Manufacturing",
+            "Ökosystem-Partner",
+            "Zukunftstechnologie",
+            "Finanzen und Risikomanagement",
+            "Infrastruktur- und Kapitalprojekte",
+            "Lernen",
+            "Managed Services",
+            "Marketing and Experience",
+            "Metaverse",
+            "Vertrieb und Handel",
+            "Strategie",
+            "Supply Chain",
+            "Nachhaltigkeit",
+            "Talente und Organisation",
+            "Technologietransformation"
+        ],
+        "partners": null,
+        "clients": [
+            "Accenture"
+        ],
+        "team_members": null,
+        "founded_year": 1989,
+        "company_size": "500000",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Cloud",
+            "Künstliche Intelligenz"
+        ]
+    },
+    {
+        "company_id": "5ce9763a-f153-44d6-b707-d3aecb1bb3b5",
+        "company_name": "Devoteam",
+        "website_url": "https://www.devoteam.com",
+        "logo_url": "https://www.devoteam.com/wp-content/themes/lsac-devoteam/assets/images/logo-white.svg",
+        "linkedin_url": null,
+        "email": "id.dt.sales@devoteam.com",
+        "phone": "+33 1 41 49 48 48",
+        "address": "73 rue Anatole France, 92300 Levallois Perret, France",
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Artificial Intelligence (AI)",
+            "Cloud Managed Services",
+            "Cloud Native Architecture",
+            "Cloud Native App Development",
+            "Cybersecurity",
+            "Data",
+            "Digital Transformation Consulting",
+            "Digital Workplace",
+            "Sustainable IT"
+        ],
+        "partners": [
+            "AWS",
+            "Google Cloud",
+            "Microsoft",
+            "ServiceNow",
+            "Atlassian",
+            "Databricks",
+            "MuleSoft",
+            "Outsystems",
+            "Snowflake"
+        ],
+        "clients": [
+            "Husqvarna Group"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": "25",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "AWS",
+            "Google Cloud",
+            "Microsoft"
+        ]
+    },
+    {
+        "company_id": "0abdad64-2369-4b99-bc09-08bdcadab4fa",
+        "company_name": "Talan",
+        "website_url": "https://www.talan.com",
+        "logo_url": "https://www.talan.com/images/talan-logo.svg",
+        "linkedin_url": "https://www.linkedin.com/company/talan",
+        "email": "contact@talan.com",
+        "phone": "+33 (0)1 40 78 12 34",
+        "address": "TALAN, 16 rue de la Villette, 75010 Paris",
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Équipes multidisciplinaires",
+            "Projets réussis",
+            "Approche personnalisée",
+            "Réputation solide",
+            "Innovation continue"
+        ],
+        "partners": null,
+        "clients": [
+            "Talan",
+            "Livre Blanc - Tout -"
+        ],
+        "team_members": null,
+        "founded_year": 2001,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "IA Générative",
+            "Smart Automation & RPA",
+            "Cybersécurité",
+            "Ecosystème Cloud"
+        ]
+    }
+]

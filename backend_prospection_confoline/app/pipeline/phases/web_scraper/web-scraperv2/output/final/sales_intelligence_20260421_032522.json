@@ -1,0 +1,61 @@
+[
+    {
+        "company_id": "f22dd57a-f35a-4fc6-ba64-946dea077394",
+        "company_name": "confoline",
+        "website_url": "https://www.confoline.com",
+        "logo_url": "https://www.confoline.com/images/confoline-logo.png",
+        "linkedin_url": "https://www.linkedin.com/company/confoline",
+        "email": "contact@confoline.com",
+        "phone": "+33 1 40 69 30 00",
+        "address": "6 RUE DES BATELIERS, 92110 CLICHY, France",
+        "region": "Europe | MENA | ...",
+        "country": "France",
+        "services": [
+            "Professional Services",
+            "Managed Services",
+            "AI-Driven Managed Services",
+            "Business Value Assessment"
+        ],
+        "partners": [
+            "openobserve",
+            "sciencelogic",
+            "broadcom",
+            "manageengine",
+            "netbraintech",
+            "thousandeyes",
+            "centreon",
+            "uipath",
+            "cisco",
+            "ibm",
+            "opentext",
+            "keysight",
+            "splunk",
+            "gitLab",
+            "zabbix",
+            "tricentis",
+            "elastic",
+            "newrelic"
+        ],
+        "clients": [
+            "Ooredoo Group",
+            "MTN Group",
+            "Carrefour",
+            "Vodafone Group",
+            "Zitouna Bank",
+            "Micron",
+            "Djezzy",
+            "Baobab Group"
+        ],
+        "team_members": null,
+        "founded_year": 2019,
+        "company_size": "50+",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": null
+    }
+]

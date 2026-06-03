@@ -1,0 +1,785 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/coexya-433624707",
+    "scraped_at": "2026-03-31T16:36:07.354603+00:00",
+    "match_score": 60,
+    "match_detail": "nom exact +40",
+    "match_level": "⚠️ Moyen"
+  },
+  "identite": {
+    "company_name_raw": "COEXYA",
+    "main_bloc_pairs": {
+      "Adresse ": "9 AV CHARLES DE GAULLE, 69370 SAINT-DIDIER-AU-MONT-D OR",
+      "Activité ": "Conseil en systèmes et logiciels informatiques",
+      "Effectif ": "Entre 500 et 999 salariés",
+      "Création ": "17/11/2000",
+      "Dirigeants ": "Talan Holding"
+    },
+    "siren_raw": "433 624 707",
+    "siret_raw": "433 624 707 00017",
+    "vat_raw": "FR52433624707",
+    "naf_raw": "9500C",
+    "capital_raw": "3 471 250,00 €",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Entre 500 et 999 salariés",
+    "adresse_raw": "9 AV CHARLES DE GAULLE, 69370 SAINT-DIDIER-AU-MONT-D OR",
+    "activite_raw": "Conseil en systèmes et logiciels informatiques"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Talan Holding",
+        "Président",
+        "SIREN :",
+        "887633733",
+        "Depuis le 12/02/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"talan-holding-887633733\"> Talan Holding </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span>SIREN : <a href=\"talan-holding-887633733\">887633733</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 12/02/2025 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><spa"
+    },
+    {
+      "parts_raw": [
+        "Le Calve Philippe",
+        "Directeur général",
+        "61 ans - 12/1964",
+        "Depuis le 16/04/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/philippe_le calve_1964-12\"> Le Calve Philippe </a></div><span class=\"qualite\"> Directeur général </span><div class=\"age-siren\"><span> 61 ans - 12/1964 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 16/04/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</s"
+    },
+    {
+      "parts_raw": [
+        "DELOITTE & ASSOCIES",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "377876164",
+        "Depuis le 22/03/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"deloitte-associes-377876164\"> DELOITTE &amp; ASSOCIES </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"deloitte-associes-377876164\">377876164</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 22/03/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"mar"
+    },
+    {
+      "parts_raw": [
+        "Société BUREAU D'ETUDES ADMINISTRATIVES SOCIALES ET COMPTABLES",
+        "Commissaire aux comptes suppléant",
+        "SIREN :",
+        "315172445",
+        "Depuis le 22/03/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"societe-bureau-detudes-administratives-sociales-et-comptables-315172445\"> Société BUREAU D'ETUDES ADMINISTRATIVES SOCIALES ET COMPTABLES </a></div><span class=\"qualite\"> Commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"societe-bureau-detudes-administratives-sociales-et-comptables-315172445\">315172445</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le "
+    },
+    {
+      "parts_raw": [
+        "Coexya Group",
+        "Ancien président",
+        "SIREN :",
+        "881592265",
+        "Du 21/11/2020 au 01/07/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"coexya-group-881592265\"> Coexya Group </a></div><span class=\"qualite\"> Ancien président </span><div class=\"age-siren\"><span>SIREN : <a href=\"coexya-group-881592265\">881592265</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 21/11/2020 au 01/07/2024 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-t"
+    },
+    {
+      "parts_raw": [
+        "MOTTARD Jacques",
+        "Ancien président du conseil d'administration, Président, Administrateur",
+        "73 ans - 04/1952",
+        "Du 19/04/2019 au 21/11/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jacques_mottard_1952-04\"> MOTTARD Jacques </a></div><span class=\"qualite\"> Ancien président du conseil d'administration, Président, Administrateur </span><div class=\"age-siren\"><span> 73 ans - 04/1952 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 19/04/2019 au 21/11/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\""
+    },
+    {
+      "parts_raw": [
+        "BLANC Laurence",
+        "(DUPRE)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien administrateur",
+        "49 ans - 03/1977",
+        "Du 22/03/2017 au 19/04/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/laurence_dupre_1977-03\"> BLANC Laurence <span class=\"personne-nom-usage\"> (DUPRE) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 49 ans - 03/1977 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/03/2017 au 19/04/2019 </span><div class=\"notification\"><a class"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n94,1M",
+      "CA (%)\n6",
+      "CA)\n-33,4",
+      "CA)\n84,2",
+      "CA)\n-118",
+      "CA (j)\n0",
+      "CA (%)\n11,7",
+      "CA (%)\n63,6"
+    ],
+    "resultat_lines": [
+      "Résultat net\nEffectif",
+      "Résultat net (€)\n7,93M",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n13M",
+      "EBITDA (%)\n13,8",
+      "EBITDA)\n-0,6",
+      "EBERGEMENT, EXPLOITATION ET MAINTENANCE DE LA PLATEFORME ET DE L’APPLICATION MOBILE PASS PASS COVOITURAGE\nMontant :"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n14,3M",
+      "fonds propres (%)\n55,5"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n19,5K",
+      "endettement (Gearing)\n-0,5"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "COEXYA"
+      },
+      {
+        "year": "2022",
+        "context": "Création :"
+      },
+      {
+        "year": "2000",
+        "context": "Dirigeants :"
+      },
+      {
+        "year": "2000",
+        "context": "Voir 1 observation du greffe"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2000",
+        "context": "1 label(s) enregistré(s)"
+      },
+      {
+        "year": "2025",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2023",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2019",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2000",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2009",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2014",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2004",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2010",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2002",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2019",
+        "context": "une autre entreprise"
+      },
+      {
+        "year": "2000",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2004",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2000",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2002",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2000",
+        "context": "Voir sur la carte"
+      },
+      {
+        "year": "2000",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2002",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "9 AV CHARLES DE GAULLE, 69370 SAINT-DIDIER-AU-MONT-D OR"
+        ],
+        [
+          "Activité :",
+          "Conseil en systèmes et logiciels informatiques"
+        ],
+        [
+          "Effectif :",
+          "Entre 500 et 999 salariés(donnée 2022)"
+        ],
+        [
+          "Création :",
+          "17/11/2000"
+        ],
+        [
+          "Dirigeants :",
+          "Talan Holding,Le Calve Philippe"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "433 624 707"
+        ],
+        [
+          "SIRET (siège) :",
+          "433 624 707 00017"
+        ],
+        [
+          "Numéro LEI :",
+          "969500CBTX0OQVBYOD79"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR52433624707"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de LYON , le 21/11/2000 )"
+        ],
+        [
+          "",
+          "Voir 1 observation du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT"
+        ],
+        [
+          "Numéro RCS :",
+          "433 624 707 R.C.S. Lyon"
+        ],
+        [
+          "Capital social :",
+          "3 471 250,00 €"
+        ]
+      ],
+      "row_count": 10
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Conseil en systèmes et logiciels informatiques"
+        ],
+        [
+          "Code NAF ou APE :",
+          "62.02A(Conseil en systèmes et logiciels informatiques)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Programmation, conseil et autres activités informatiques"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collective :",
+          "Bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "94,1M",
+          "88,8M",
+          "75,3M",
+          "63,5M"
+        ],
+        [
+          "Marge brute (€)",
+          "97,8M",
+          "90,2M",
+          "76,9M",
+          "64,2M"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "13M",
+          "10,8M",
+          "8,86M",
+          "7,22M"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "11,4M",
+          "9M",
+          "7,99M",
+          "5,5M"
+        ],
+        [
+          "Résultat net (€)",
+          "7,93M",
+          "7,08M",
+          "6,25M",
+          "3,52M"
+        ],
+        [
+          "Croissance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "6",
+          "17,9",
+          "18,7",
+          "6,9"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "104",
+          "102",
+          "102",
+          "101"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "13,8",
+          "12,2",
+          "11,8",
+          "11,4"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "12,1",
+          "10,1",
+          "10,6",
+          "8,7"
+        ],
+        [
+          "Gestion BFR",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "BFR (€)",
+          "-8,6M",
+          "735K",
+          "2,11M",
+          "-6,59M"
+        ],
+        [
+          "BFR exploitation (€)",
+          "21,7M",
+          "19,3M",
+          "19,3M",
+          "17M"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-30,3M",
+          "-18,6M",
+          "-17,2M",
+          "-23,6M"
+        ],
+        [
+          "BFR (j de CA)",
+          "-33,4",
+          "3",
+          "10,3",
+          "-37,8"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "84,2",
+          "79,3",
+          "93,7",
+          "98"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-118",
+          "-76,3",
+          "-83,4",
+          "-136"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "114",
+          "121",
+          "129",
+          "132"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "76,8",
+          "93,4",
+          "79,9",
+          "82,4"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Autonomie financière",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "11M",
+          "9,73M",
+          "8,14M",
+          "5,86M"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "11,7",
+          "11",
+          "10,8",
+          "9,2"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "-1,17M",
+          "5,35M",
+          "6,66M",
+          "4,6M"
+        ],
+        [
+          "Couverture du BFR",
+          "0,1",
+          "7,3",
+          "3,2",
+          "-0,7"
+        ],
+        [
+          "Trésorerie (€)",
+          "7,43M",
+          "4,62M",
+          "4,54M",
+          "11,2M"
+        ],
+        [
+          "Dettes financières (€)",
+          "19,5K",
+          "34,8K",
+          "45,7K",
+          "444K"
+        ],
+        [
+          "Capacité de remboursement",
+          "-0,7",
+          "-0,5",
+          "-0,6",
+          "-1,8"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "-0,5",
+          "-0,2",
+          "-0,2",
+          "-0,6"
+        ],
+        [
+          "Autonomie financière (%)",
+          "25",
+          "30,1",
+          "32,5",
+          "31,1"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "-0,6",
+          "-0,4",
+          "-0,5",
+          "-1,5"
+        ],
+        [
+          "Solvabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "42,4M",
+          "44,3M",
+          "41M",
+          "37,2M"
+        ],
+        [
+          "Liquidité générale",
+          "1",
+          "1,1",
+          "1,2",
+          "1,1"
+        ],
+        [
+          "Couverture des dettes",
+          "-2,1",
+          "-3,1",
+          "-3",
+          "-1,3"
+        ],
+        [
+          "Fonds propres (€)",
+          "14,3M",
+          "19,3M",
+          "20M",
+          "17,1M"
+        ],
+        [
+          "Rentabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Marge nette (%)",
+          "8,4",
+          "8",
+          "8,3",
+          "5,5"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "55,5",
+          "36,7",
+          "31,3",
+          "20,5"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "13,9",
+          "11",
+          "10,2",
+          "6,4"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "59,9M",
+          "50,8M",
+          "43,6M",
+          "38,4M"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "63,6",
+          "57,2",
+          "57,8",
+          "60,5"
+        ],
+        [
+          "Structure d'activité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Effectif",
+          "642",
+          "",
+          "490",
+          "461"
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "45,5M",
+          "38,9M",
+          "33,7M",
+          "30,3M"
+        ],
+        [
+          "Salaires / CA (%)",
+          "48,3",
+          "43,8",
+          "44,7",
+          "47,8"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "1,47M",
+          "1,32M",
+          "1,26M",
+          "1,08M"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "11,3M",
+          "3,07M",
+          "10,6M",
+          "9,34M"
+        ]
+      ],
+      "row_count": 49
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "9 AV CHARLES DE GAULLE69370 SAINT-DIDIER-AU-MONT-D OR"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n94,1M\n88,8M\n75,3M\n63,5M\nMarge brute (€)\n97,8M\n90,2M\n76,9M\n64,2M\nEBITDA - EBE (€)\n13M\n10,8M\n8,86M\n7,22M\nRésultat d'exploitation (€)\n11,4M\n9M\n7,99M\n5,5M\nRésultat net (€)\n7,93M\n7,08M\n6,25M\n3,52M\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n6\n17,9\n18,7\n6,9\nTaux de marge brute (%)\n104\n102\n102\n101\nTaux de marge d'EBITDA (%)\n13,8\n12,2\n11,8\n11,4\nTaux de marge opérationnelle (%)\n12,1\n10,1\n10,6\n8,7\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n-8,6M\n735K\n2,11M\n-6,59M\nBFR exploitation (€)\n21,7M\n19,3M\n19,3M\n17M\nBFR hors exploitation (€)\n-30,3M\n-18,6M\n-17,2M\n-23,6M\nBFR (j de CA)\n-33,4\n3\n10,3\n-37,8\nBFR exploitation (j de CA)\n84,2\n79,3\n93,7\n98\nBFR hors exploitation (j de CA)\n-118\n-76,3\n-83,4\n-136\nDélai de paiement clients (j)\n114\n121\n129\n132\nDélai de paiement fournisseurs (j)\n76,8\n93,4\n79,9\n82,4\nRatio des stocks / CA (j)\n0\n0\n0\n0\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n11M\n9,73M\n8,14M\n5,86M\nCapacité d'autofinancement / CA (%)\n11,7\n11\n10,8\n9,2\nFonds de roulement net global (€)\n-1,17M\n5,35M\n6,66M\n4,6M\nCouverture du BFR\n0,1\n7,3\n3,2\n-0,7\nTrésorerie (€)\n7,43M\n4,62M\n4,54M\n11,2M\nDettes financières (€)\n19,5K\n34,8K\n45,7K\n444K\nCapacité de remboursement\n-0,7\n-0,5\n-0,6\n-1,8\nRatio d'endettement (Gearing)\n-0,5\n-0,2\n-0,2\n-0,6\nAutonomie financière (%)\n25\n30,1\n32,5\n31,1\nTaux de levier (DFN/EBITDA)\n-0,6\n-0,4\n-0,5\n-1,5\nSolvabilité\n2024\n2023\n2022\n2021\nÉtat des dettes à 1 an au plus (€)\n42,4M\n44,3M\n41M\n37,2M\nLiquidité générale\n1\n1,1\n1,2\n1,1\nCouverture des dettes\n-2,1\n-3,1\n-3\n-1,3\nFonds propres (€)\n14,3M\n19,3M\n20M\n17,1M\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n8,4\n8\n8,3\n5,5\nRentabilité sur fonds propres (%)\n55,5\n36,7\n31,3\n20,5\nRentabilité économique (%)\n13,9\n11\n10,2\n6,4\nValeur ajoutée (€)\n59,9M\n50,8M\n43,6M\n38,4M\nValeur ajoutée / CA (%)\n63,6\n57,2\n57,8\n60,5\nStructure d'activité\n2024\n2023\n2022\n2021\nEffectif\n642\n490\n461\nSalaires et charges sociales (€)\n45,5M\n38,9M\n33,7M\n30,3M\nSalaires / CA (%)\n48,3\n43,8\n44,7\n47,8\nImpôts et taxes (€)\n1,47M\n1,32M\n1,26M\n1,08M\nChiffre d'affaires à l'export (€)\n11,3M\n3,07M\n10,6M\n9,34M"
+    ],
+    "id_finances": "Finances de COEXYA\nChiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n94,1M\n88,8M\n75,3M\n63,5M\nMarge brute (€)\n97,8M\n90,2M\n76,9M\n64,2M\nEBITDA - EBE (€)\n13M\n10,8M\n8,86M\n7,22M\nRésultat d'exploitation (€)\n11,4M\n9M\n7,99M\n5,5M\nRésultat net (€)\n7,93M\n7,08M\n6,25M\n3,52M\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n6\n17,9\n18,7\n6,9\nTaux de marge brute (%)\n104\n102\n102\n101\nTaux de marge d'EBITDA (%)\n13,8\n12,2\n11,8\n11,4\nTaux de marge opérationnelle (%)\n12,1\n10,1\n10,6\n8,7\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n-8,6M\n735K\n2,11M\n-6,59M\nBFR exploitation (€)\n21,7M\n19,3M\n19,3M\n17M\nBFR hors exploitation (€)\n-30,3M\n-18,6M\n-17,2M\n-23,6M\nBFR (j de CA)\n-33,4\n3\n10,3\n-37,8\nBFR exploitation (j de CA)\n84,2\n79,3\n93,7\n98\nBFR hors exploitation (j de CA)\n-118\n-76,3\n-83,4\n-136\nDélai de paiement clients (j)\n114\n121\n129\n132\nDélai de paiement fournisseurs (j)\n76,8\n93,4\n79,9\n82,4\nRatio des stocks / CA (j)\n0\n0\n0\n0\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n11M\n9,73M\n8,14M\n5,86M\nCapacité d'autofinancement / CA (%)\n11,7\n11\n10,8\n9,2\nFonds de roulement net global (€)\n-1,17M\n5,35M\n6,66M\n4,6M\nCouverture du BFR\n0,1\n7,3\n3,2\n-0,7\nTrésorerie (€)\n7,43M\n4,62M\n4,54M\n11,2M\nDettes financières (€)\n19,5K\n34,8K\n45,7K\n444K\nCapacité de remboursement\n-0,7\n-0,5\n-0,6\n-1,8\nRatio d'endettement (Gearing)\n-0,5\n-0,2\n-0,2\n-0,6\nAutonomie financière (%)\n25\n30,1\n32,5\n31,1\nTaux de levier (DFN/EBITDA)\n-0,6\n-0,4\n-0,5\n-1,5\nSolvabilité\n2024\n2023\n2022\n2021\nÉtat des dettes à 1 an au plus (€)\n42,4M\n44,3M\n41M\n37,2M\nLiquidité générale\n1\n1,1\n1,2\n1,1\nCouverture des dettes\n-2,1\n-3,1\n-3\n-1,3\nFonds propres (€)\n14,3M\n19,3M\n20M\n17,1M\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n8,4\n8\n8,3\n5,5\nRentabilité sur fonds propres (%)\n55,5\n36,7\n31,3\n20,5\nRentabilité économique (%)\n13,9\n11\n10,2\n6,4\nValeur ajoutée (€)\n59,9M\n50,8M\n43,6M\n38,4M\nValeur ajoutée / CA (%)\n63,6\n57,2\n57,8\n60,5\nStructure d'activité\n2024\n2023\n2022\n2021\nEffectif\n642\n490\n461\nSalaires et charges sociales (€)\n45,5M\n38,9M\n33,7M\n30,3M\nSalaires / CA (%)\n48,3\n43,8\n44,7\n47,8\nImpôts et taxes (€)\n1,47M\n1,32M\n1,26M\n1,08M\nChiffre d'affaires à l'export (€)\n11,3M\n3,07M\n10,6M\n9,34M"
+  },
+  "full_text_length": 71483,
+  "full_text_preview": "Société COEXYA (433624707) : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos différentes solutions selon vos besoins\nDécouvrez les autres services Pappers\nFormalités d’entreprise\nAnnonces légales, création d'entreprise, registres dématérialisés\nPappers Services\nL'actualité institutionnelle\nTextes de lois, amendements, questions et députés\nPappers Politique\nVotre\nveille juridique\nConsultez la jurisprudence et activez une veille personnalisée\nPappers Justice\nToute la donnée immobilière\nProspectez et détecter des opportunités immobilières\nPappers Immobilier\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nCOEXYA\n433 624 707\n·\nActive\nAdresse :\n9 AV CHARLES DE GAULLE, 69370 SAINT-DIDIER-AU-MONT-D OR\nActivité :\nConseil en systèmes et logic"
+}

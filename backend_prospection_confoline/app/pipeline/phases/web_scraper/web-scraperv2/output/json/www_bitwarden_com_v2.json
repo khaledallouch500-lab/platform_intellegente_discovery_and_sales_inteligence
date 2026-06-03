@@ -1,0 +1,50 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bitwarden_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bitwarden_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bitwarden_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bitwarden_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bitwarden_com_services.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://bitwarden.com/contact-sales",
+        "about": "https://bitwarden.com/about",
+        "clients": "https://bitwarden.com/case-studies",
+        "team": "https://bitwarden.com/go/start-enterprise-trial",
+        "services": "https://bitwarden.com/products/business-support"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://bitwarden.com/contact-sales",
+            "text": "Talk to Sales",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://bitwarden.com/about",
+            "text": "About",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://bitwarden.com/case-studies",
+            "text": "Success Stories",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://bitwarden.com/go/start-enterprise-trial",
+            "text": "Enterprise For businesses needing advanced protection and control. $6 per month / per user billed annually Start Free Trial Maximum protectionAll Premium and Teams features, plus enterprise-level capabilities like:\n  *  Granular access control\n  *  Passwordless SSO integration\n  *  Easy account recovery\n  *  Flexibility to self-host\n  *  Access Intelligence risk remediationnew\n  *  Free Families plan for all users",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://bitwarden.com/products/business-support",
+            "text": "Enterprise Services",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_bitwarden_com.html"
+}

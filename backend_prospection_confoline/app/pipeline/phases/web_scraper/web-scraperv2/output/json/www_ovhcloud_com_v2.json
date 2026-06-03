@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\backend\\app\\pipeline\\phases\\web_scraper\\web-scraperv2\\output\\md\\www_ovhcloud_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\backend\\app\\pipeline\\phases\\web_scraper\\web-scraperv2\\output\\md\\www_ovhcloud_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\backend\\app\\pipeline\\phases\\web_scraper\\web-scraperv2\\output\\md\\www_ovhcloud_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\backend\\app\\pipeline\\phases\\web_scraper\\web-scraperv2\\output\\md\\www_ovhcloud_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\backend\\app\\pipeline\\phases\\web_scraper\\web-scraperv2\\output\\md\\www_ovhcloud_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\backend\\app\\pipeline\\phases\\web_scraper\\web-scraperv2\\output\\md\\www_ovhcloud_com_services.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://www.ovhcloud.com/fr-tn/contact",
+        "about": "https://www.ovhcloud.com/fr-tn/about-us",
+        "clients": "https://www.ovhcloud.com/fr-tn/case-studies",
+        "team": "https://www.ovhcloud.com/fr-tn/identity-security-operations/identity-access-management",
+        "services": "https://www.ovhcloud.com/fr-tn/solutions/uc-secnumcloud-environment"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.ovhcloud.com/fr-tn/contact",
+            "text": "Cluster on demand",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.ovhcloud.com/fr-tn/about-us",
+            "text": "À propos",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.ovhcloud.com/fr-tn/case-studies",
+            "text": "Réussite de nos clients",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.ovhcloud.com/fr-tn/identity-security-operations/identity-access-management",
+            "text": "Identity and Access Management (IAM)",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.ovhcloud.com/fr-tn/solutions/uc-secnumcloud-environment",
+            "text": "SNC Cloud Platform",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\backend\\app\\pipeline\\phases\\web_scraper\\web-scraperv2\\output\\html\\www_ovhcloud_com.html"
+}

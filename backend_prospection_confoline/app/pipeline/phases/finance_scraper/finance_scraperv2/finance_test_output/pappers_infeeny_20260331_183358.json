@@ -1,0 +1,182 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\infeeny_494946494_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T16:33:58.060410+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/infeeny-494946494",
+      "scraped_at": "2026-03-31T16:33:57.691434+00:00",
+      "match_score": 60,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "INFEENY",
+      "siren": "494946494",
+      "siret": "49494649400072",
+      "vat_number": "FR63494946494",
+      "naf_code": null,
+      "legal_form": "SAS, société par actions simplifiée",
+      "capital_raw": "62.02"
+    },
+    "localisation": {
+      "adresse_raw": "40 QUAI DE DION BOUTON, 92800 PUTEAUX",
+      "code_postal": "92800",
+      "ville": "PUTEAUX",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Conseil en systèmes et logiciels informatiques",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "0 salarié",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [
+      {
+        "nom": "LE XUAN Long",
+        "titre": "Président du conseil d'administration, Président",
+        "age": 49,
+        "naissance": null,
+        "is_pdg": true,
+        "is_dg": false
+      },
+      {
+        "nom": "PLAZA DESIGN",
+        "titre": "Président",
+        "age": null,
+        "naissance": "5022",
+        "is_pdg": false,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "html_table",
+      "annees_disponibles": [
+        "2020",
+        "2019",
+        "2018",
+        "2017"
+      ],
+      "historique": {
+        "2020": {
+          "ca": {
+            "value": 26600000,
+            "unit": "EUR",
+            "raw": "26,6M"
+          },
+          "ebitda": {
+            "value": 770000,
+            "unit": "EUR",
+            "raw": "770K"
+          },
+          "dettes_financieres": {
+            "value": 0,
+            "unit": "EUR",
+            "raw": "0"
+          },
+          "capitaux_propres": {
+            "value": 3380000,
+            "unit": "EUR",
+            "raw": "3,38M"
+          },
+          "effectif": {
+            "value": 193,
+            "unit": "EUR",
+            "raw": "193"
+          }
+        },
+        "2019": {
+          "ca": {
+            "value": 34000000,
+            "unit": "EUR",
+            "raw": "34M"
+          },
+          "ebitda": {
+            "value": 672000,
+            "unit": "EUR",
+            "raw": "672K"
+          },
+          "dettes_financieres": {
+            "value": 30500,
+            "unit": "EUR",
+            "raw": "30,5K"
+          },
+          "capitaux_propres": {
+            "value": 5510000,
+            "unit": "EUR",
+            "raw": "5,51M"
+          },
+          "effectif": {
+            "value": 268,
+            "unit": "EUR",
+            "raw": "268"
+          }
+        },
+        "2018": {
+          "ca": {
+            "value": 34900000,
+            "unit": "EUR",
+            "raw": "34,9M"
+          },
+          "ebitda": {
+            "value": 1280000,
+            "unit": "EUR",
+            "raw": "1,28M"
+          },
+          "dettes_financieres": {
+            "value": 63600,
+            "unit": "EUR",
+            "raw": "63,6K"
+          },
+          "capitaux_propres": {
+            "value": 4770000,
+            "unit": "EUR",
+            "raw": "4,77M"
+          },
+          "effectif": {
+            "value": 316,
+            "unit": "EUR",
+            "raw": "316"
+          }
+        },
+        "2017": {
+          "ca": {
+            "value": 32800000.0,
+            "unit": "EUR",
+            "raw": "32,8M"
+          },
+          "ebitda": {
+            "value": 717000,
+            "unit": "EUR",
+            "raw": "717K"
+          },
+          "dettes_financieres": {
+            "value": 142000,
+            "unit": "EUR",
+            "raw": "142K"
+          },
+          "capitaux_propres": {
+            "value": 4000000,
+            "unit": "EUR",
+            "raw": "4M"
+          },
+          "effectif": {
+            "value": 299,
+            "unit": "EUR",
+            "raw": "299"
+          }
+        }
+      },
+      "derniere_annee": "2020",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 28.1
+}

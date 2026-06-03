@@ -1,0 +1,94 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\mirakl_530897990_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-04-27T06:08:22.130979+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/mirakl-530897990",
+      "scraped_at": "2026-04-27T06:08:21.868774+00:00",
+      "match_score": 60,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "MIRAKL",
+      "siren": "530897990",
+      "siret": "53089799000079",
+      "vat_number": "FR57530897990",
+      "naf_code": "5003B",
+      "legal_form": "SAS, société par actions simplifiée",
+      "capital_raw": "66 677,66 €"
+    },
+    "localisation": {
+      "adresse_raw": "10-12, 10 RUE DE LUBECK, 75016 PARIS",
+      "code_postal": "75016",
+      "ville": "PARIS",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Traitement de données, hébergement et activités connexes",
+      "naf_code": "5003B",
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "Entre 250 et 499 salariés",
+      "min": 499,
+      "max": 499,
+      "label": "ETI"
+    },
+    "dirigeants": [
+      {
+        "nom": "Nussenbaum Adrien",
+        "titre": "Directeur général",
+        "age": 48,
+        "naissance": "08/2021",
+        "is_pdg": false,
+        "is_dg": true
+      },
+      {
+        "nom": "ACTARUS",
+        "titre": "Président",
+        "age": null,
+        "naissance": "4401",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "TARGET2SELL",
+        "titre": "Président",
+        "age": null,
+        "naissance": "7530",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "OCTOBAT",
+        "titre": "Président",
+        "age": null,
+        "naissance": "8205",
+        "is_pdg": false,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "regex_fallback",
+      "annees_disponibles": [
+        "2025"
+      ],
+      "historique": {
+        "2025": {
+          "ca_estimate": {
+            "value": 14.9,
+            "unit": "EUR",
+            "raw": "14,90€"
+          }
+        }
+      },
+      "derniere_annee": "2025",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 14.7
+}

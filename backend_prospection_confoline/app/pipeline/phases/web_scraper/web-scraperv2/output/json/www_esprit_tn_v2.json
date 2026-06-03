@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_esprit_tn.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_esprit_tn_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_esprit_tn_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_esprit_tn_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_esprit_tn_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_esprit_tn_clients.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://www.esprit.tn/contact",
+        "about": "https://www.esprit.tn/admissions",
+        "team": "https://www.esprit.tn/groupe-esprit/centre-de-carriere",
+        "services": "http://www.esprit.tn/nos-programmes",
+        "clients": "https://www.esprit.tn/nos-programmes/classe-internationale-2"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.esprit.tn/contact",
+            "text": "Contactez-nous",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.esprit.tn/admissions",
+            "text": "Admission",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.esprit.tn/groupe-esprit/centre-de-carriere",
+            "text": "Career Center",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "services": {
+            "url": "http://www.esprit.tn/nos-programmes",
+            "text": "Nos Programmes",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.esprit.tn/nos-programmes/classe-internationale-2",
+            "text": "Classe Internationale",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_esprit_tn.html"
+}

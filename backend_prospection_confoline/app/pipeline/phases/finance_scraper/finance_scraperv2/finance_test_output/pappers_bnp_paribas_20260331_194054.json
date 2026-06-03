@@ -1,0 +1,142 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\bnp_paribas_developpement_348540592_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T17:40:54.103080+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/bnp-paribas-developpement-348540592",
+      "scraped_at": "2026-03-31T17:40:52.707154+00:00",
+      "match_score": 65,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "BNP PARIBAS DEVELOPPEMENT(BNP DEVELOPPEMENT)",
+      "siren": "348540592",
+      "siret": "34854059200014",
+      "vat_number": "FR06348540592",
+      "naf_code": "9500S",
+      "legal_form": "SA à conseil d'administration (s.a.i.)",
+      "capital_raw": "733 123 856,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "1 BOULEVARD HAUSSMANN, 75009 PARIS",
+      "code_postal": "75009",
+      "ville": "PARIS",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Fonds de placement et entités financières similaires",
+      "naf_code": "9500S",
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "Au moins 1 salarié",
+      "min": 1,
+      "max": 1,
+      "label": "TPE"
+    },
+    "dirigeants": [
+      {
+        "nom": "Moulin Jean-Charles",
+        "titre": "Directeur général délégué",
+        "age": 58,
+        "naissance": null,
+        "is_pdg": false,
+        "is_dg": true
+      },
+      {
+        "nom": "BNP PARIBAS DEVELOPPEMENT OBLIG",
+        "titre": "Président",
+        "age": null,
+        "naissance": "8447",
+        "is_pdg": false,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "html_table",
+      "annees_disponibles": [
+        "2024",
+        "2023",
+        "2022",
+        "2021"
+      ],
+      "historique": {
+        "2024": {
+          "ebitda": {
+            "value": -30900000,
+            "unit": "EUR",
+            "raw": "-30,9M"
+          },
+          "ca": {
+            "value": 155000000,
+            "unit": "EUR",
+            "raw": "155M"
+          },
+          "dettes_financieres": {
+            "value": 62800000,
+            "unit": "EUR",
+            "raw": "62,8M"
+          },
+          "capitaux_propres": {
+            "value": 1.75,
+            "unit": "EUR",
+            "raw": "1,75Mds"
+          }
+        },
+        "2021": {
+          "ebitda": {
+            "value": -18000000,
+            "unit": "EUR",
+            "raw": "-18M"
+          },
+          "ca": {
+            "value": 177000000,
+            "unit": "EUR",
+            "raw": "177M"
+          },
+          "dettes_financieres": {
+            "value": -0.1,
+            "unit": "EUR",
+            "raw": "-0,1"
+          },
+          "capitaux_propres": {
+            "value": 1.22,
+            "unit": "EUR",
+            "raw": "1,22Mds"
+          }
+        },
+        "2023": {
+          "dettes_financieres": {
+            "value": 30300000,
+            "unit": "EUR",
+            "raw": "30,3M"
+          },
+          "capitaux_propres": {
+            "value": 1.62,
+            "unit": "EUR",
+            "raw": "1,62Mds"
+          }
+        },
+        "2022": {
+          "dettes_financieres": {
+            "value": 0,
+            "unit": "EUR",
+            "raw": "0"
+          },
+          "capitaux_propres": {
+            "value": 1.39,
+            "unit": "EUR",
+            "raw": "1,39Mds"
+          }
+        }
+      },
+      "derniere_annee": "2024",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 53.2
+}

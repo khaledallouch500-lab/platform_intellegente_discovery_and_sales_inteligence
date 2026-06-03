@@ -1,0 +1,162 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\lactalis_investissements_410004964_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T17:18:55.768818+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/lactalis-investissements-410004964",
+      "scraped_at": "2026-03-31T17:18:55.034102+00:00",
+      "match_score": 65,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "LACTALIS INVESTISSEMENTS",
+      "siren": "410004964",
+      "siret": "41000496400012",
+      "vat_number": "FR02410004964",
+      "naf_code": null,
+      "legal_form": "Société en nom collectif",
+      "capital_raw": "538 515 000,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "10 A, 20 RUE ADOLPHE BECK, 53000 LAVAL",
+      "code_postal": "53000",
+      "ville": "LAVAL",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Location de terrains et d'autres biens immobiliers",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "0 salarié",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [
+      {
+        "nom": "GROUPE LACTALIS",
+        "titre": "Gérant et associé indéfiniment responsable",
+        "age": null,
+        "naissance": "3311",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "LES CATELIERS",
+        "titre": "Président",
+        "age": null,
+        "naissance": "3830",
+        "is_pdg": false,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "html_table",
+      "annees_disponibles": [
+        "2024",
+        "2023",
+        "2022",
+        "2021"
+      ],
+      "historique": {
+        "2024": {
+          "ca": {
+            "value": 149000000,
+            "unit": "EUR",
+            "raw": "149M"
+          },
+          "ebitda": {
+            "value": 120000000,
+            "unit": "EUR",
+            "raw": "120M"
+          },
+          "dettes_financieres": {
+            "value": 0,
+            "unit": "EUR",
+            "raw": "0"
+          },
+          "capitaux_propres": {
+            "value": 792000000,
+            "unit": "EUR",
+            "raw": "792M"
+          }
+        },
+        "2023": {
+          "ca": {
+            "value": 137000000,
+            "unit": "EUR",
+            "raw": "137M"
+          },
+          "ebitda": {
+            "value": 110000000,
+            "unit": "EUR",
+            "raw": "110M"
+          },
+          "dettes_financieres": {
+            "value": 41700,
+            "unit": "EUR",
+            "raw": "41,7K"
+          },
+          "capitaux_propres": {
+            "value": 794000000,
+            "unit": "EUR",
+            "raw": "794M"
+          }
+        },
+        "2022": {
+          "ca": {
+            "value": 124000000,
+            "unit": "EUR",
+            "raw": "124M"
+          },
+          "ebitda": {
+            "value": 105000000,
+            "unit": "EUR",
+            "raw": "105M"
+          },
+          "dettes_financieres": {
+            "value": 97200,
+            "unit": "EUR",
+            "raw": "97,2K"
+          },
+          "capitaux_propres": {
+            "value": 794000000,
+            "unit": "EUR",
+            "raw": "794M"
+          }
+        },
+        "2021": {
+          "ca": {
+            "value": 116000000,
+            "unit": "EUR",
+            "raw": "116M"
+          },
+          "ebitda": {
+            "value": 102000000,
+            "unit": "EUR",
+            "raw": "102M"
+          },
+          "dettes_financieres": {
+            "value": 153000,
+            "unit": "EUR",
+            "raw": "153K"
+          },
+          "capitaux_propres": {
+            "value": 783000000,
+            "unit": "EUR",
+            "raw": "783M"
+          }
+        }
+      },
+      "derniere_annee": "2024",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 60.5
+}

@@ -1,0 +1,830 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/neosoft-digital-433353760",
+    "scraped_at": "2026-03-31T16:37:02.669076+00:00",
+    "match_score": 20,
+    "match_detail": "ville commune +20",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "NEOSOFT DIGITAL",
+    "main_bloc_pairs": {
+      "Adresse ": "3 RUE DE TOLBIAC, 75013 PARIS",
+      "Activité ": "Conseil en systèmes et logiciels informatiques",
+      "Effectif ": "Entre 250 et 499 salariés",
+      "Création ": "23/10/2000",
+      "Dirigeant ": "GROUPE NEO-SOFT"
+    },
+    "siren_raw": "433 353 760",
+    "siret_raw": "433 353 760 00054",
+    "vat_raw": "FR71433353760",
+    "capital_raw": "80 640,00 €",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Entre 250 et 499 salariés",
+    "adresse_raw": "3 RUE DE TOLBIAC, 75013 PARIS",
+    "activite_raw": "Conseil en systèmes et logiciels informatiques"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "GROUPE NEO-SOFT",
+        "Président",
+        "SIREN :",
+        "820269124",
+        "Depuis le 16/01/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"groupe-neo-soft-820269124\"> GROUPE NEO-SOFT </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span>SIREN : <a href=\"groupe-neo-soft-820269124\">820269124</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 16/01/2023 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></"
+    },
+    {
+      "parts_raw": [
+        "GRANT THORNTON",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "632013843",
+        "Depuis le 24/09/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"grant-thornton-632013843\"> GRANT THORNTON </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"grant-thornton-632013843\">632013843</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 24/09/2021 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px;"
+    },
+    {
+      "parts_raw": [
+        "EXPERTISE ET AUDIT LAFARGE - SOCIETE D'EXPERTISE COMPTABLE ET DECOMMISSARIAT AUX COMPTES",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "332305127",
+        "Depuis le 27/08/2008",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"expertise-et-audit-lafarge-societe-dexpertise-comptable-et-decommissariat-aux-comptes-332305127\"> EXPERTISE ET AUDIT LAFARGE - SOCIETE D'EXPERTISE COMPTABLE ET DECOMMISSARIAT AUX COMPTES </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"expertise-et-audit-lafarge-societe-dexpertise-comptable-et-decommissariat-aux-comptes-332305127\">332305127</a></span"
+    },
+    {
+      "parts_raw": [
+        "Furet Sylvain",
+        "Ancien administrateur",
+        "54 ans - 07/1971",
+        "Du 31/05/2022 au 08/03/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/sylvain_furet_1971-07\"> Furet Sylvain </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 54 ans - 07/1971 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 31/05/2022 au 08/03/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span"
+    },
+    {
+      "parts_raw": [
+        "Le Bruchec Soig",
+        "Ancien administrateur",
+        "49 ans - 03/1977",
+        "Du 31/05/2022 au 08/03/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/soig_le bruchec_1977-03\"> Le Bruchec Soig </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 49 ans - 03/1977 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 31/05/2022 au 08/03/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><"
+    },
+    {
+      "parts_raw": [
+        "Lepeltier Samuel",
+        "Ancien administrateur",
+        "59 ans - 04/1966",
+        "Du 31/05/2022 au 08/03/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/samuel_lepeltier_1966-04\"> Lepeltier Samuel </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 59 ans - 04/1966 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 31/05/2022 au 08/03/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i"
+    },
+    {
+      "parts_raw": [
+        "NEO-SOFT PARTICIPATIONS",
+        "Ancien président",
+        "SIREN :",
+        "491570578",
+        "Du 06/10/2021 au 10/03/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"neo-soft-participations-491570578\"> NEO-SOFT PARTICIPATIONS </a></div><span class=\"qualite\"> Ancien président </span><div class=\"age-siren\"><span>SIREN : <a href=\"neo-soft-participations-491570578\">491570578</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/10/2021 au 10/03/2022 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" s"
+    },
+    {
+      "parts_raw": [
+        "Levy David",
+        "Ancien directeur général",
+        "63 ans - 03/1963",
+        "Du 06/10/2021 au 10/03/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/david_levy_1963-03\"> Levy David </a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"><span> 63 ans - 03/1963 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/10/2021 au 10/03/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Su"
+    },
+    {
+      "parts_raw": [
+        "Azria Michel",
+        "Ancien directeur général",
+        "64 ans - 11/1961",
+        "Du 24/09/2018 au 28/07/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/michel_azria_1961-11\"> Azria Michel </a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"><span> 64 ans - 11/1961 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 24/09/2018 au 28/07/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><spa"
+    },
+    {
+      "parts_raw": [
+        "DOLLOT Alexis",
+        "Ancien commissaire aux comptes suppléant",
+        "59 ans - 01/1967",
+        "Du 26/01/2017 au 18/07/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/alexis_dollot_1967-01\"> DOLLOT Alexis </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span> 59 ans - 01/1967 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 26/01/2017 au 18/07/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-t"
+    },
+    {
+      "parts_raw": [
+        "Leroutier Nathalie",
+        "Ancien administrateur",
+        "60 ans - 12/1965",
+        "Du 03/09/2018 au 24/09/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/nathalie_leroutier_1965-12\"> Leroutier Nathalie </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 60 ans - 12/1965 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 03/09/2018 au 24/09/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\""
+    },
+    {
+      "parts_raw": [
+        "BITOUN Myriam",
+        "(ABISSEROUR)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien administrateur",
+        "05/1937 - 12/2020",
+        "Une personne avec le même nom et la même date de naissance est présente dans le fichier des personnes décédées",
+        "Du 26/01/2017 au 03/09/2018"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/myriam_abisserour_1937-05\"> BITOUN Myriam <span class=\"personne-nom-usage\"> (ABISSEROUR) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 05/1937 - 12/2020 <span class=\"tooltip\"><i class=\"fa fa-info-circle\" style=\"margin-left: 3px; vertical-align: 1px;\"></i><span class=\"tooltiptext ttt-"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n29,1M",
+      "CA (%)\n-20",
+      "CA)\n-19,5",
+      "CA)\n-8,2",
+      "CA)\n-11,3",
+      "CA (j)\n0",
+      "CA (%)\n-3,2",
+      "CA (%)\n54,7"
+    ],
+    "resultat_lines": [
+      "Résultat net\nEffectif",
+      "Résultat net (€)\n-986K",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n-664K",
+      "EBITDA (%)\n-2,3",
+      "EBITDA)\n1,2"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n-452K",
+      "fonds propres (%)\n218",
+      "Capitaux propres inférieurs à la moitié du capital social\nDate :"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n1,65K",
+      "endettement (Gearing)\n1,8"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "NEOSOFT DIGITAL"
+      },
+      {
+        "year": "2025",
+        "context": "Une alerte enregistrée"
+      },
+      {
+        "year": "2022",
+        "context": "Création :"
+      },
+      {
+        "year": "2000",
+        "context": "Dirigeant :"
+      },
+      {
+        "year": "2025",
+        "context": "Voir 3 observations du greffe"
+      },
+      {
+        "year": "2025",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2022",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2025",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2014",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2022",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2005",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2014",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2001",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2005",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2000",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2001",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "3 RUE DE TOLBIAC, 75013 PARIS"
+        ],
+        [
+          "Activité :",
+          "Conseil en systèmes et logiciels informatiques"
+        ],
+        [
+          "Effectif :",
+          "Entre 250 et 499 salariés(donnée 2022)"
+        ],
+        [
+          "Création :",
+          "23/10/2000"
+        ],
+        [
+          "Dirigeant :",
+          "GROUPE NEO-SOFT"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "433 353 760"
+        ],
+        [
+          "SIRET (siège) :",
+          "433 353 760 00054"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR71433353760"
+        ],
+        [
+          "Inscription au RCS :",
+          "RADIÉ(du greffe de PARIS, le 14/08/2025)"
+        ],
+        [
+          "",
+          "Voir 3 observations du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "RADIÉ(le 30/06/2025)"
+        ],
+        [
+          "Numéro RCS :",
+          "433 353 760 R.C.S. Paris"
+        ],
+        [
+          "Capital social :",
+          "80 640,00 €"
+        ]
+      ],
+      "row_count": 9
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "TOUTES OPERATIONS DE FOURNITURE DE CONSEILS ET PRESTATIONS DE SERVICES EN MATIERE INFORMATIQUE ET DE TECHNOLOGIES DE L'INFORMATION"
+        ],
+        [
+          "Code NAF ou APE :",
+          "62.02A(Conseil en systèmes et logiciels informatiques)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Programmation, conseil et autres activités informatiques"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que NEOSOFT DIGITAL applique soit différente.:",
+          "Bureaux d'études techniques et sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31 Décembre"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "29,1M",
+          "36,3M",
+          "39,6M",
+          "37,3M"
+        ],
+        [
+          "Marge brute (€)",
+          "29,1M",
+          "36,4M",
+          "39,8M",
+          "37,5M"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "-664K",
+          "-1,67M",
+          "1,57M",
+          "2,66M"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "-701K",
+          "-1,71M",
+          "1,48M",
+          "2,57M"
+        ],
+        [
+          "Résultat net (€)",
+          "-986K",
+          "-2,01M",
+          "970K",
+          "1,51M"
+        ],
+        [
+          "Croissance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "-20",
+          "-8,3",
+          "6,1",
+          "12,7"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "100",
+          "100",
+          "100",
+          "100"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "-2,3",
+          "-4,6",
+          "4",
+          "7,1"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "-2,4",
+          "-4,7",
+          "3,7",
+          "6,9"
+        ],
+        [
+          "Gestion BFR",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "BFR (€)",
+          "-1,55M",
+          "-825K",
+          "2,91M",
+          "2,32M"
+        ],
+        [
+          "BFR exploitation (€)",
+          "-650K",
+          "3,56M",
+          "2,59M",
+          "3,65M"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-904K",
+          "-4,38M",
+          "325K",
+          "-1,33M"
+        ],
+        [
+          "BFR (j de CA)",
+          "-19,5",
+          "-8,2",
+          "26,8",
+          "22,7"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "-8,2",
+          "35,8",
+          "23,8",
+          "35,7"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-11,3",
+          "-44",
+          "3",
+          "-13"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "27,8",
+          "71,8",
+          "48,3",
+          "45,5"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "79,4",
+          "85,2",
+          "79,8",
+          "49,2"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Autonomie financière",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "-922K",
+          "-1,95M",
+          "1,27M",
+          "1,75M"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "-3,2",
+          "-5,4",
+          "3,2",
+          "4,7"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "-737K",
+          "250K",
+          "4,73M",
+          "4,89M"
+        ],
+        [
+          "Couverture du BFR",
+          "0,5",
+          "-0,3",
+          "1,6",
+          "2,1"
+        ],
+        [
+          "Trésorerie (€)",
+          "816K",
+          "1,08M",
+          "1,82M",
+          "2,57M"
+        ],
+        [
+          "Dettes financières (€)",
+          "1,65K",
+          "0",
+          "128K",
+          "379K"
+        ],
+        [
+          "Capacité de remboursement",
+          "0,9",
+          "0,6",
+          "-1,3",
+          "-1,3"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "1,8",
+          "-2",
+          "-0,3",
+          "-0,4"
+        ],
+        [
+          "Autonomie financière (%)",
+          "-5,7",
+          "4,7",
+          "35,1",
+          "36,2"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "1,2",
+          "0,6",
+          "-1,1",
+          "-0,8"
+        ],
+        [
+          "Solvabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "8,41M",
+          "10,7M",
+          "9,28M",
+          "8,72M"
+        ],
+        [
+          "Liquidité générale",
+          "0,9",
+          "1",
+          "1,5",
+          "1,5"
+        ],
+        [
+          "Couverture des dettes",
+          "-0,4",
+          "-0,3",
+          "-0,3",
+          "-0,3"
+        ],
+        [
+          "Fonds propres (€)",
+          "-452K",
+          "534K",
+          "5,04M",
+          "5,07M"
+        ],
+        [
+          "Rentabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Marge nette (%)",
+          "-3,4",
+          "-5,5",
+          "2,4",
+          "4"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "218",
+          "-376",
+          "19,2",
+          "29,7"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "-12,3",
+          "-17,8",
+          "6,8",
+          "10,7"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "15,9M",
+          "21M",
+          "27,5M",
+          "30,1M"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "54,7",
+          "57,7",
+          "69,4",
+          "80,6"
+        ],
+        [
+          "Structure d'activité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Effectif",
+          "",
+          "",
+          "289",
+          "298"
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "16,1M",
+          "22M",
+          "24,8M",
+          "26,4M"
+        ],
+        [
+          "Salaires / CA (%)",
+          "55,4",
+          "60,6",
+          "62,7",
+          "70,7"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "406K",
+          "513K",
+          "926K",
+          "892K"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "4,45K",
+          "53,4K",
+          "133K",
+          "135K"
+        ]
+      ],
+      "row_count": 49
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "3 RUE DE TOLBIAC75013 PARIS"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n29,1M\n36,3M\n39,6M\n37,3M\nMarge brute (€)\n29,1M\n36,4M\n39,8M\n37,5M\nEBITDA - EBE (€)\n-664K\n-1,67M\n1,57M\n2,66M\nRésultat d'exploitation (€)\n-701K\n-1,71M\n1,48M\n2,57M\nRésultat net (€)\n-986K\n-2,01M\n970K\n1,51M\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n-20\n-8,3\n6,1\n12,7\nTaux de marge brute (%)\n100\n100\n100\n100\nTaux de marge d'EBITDA (%)\n-2,3\n-4,6\n4\n7,1\nTaux de marge opérationnelle (%)\n-2,4\n-4,7\n3,7\n6,9\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n-1,55M\n-825K\n2,91M\n2,32M\nBFR exploitation (€)\n-650K\n3,56M\n2,59M\n3,65M\nBFR hors exploitation (€)\n-904K\n-4,38M\n325K\n-1,33M\nBFR (j de CA)\n-19,5\n-8,2\n26,8\n22,7\nBFR exploitation (j de CA)\n-8,2\n35,8\n23,8\n35,7\nBFR hors exploitation (j de CA)\n-11,3\n-44\n3\n-13\nDélai de paiement clients (j)\n27,8\n71,8\n48,3\n45,5\nDélai de paiement fournisseurs (j)\n79,4\n85,2\n79,8\n49,2\nRatio des stocks / CA (j)\n0\n0\n0\n0\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n-922K\n-1,95M\n1,27M\n1,75M\nCapacité d'autofinancement / CA (%)\n-3,2\n-5,4\n3,2\n4,7\nFonds de roulement net global (€)\n-737K\n250K\n4,73M\n4,89M\nCouverture du BFR\n0,5\n-0,3\n1,6\n2,1\nTrésorerie (€)\n816K\n1,08M\n1,82M\n2,57M\nDettes financières (€)\n1,65K\n0\n128K\n379K\nCapacité de remboursement\n0,9\n0,6\n-1,3\n-1,3\nRatio d'endettement (Gearing)\n1,8\n-2\n-0,3\n-0,4\nAutonomie financière (%)\n-5,7\n4,7\n35,1\n36,2\nTaux de levier (DFN/EBITDA)\n1,2\n0,6\n-1,1\n-0,8\nSolvabilité\n2024\n2023\n2022\n2021\nÉtat des dettes à 1 an au plus (€)\n8,41M\n10,7M\n9,28M\n8,72M\nLiquidité générale\n0,9\n1\n1,5\n1,5\nCouverture des dettes\n-0,4\n-0,3\n-0,3\n-0,3\nFonds propres (€)\n-452K\n534K\n5,04M\n5,07M\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n-3,4\n-5,5\n2,4\n4\nRentabilité sur fonds propres (%)\n218\n-376\n19,2\n29,7\nRentabilité économique (%)\n-12,3\n-17,8\n6,8\n10,7\nValeur ajoutée (€)\n15,9M\n21M\n27,5M\n30,1M\nValeur ajoutée / CA (%)\n54,7\n57,7\n69,4\n80,6\nStructure d'activité\n2024\n2023\n2022\n2021\nEffectif\n289\n298\nSalaires et charges sociales (€)\n16,1M\n22M\n24,8M\n26,4M\nSalaires / CA (%)\n55,4\n60,6\n62,7\n70,7\nImpôts et taxes (€)\n406K\n513K\n926K\n892K\nChiffre d'affaires à l'export (€)\n4,45K\n53,4K\n133K\n135K"
+    ],
+    "id_finances": "Finances de NEOSOFT DIGITAL\nChiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n29,1M\n36,3M\n39,6M\n37,3M\nMarge brute (€)\n29,1M\n36,4M\n39,8M\n37,5M\nEBITDA - EBE (€)\n-664K\n-1,67M\n1,57M\n2,66M\nRésultat d'exploitation (€)\n-701K\n-1,71M\n1,48M\n2,57M\nRésultat net (€)\n-986K\n-2,01M\n970K\n1,51M\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n-20\n-8,3\n6,1\n12,7\nTaux de marge brute (%)\n100\n100\n100\n100\nTaux de marge d'EBITDA (%)\n-2,3\n-4,6\n4\n7,1\nTaux de marge opérationnelle (%)\n-2,4\n-4,7\n3,7\n6,9\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n-1,55M\n-825K\n2,91M\n2,32M\nBFR exploitation (€)\n-650K\n3,56M\n2,59M\n3,65M\nBFR hors exploitation (€)\n-904K\n-4,38M\n325K\n-1,33M\nBFR (j de CA)\n-19,5\n-8,2\n26,8\n22,7\nBFR exploitation (j de CA)\n-8,2\n35,8\n23,8\n35,7\nBFR hors exploitation (j de CA)\n-11,3\n-44\n3\n-13\nDélai de paiement clients (j)\n27,8\n71,8\n48,3\n45,5\nDélai de paiement fournisseurs (j)\n79,4\n85,2\n79,8\n49,2\nRatio des stocks / CA (j)\n0\n0\n0\n0\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n-922K\n-1,95M\n1,27M\n1,75M\nCapacité d'autofinancement / CA (%)\n-3,2\n-5,4\n3,2\n4,7\nFonds de roulement net global (€)\n-737K\n250K\n4,73M\n4,89M\nCouverture du BFR\n0,5\n-0,3\n1,6\n2,1\nTrésorerie (€)\n816K\n1,08M\n1,82M\n2,57M\nDettes financières (€)\n1,65K\n0\n128K\n379K\nCapacité de remboursement\n0,9\n0,6\n-1,3\n-1,3\nRatio d'endettement (Gearing)\n1,8\n-2\n-0,3\n-0,4\nAutonomie financière (%)\n-5,7\n4,7\n35,1\n36,2\nTaux de levier (DFN/EBITDA)\n1,2\n0,6\n-1,1\n-0,8\nSolvabilité\n2024\n2023\n2022\n2021\nÉtat des dettes à 1 an au plus (€)\n8,41M\n10,7M\n9,28M\n8,72M\nLiquidité générale\n0,9\n1\n1,5\n1,5\nCouverture des dettes\n-0,4\n-0,3\n-0,3\n-0,3\nFonds propres (€)\n-452K\n534K\n5,04M\n5,07M\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n-3,4\n-5,5\n2,4\n4\nRentabilité sur fonds propres (%)\n218\n-376\n19,2\n29,7\nRentabilité économique (%)\n-12,3\n-17,8\n6,8\n10,7\nValeur ajoutée (€)\n15,9M\n21M\n27,5M\n30,1M\nValeur ajoutée / CA (%)\n54,7\n57,7\n69,4\n80,6\nStructure d'activité\n2024\n2023\n2022\n2021\nEffectif\n289\n298\nSalaires et charges sociales (€)\n16,1M\n22M\n24,8M\n26,4M\nSalaires / CA (%)\n55,4\n60,6\n62,7\n70,7\nImpôts et taxes (€)\n406K\n513K\n926K\n892K\nChiffre d'affaires à l'export (€)\n4,45K\n53,4K\n133K\n135K"
+  },
+  "full_text_length": 36678,
+  "full_text_preview": "Société NEOSOFT DIGITAL : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos différentes solutions selon vos besoins\nDécouvrez les autres services Pappers\nFormalités d’entreprise\nAnnonces légales, création d'entreprise, registres dématérialisés\nPappers Services\nL'actualité institutionnelle\nTextes de lois, amendements, questions et députés\nPappers Politique\nVotre\nveille juridique\nConsultez la jurisprudence et activez une veille personnalisée\nPappers Justice\nToute la donnée immobilière\nProspectez et détecter des opportunités immobilières\nPappers Immobilier\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nNEOSOFT DIGITAL\n433 353 760\n·\nRadiée depuis le 14/08/2025\nUne alerte enregistrée\nAdresse :\n3 RUE DE TOLBIAC, 75013 PARIS\nActivité :\nCons"
+}

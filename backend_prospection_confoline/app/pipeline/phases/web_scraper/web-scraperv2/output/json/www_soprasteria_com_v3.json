@@ -1,0 +1,128 @@
+{
+    "company_name": "Sopra Steria",
+    "services": [
+        "Consulting",
+        "Digital services",
+        "Software",
+        "Business Process Services",
+        "Infrastructure Management",
+        "Cybersecurity",
+        "Consulting - Sopra Steria Next",
+        "Artificial Intelligence",
+        "Technology Services",
+        "Systems Integration"
+    ],
+    "clients": [
+        "Engineering",
+        "Finanzdienstleistungsumfeld Dabei",
+        "AMOA",
+        "Venez rejoindre",
+        "New Space",
+        "Careers at",
+        "Industries and Services",
+        "Us News",
+        "Tech",
+        "Department Engineering",
+        "Shortlist Ingénieur",
+        "Department Cyber Security Brand",
+        "Governance, Risk and Compliance",
+        "Location Le Mans",
+        "Shortlist Tech",
+        "Administrative Assistant/ Secretary",
+        "Department Consulting Brand",
+        "ESA/ECSAT",
+        "Java - Services Financiers",
+        "Rouen Salary Location Rouen"
+    ],
+    "technologies": [
+        "Artificial Intelligence",
+        "Technology Services",
+        "Systems Integration",
+        "OREKIT",
+        "Predictive AI",
+        "AI",
+        "Java",
+        "Angular",
+        "Full Stack Java Angular",
+        "English",
+        "Français",
+        "GOSMIC",
+        "Open-source orbital mechanics library"
+    ],
+    "founded_year": 2022,
+    "company_size": 0,
+    "linkedin_url": "https://www.linkedin.com/company/soprasteria",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "logo_url": null,
+    "address": null,
+    "country": "France",
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_soprasteria_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_soprasteria_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_soprasteria_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_soprasteria_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_soprasteria_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_soprasteria_com_technology.md"
+    ],
+    "team_members": [
+        {
+            "name": "Shortlist",
+            "title": "Head of Governance"
+        },
+        {
+            "name": "Nicolola",
+            "title": "CEO"
+        },
+        {
+            "name": "Pronoe",
+            "title": "CEO"
+        },
+        {
+            "name": "Benjamin",
+            "title": "CEO"
+        }
+    ],
+    "region": "Europe",
+    "scored_navigation": {
+        "team": {
+            "url": "https://www.soprasteria.com/careers",
+            "text": "Careers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://www.soprasteria.com/footer/contact-us",
+            "text": "Contact us",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.soprasteria.com/about-us/corporate-responsibility/financing-sopra-steria-accelerates-impact-innovation-for-sustainable-transition",
+            "text": "Financing: Sopra Steria accelerates impact innovation for sustainable transition  Go to page",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.soprasteria.com/services/information-battle/the-global-economic-impact-of-disinformation",
+            "text": "The global economic impact of disinformation – a first-of-its-kind quantification",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.soprasteria.com/newsroom/publications/details/cs-group-sopra-steria-selected-by-cnes-to-structure-the-future-european-space-surveillance-offering",
+            "text": "Read more",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://www.soprasteria.com/insights/details/space-reliability-begins-on-the-ground",
+            "text": "Space reliability begins on the ground",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.soprasteria.com"
+}

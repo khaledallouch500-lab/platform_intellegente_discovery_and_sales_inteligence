@@ -1,0 +1,612 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/invivoo-group-513962415",
+    "scraped_at": "2026-03-31T16:27:25.201082+00:00",
+    "match_score": 25,
+    "match_detail": "nom partiel +25",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "INVIVOO GROUP",
+    "main_bloc_pairs": {
+      "Adresse ": "100-101-TOUR FRANKLIN, 100 TERRASSE BOIELDIEU, 92800 PUTEAUX",
+      "Activité ": "Conseil pour les affaires et autres conseils de gestion",
+      "Effectif ": "0 salarié",
+      "Création ": "24/07/2009",
+      "Dirigeant ": "Morel Guillaume"
+    },
+    "siren_raw": "513 962 415",
+    "siret_raw": "513 962 415 00032",
+    "vat_raw": "FR89513962415",
+    "naf_raw": "9300G",
+    "capital_raw": "912 000,00 €",
+    "legal_form_raw": "SARL, société à responsabilité limitée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "100-101-TOUR FRANKLIN, 100 TERRASSE BOIELDIEU, 92800 PUTEAUX",
+    "activite_raw": "Conseil pour les affaires et autres conseils de gestion"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Morel Guillaume",
+        "Gérant",
+        "54 ans - 01/1972",
+        "Depuis le 15/06/2011",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/guillaume_morel_1972-01\"> Morel Guillaume </a></div><span class=\"qualite\"> Gérant </span><div class=\"age-siren\"><span> 54 ans - 01/1972 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 15/06/2011 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div cl"
+    },
+    {
+      "parts_raw": [
+        "INVIMMO",
+        "Président",
+        "SIREN :",
+        "849330501",
+        "Depuis le 20/03/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"invimmo-849330501\" rel=\"nofollow\" title=\"INVIMMO\"> INVIMMO </a></div><span class=\"qualite\">Président</span><div class=\"age-siren\"><span>SIREN : <a href=\"invimmo-849330501\">849330501</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 20/03/2019 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n80,1K",
+      "CA (%)\n35,1",
+      "CA)\n406",
+      "CA)\n420",
+      "CA)\n-14,5",
+      "CA (j)\n0",
+      "CA (%)\n314",
+      "CA (%)\n85,1"
+    ],
+    "resultat_lines": [
+      "Résultat net\nPerformance",
+      "Résultat net (€)\n408K",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n-3,93K",
+      "EBITDA (%)\n-4,9",
+      "EBITDA)\n-819"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n2,05M",
+      "fonds propres (%)\n19,9"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n3,5M",
+      "endettement (Gearing)\n1,6"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "INVIVOO GROUP"
+      },
+      {
+        "year": "2026",
+        "context": "Création :"
+      },
+      {
+        "year": "2009",
+        "context": "Dirigeant :"
+      },
+      {
+        "year": "2009",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2009",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2019",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2011",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2019",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2009",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2011",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2017",
+        "context": "2016"
+      },
+      {
+        "year": "2017",
+        "context": "2016"
+      },
+      {
+        "year": "2017",
+        "context": "2016"
+      },
+      {
+        "year": "2017",
+        "context": "2016"
+      },
+      {
+        "year": "2017",
+        "context": "2016"
+      },
+      {
+        "year": "2017",
+        "context": "2016"
+      },
+      {
+        "year": "2017",
+        "context": "2016"
+      },
+      {
+        "year": "2011",
+        "context": "Suivre"
+      },
+      {
+        "year": "2019",
+        "context": "Suivre"
+      },
+      {
+        "year": "2022",
+        "context": "Décision de gérance"
+      },
+      {
+        "year": "2019",
+        "context": "Procès-verbal d'assemblée générale extraordinaire"
+      },
+      {
+        "year": "2017",
+        "context": "Procès-verbal d'assemblée générale extraordinaire"
+      },
+      {
+        "year": "2016",
+        "context": "Procès-verbal d'assemblée générale extraordinaire"
+      },
+      {
+        "year": "2015",
+        "context": "Procès-verbal d'assemblée générale extraordinaire"
+      },
+      {
+        "year": "2014",
+        "context": "Acte sous seing privé"
+      },
+      {
+        "year": "2013",
+        "context": "Procès-verbal d'assemblée générale extraordinaire"
+      },
+      {
+        "year": "2013",
+        "context": "Décision de gérance"
+      },
+      {
+        "year": "2011",
+        "context": "Décision de gérance"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "100-101-TOUR FRANKLIN, 100 TERRASSE BOIELDIEU, 92800 PUTEAUX"
+        ],
+        [
+          "Activité :",
+          "Conseil pour les affaires et autres conseils de gestion"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2026)"
+        ],
+        [
+          "Création :",
+          "24/07/2009"
+        ],
+        [
+          "Dirigeant :",
+          "Morel Guillaume"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "513 962 415"
+        ],
+        [
+          "SIRET (siège) :",
+          "513 962 415 00032"
+        ],
+        [
+          "Numéro LEI :",
+          "549300GKSKPZLHCUVX77"
+        ],
+        [
+          "Forme juridique :",
+          "SARL, société à responsabilité limitée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR89513962415"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de NANTERRE , le 28/07/2009 )"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 28/07/2009)"
+        ],
+        [
+          "Numéro RCS :",
+          "513 962 415 R.C.S. Nanterre"
+        ],
+        [
+          "Capital social :",
+          "912 000,00 €"
+        ]
+      ],
+      "row_count": 9
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Conseil pour les affaires et autres conseils de gestion"
+        ],
+        [
+          "Code NAF ou APE :",
+          "70.22Z(Conseil pour les affaires et autres conseils de gestion)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités des sièges sociaux ; conseil de gestion"
+        ],
+        [
+          "Forme d'exercice :",
+          "Libérale non réglementée"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que INVIVOO GROUP applique soit différente.:",
+          "Bureaux d'études techniques et sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2017",
+          "2016"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "80,1K",
+          "59,3K"
+        ],
+        [
+          "Marge brute (€)",
+          "80,1K",
+          "59,3K"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "-3,93K",
+          "6,54K"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "-3,93K",
+          "6,54K"
+        ],
+        [
+          "Résultat net (€)",
+          "408K",
+          "193K"
+        ],
+        [
+          "Croissance",
+          "2017",
+          "2016"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "35,1",
+          ""
+        ],
+        [
+          "Taux de marge brute (%)",
+          "100",
+          "100"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "-4,9",
+          "11"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "-4,9",
+          "11"
+        ],
+        [
+          "Gestion BFR",
+          "2017",
+          "2016"
+        ],
+        [
+          "BFR (€)",
+          "89K",
+          "-813K"
+        ],
+        [
+          "BFR exploitation (€)",
+          "92,1K",
+          "41,2K"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-3,17K",
+          "-855K"
+        ],
+        [
+          "BFR (j de CA)",
+          "406",
+          "-5,01K"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "420",
+          "254"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-14,5",
+          "-5,26K"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "438",
+          "254"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "121",
+          "0"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "0",
+          "0"
+        ],
+        [
+          "Autonomie financière",
+          "2017",
+          "2016"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "252K",
+          "197K"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "314",
+          "332"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "372K",
+          "-747K"
+        ],
+        [
+          "Couverture du BFR",
+          "4,2",
+          "0,9"
+        ],
+        [
+          "Trésorerie (€)",
+          "283K",
+          "66,3K"
+        ],
+        [
+          "Dettes financières (€)",
+          "3,5M",
+          "740K"
+        ],
+        [
+          "Capacité de remboursement",
+          "12,8",
+          "3,4"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "1,6",
+          "0,4"
+        ],
+        [
+          "Autonomie financière (%)",
+          "36,8",
+          "50,3"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "-819",
+          "103"
+        ],
+        [
+          "Solvabilité",
+          "2017",
+          "2016"
+        ],
+        [
+          "Couverture des dettes",
+          "1,6",
+          "4,6"
+        ],
+        [
+          "Fonds propres (€)",
+          "2,05M",
+          "1,64M"
+        ],
+        [
+          "Rentabilité",
+          "2017",
+          "2016"
+        ],
+        [
+          "Marge nette (%)",
+          "510",
+          "326"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "19,9",
+          "11,8"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "7,3",
+          "5,9"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "68,1K",
+          "48,7K"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "85,1",
+          "82,2"
+        ],
+        [
+          "Structure d'activité",
+          "2017",
+          "2016"
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "66,8K",
+          "38,8K"
+        ],
+        [
+          "Salaires / CA (%)",
+          "83,4",
+          "65,4"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "5,29K",
+          "3,42K"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "0",
+          ""
+        ]
+      ],
+      "row_count": 46
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "100-101-TOUR FRANKLIN100 TERRASSE BOIELDIEU92800 PUTEAUX"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nPerformance\n2017\n2016\nChiffre d'affaires (€)\n80,1K\n59,3K\nMarge brute (€)\n80,1K\n59,3K\nEBITDA - EBE (€)\n-3,93K\n6,54K\nRésultat d'exploitation (€)\n-3,93K\n6,54K\nRésultat net (€)\n408K\n193K\nCroissance\n2017\n2016\nTaux de croissance du CA (%)\n35,1\nTaux de marge brute (%)\n100\n100\nTaux de marge d'EBITDA (%)\n-4,9\n11\nTaux de marge opérationnelle (%)\n-4,9\n11\nGestion BFR\n2017\n2016\nBFR (€)\n89K\n-813K\nBFR exploitation (€)\n92,1K\n41,2K\nBFR hors exploitation (€)\n-3,17K\n-855K\nBFR (j de CA)\n406\n-5,01K\nBFR exploitation (j de CA)\n420\n254\nBFR hors exploitation (j de CA)\n-14,5\n-5,26K\nDélai de paiement clients (j)\n438\n254\nDélai de paiement fournisseurs (j)\n121\n0\nRatio des stocks / CA (j)\n0\n0\nAutonomie financière\n2017\n2016\nCapacité d'autofinancement (€)\n252K\n197K\nCapacité d'autofinancement / CA (%)\n314\n332\nFonds de roulement net global (€)\n372K\n-747K\nCouverture du BFR\n4,2\n0,9\nTrésorerie (€)\n283K\n66,3K\nDettes financières (€)\n3,5M\n740K\nCapacité de remboursement\n12,8\n3,4\nRatio d'endettement (Gearing)\n1,6\n0,4\nAutonomie financière (%)\n36,8\n50,3\nTaux de levier (DFN/EBITDA)\n-819\n103\nSolvabilité\n2017\n2016\nCouverture des dettes\n1,6\n4,6\nFonds propres (€)\n2,05M\n1,64M\nRentabilité\n2017\n2016\nMarge nette (%)\n510\n326\nRentabilité sur fonds propres (%)\n19,9\n11,8\nRentabilité économique (%)\n7,3\n5,9\nValeur ajoutée (€)\n68,1K\n48,7K\nValeur ajoutée / CA (%)\n85,1\n82,2\nStructure d'activité\n2017\n2016\nSalaires et charges sociales (€)\n66,8K\n38,8K\nSalaires / CA (%)\n83,4\n65,4\nImpôts et taxes (€)\n5,29K\n3,42K\nChiffre d'affaires à l'export (€)\n0"
+    ],
+    "id_finances": "Finances de INVIVOO GROUP\nChiffre d'affaires\nRésultat net\nPerformance\n2017\n2016\nChiffre d'affaires (€)\n80,1K\n59,3K\nMarge brute (€)\n80,1K\n59,3K\nEBITDA - EBE (€)\n-3,93K\n6,54K\nRésultat d'exploitation (€)\n-3,93K\n6,54K\nRésultat net (€)\n408K\n193K\nCroissance\n2017\n2016\nTaux de croissance du CA (%)\n35,1\nTaux de marge brute (%)\n100\n100\nTaux de marge d'EBITDA (%)\n-4,9\n11\nTaux de marge opérationnelle (%)\n-4,9\n11\nGestion BFR\n2017\n2016\nBFR (€)\n89K\n-813K\nBFR exploitation (€)\n92,1K\n41,2K\nBFR hors exploitation (€)\n-3,17K\n-855K\nBFR (j de CA)\n406\n-5,01K\nBFR exploitation (j de CA)\n420\n254\nBFR hors exploitation (j de CA)\n-14,5\n-5,26K\nDélai de paiement clients (j)\n438\n254\nDélai de paiement fournisseurs (j)\n121\n0\nRatio des stocks / CA (j)\n0\n0\nAutonomie financière\n2017\n2016\nCapacité d'autofinancement (€)\n252K\n197K\nCapacité d'autofinancement / CA (%)\n314\n332\nFonds de roulement net global (€)\n372K\n-747K\nCouverture du BFR\n4,2\n0,9\nTrésorerie (€)\n283K\n66,3K\nDettes financières (€)\n3,5M\n740K\nCapacité de remboursement\n12,8\n3,4\nRatio d'endettement (Gearing)\n1,6\n0,4\nAutonomie financière (%)\n36,8\n50,3\nTaux de levier (DFN/EBITDA)\n-819\n103\nSolvabilité\n2017\n2016\nCouverture des dettes\n1,6\n4,6\nFonds propres (€)\n2,05M\n1,64M\nRentabilité\n2017\n2016\nMarge nette (%)\n510\n326\nRentabilité sur fonds propres (%)\n19,9\n11,8\nRentabilité économique (%)\n7,3\n5,9\nValeur ajoutée (€)\n68,1K\n48,7K\nValeur ajoutée / CA (%)\n85,1\n82,2\nStructure d'activité\n2017\n2016\nSalaires et charges sociales (€)\n66,8K\n38,8K\nSalaires / CA (%)\n83,4\n65,4\nImpôts et taxes (€)\n5,29K\n3,42K\nChiffre d'affaires à l'export (€)\n0"
+  },
+  "full_text_length": 17355,
+  "full_text_preview": "Société INVIVOO GROUP : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nINVIVOO GROUP\n513 962 415\n·\nActive\nAdresse :\n100-101-TOUR FRANKLIN, 100 TERRASSE BOIELDIEU, 92800 PUTEAUX\nActivité :\nConseil pour les affaires et autres conseils de gestion\nEffectif :\n0 salarié\n(donnée 2026)\nCréation :\n24/07/2009\nDirigeant :\nMorel Guillaume\nSuivre cette entreprise\nVoir les statuts\nVoir les comptes\nSolvabilité\nInformations juridiques de INVIVOO GROUP\nSIREN :\n513 962 415\nSIRET (siège) :\n513 962 415 00032\nNuméro LEI :\n549300GKSKPZLHCUVX77\nForme juridique :\nSARL, société à responsabilité limitée\nNuméro de TVA :\nFR89513962415\nInscription au RCS :\nINSCRIT\n(au greffe de NANTERRE , le 28/07/2009 )\nInscription "
+}

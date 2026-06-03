@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_calligo_io_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_calligo_io__contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_calligo_io__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_calligo_io__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_calligo_io__services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_calligo_io__clients.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://www.calligo.io/our-locations",
+        "about": "https://www.calligo.io/about-us",
+        "team": "https://www.calligo.io/careers",
+        "services": "https://www.calligo.io/services",
+        "clients": "https://www.calligo.io/client-success"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.calligo.io/our-locations",
+            "text": "Our locations",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.calligo.io/about-us",
+            "text": "About",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.calligo.io/careers",
+            "text": "Careers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.calligo.io/services",
+            "text": "Services",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.calligo.io/client-success",
+            "text": "Client Success",
+            "score": 1.08,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_calligo_io_.html"
+}

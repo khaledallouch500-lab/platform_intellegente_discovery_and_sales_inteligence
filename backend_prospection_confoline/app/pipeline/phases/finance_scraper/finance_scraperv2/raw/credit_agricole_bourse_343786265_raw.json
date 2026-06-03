@@ -1,0 +1,301 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/credit-agricole-bourse-343786265",
+    "scraped_at": "2026-03-31T17:49:04.379209+00:00",
+    "match_score": 5,
+    "match_detail": "mots communs +5",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "CREDIT AGRICOLE BOURSE",
+    "main_bloc_pairs": {
+      "Adresse ": "91 A 93, 91 BD PASTEUR, 75015 PARIS 15",
+      "Activité ": "Activités des sociétés holding",
+      "Effectif ": "0 salarié",
+      "Création ": "11/01/1988",
+      "Dirigeant ": "CREDIT AGRICOLE SA"
+    },
+    "siren_raw": "343 786 265",
+    "siret_raw": "343 786 265 00037",
+    "vat_raw": "FR02343786265",
+    "capital_raw": "64.20",
+    "legal_form_raw": "SA à conseil d'administration (s.a.i.)",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "91 A 93, 91 BD PASTEUR, 75015 PARIS 15",
+    "activite_raw": "Activités des sociétés holding"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "CREDIT AGRICOLE SA",
+        "Associé unique",
+        "SIREN :",
+        "784608416",
+        "Depuis le 23/06/2009",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"credit-agricole-sa-784608416\"> CREDIT AGRICOLE SA </a></div><span class=\"qualite\"> Associé unique </span><div class=\"age-siren\"><span>SIREN : <a href=\"credit-agricole-sa-784608416\">784608416</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 23/06/2009 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "CA INDOSUEZ (572 171 635)\nCité 2 fois en 2003 et 2004",
+      "CA INDOSUEZ\nde la relation :",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "CREDIT AGRICOLE BOURSE"
+      },
+      {
+        "year": "2009",
+        "context": "Adresse :"
+      },
+      {
+        "year": "2009",
+        "context": "Création :"
+      },
+      {
+        "year": "2009",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2009",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2002",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2009",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2002",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2009",
+        "context": "Suivre"
+      },
+      {
+        "year": "2009",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2007",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2004",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2003",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2003",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2002",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2002",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2002",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2000",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2009",
+        "context": "RCS de Paris"
+      },
+      {
+        "year": "2008",
+        "context": "Adresse :"
+      },
+      {
+        "year": "2009",
+        "context": "RADIATION"
+      },
+      {
+        "year": "2009",
+        "context": "RCS de Paris"
+      },
+      {
+        "year": "2009",
+        "context": "MODIFICATION"
+      },
+      {
+        "year": "2009",
+        "context": "RCS de Paris"
+      },
+      {
+        "year": "2009",
+        "context": "DÉPÔT DES COMPTES"
+      },
+      {
+        "year": "2008",
+        "context": "RCS de Paris"
+      },
+      {
+        "year": "2007",
+        "context": "Adresse :"
+      },
+      {
+        "year": "2008",
+        "context": "Annonces BALO de CREDIT AGRICOLE BOURSE"
+      },
+      {
+        "year": "2008",
+        "context": "Numéro d’affaire :"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "91 A 93, 91 BD PASTEUR, 75015 PARIS 15"
+        ],
+        [
+          "Activité :",
+          "Activités des sociétés holding"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2009)"
+        ],
+        [
+          "Création :",
+          "11/01/1988"
+        ],
+        [
+          "Dirigeant :",
+          "CREDIT AGRICOLE SA"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "343 786 265"
+        ],
+        [
+          "SIRET (siège) :",
+          "343 786 265 00037"
+        ],
+        [
+          "Forme juridique :",
+          "SA à conseil d'administration (s.a.i.)"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR02343786265"
+        ],
+        [
+          "Inscription au RCS :",
+          "RADIÉ(du greffe de PARIS, le 23/06/2009)"
+        ],
+        [
+          "Inscription au RNE :",
+          "RADIÉ(le 19/06/2009)"
+        ],
+        [
+          "Numéro RCS :",
+          "343 786 265 R.C.S. Paris"
+        ],
+        [
+          "Capital social :",
+          "Inconnu"
+        ]
+      ],
+      "row_count": 8
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Code NAF ou APE :",
+          "64.20Z(Activités des sociétés holding)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités des services financiers, hors assurance et caisses de retraite"
+        ],
+        [
+          "Forme d'exercice :",
+          "Agent commercial"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que CREDIT AGRICOLE BOURSE applique soit différente.:",
+          "Bureaux d'études techniques et sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31 Décembre"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "91 A 9391 BD PASTEUR75015 PARIS 15"
+        ]
+      ],
+      "row_count": 5
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de CREDIT AGRICOLE BOURSE\nAucune information financière disponible."
+  },
+  "full_text_length": 16611,
+  "full_text_preview": "Société CREDIT AGRICOLE BOURSE : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos différentes solutions selon vos besoins\nDécouvrez les autres services Pappers\nFormalités d’entreprise\nAnnonces légales, création d'entreprise, registres dématérialisés\nPappers Services\nL'actualité institutionnelle\nTextes de lois, amendements, questions et députés\nPappers Politique\nVotre\nveille juridique\nConsultez la jurisprudence et activez une veille personnalisée\nPappers Justice\nToute la donnée immobilière\nProspectez et détecter des opportunités immobilières\nPappers Immobilier\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nCREDIT AGRICOLE BOURSE\n343 786 265\n·\nRadiée depuis le 23/06/2009\nAdresse :\n91 A 93, 91 BD PASTEUR, 75015 PARIS 15\nActivité :\nActi"
+}

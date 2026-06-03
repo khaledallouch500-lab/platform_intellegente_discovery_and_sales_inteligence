@@ -1,0 +1,112 @@
+{
+    "company_name": "HubSpot",
+    "services": [
+        "Marketing automation software",
+        "Sales software",
+        "Customer service software",
+        "Content marketing software",
+        "Data management software",
+        "CPQ, billing, and payments software",
+        "AI-powered, flexible CRM software",
+        "Onboarding",
+        "Customer Training",
+        "Migration",
+        "Strategic Consulting",
+        "Technical Consulting",
+        "The Starter edition of each product, built for startups and small businesses",
+        "AI agents and features that power the entire platform",
+        "Answer engine optimization tools that track and improve your brand's visibility in AI results"
+    ],
+    "clients": [
+        "G2 badge best results",
+        "G2 badge easiest setup",
+        "G2 badge best relationships",
+        "G2 badge best usability",
+        "G2 bagde fastest implementation",
+        "Kahoot",
+        "Canadian Red Cross",
+        "Kaplan",
+        "Swapfiets"
+    ],
+    "technologies": [
+        "HubSpot Marketplace",
+        "Smart CRM",
+        "AEO (Beta)",
+        "AI",
+        "HubSpot CRM",
+        "Marketing Hub",
+        "Sales Hub",
+        "Service Hub",
+        "Content Hub",
+        "Data Hub",
+        "Commerce Hub",
+        "Breeze",
+        "HubSpot"
+    ],
+    "founded_year": null,
+    "company_size": 800,
+    "email": "https://www.hubspot.com/hs-fs/hubfs/customer-agent-en@2x.png?width=640&height=640&name=customer-agent-en@2x.png",
+    "linkedin_url": "https://www.linkedin.com/company/hubspot?hubs_content=www.hubspot.com/&hubs_content-cta=hstc_linkedin",
+    "_source_page": "welcome",
+    "phone": "+1 888 482 7768",
+    "logo_url": null,
+    "address": null,
+    "country": "France",
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hubspot_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hubspot_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hubspot_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hubspot_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hubspot_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hubspot_com_contact.md"
+    ],
+    "team_members": [
+        {
+            "name": "Yamini Rangan",
+            "title": "CEO"
+        },
+        {
+            "name": "Aaron Goh Head",
+            "title": "Head of Marketing Spenmo"
+        },
+        {
+            "name": "Frank Loughan",
+            "title": "VP"
+        }
+    ],
+    "region": "Europe",
+    "scored_navigation": {
+        "about": {
+            "url": "https://www.hubspot.com/our-story?hubs_content=www.hubspot.com/&hubs_content-cta=nav-utility-about",
+            "text": "About Us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.hubspot.com/careers?hubs_content=www.hubspot.com/&hubs_content-cta=nav-utility-careers",
+            "text": "Careers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.hubspot.com/products/service?hubs_content=www.hubspot.com/&hubs_content-cta=nav-software-service",
+            "text": "Free and premium plans",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.hubspot.com/use-case/drive-customer-satisfaction?hubs_content=www.hubspot.com/&hubs_content-cta=nav-solutions-retention",
+            "text": "Drive retention",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://www.hubspot.com/products/cms/web-hosting?hubs_content=www.hubspot.com/&hubs_content-cta=free-web-hosting",
+            "text": "Free Web Hosting",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.hubspot.com"
+}

@@ -1,0 +1,43 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_brightskiesinc_com_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_brightskiesinc_com__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_brightskiesinc_com__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_brightskiesinc_com__services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_brightskiesinc_com__partners.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "about": "https://www.brightskiesinc.com/company",
+        "team": "https://www.brightskiesinc.com/careers",
+        "services": "https://www.brightskiesinc.com/services",
+        "partners": "https://www.brightskiesinc.com/newsroom/11"
+    },
+    "scored_navigation": {
+        "about": {
+            "url": "https://www.brightskiesinc.com/company",
+            "text": "Company",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.brightskiesinc.com/careers",
+            "text": "Careers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.brightskiesinc.com/services",
+            "text": "Services",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "partners": {
+            "url": "https://www.brightskiesinc.com/newsroom/11",
+            "text": "READ MORE",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_brightskiesinc_com_.html"
+}

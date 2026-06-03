@@ -1,0 +1,71 @@
+{
+    "linkedin_url": "https://www.linkedin.com/company/payfit",
+    "address": null,
+    "country": "France",
+    "company_size": 10,
+    "_source_page": "welcome",
+    "company_name": "PAYFIT",
+    "email": null,
+    "phone": null,
+    "logo_url": null,
+    "founded_year": null,
+    "services": [
+        "gestion RH",
+        "déclarations DSN et déclarations événementielles",
+        "tableau de bord RH",
+        "suivi du temps de travail",
+        "performance et engagement"
+    ],
+    "technologies": [
+        "IA",
+        "plateforme de gestion du consentement"
+    ],
+    "clients": [
+        "de l'entreprise Pilot'in",
+        "de l'entreprise Liberkeys.",
+        "de l'entreprise Heetch."
+    ],
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_payfit_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_payfit_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_payfit_com_partners.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_payfit_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_payfit_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_payfit_com_technology.md"
+    ],
+    "scored_navigation": {
+        "services": {
+            "url": "https://payfit.com/fr/nos-offres",
+            "text": "**page Nos offres**",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "partners": {
+            "url": "https://payfit.com/fr/partenaires-et-integrations",
+            "text": "Voir toutes nos intégrations",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://payfit.com/fr/fiches-pratiques/calcul-solde-tout-compte",
+            "text": "**calculs de solde de tout compte**",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://payfit.com/fr/fiches-pratiques/arret-maladie-et-conges-payes",
+            "text": "congés",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://payfit.com/fr/fiches-pratiques/calcul-taux-prelevement-a-la-source",
+            "text": "calcul du taux de prélèvement à la source",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.payfit.com",
+    "region": "Europe"
+}

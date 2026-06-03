@@ -1,0 +1,162 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\capgemini_330703844_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-04-30T20:16:32.547033+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/capgemini-330703844",
+      "scraped_at": "2026-04-30T20:16:31.919749+00:00",
+      "match_score": 60,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "CAPGEMINI",
+      "siren": "330703844",
+      "siret": "33070384400036",
+      "vat_number": "FR06330703844",
+      "naf_code": "0077L",
+      "legal_form": "Société européenne",
+      "capital_raw": "1 359 429 368,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "11 RUE DE TILSITT, 75017 PARIS",
+      "code_postal": "75017",
+      "ville": "PARIS",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Activités des sièges sociaux",
+      "naf_code": "0077L",
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "0 salarié",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [
+      {
+        "nom": "Ezzat Aiman",
+        "titre": "Directeur général, Administrateur",
+        "age": 64,
+        "naissance": "01/2018",
+        "is_pdg": false,
+        "is_dg": true
+      },
+      {
+        "nom": "Hermelin Paul",
+        "titre": "Président du conseil d'administration",
+        "age": 74,
+        "naissance": "04/2017",
+        "is_pdg": true,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "html_table",
+      "annees_disponibles": [
+        "2024",
+        "2023",
+        "2022",
+        "2021"
+      ],
+      "historique": {
+        "2024": {
+          "ca": {
+            "value": 434000000,
+            "unit": "EUR",
+            "raw": "434M"
+          },
+          "ebitda": {
+            "value": 318000000,
+            "unit": "EUR",
+            "raw": "318M"
+          },
+          "dettes_financieres": {
+            "value": 8.24,
+            "unit": "EUR",
+            "raw": "8,24Mds"
+          },
+          "capitaux_propres": {
+            "value": 15.1,
+            "unit": "EUR",
+            "raw": "15,1Mds"
+          }
+        },
+        "2023": {
+          "ca": {
+            "value": 428000000,
+            "unit": "EUR",
+            "raw": "428M"
+          },
+          "ebitda": {
+            "value": 315000000,
+            "unit": "EUR",
+            "raw": "315M"
+          },
+          "dettes_financieres": {
+            "value": 9.92,
+            "unit": "EUR",
+            "raw": "9,92Mds"
+          },
+          "capitaux_propres": {
+            "value": 15.2,
+            "unit": "EUR",
+            "raw": "15,2Mds"
+          }
+        },
+        "2022": {
+          "ca": {
+            "value": 441000000,
+            "unit": "EUR",
+            "raw": "441M"
+          },
+          "ebitda": {
+            "value": 317000000,
+            "unit": "EUR",
+            "raw": "317M"
+          },
+          "dettes_financieres": {
+            "value": 8.65,
+            "unit": "EUR",
+            "raw": "8,65Mds"
+          },
+          "capitaux_propres": {
+            "value": 15.2,
+            "unit": "EUR",
+            "raw": "15,2Mds"
+          }
+        },
+        "2021": {
+          "ca": {
+            "value": 367000000,
+            "unit": "EUR",
+            "raw": "367M"
+          },
+          "ebitda": {
+            "value": 245000000,
+            "unit": "EUR",
+            "raw": "245M"
+          },
+          "dettes_financieres": {
+            "value": 9.56,
+            "unit": "EUR",
+            "raw": "9,56Mds"
+          },
+          "capitaux_propres": {
+            "value": 15,
+            "unit": "EUR",
+            "raw": "15Mds"
+          }
+        }
+      },
+      "derniere_annee": "2024",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 21.0
+}

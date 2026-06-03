@@ -1,0 +1,83 @@
+{
+    "company_name": "Mirakl",
+    "services": [
+        "Assortment expansion",
+        "Optimize operations for dropship",
+        "Optimize operations for marketplace",
+        "Product data ingestion",
+        "Unified inventory",
+        "After-sales digitization",
+        "Distributor-fulfilled commerce"
+    ],
+    "clients": [
+        "Best Buy Canada",
+        "Lacoste"
+    ],
+    "technologies": [
+        "AI-powered data transformation",
+        "Mirakl Nexus",
+        "AI",
+        "data transformation",
+        "Linux",
+        "Macbook Pro",
+        "dual screens",
+        "Mirakl Platform",
+        "Mirakl Catalog Platform",
+        "Mirakl Payout",
+        "AI-powered catalog solutions",
+        "API",
+        "FTP",
+        "Excel",
+        "XML"
+    ],
+    "founded_year": 1933,
+    "company_size": 750,
+    "logo_url": "https://www.mirakl.com/logo-mirakl.png",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "linkedin_url": null,
+    "address": null,
+    "country": null,
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_mirakl_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_mirakl_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_mirakl_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_mirakl_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_mirakl_com_clients.md"
+    ],
+    "scored_navigation": {
+        "team": {
+            "url": "https://www.mirakl.com/careers",
+            "text": "Careers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://www.mirakl.com/b2b/unified-inventory",
+            "text": "Unified inventory Centralize inventory visibility across all locations and sales channels",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.mirakl.com/why-mirakl/technology",
+            "text": "Learn about Mirakl's technology",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.mirakl.com/distributors/product-data-ingestion",
+            "text": "Product data ingestion Automate supplier catalog integration with AI-powered data transformation",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.mirakl.com/customers/b2c-marketplace-customers",
+            "text": "Retail Customers",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.mirakl.com"
+}

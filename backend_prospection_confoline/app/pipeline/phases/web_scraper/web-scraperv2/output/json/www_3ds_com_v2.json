@@ -1,0 +1,58 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_3ds_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_3ds_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_3ds_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_3ds_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_3ds_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_3ds_com_partners.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "team": "https://www.3ds.com/careers",
+        "services": "https://www.3ds.com/industries",
+        "about": "https://www.3ds.com/insights/customer-stories/university-southern-queensland-composite-material-repair",
+        "clients": "https://www.3ds.com/insights/customer-stories/kukdo-chemicals-materials-science",
+        "partners": "https://www.3ds.com/edu/skills/certification",
+        "contact": "https://www.3ds.com/support"
+    },
+    "scored_navigation": {
+        "team": {
+            "url": "https://www.3ds.com/careers",
+            "text": "Career opportunities",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.3ds.com/industries",
+            "text": "Find the right solution for you",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.3ds.com/insights/customer-stories/university-southern-queensland-composite-material-repair",
+            "text": "Discover the story",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.3ds.com/insights/customer-stories/kukdo-chemicals-materials-science",
+            "text": "Discover how",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "partners": {
+            "url": "https://www.3ds.com/edu/skills/certification",
+            "text": "Get certified",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://www.3ds.com/support",
+            "text": "Get support",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_3ds_com.html"
+}

@@ -1,0 +1,62 @@
+[
+    {
+        "company_id": "ad6b6ba2-5317-456d-a399-249309667b2a",
+        "company_name": "DevXperts",
+        "website_url": "https://devxperts.tn",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/devexperts-tunisie",
+        "email": "contact@devxperts.tn",
+        "phone": "+21650346313",
+        "address": "5600, rue Hochelaga, Suite 200, Montréal (Québec) H1N 3L7, <a href=\"https://www.gps.ie/\">gps systems</a>",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Placement TI",
+            "Transformation Digitale",
+            "Logistique et transport",
+            "BTP et industrie",
+            "Éducation et formation",
+            "Technologies et IT",
+            "E-commerce et retail",
+            "Écoute active",
+            "Expertise de haut niveau",
+            "Respect des délais & gestion proactive",
+            "Méthode agile",
+            "Support continu et réactivité",
+            "Satisfaction garantie",
+            "Tests & Optimisation",
+            "Application web",
+            "Application mobile",
+            "UX / UI design",
+            "Site vitrine",
+            "Une application qui évolue avec vous",
+            "Des solutions puissantes pour vos besoins métier",
+            "Un site web qui attire et convertit"
+        ],
+        "partners": [
+            "LinkedIn",
+            "Facebook"
+        ],
+        "clients": [
+            "DevXperts Tunisie",
+            "Groupe industriel",
+            "Marque de prêt-à-porter",
+            "Entreprise de logistique",
+            "Une société de 5Xperts Canada"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": "5",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Power BI",
+            "CMS"
+        ]
+    }
+]

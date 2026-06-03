@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_avempace_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_avempace_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_avempace_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_avempace_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_avempace_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_avempace_com_clients.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://avempace.com/ubicacion-y-contacto",
+        "about": "https://avempace.com/proyecto-educativo",
+        "team": "https://avempace.com/organigrama",
+        "services": "https://avempace.com/proyectos",
+        "clients": "https://avempace.com/admision"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://avempace.com/ubicacion-y-contacto",
+            "text": "Ubicación y contacto",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://avempace.com/proyecto-educativo",
+            "text": "Presentación – Proyecto Educativo",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://avempace.com/organigrama",
+            "text": "Organigrama",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://avempace.com/proyectos",
+            "text": "Proyectos y programas",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://avempace.com/admision",
+            "text": "Admisión",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_avempace_com.html"
+}

@@ -1,0 +1,576 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/axonaut-by-cdp-900794033",
+    "scraped_at": "2026-05-03T20:05:46.070250+00:00",
+    "match_score": 65,
+    "match_detail": "nom inclus +65",
+    "match_level": "⚠️ Moyen"
+  },
+  "identite": {
+    "company_name_raw": "AXONAUT BY CDP",
+    "main_bloc_pairs": {
+      "Adresse ": "33 AVENUE ARISTIDE BRIAND, 35000 RENNES",
+      "Activité ": "Gestion de fonds",
+      "Effectif ": "0 salarié",
+      "Création ": "15/06/2021",
+      "Dirigeant ": "CDP"
+    },
+    "siren_raw": "900 794 033",
+    "siret_raw": "900 794 033 00028",
+    "vat_raw": "FR38900794033",
+    "capital_raw": "10 000,00 €",
+    "legal_form_raw": "SASU, société par actions simplifiée unipersonnelle",
+    "creation_raw": "Découvrez Pappers IA, votre as",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "33 AVENUE ARISTIDE BRIAND, 35000 RENNES",
+    "activite_raw": "Gestion de fonds"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "CDP",
+        "Président",
+        "SIREN :",
+        "841065550",
+        "Depuis le 22/06/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"cdp-841065550\"> CDP </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span>SIREN : <a href=\"cdp-841065550\">841065550</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 22/06/2021 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div class="
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nDécouvrez Pappers IA, votre assistant entraîné sur les données Pappers",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\nMarge brute (€)",
+      "CA (809 022 643)\nCité 1 fois en 2023",
+      "CA\nde la relation :",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "Résultat net\nPerformance",
+      "Résultat net (€)\n-31,5K",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n-33,1K",
+      "EBITDA)\n2,9"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n1,93M",
+      "fonds propres (%)\n-1,6"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n607K",
+      "endettement (Gearing)\n0"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 03/05/2026"
+      },
+      {
+        "year": "2026",
+        "context": "AXONAUT BY CDP"
+      },
+      {
+        "year": "2026",
+        "context": "Création :"
+      },
+      {
+        "year": "2021",
+        "context": "Dirigeant :"
+      },
+      {
+        "year": "2021",
+        "context": "Voir 1 observation du greffe"
+      },
+      {
+        "year": "2021",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2026",
+        "context": "Domiciliez votre entreprise dès 14,90 € ht/mois."
+      },
+      {
+        "year": "2022",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2021",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2022",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2021",
+        "context": "Suivre"
+      },
+      {
+        "year": "2022",
+        "context": "Attestation de dépôt des fonds et liste des souscripteurs"
+      },
+      {
+        "year": "2021",
+        "context": "Rechercher dans les documents"
+      },
+      {
+        "year": "2024",
+        "context": "08/07/2025"
+      },
+      {
+        "year": "2023",
+        "context": "30/09/2024"
+      },
+      {
+        "year": "2021",
+        "context": "25/10/2022"
+      },
+      {
+        "year": "2025",
+        "context": "RCS de Rennes"
+      },
+      {
+        "year": "2024",
+        "context": "Adresse :"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "33 AVENUE ARISTIDE BRIAND, 35000 RENNES"
+        ],
+        [
+          "Activité :",
+          "Gestion de fonds"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2026)"
+        ],
+        [
+          "Création :",
+          "15/06/2021"
+        ],
+        [
+          "Dirigeant :",
+          "CDP"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "900 794 033"
+        ],
+        [
+          "SIRET (siège) :",
+          "900 794 033 00028"
+        ],
+        [
+          "Forme juridique :",
+          "SASU, société par actions simplifiée unipersonnelle"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR38900794033"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de RENNES , le 22/06/2021 )"
+        ],
+        [
+          "",
+          "Voir 1 observation du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 22/06/2021)"
+        ],
+        [
+          "Numéro RCS :",
+          "900 794 033 R.C.S. Rennes"
+        ],
+        [
+          "Capital social :",
+          "10 000,00 €"
+        ]
+      ],
+      "row_count": 9
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Acquisition, gestion et éventuellement la cession de toutes actions, parts sociales, valeurs mobilières et plus généralement de toutes participations, par tous moyens directement ou indirectement dans...Voir plus"
+        ],
+        [
+          "Code NAF ou APE :",
+          "66.30Z(Gestion de fonds)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités auxiliaires de services financiers et d'assurance"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que AXONAUT BY CDP applique soit différente.:",
+          "Établissements financiers - IDCC 478"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Marge brute (€)",
+          "0",
+          "184",
+          "745",
+          ""
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "-33,1K",
+          "-65,8K",
+          "-9,45K",
+          "-12,1K"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "-33,1K",
+          "-65,8K",
+          "-9,45K",
+          "-12,1K"
+        ],
+        [
+          "Résultat net (€)",
+          "-31,5K",
+          "-65,8K",
+          "-4,73K",
+          "-10,2K"
+        ],
+        [
+          "Gestion BFR",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "BFR (€)",
+          "1,98K",
+          "12K",
+          "41,7K",
+          "623K"
+        ],
+        [
+          "BFR exploitation (€)",
+          "-424",
+          "-406",
+          "-420",
+          "-499"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "2,4K",
+          "12,4K",
+          "42,1K",
+          "624K"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "4,7",
+          "2,3",
+          "15,1",
+          "15,8"
+        ],
+        [
+          "Autonomie financière",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "-31,5K",
+          "-65,8K",
+          "-4,73K",
+          "-10,2K"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "98,4K",
+          "130K",
+          "70,3K",
+          "632K"
+        ],
+        [
+          "Couverture du BFR",
+          "49,8",
+          "10,8",
+          "1,7",
+          "1"
+        ],
+        [
+          "Trésorerie (€)",
+          "96,4K",
+          "118K",
+          "28,5K",
+          "8,35K"
+        ],
+        [
+          "Dettes financières (€)",
+          "",
+          "",
+          "",
+          "607K"
+        ],
+        [
+          "Capacité de remboursement",
+          "3,1",
+          "1,8",
+          "6",
+          "-58,9"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "0",
+          "-0,1",
+          "0",
+          "1"
+        ],
+        [
+          "Autonomie financière (%)",
+          "100",
+          "100",
+          "99,9",
+          "49,5"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "2,9",
+          "1,8",
+          "3",
+          "-49,5"
+        ],
+        [
+          "Solvabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Couverture des dettes",
+          "-19",
+          "-15,6",
+          "-32,9",
+          "1"
+        ],
+        [
+          "Fonds propres (€)",
+          "1,93M",
+          "1,96M",
+          "1,01M",
+          "595K"
+        ],
+        [
+          "Rentabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "-1,6",
+          "-3,4",
+          "-0,5",
+          "-1,7"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "-1,6",
+          "-3,4",
+          "-0,5",
+          "-0,8"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "-33,1K",
+          "-65,1K",
+          "-10,1K",
+          "-11,5K"
+        ],
+        [
+          "Structure d'activité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "0",
+          "895",
+          "0",
+          "570"
+        ]
+      ],
+      "row_count": 30
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "33 AVENUE ARISTIDE BRIAND35000 RENNES"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Commissaire aux comptes",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Assurance",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\nMarge brute (€)\n0\n184\n745\nEBITDA - EBE (€)\n-33,1K\n-65,8K\n-9,45K\n-12,1K\nRésultat d'exploitation (€)\n-33,1K\n-65,8K\n-9,45K\n-12,1K\nRésultat net (€)\n-31,5K\n-65,8K\n-4,73K\n-10,2K\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n1,98K\n12K\n41,7K\n623K\nBFR exploitation (€)\n-424\n-406\n-420\n-499\nBFR hors exploitation (€)\n2,4K\n12,4K\n42,1K\n624K\nDélai de paiement fournisseurs (j)\n4,7\n2,3\n15,1\n15,8\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n-31,5K\n-65,8K\n-4,73K\n-10,2K\nFonds de roulement net global (€)\n98,4K\n130K\n70,3K\n632K\nCouverture du BFR\n49,8\n10,8\n1,7\n1\nTrésorerie (€)\n96,4K\n118K\n28,5K\n8,35K\nDettes financières (€)\n607K\nCapacité de remboursement\n3,1\n1,8\n6\n-58,9\nRatio d'endettement (Gearing)\n0\n-0,1\n0\n1\nAutonomie financière (%)\n100\n100\n99,9\n49,5\nTaux de levier (DFN/EBITDA)\n2,9\n1,8\n3\n-49,5\nSolvabilité\n2024\n2023\n2022\n2021\nCouverture des dettes\n-19\n-15,6\n-32,9\n1\nFonds propres (€)\n1,93M\n1,96M\n1,01M\n595K\nRentabilité\n2024\n2023\n2022\n2021\nRentabilité sur fonds propres (%)\n-1,6\n-3,4\n-0,5\n-1,7\nRentabilité économique (%)\n-1,6\n-3,4\n-0,5\n-0,8\nValeur ajoutée (€)\n-33,1K\n-65,1K\n-10,1K\n-11,5K\nStructure d'activité\n2024\n2023\n2022\n2021\nImpôts et taxes (€)\n0\n895\n0\n570"
+    ],
+    "id_finances": "Finances de AXONAUT BY CDP\nChiffre d'affaires\nRésultat net\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\nMarge brute (€)\n0\n184\n745\nEBITDA - EBE (€)\n-33,1K\n-65,8K\n-9,45K\n-12,1K\nRésultat d'exploitation (€)\n-33,1K\n-65,8K\n-9,45K\n-12,1K\nRésultat net (€)\n-31,5K\n-65,8K\n-4,73K\n-10,2K\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n1,98K\n12K\n41,7K\n623K\nBFR exploitation (€)\n-424\n-406\n-420\n-499\nBFR hors exploitation (€)\n2,4K\n12,4K\n42,1K\n624K\nDélai de paiement fournisseurs (j)\n4,7\n2,3\n15,1\n15,8\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n-31,5K\n-65,8K\n-4,73K\n-10,2K\nFonds de roulement net global (€)\n98,4K\n130K\n70,3K\n632K\nCouverture du BFR\n49,8\n10,8\n1,7\n1\nTrésorerie (€)\n96,4K\n118K\n28,5K\n8,35K\nDettes financières (€)\n607K\nCapacité de remboursement\n3,1\n1,8\n6\n-58,9\nRatio d'endettement (Gearing)\n0\n-0,1\n0\n1\nAutonomie financière (%)\n100\n100\n99,9\n49,5\nTaux de levier (DFN/EBITDA)\n2,9\n1,8\n3\n-49,5\nSolvabilité\n2024\n2023\n2022\n2021\nCouverture des dettes\n-19\n-15,6\n-32,9\n1\nFonds propres (€)\n1,93M\n1,96M\n1,01M\n595K\nRentabilité\n2024\n2023\n2022\n2021\nRentabilité sur fonds propres (%)\n-1,6\n-3,4\n-0,5\n-1,7\nRentabilité économique (%)\n-1,6\n-3,4\n-0,5\n-0,8\nValeur ajoutée (€)\n-33,1K\n-65,1K\n-10,1K\n-11,5K\nStructure d'activité\n2024\n2023\n2022\n2021\nImpôts et taxes (€)\n0\n895\n0\n570"
+  },
+  "full_text_length": 10796,
+  "full_text_preview": "Société AXONAUT BY CDP : Chiffre d'affaires, statuts, extrait d'immatriculation\nDécouvrez Pappers IA, votre assistant entraîné sur les données Pappers\nInterrogez en langage naturel nos bases de données entreprise, justice, immobilier et politique. La fiabilité des données Pappers, la puissance de l’IA.\nEn savoir plus\nDécouvir les meilleurs cas d’usage\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 03/05/2026\nMise à jour RNE : le 03/05/2026\nMise à jour INSEE : le 03/05/2026\nAXONAUT BY CDP\n900 794 033\n·\nActive\nAdresse :\n33 AVENUE ARISTIDE BRIAND, 35000 RENNES\nActivité :\nGestion de fonds\nEffectif :\n0 salarié\n(donnée 2026)\nCréation :\n15/06/2021\nDirigeant :\nCDP\nSuivre cette entreprise\nVoir les statuts\nVoir les comptes\nSolvabilité\nInformations juridiques de AXONAUT BY CDP\nSIREN :\n900 794 033\nSIRET (siège) :\n900 794 033 00028\nForme juridique :\nSASU, société par actions simplifiée unipersonnelle\nNuméro de TVA :\nFR38900794033\nInscription au RCS :\nINSCRIT\n(au greffe de RENNES , le 22/06/2021 )\nVoir 1 observation du greffe\nInscription au RNE :\nINSCRIT\n(le 22/06/2021)\nNuméro RCS :\n900 794 033 R.C.S. Rennes\nCapital social :\n10 000,0"
+}

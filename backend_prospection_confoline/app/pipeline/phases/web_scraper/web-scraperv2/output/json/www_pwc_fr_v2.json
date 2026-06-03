@@ -1,0 +1,50 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_pwc_fr.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_pwc_fr_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_pwc_fr_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_pwc_fr_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_pwc_fr_team.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://www.pwc.fr/fr/contactez-nous.html",
+        "services": "https://www.pwc.fr/fr/expertises.html",
+        "clients": "https://www.pwc.fr/fr/cas-clients.html",
+        "about": "https://www.pwc.fr/fr/publications/histoires-d-ia.html",
+        "team": "https://www.pwc.fr/fr/publications/series/priorites-des-directions-financieres.html"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.pwc.fr/fr/contactez-nous.html",
+            "text": "Contactez-nous",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.pwc.fr/fr/expertises.html",
+            "text": "Expertises",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.pwc.fr/fr/cas-clients.html",
+            "text": "Cas clients",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.pwc.fr/fr/publications/histoires-d-ia.html",
+            "text": "Histoires d'IA",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.pwc.fr/fr/publications/series/priorites-des-directions-financieres.html",
+            "text": "Les nouvelles priorités des directions financières en 2026",
+            "score": 1.0,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_pwc_fr.html"
+}

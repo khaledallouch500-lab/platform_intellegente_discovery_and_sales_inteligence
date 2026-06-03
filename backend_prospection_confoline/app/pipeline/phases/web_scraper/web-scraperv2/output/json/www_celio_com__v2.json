@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_celio_com_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_celio_com__services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_celio_com__contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_celio_com__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_celio_com__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_celio_com__clients.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "services": "https://www.celio.com/fr-fr/bons-plans.html",
+        "contact": "https://www.celio.com/fr-fr/c/saisonniers-je-cherche-une-tenue-de-bureau-decontractee",
+        "about": "https://www.celio.com/fr-fr/p/t-shirt-regular-col-rond-100-coton-long---blanc/1125262.html",
+        "team": "https://www.celio.com/fr-fr/p/chemisette-boxy-crop-rayee-100-coton---bleu/1193218.html",
+        "clients": "https://www.celio.com/fr-fr/femme"
+    },
+    "scored_navigation": {
+        "services": {
+            "url": "https://www.celio.com/fr-fr/bons-plans.html",
+            "text": "Les offres",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://www.celio.com/fr-fr/c/saisonniers-je-cherche-une-tenue-de-bureau-decontractee",
+            "text": "Je cherche une tenue de bureau décontractée",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.celio.com/fr-fr/p/t-shirt-regular-col-rond-100-coton-long---blanc/1125262.html",
+            "text": "T-shirts +/- 4cm",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.celio.com/fr-fr/p/chemisette-boxy-crop-rayee-100-coton---bleu/1193218.html",
+            "text": "",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.celio.com/fr-fr/femme",
+            "text": "women",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_celio_com_.html"
+}

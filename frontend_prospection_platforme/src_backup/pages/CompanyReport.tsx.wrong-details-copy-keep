@@ -1,0 +1,725 @@
+﻿import React from "react";
+import {
+  Alert,
+  Box,
+  Button,
+  Card,
+  CardContent,
+  Chip,
+  CircularProgress,
+  Divider,
+  LinearProgress,
+  Stack,
+  Typography,
+} from "@mui/material";
+import { GridLegacy as Grid } from "@mui/material";
+import ArrowBackIcon from "@mui/icons-material/ArrowBack";
+import InsightsIcon from "@mui/icons-material/Insights";
+import RocketLaunchIcon from "@mui/icons-material/RocketLaunch";
+import OpenInNewIcon from "@mui/icons-material/OpenInNew";
+import LinkedInIcon from "@mui/icons-material/LinkedIn";
+import EmailIcon from "@mui/icons-material/Email";
+import PhoneIcon from "@mui/icons-material/Phone";
+import PublicIcon from "@mui/icons-material/Public";
+import BusinessIcon from "@mui/icons-material/Business";
+import SignalCellularAltIcon from "@mui/icons-material/SignalCellularAlt";
+import VerifiedIcon from "@mui/icons-material/Verified";
+import WarningAmberIcon from "@mui/icons-material/WarningAmber";
+import EmojiObjectsIcon from "@mui/icons-material/EmojiObjects";
+import WorkspacePremiumIcon from "@mui/icons-material/WorkspacePremium";
+import CalendarTodayIcon from "@mui/icons-material/CalendarToday";
+import TaskAltIcon from "@mui/icons-material/TaskAlt";
+import BookmarkAddIcon from "@mui/icons-material/BookmarkAdd";
+import TravelExploreIcon from "@mui/icons-material/TravelExplore";
+import TrendingUpIcon from "@mui/icons-material/TrendingUp";
+import CategoryIcon from "@mui/icons-material/Category";
+import { useNavigate, useParams } from "react-router-dom";
+import { prospectsService } from "../services/prospects.service";
+import type { Prospect } from "../types/Prospect";
+
+const C = {
+  bg: "#F5F7FB",
+  panel: "#FFFFFF",
+  panel2: "#F8FAFC",
+  border: "rgba(15,23,42,0.09)",
+  borderStrong: "rgba(15,23,42,0.15)",
+  text: "#0F172A",
+  muted: "#64748B",
+  mutedLight: "#94A3B8",
+  blue: "#6254E8",
+  violet: "#8B5CF6",
+  blueLight: "rgba(98,84,232,0.08)",
+  violetLight: "rgba(139,92,246,0.08)",
+  green: "#10B981",
+  amber: "#F59E0B",
+  red: "#EF4444",
+  teal: "#14B8A6",
+  hot: "#EF4444",
+  hotBg: "rgba(239,68,68,0.10)",
+  hotBorder: "rgba(239,68,68,0.30)",
+  warm: "#F59E0B",
+  warmBg: "rgba(245,158,11,0.10)",
+  warmBorder: "rgba(245,158,11,0.30)",
+  cold: "#64748B",
+  coldBg: "rgba(100,116,139,0.10)",
+  coldBorder: "rgba(100,116,139,0.25)",
+};
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === "object" && value !== null && !Array.isArray(value);
+}
+
+function safeText(value: unknown): string {
+  if (value === null || value === undefined || value === "") return "â€”";
+  if (["string", "number", "boolean"].includes(typeof value)) return String(value);
+  if (Array.isArray(value)) return value.map(safeText).filter((v) => v && v !== "â€”").join(", ") || "â€”";
+  if (isRecord(value)) {
+    const direct = value.nom ?? value.name ?? value.label ?? value.title ?? value.categorie;
+    if (direct !== undefined && direct !== null && direct !== "") return safeText(direct);
+    try {
+      return JSON.stringify(value);
+    } catch {
+      return "â€”";
+    }
+  }
+  return String(value);
+}
+
+function hasValue(value: unknown): boolean {
+  return safeText(value) !== "â€”";
+}
+
+function getScore(p: Prospect) {
+  return Number(p.final_score ?? p.score ?? 0);
+}
+
+function getLabelTokens(label?: string) {
+  const normalized = String(label ?? "COLD").toUpperCase();
+  if (normalized === "HOT") return { color: C.hot, bg: C.hotBg, border: C.hotBorder, emoji: "ðŸ”¥" };
+  if (normalized === "WARM") return { color: C.warm, bg: C.warmBg, border: C.warmBorder, emoji: "â˜€ï¸" };
+  return { color: C.cold, bg: C.coldBg, border: C.coldBorder, emoji: "â„ï¸" };
+}
+
+function getScoreColor(score: number) {
+  if (score >= 75) return C.red;
+  if (score >= 45) return C.amber;
+  return C.muted;
+}
+
+function initials(name?: string) {
+  const value = safeText(name);
+  if (value === "â€”") return "?";
+  return value
+    .split(" ")
+    .map((w) => w[0])
+    .join("")
+    .toUpperCase()
+    .slice(0, 2);
+}
+
+function formatDate(iso?: string | null) {
+  if (!iso) return "â€”";
+  try {
+    const date = new Date(iso);
+    if (Number.isNaN(date.getTime())) return safeText(iso);
+    return new Intl.DateTimeFormat("fr-FR", {
+      day: "2-digit",
+      month: "short",
+      year: "numeric",
+      hour: "2-digit",
+      minute: "2-digit",
+    }).format(date);
+  } catch {
+    return safeText(iso);
+  }
+}
+
+function safeUrl(url?: unknown) {
+  const value = safeText(url);
+  if (value === "â€”") return null;
+  try {
+    const normalized = value.startsWith("http") ? value : `https://${value}`;
+    new URL(normalized);
+    return normalized;
+  } catch {
+    return null;
+  }
+}
+
+function SectionTitle({ icon, children }: { icon?: React.ReactNode; children: React.ReactNode }) {
+  return (
+    <Stack direction="row" alignItems="center" spacing={1} sx={{ mb: 2 }}>
+      {icon && (
+        <Box
+          sx={{
+            width: 30,
+            height: 30,
+            borderRadius: "8px",
+            bgcolor: C.blueLight,
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            color: C.blue,
+            "& svg": { fontSize: 16 },
+          }}
+        >
+          {icon}
+        </Box>
+      )}
+      <Typography
+        component="div"
+        sx={{
+          fontSize: 13,
+          fontWeight: 800,
+          letterSpacing: "0.07em",
+          textTransform: "uppercase",
+          color: C.muted,
+          fontFamily: "monospace",
+        }}
+      >
+        {children}
+      </Typography>
+    </Stack>
+  );
+}
+
+function KpiCard({
+  label,
+  value,
+  sub,
+  color,
+  icon,
+  progress,
+}: {
+  label: string;
+  value: React.ReactNode;
+  sub?: string;
+  color: string;
+  icon?: React.ReactNode;
+  progress?: number;
+}) {
+  return (
+    <Card
+      sx={{
+        height: "100%",
+        borderRadius: "16px",
+        bgcolor: C.panel,
+        border: `1px solid ${C.border}`,
+        boxShadow: "0 2px 12px rgba(15,23,42,0.05)",
+        transition: "box-shadow 0.2s",
+        "&:hover": { boxShadow: "0 6px 24px rgba(15,23,42,0.10)" },
+      }}
+    >
+      <CardContent sx={{ p: "20px !important" }}>
+        <Stack direction="row" justifyContent="space-between" alignItems="flex-start">
+          <Typography
+            component="div"
+            sx={{
+              fontFamily: "monospace",
+              fontSize: 10,
+              letterSpacing: "0.1em",
+              textTransform: "uppercase",
+              color: C.mutedLight,
+              fontWeight: 700,
+              lineHeight: 1.6,
+            }}
+          >
+            {label}
+          </Typography>
+          <Box
+            sx={{
+              width: 32,
+              height: 32,
+              borderRadius: "8px",
+              bgcolor: `${color}14`,
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              color,
+              "& svg": { fontSize: 17 },
+              flexShrink: 0,
+            }}
+          >
+            {icon}
+          </Box>
+        </Stack>
+
+        <Box sx={{ fontSize: 30, fontWeight: 900, color, lineHeight: 1.1, mt: 1, letterSpacing: "-0.02em" }}>
+          {value}
+        </Box>
+
+        {sub && <Typography component="div" sx={{ mt: 0.6, fontSize: 11.5, color: C.muted }}>{sub}</Typography>}
+
+        {typeof progress === "number" && (
+          <LinearProgress
+            variant="determinate"
+            value={Math.max(0, Math.min(100, progress))}
+            sx={{
+              mt: 1.5,
+              height: 4,
+              borderRadius: 10,
+              bgcolor: `${color}18`,
+              "& .MuiLinearProgress-bar": { bgcolor: color, borderRadius: 10 },
+            }}
+          />
+        )}
+      </CardContent>
+    </Card>
+  );
+}
+
+function InfoRow({ label, value, link }: { label: string; value?: React.ReactNode; link?: unknown }) {
+  const url = safeUrl(link);
+  return (
+    <Stack
+      direction="row"
+      justifyContent="space-between"
+      alignItems="center"
+      spacing={2}
+      sx={{ py: 1.1, borderBottom: `1px solid ${C.border}`, "&:last-child": { borderBottom: "none" } }}
+    >
+      <Typography
+        component="div"
+        sx={{
+          fontFamily: "monospace",
+          fontSize: 10,
+          letterSpacing: "0.08em",
+          textTransform: "uppercase",
+          color: C.mutedLight,
+          fontWeight: 700,
+          flexShrink: 0,
+        }}
+      >
+        {label}
+      </Typography>
+      {url ? (
+        <Box
+          component="a"
+          href={url}
+          target="_blank"
+          rel="noopener noreferrer"
+          sx={{
+            color: C.blue,
+            fontSize: 12.5,
+            fontWeight: 700,
+            textAlign: "right",
+            textDecoration: "none",
+            display: "flex",
+            alignItems: "center",
+            gap: 0.4,
+            "&:hover": { textDecoration: "underline" },
+            wordBreak: "break-all",
+          }}
+        >
+          {value || safeText(link)}
+          <OpenInNewIcon sx={{ fontSize: 12 }} />
+        </Box>
+      ) : (
+        <Box sx={{ color: value ? C.text : C.mutedLight, fontSize: 12.5, textAlign: "right", fontWeight: value ? 700 : 400 }}>
+          {value || "â€”"}
+        </Box>
+      )}
+    </Stack>
+  );
+}
+
+function ActionButton({
+  label,
+  icon,
+  onClick,
+}: {
+  label: string;
+  icon: React.ReactNode;
+  onClick: () => void;
+}) {
+  return (
+    <Button
+      fullWidth
+      variant="outlined"
+      startIcon={icon}
+      onClick={onClick}
+      sx={{
+        borderRadius: "12px",
+        py: 1.1,
+        fontWeight: 800,
+        fontSize: 13,
+        justifyContent: "flex-start",
+        color: C.text,
+        borderColor: C.border,
+        bgcolor: C.panel,
+        "&:hover": { bgcolor: C.panel2, borderColor: C.borderStrong },
+      }}
+    >
+      {label}
+    </Button>
+  );
+}
+
+function LoadingState() {
+  return (
+    <Box sx={{ minHeight: "60vh", display: "flex", alignItems: "center", justifyContent: "center" }}>
+      <Stack alignItems="center" spacing={2.5}>
+        <Box sx={{ width: 64, height: 64, borderRadius: "18px", bgcolor: C.blueLight, display: "flex", alignItems: "center", justifyContent: "center" }}>
+          <CircularProgress size={28} sx={{ color: C.blue }} />
+        </Box>
+        <Typography component="div" sx={{ color: C.muted, fontWeight: 600 }}>Loading prospect intelligence...</Typography>
+      </Stack>
+    </Box>
+  );
+}
+
+function ErrorState({ message, onRetry, onBack }: { message: string; onRetry: () => void; onBack: () => void }) {
+  return (
+    <Box sx={{ p: 4, maxWidth: 500, mx: "auto", textAlign: "center" }}>
+      <Box sx={{ width: 64, height: 64, borderRadius: "18px", bgcolor: "rgba(239,68,68,0.10)", display: "flex", alignItems: "center", justifyContent: "center", mx: "auto", mb: 3 }}>
+        <WarningAmberIcon sx={{ color: C.red, fontSize: 28 }} />
+      </Box>
+      <Typography component="div" sx={{ fontWeight: 800, fontSize: 18, mb: 1 }}>Unable to load prospect</Typography>
+      <Typography component="div" sx={{ color: C.muted, mb: 3 }}>{safeText(message)}</Typography>
+      <Stack direction="row" spacing={1.5} justifyContent="center">
+        <Button variant="outlined" startIcon={<ArrowBackIcon />} onClick={onBack} sx={{ borderRadius: "10px", borderColor: C.border, color: C.text }}>
+          Back to Prospects
+        </Button>
+        <Button variant="contained" onClick={onRetry} sx={{ borderRadius: "10px", bgcolor: C.blue, "&:hover": { bgcolor: "#5547D8" } }}>
+          Retry
+        </Button>
+      </Stack>
+    </Box>
+  );
+}
+
+function EmptyState({ onBack }: { onBack: () => void }) {
+  return (
+    <Box sx={{ p: 4, maxWidth: 500, mx: "auto", textAlign: "center" }}>
+      <Box sx={{ width: 64, height: 64, borderRadius: "18px", bgcolor: C.blueLight, display: "flex", alignItems: "center", justifyContent: "center", mx: "auto", mb: 3 }}>
+        <BusinessIcon sx={{ color: C.blue, fontSize: 28 }} />
+      </Box>
+      <Typography component="div" sx={{ fontWeight: 800, fontSize: 18, mb: 1 }}>Prospect not found</Typography>
+      <Typography component="div" sx={{ color: C.muted, mb: 3 }}>This prospect does not exist or has been removed.</Typography>
+      <Button variant="contained" startIcon={<ArrowBackIcon />} onClick={onBack} sx={{ borderRadius: "10px", bgcolor: C.blue, "&:hover": { bgcolor: "#5547D8" } }}>
+        Back to Prospects
+      </Button>
+    </Box>
+  );
+}
+
+export default function ProspectDetails() {
+  const navigate = useNavigate();
+  const { id } = useParams<{ id: string }>();
+
+  const [prospect, setProspect] = React.useState<Prospect | null>(null);
+  const [loading, setLoading] = React.useState(true);
+  const [error, setError] = React.useState<string | null>(null);
+
+  const loadProspect = React.useCallback(async () => {
+    if (!id) return;
+    setLoading(true);
+    setError(null);
+    try {
+      const data = await prospectsService.getById(id);
+      setProspect(data ?? null);
+    } catch (e: unknown) {
+      setError(e instanceof Error ? e.message : "Failed to load prospect data.");
+    } finally {
+      setLoading(false);
+    }
+  }, [id]);
+
+  React.useEffect(() => {
+    loadProspect();
+  }, [loadProspect]);
+
+  if (loading) return <LoadingState />;
+  if (error) return <ErrorState message={error} onRetry={loadProspect} onBack={() => navigate("/prospects")} />;
+  if (!prospect) return <EmptyState onBack={() => navigate("/prospects")} />;
+
+  const score = getScore(prospect);
+  const scoreRounded = Math.round(score);
+  const label = String(prospect.label || prospect.stage || "COLD").toUpperCase();
+  const labelTokens = getLabelTokens(label);
+  const scoreColor = getScoreColor(score);
+  const confidence = Number(prospect.confidence_factor ?? 0);
+  const confidencePct = Math.round(confidence * 100);
+  const companyName = safeText(prospect.company || prospect.name);
+  const reportPath = prospect.company_id ? `/company/${prospect.company_id}/report` : "/reports";
+
+  const decisionData = (() => {
+    if (label === "HOT") {
+      return {
+        headline: "Immediate outreach recommended",
+        detail: "This prospect shows strong engagement signals and a high fit score. Prioritize contact and prepare a tailored pitch from the full report.",
+        color: C.hot,
+        bg: C.hotBg,
+        border: C.hotBorder,
+        icon: "ðŸ”¥",
+        badge: "HIGH PRIORITY",
+      };
+    }
+    if (label === "WARM") {
+      return {
+        headline: "Promising target â€” review before outreach",
+        detail: "This account has commercial potential. Review the complete report and prepare a focused approach before contact.",
+        color: C.warm,
+        bg: C.warmBg,
+        border: C.warmBorder,
+        icon: "â˜€ï¸",
+        badge: "TO QUALIFY",
+      };
+    }
+    return {
+      headline: "Monitor or enrich before action",
+      detail: "This prospect is not a top priority yet. It may need better data coverage or a later review before outreach.",
+      color: C.cold,
+      bg: C.coldBg,
+      border: C.coldBorder,
+      icon: "â„ï¸",
+      badge: "LOW PRIORITY",
+    };
+  })();
+
+  return (
+    <Box sx={{ bgcolor: C.bg, minHeight: "100vh", pb: 6 }}>
+      <Stack
+        direction={{ xs: "column", sm: "row" }}
+        justifyContent="space-between"
+        alignItems={{ xs: "flex-start", sm: "center" }}
+        spacing={1.5}
+        sx={{ mb: 3 }}
+      >
+        <Button
+          startIcon={<ArrowBackIcon />}
+          onClick={() => navigate("/prospects")}
+          sx={{ color: C.muted, fontWeight: 700, fontSize: 13, "&:hover": { color: C.text, bgcolor: C.border }, borderRadius: "10px", px: 1.5 }}
+        >
+          Back to Prospects
+        </Button>
+
+        <Stack direction="row" spacing={1} flexWrap="wrap" useFlexGap>
+          <Button
+            variant="outlined"
+            startIcon={<RocketLaunchIcon />}
+            onClick={() => navigate("/new-discovery")}
+            sx={{ borderRadius: "10px", fontWeight: 700, fontSize: 13, color: C.text, borderColor: C.border, "&:hover": { bgcolor: C.panel, borderColor: C.borderStrong } }}
+          >
+            New Discovery
+          </Button>
+          <Button
+            variant="contained"
+            startIcon={<InsightsIcon />}
+            onClick={() => navigate(reportPath)}
+            disabled={!prospect.company_id}
+            sx={{ borderRadius: "10px", fontWeight: 900, fontSize: 13, bgcolor: C.blue, boxShadow: "0 8px 24px rgba(98,84,232,0.25)", "&:hover": { bgcolor: "#5547D8", boxShadow: "0 12px 32px rgba(98,84,232,0.35)" } }}
+          >
+            Open Full Report
+          </Button>
+        </Stack>
+      </Stack>
+
+      <Card sx={{ borderRadius: "20px", overflow: "hidden", border: `1px solid ${C.border}`, boxShadow: "0 8px 40px rgba(15,23,42,0.08)", mb: 3 }}>
+        <Box
+          sx={{
+            p: { xs: 3, md: 4.5 },
+            background: "linear-gradient(135deg, #FFFFFF 0%, #F8FAFC 40%, #EEF2FF 100%)",
+            borderBottom: `1px solid ${C.border}`,
+            position: "relative",
+            overflow: "hidden",
+            "&::before": { content: '""', position: "absolute", top: -80, right: -80, width: 300, height: 300, borderRadius: "50%", background: "radial-gradient(circle, rgba(98,84,232,0.07) 0%, transparent 70%)", pointerEvents: "none" },
+          }}
+        >
+          <Grid container spacing={3} alignItems="center">
+            <Grid item xs={12} md={8}>
+              <Stack direction="row" spacing={2.5} alignItems="center">
+                <Box
+                  sx={{
+                    width: { xs: 56, md: 72 },
+                    height: { xs: 56, md: 72 },
+                    borderRadius: "18px",
+                    background: "linear-gradient(135deg, rgba(98,84,232,0.12), rgba(139,92,246,0.12))",
+                    border: "1.5px solid rgba(98,84,232,0.25)",
+                    color: C.blue,
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    fontFamily: "monospace",
+                    fontWeight: 900,
+                    fontSize: { xs: 18, md: 22 },
+                    boxShadow: "0 8px 24px rgba(98,84,232,0.15)",
+                    flexShrink: 0,
+                    letterSpacing: "-0.02em",
+                  }}
+                >
+                  {initials(companyName)}
+                </Box>
+
+                <Box flex={1} minWidth={0}>
+                  <Stack direction="row" spacing={1} alignItems="center" sx={{ mb: 0.8 }} flexWrap="wrap" useFlexGap>
+                    <Chip
+                      label={`${labelTokens.emoji} ${label}`}
+                      size="small"
+                      sx={{ bgcolor: labelTokens.bg, color: labelTokens.color, border: `1px solid ${labelTokens.border}`, fontWeight: 900, fontFamily: "monospace", fontSize: 11, letterSpacing: "0.06em", height: 22 }}
+                    />
+                    {hasValue(prospect.priority_rank) && (
+                      <Chip
+                        label={`RANK #${safeText(prospect.priority_rank)}`}
+                        size="small"
+                        sx={{ bgcolor: "rgba(98,84,232,0.08)", color: C.blue, border: "1px solid rgba(98,84,232,0.22)", fontWeight: 900, fontFamily: "monospace", fontSize: 11, height: 22 }}
+                      />
+                    )}
+                  </Stack>
+
+                  <Typography component="h1" sx={{ fontSize: { xs: 24, md: 34 }, fontWeight: 950, letterSpacing: "-0.04em", lineHeight: 1.1, color: C.text, mb: 0.5 }}>
+                    {companyName}
+                  </Typography>
+
+                  <Typography component="div" sx={{ color: C.muted, fontSize: 13.5, mb: 1.2 }}>
+                    {[prospect.country, prospect.sector || prospect.industry, prospect.employee_bucket].map(safeText).filter((v) => v !== "â€”").join(" Â· ") || "Incomplete company profile"}
+                  </Typography>
+
+                  <Stack direction="row" spacing={0.8} flexWrap="wrap" useFlexGap>
+                    {hasValue(prospect.cluster_label) && (
+                      <Chip label={safeText(prospect.cluster_label)} size="small" sx={{ bgcolor: C.violetLight, color: C.violet, border: "1px solid rgba(139,92,246,0.25)", fontWeight: 700, fontSize: 11, height: 22 }} />
+                    )}
+                    {hasValue(prospect.recommended_service) && (
+                      <Chip
+                        label={safeText(prospect.recommended_service)}
+                        size="small"
+                        icon={<WorkspacePremiumIcon sx={{ fontSize: "12px !important", ml: "6px !important" }} />}
+                        sx={{ bgcolor: C.blueLight, color: C.blue, border: "1px solid rgba(98,84,232,0.20)", fontWeight: 700, fontSize: 11, height: 22 }}
+                      />
+                    )}
+                    {prospect.computed_at && (
+                      <Chip
+                        label={`Analyzed ${formatDate(prospect.computed_at)}`}
+                        size="small"
+                        icon={<CalendarTodayIcon sx={{ fontSize: "11px !important", ml: "6px !important" }} />}
+                        sx={{ bgcolor: C.panel2, color: C.mutedLight, border: `1px solid ${C.border}`, fontSize: 11, height: 22 }}
+                      />
+                    )}
+                  </Stack>
+                </Box>
+              </Stack>
+            </Grid>
+
+            <Grid item xs={12} md={4}>
+              <Stack alignItems={{ xs: "flex-start", md: "flex-end" }}>
+                <Box sx={{ p: 2.5, borderRadius: "16px", border: `1.5px solid ${scoreColor}30`, bgcolor: `${scoreColor}08`, textAlign: { xs: "left", md: "right" }, minWidth: 160 }}>
+                  <Typography component="div" sx={{ fontFamily: "monospace", fontSize: 10, letterSpacing: "0.12em", textTransform: "uppercase", color: C.mutedLight, fontWeight: 700, mb: 0.5 }}>
+                    Intelligence Score
+                  </Typography>
+                  <Box sx={{ fontSize: { xs: 60, md: 72 }, fontWeight: 950, color: scoreColor, lineHeight: 0.9, letterSpacing: "-0.04em" }}>
+                    {scoreRounded}
+                    <Box component="span" sx={{ fontSize: 20, color: C.mutedLight, ml: 0.5, fontWeight: 700 }}>
+                      /100
+                    </Box>
+                  </Box>
+                  <Typography component="div" sx={{ mt: 1, fontSize: 12, color: confidencePct >= 70 ? C.green : C.muted, fontFamily: "monospace", fontWeight: 700 }}>
+                    CF {confidence.toFixed(2)} Â· {confidencePct >= 70 ? "High confidence" : confidencePct >= 40 ? "Partial data" : "Low confidence"}
+                  </Typography>
+                </Box>
+              </Stack>
+            </Grid>
+          </Grid>
+        </Box>
+
+        <Box sx={{ px: { xs: 3, md: 4.5 }, py: 2.5, bgcolor: decisionData.bg, borderBottom: `1px solid ${decisionData.border}` }}>
+          <Stack direction={{ xs: "column", sm: "row" }} alignItems={{ xs: "flex-start", sm: "center" }} justifyContent="space-between" spacing={2}>
+            <Stack direction="row" spacing={1.5} alignItems="center">
+              <Typography component="div" sx={{ fontSize: 22 }}>{decisionData.icon}</Typography>
+              <Box>
+                <Chip label={decisionData.badge} size="small" sx={{ bgcolor: `${decisionData.color}20`, color: decisionData.color, border: `1px solid ${decisionData.border}`, fontFamily: "monospace", fontWeight: 900, fontSize: 10, letterSpacing: "0.08em", height: 20, mb: 0.6 }} />
+                <Typography component="div" sx={{ fontWeight: 800, fontSize: 15, color: decisionData.color }}>{decisionData.headline}</Typography>
+                <Typography component="div" sx={{ fontSize: 13, color: C.muted, mt: 0.3 }}>{decisionData.detail}</Typography>
+              </Box>
+            </Stack>
+          </Stack>
+        </Box>
+      </Card>
+
+      
+
+      <Grid container spacing={3}>
+        <Grid item xs={12} md={7}>
+          <Card sx={{ borderRadius: "16px", border: `1px solid ${C.border}`, boxShadow: "0 2px 12px rgba(15,23,42,0.05)", height: "100%" }}>
+            <CardContent sx={{ p: "24px !important" }}>
+              <SectionTitle icon={<BusinessIcon />}>Prospect Snapshot</SectionTitle>
+              <InfoRow label="Country" value={safeText(prospect.country)} />
+              <InfoRow label="Sector" value={safeText(prospect.sector || prospect.industry)} />
+              <InfoRow label="Employees" value={safeText(prospect.employee_bucket)} />
+              <InfoRow label="Cluster" value={safeText(prospect.cluster_label)} />
+              <InfoRow label="Priority Rank" value={hasValue(prospect.priority_rank) ? `#${safeText(prospect.priority_rank)}` : "â€”"} />
+              <InfoRow label="Recommended" value={safeText(prospect.recommended_service)} />
+              <Divider sx={{ my: 1.5, borderColor: C.border }} />
+              {hasValue(prospect.email) && (
+                <InfoRow
+                  label="Email"
+                  value={
+                    <Stack direction="row" spacing={0.5} alignItems="center" component="a" href={`mailto:${safeText(prospect.email)}`} sx={{ color: C.blue, textDecoration: "none", "&:hover": { textDecoration: "underline" } }}>
+                      <EmailIcon sx={{ fontSize: 13 }} />
+                      <Box component="span">{safeText(prospect.email)}</Box>
+                    </Stack>
+                  }
+                />
+              )}
+              {hasValue(prospect.phone) && (
+                <InfoRow
+                  label="Phone"
+                  value={
+                    <Stack direction="row" spacing={0.5} alignItems="center" component="a" href={`tel:${safeText(prospect.phone)}`} sx={{ color: C.blue, textDecoration: "none", "&:hover": { textDecoration: "underline" } }}>
+                      <PhoneIcon sx={{ fontSize: 13 }} />
+                      <Box component="span">{safeText(prospect.phone)}</Box>
+                    </Stack>
+                  }
+                />
+              )}
+              {hasValue(prospect.website) && (
+                <InfoRow
+                  label="Website"
+                  value={
+                    <Stack direction="row" spacing={0.4} alignItems="center">
+                      <PublicIcon sx={{ fontSize: 12 }} />
+                      <Box component="span">{safeText(prospect.website).replace(/^https?:\/\//, "").replace(/\/$/, "")}</Box>
+                    </Stack>
+                  }
+                  link={prospect.website}
+                />
+              )}
+              {hasValue(prospect.linkedin_url) && (
+                <InfoRow
+                  label="LinkedIn"
+                  value={
+                    <Stack direction="row" spacing={0.4} alignItems="center">
+                      <LinkedInIcon sx={{ fontSize: 12 }} />
+                      <Box component="span">View Profile</Box>
+                    </Stack>
+                  }
+                  link={prospect.linkedin_url}
+                />
+              )}
+              {prospect.computed_at && (
+                <>
+                  <Divider sx={{ my: 1.5, borderColor: C.border }} />
+                  <InfoRow label="Analyzed" value={formatDate(prospect.computed_at)} />
+                </>
+              )}
+            </CardContent>
+          </Card>
+        </Grid>
+
+        <Grid item xs={12} md={5}>
+          <Card sx={{ borderRadius: "16px", border: `1px solid ${C.border}`, boxShadow: "0 2px 12px rgba(15,23,42,0.05)", height: "100%" }}>
+            <CardContent sx={{ p: "24px !important" }}>
+              <SectionTitle icon={<CategoryIcon />}>Quick Actions</SectionTitle>
+              <Stack spacing={1.2}>
+                <ActionButton label="Add to Watchlist" icon={<BookmarkAddIcon />} onClick={() => navigate("/watchlist")} />
+                <ActionButton label="Create Task" icon={<TaskAltIcon />} onClick={() => navigate("/tasks")} />
+                <ActionButton label="Launch Similar Discovery" icon={<TravelExploreIcon />} onClick={() => navigate("/new-discovery")} />
+                <ActionButton label="Back to Prospects" icon={<ArrowBackIcon />} onClick={() => navigate("/prospects")} />
+              </Stack>
+            </CardContent>
+          </Card>
+        </Grid>
+      </Grid>
+    </Box>
+  );
+}
+

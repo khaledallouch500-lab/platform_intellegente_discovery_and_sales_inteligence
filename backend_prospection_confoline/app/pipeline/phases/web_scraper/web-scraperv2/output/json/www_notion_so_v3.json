@@ -1,0 +1,50 @@
+{
+    "company_name": "NOTION",
+    "services": [
+        "AI tools for work",
+        "Agents",
+        "Automate busywork",
+        "AI Meeting Notes",
+        "Enterprise Search",
+        "Find answers instantly",
+        "Knowledge Base",
+        "Centralize your knowledge",
+        "Docs",
+        "Simple and powerful",
+        "Projects",
+        "Manage any project",
+        "Integrations",
+        "Connect your apps",
+        "Security"
+    ],
+    "clients": [
+        "Nvidia",
+        "Volvo",
+        "L'Oreal",
+        "Discord",
+        "Lovable",
+        "1Password",
+        "Affirm",
+        "Riot Games"
+    ],
+    "technologies": [
+        "Notion App",
+        "Slack"
+    ],
+    "founded_year": null,
+    "company_size": null,
+    "linkedin_url": "https://www.linkedin.com/company/notionhq",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "logo_url": null,
+    "address": null,
+    "country": "France",
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_notion_so.md"
+    ],
+    "region": "Europe",
+    "scored_navigation": {},
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.notion.so"
+}

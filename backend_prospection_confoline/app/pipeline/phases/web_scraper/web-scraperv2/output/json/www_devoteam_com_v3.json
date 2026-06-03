@@ -1,0 +1,99 @@
+{
+    "company_name": "Devoteam",
+    "services": [
+        "AI-Driven Tech Consulting",
+        "Cloud Native Architecture",
+        "Cloud Managed Services",
+        "Cybersecurity",
+        "Data",
+        "Sustainable IT",
+        "AI-driven transformation",
+        "Tech for People",
+        "#TechforPeople Programme",
+        "Pro Bono Work projects",
+        "#TechforPeople Labs",
+        "self-service portal",
+        "AI consulting services"
+    ],
+    "clients": [
+        "Collibra",
+        "Bouygues Telecom",
+        "Coca-Cola HBC",
+        "SEDE Veolia",
+        "Randstad Group Belgium",
+        "Société Générale",
+        "Strawberry",
+        "Husqvarna",
+        "Longchamp",
+        "Dymo"
+    ],
+    "technologies": [
+        "AWS",
+        "Google Cloud",
+        "Microsoft",
+        "ServiceNow",
+        "Gen AI",
+        "IOT",
+        "BigQuery",
+        "Artificial Intelligence (AI)",
+        "smart ops",
+        "NVIDIA",
+        "Agentic AI Accelerators",
+        "Agent Labs",
+        "MLOps Foundations",
+        "Document Intelligence Platforms",
+        "Gemini"
+    ],
+    "founded_year": null,
+    "company_size": 0,
+    "logo_url": "https://www.devoteam.com/wp-content/themes/lsac-devoteam/assets/images/logo-white.svg",
+    "_source_page": "welcome",
+    "email": "id.dt.sales@devoteam.com",
+    "phone": "+33 1 41 49 48 48",
+    "linkedin_url": null,
+    "address": "73 rue Anatole France, 92300 Levallois Perret France +33 1 41 49 48 48 ?Map it <ht",
+    "country": "France",
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_devoteam_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_devoteam_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_devoteam_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_devoteam_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_devoteam_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_devoteam_com_contact.md"
+    ],
+    "scored_navigation": {
+        "about": {
+            "url": "https://www.devoteam.com/about-us",
+            "text": "Read more about us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.devoteam.com/devoteam-foundation",
+            "text": "Devoteam Foundation",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.devoteam.com/customer-workflows",
+            "text": "Customer workflows",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.devoteam.com/services/ai-ml",
+            "text": "Artificial Intelligence (AI)",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://www.devoteam.com/our-offices",
+            "text": "Our offices",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.devoteam.com",
+    "region": "Europe"
+}

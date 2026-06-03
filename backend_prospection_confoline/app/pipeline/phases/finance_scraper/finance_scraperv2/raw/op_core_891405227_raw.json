@@ -1,0 +1,746 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/op-core-891405227",
+    "scraped_at": "2026-03-31T16:37:59.882458+00:00",
+    "match_score": 20,
+    "match_detail": "ville commune +20",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "OP CORE(OPCORE)",
+    "main_bloc_pairs": {
+      "Adresse ": "14 RUE DU PRINTEMPS, 75017 PARIS",
+      "Activité ": "Traitement de données, hébergement et activités connexes",
+      "Effectif ": "Au moins 1 salarié",
+      "Création ": "18/11/2020",
+      "Dirigeant ": "Brindejonc De Bermingham Arnaud"
+    },
+    "siren_raw": "891 405 227",
+    "siret_raw": "891 405 227 00085",
+    "vat_raw": "FR92891405227",
+    "naf_raw": "9500J",
+    "capital_raw": "32 402 978,00 €",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Au moins 1 salarié",
+    "adresse_raw": "14 RUE DU PRINTEMPS, 75017 PARIS",
+    "activite_raw": "Traitement de données, hébergement et activités connexes"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "EXELMANS AUDIT",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "410962377",
+        "Depuis le 17/10/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"exelmans-audit-410962377\"> EXELMANS AUDIT </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"exelmans-audit-410962377\">410962377</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 17/10/2025 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px;"
+    },
+    {
+      "parts_raw": [
+        "Brindejonc De Bermingham Arnaud",
+        "Président",
+        "44 ans - 11/1981",
+        "Depuis le 01/09/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/arnaud_brindejonc de bermingham_1981-11\"> Brindejonc De Bermingham Arnaud </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span> 44 ans - 11/1981 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/09/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\""
+    },
+    {
+      "parts_raw": [
+        "DELOITTE & ASSOCIES",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "572028041",
+        "Depuis le 25/11/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"deloitte-associes-572028041\"> DELOITTE &amp; ASSOCIES </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"deloitte-associes-572028041\">572028041</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 25/11/2020 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"mar"
+    },
+    {
+      "parts_raw": [
+        "Lombardini Maxime",
+        "Ancien président",
+        "60 ans - 10/1965",
+        "Du 25/11/2020 au 05/12/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/maxime_lombardini_1965-10\"> Lombardini Maxime </a></div><span class=\"qualite\"> Ancien président </span><div class=\"age-siren\"><span> 60 ans - 10/1965 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 25/11/2020 au 05/12/2025 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><s"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n60,7M",
+      "CA (%)\n115",
+      "CA)\n80,9",
+      "CA)\n81,1",
+      "CA)\n-0,2",
+      "CA (j)\n0,7",
+      "CA (%)\n35,1",
+      "CA (%)\n44,4"
+    ],
+    "resultat_lines": [
+      "Résultat net\nEffectif",
+      "Résultat net (€)\n-5,01M",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n20,6M",
+      "EBITDA (%)\n34",
+      "EBITDA)\n9,3"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n31,7M",
+      "fonds propres (%)\n-15,8"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n193M",
+      "endettement (Gearing)\n6"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "OP CORE"
+      },
+      {
+        "year": "2023",
+        "context": "Création :"
+      },
+      {
+        "year": "2020",
+        "context": "Dirigeant :"
+      },
+      {
+        "year": "2020",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2020",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2024",
+        "context": "Nom commercial :"
+      },
+      {
+        "year": "2026",
+        "context": "Nom commercial :"
+      },
+      {
+        "year": "2025",
+        "context": "Nom commercial :"
+      },
+      {
+        "year": "2024",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2024",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2023",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2023",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2023",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2023",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2023",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2020",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2024",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "14 RUE DU PRINTEMPS, 75017 PARIS"
+        ],
+        [
+          "Activité :",
+          "Traitement de données, hébergement et activités connexes"
+        ],
+        [
+          "Effectif :",
+          "Au moins 1 salarié(donnée 2023)"
+        ],
+        [
+          "Création :",
+          "18/11/2020"
+        ],
+        [
+          "Dirigeant :",
+          "Brindejonc De Bermingham Arnaud"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "891 405 227"
+        ],
+        [
+          "SIRET (siège) :",
+          "891 405 227 00085"
+        ],
+        [
+          "Numéro LEI :",
+          "969500J2T47LZOS3N318"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR92891405227"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de PARIS , le 25/11/2020 )"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 25/11/2020)"
+        ],
+        [
+          "Numéro RCS :",
+          "891 405 227 R.C.S. Paris"
+        ],
+        [
+          "Capital social :",
+          "32 402 978,00 €"
+        ]
+      ],
+      "row_count": 9
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Exploitation de centres de données consistant principalement en la mise à disposition auprès de clients d'un espace physique dédié permettant d'héberger leurs équipements informatiques (serveurs) avec...Voir plus"
+        ],
+        [
+          "Code NAF ou APE :",
+          "63.11Z(Traitement de données, hébergement et activités connexes)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Services d'information"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collective :",
+          "Bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "60,7M",
+          "28,2M",
+          "",
+          ""
+        ],
+        [
+          "Marge brute (€)",
+          "60,7M",
+          "28,7M",
+          "",
+          ""
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "20,6M",
+          "11M",
+          "-2,62K",
+          "-2,99K"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "1,55M",
+          "7,13M",
+          "-2,62K",
+          "-2,99K"
+        ],
+        [
+          "Résultat net (€)",
+          "-5,01M",
+          "4,27M",
+          "-2,62K",
+          "-2,17K"
+        ],
+        [
+          "Croissance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "115",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Taux de marge brute (%)",
+          "100",
+          "102",
+          "",
+          ""
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "34",
+          "39,1",
+          "",
+          ""
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "2,6",
+          "25,3",
+          "",
+          ""
+        ],
+        [
+          "Gestion BFR",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "BFR (€)",
+          "13,4M",
+          "-29,6M",
+          "3,21K",
+          "5,83K"
+        ],
+        [
+          "BFR exploitation (€)",
+          "13,5M",
+          "-17,8M",
+          "-1,9K",
+          "-2,52K"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-27,5K",
+          "-11,8M",
+          "5,11K",
+          "8,35K"
+        ],
+        [
+          "BFR (j de CA)",
+          "80,9",
+          "-384",
+          "",
+          ""
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "81,1",
+          "-231",
+          "",
+          ""
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-0,2",
+          "-153",
+          "",
+          ""
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "81,1",
+          "294",
+          "",
+          ""
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "74",
+          "85,8",
+          "265",
+          "308"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "0,7",
+          "2",
+          "",
+          ""
+        ],
+        [
+          "Autonomie financière",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "21,3M",
+          "8,17M",
+          "-2,62K",
+          "-2,17K"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "35,1",
+          "29",
+          "",
+          ""
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "15,1M",
+          "-21,6M",
+          "3,21K",
+          "5,83K"
+        ],
+        [
+          "Couverture du BFR",
+          "1,1",
+          "0,7",
+          "1",
+          "1"
+        ],
+        [
+          "Trésorerie (€)",
+          "1,82M",
+          "7,99M",
+          "",
+          "0"
+        ],
+        [
+          "Dettes financières (€)",
+          "193M",
+          "23,2K",
+          "",
+          ""
+        ],
+        [
+          "Capacité de remboursement",
+          "9",
+          "-1",
+          "0",
+          "0"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "6",
+          "-0,2",
+          "0",
+          "0"
+        ],
+        [
+          "Autonomie financière (%)",
+          "13,4",
+          "37,5",
+          "62,9",
+          "69,8"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "9,3",
+          "-0,7",
+          "0",
+          "0"
+        ],
+        [
+          "Solvabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "205M",
+          "61M",
+          "1,9K",
+          "2,52K"
+        ],
+        [
+          "Liquidité générale",
+          "0,1",
+          "0,6",
+          "2,7",
+          "3,3"
+        ],
+        [
+          "Couverture des dettes",
+          "1,1",
+          "-7,3",
+          "",
+          ""
+        ],
+        [
+          "Fonds propres (€)",
+          "31,7M",
+          "36,7M",
+          "3,21K",
+          "5,83K"
+        ],
+        [
+          "Rentabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Marge nette (%)",
+          "-8,3",
+          "15,2",
+          "",
+          ""
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "-15,8",
+          "11,7",
+          "-81,5",
+          "-37,2"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "-2,1",
+          "4,4",
+          "-51,2",
+          "-25,9"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "26,9M",
+          "13,3M",
+          "-2,62K",
+          "-2,99K"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "44,4",
+          "47,1",
+          "",
+          ""
+        ],
+        [
+          "Structure d'activité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Effectif",
+          "69",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "5,58M",
+          "2,12M",
+          "",
+          ""
+        ],
+        [
+          "Salaires / CA (%)",
+          "9,2",
+          "7,5",
+          "",
+          ""
+        ],
+        [
+          "Impôts et taxes (€)",
+          "482K",
+          "156K",
+          "",
+          ""
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "0",
+          "0",
+          "",
+          ""
+        ]
+      ],
+      "row_count": 49
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Sites internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "14 RUE DU PRINTEMPS75017 PARIS"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n60,7M\n28,2M\nMarge brute (€)\n60,7M\n28,7M\nEBITDA - EBE (€)\n20,6M\n11M\n-2,62K\n-2,99K\nRésultat d'exploitation (€)\n1,55M\n7,13M\n-2,62K\n-2,99K\nRésultat net (€)\n-5,01M\n4,27M\n-2,62K\n-2,17K\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n115\nTaux de marge brute (%)\n100\n102\nTaux de marge d'EBITDA (%)\n34\n39,1\nTaux de marge opérationnelle (%)\n2,6\n25,3\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n13,4M\n-29,6M\n3,21K\n5,83K\nBFR exploitation (€)\n13,5M\n-17,8M\n-1,9K\n-2,52K\nBFR hors exploitation (€)\n-27,5K\n-11,8M\n5,11K\n8,35K\nBFR (j de CA)\n80,9\n-384\nBFR exploitation (j de CA)\n81,1\n-231\nBFR hors exploitation (j de CA)\n-0,2\n-153\nDélai de paiement clients (j)\n81,1\n294\nDélai de paiement fournisseurs (j)\n74\n85,8\n265\n308\nRatio des stocks / CA (j)\n0,7\n2\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n21,3M\n8,17M\n-2,62K\n-2,17K\nCapacité d'autofinancement / CA (%)\n35,1\n29\nFonds de roulement net global (€)\n15,1M\n-21,6M\n3,21K\n5,83K\nCouverture du BFR\n1,1\n0,7\n1\n1\nTrésorerie (€)\n1,82M\n7,99M\n0\nDettes financières (€)\n193M\n23,2K\nCapacité de remboursement\n9\n-1\n0\n0\nRatio d'endettement (Gearing)\n6\n-0,2\n0\n0\nAutonomie financière (%)\n13,4\n37,5\n62,9\n69,8\nTaux de levier (DFN/EBITDA)\n9,3\n-0,7\n0\n0\nSolvabilité\n2024\n2023\n2022\n2021\nÉtat des dettes à 1 an au plus (€)\n205M\n61M\n1,9K\n2,52K\nLiquidité générale\n0,1\n0,6\n2,7\n3,3\nCouverture des dettes\n1,1\n-7,3\nFonds propres (€)\n31,7M\n36,7M\n3,21K\n5,83K\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n-8,3\n15,2\nRentabilité sur fonds propres (%)\n-15,8\n11,7\n-81,5\n-37,2\nRentabilité économique (%)\n-2,1\n4,4\n-51,2\n-25,9\nValeur ajoutée (€)\n26,9M\n13,3M\n-2,62K\n-2,99K\nValeur ajoutée / CA (%)\n44,4\n47,1\nStructure d'activité\n2024\n2023\n2022\n2021\nEffectif\n69\nSalaires et charges sociales (€)\n5,58M\n2,12M\nSalaires / CA (%)\n9,2\n7,5\nImpôts et taxes (€)\n482K\n156K\nChiffre d'affaires à l'export (€)\n0\n0"
+    ],
+    "id_finances": "Finances de OP CORE\nChiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n60,7M\n28,2M\nMarge brute (€)\n60,7M\n28,7M\nEBITDA - EBE (€)\n20,6M\n11M\n-2,62K\n-2,99K\nRésultat d'exploitation (€)\n1,55M\n7,13M\n-2,62K\n-2,99K\nRésultat net (€)\n-5,01M\n4,27M\n-2,62K\n-2,17K\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n115\nTaux de marge brute (%)\n100\n102\nTaux de marge d'EBITDA (%)\n34\n39,1\nTaux de marge opérationnelle (%)\n2,6\n25,3\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n13,4M\n-29,6M\n3,21K\n5,83K\nBFR exploitation (€)\n13,5M\n-17,8M\n-1,9K\n-2,52K\nBFR hors exploitation (€)\n-27,5K\n-11,8M\n5,11K\n8,35K\nBFR (j de CA)\n80,9\n-384\nBFR exploitation (j de CA)\n81,1\n-231\nBFR hors exploitation (j de CA)\n-0,2\n-153\nDélai de paiement clients (j)\n81,1\n294\nDélai de paiement fournisseurs (j)\n74\n85,8\n265\n308\nRatio des stocks / CA (j)\n0,7\n2\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n21,3M\n8,17M\n-2,62K\n-2,17K\nCapacité d'autofinancement / CA (%)\n35,1\n29\nFonds de roulement net global (€)\n15,1M\n-21,6M\n3,21K\n5,83K\nCouverture du BFR\n1,1\n0,7\n1\n1\nTrésorerie (€)\n1,82M\n7,99M\n0\nDettes financières (€)\n193M\n23,2K\nCapacité de remboursement\n9\n-1\n0\n0\nRatio d'endettement (Gearing)\n6\n-0,2\n0\n0\nAutonomie financière (%)\n13,4\n37,5\n62,9\n69,8\nTaux de levier (DFN/EBITDA)\n9,3\n-0,7\n0\n0\nSolvabilité\n2024\n2023\n2022\n2021\nÉtat des dettes à 1 an au plus (€)\n205M\n61M\n1,9K\n2,52K\nLiquidité générale\n0,1\n0,6\n2,7\n3,3\nCouverture des dettes\n1,1\n-7,3\nFonds propres (€)\n31,7M\n36,7M\n3,21K\n5,83K\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n-8,3\n15,2\nRentabilité sur fonds propres (%)\n-15,8\n11,7\n-81,5\n-37,2\nRentabilité économique (%)\n-2,1\n4,4\n-51,2\n-25,9\nValeur ajoutée (€)\n26,9M\n13,3M\n-2,62K\n-2,99K\nValeur ajoutée / CA (%)\n44,4\n47,1\nStructure d'activité\n2024\n2023\n2022\n2021\nEffectif\n69\nSalaires et charges sociales (€)\n5,58M\n2,12M\nSalaires / CA (%)\n9,2\n7,5\nImpôts et taxes (€)\n482K\n156K\nChiffre d'affaires à l'export (€)\n0\n0"
+  },
+  "full_text_length": 22570,
+  "full_text_preview": "Société OP CORE (891405227) : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos différentes solutions selon vos besoins\nDécouvrez les autres services Pappers\nFormalités d’entreprise\nAnnonces légales, création d'entreprise, registres dématérialisés\nPappers Services\nL'actualité institutionnelle\nTextes de lois, amendements, questions et députés\nPappers Politique\nVotre\nveille juridique\nConsultez la jurisprudence et activez une veille personnalisée\nPappers Justice\nToute la donnée immobilière\nProspectez et détecter des opportunités immobilières\nPappers Immobilier\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nOP CORE\n(OPCORE)\n891 405 227\n·\nActive\nAdresse :\n14 RUE DU PRINTEMPS, 75017 PARIS\nActivité :\nTraitement de données, hébergement et ac"
+}

@@ -1,0 +1,750 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/groupe-rocher-operations-808528731",
+    "scraped_at": "2026-03-31T17:26:49.517102+00:00",
+    "match_score": 65,
+    "match_detail": "nom partiel +25 | code postal exact (56200) +40",
+    "match_level": "⚠️ Moyen"
+  },
+  "identite": {
+    "company_name_raw": "GROUPE ROCHER OPERATIONS(LECC LABORATOIRE EUROPEEN DE CREATION COSMETIQUE)",
+    "main_bloc_pairs": {
+      "Adresse ": "LA CROIX DES ARCHERS, 56200 LA GACILLY",
+      "Activité ": "Fabrication de parfums et de produits pour la toilette",
+      "Effectif ": "Entre 1 000 et 1 999 salariés",
+      "Création ": "19/12/2014",
+      "Dirigeant ": "Taglioni Vincent"
+    },
+    "siren_raw": "808 528 731",
+    "siret_raw": "808 528 731 00025",
+    "vat_raw": "FR34808528731",
+    "naf_raw": "3006X",
+    "capital_raw": "127 651 800,00 €",
+    "legal_form_raw": "SASU, société par actions simplifiée unipersonnelle",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Entre 1 000 et 1 999 salariés",
+    "adresse_raw": "LA CROIX DES ARCHERS, 56200 LA GACILLY",
+    "activite_raw": "Fabrication de parfums et de produits pour la toilette"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Taglioni Vincent",
+        "Président",
+        "51 ans - 10/1974",
+        "Depuis le 17/08/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/vincent_taglioni_1974-10\"> Taglioni Vincent </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span> 51 ans - 10/1974 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 17/08/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><d"
+    },
+    {
+      "parts_raw": [
+        "ERNST ET YOUNG AUDIT",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "344366315",
+        "Depuis le 10/06/2015",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"ernst-et-young-audit-344366315\"> ERNST ET YOUNG AUDIT </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"ernst-et-young-audit-344366315\">344366315</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 10/06/2015 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\""
+    },
+    {
+      "parts_raw": [
+        "AUDITEX",
+        "Commissaire aux comptes suppléant",
+        "SIREN :",
+        "377652938",
+        "Depuis le 10/06/2015",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"auditex-377652938\"> AUDITEX </a></div><span class=\"qualite\"> Commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"auditex-377652938\">377652938</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 10/06/2015 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></"
+    },
+    {
+      "parts_raw": [
+        "DE Feraudy Yann-Marie",
+        "Ancien président",
+        "63 ans - 04/1962",
+        "Du 30/03/2017 au 06/07/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/yann-marie_de feraudy_1962-04\"> DE Feraudy Yann-Marie </a></div><span class=\"qualite\"> Ancien président </span><div class=\"age-siren\"><span> 63 ans - 04/1962 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 30/03/2017 au 06/07/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n362M",
+      "CA (%)\n-5,5",
+      "CA)\n147",
+      "CA)\n101",
+      "CA)\n46",
+      "CA (j)\n85,5",
+      "CA (%)\n8,3",
+      "CA (%)\n25,4"
+    ],
+    "resultat_lines": [
+      "Résultat net\nEffectif",
+      "Résultat net (€)\n23M",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n24M",
+      "EBITDA (%)\n6,6",
+      "EBITDA)\n-0,1"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n179M",
+      "fonds propres (%)\n12,8"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n28K",
+      "endettement (Gearing)\n0"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "GROUPE ROCHER OPERATIONS"
+      },
+      {
+        "year": "2022",
+        "context": "Création :"
+      },
+      {
+        "year": "2014",
+        "context": "Dirigeant :"
+      },
+      {
+        "year": "2014",
+        "context": "Voir 1 observation du greffe"
+      },
+      {
+        "year": "2014",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2015",
+        "context": "Nom commercial :"
+      },
+      {
+        "year": "2016",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2015",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2015",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2015",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2015",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2015",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2015",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2024",
+        "context": "une autre entreprise"
+      },
+      {
+        "year": "2014",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2015",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2020"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2020"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2020"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2020"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2020"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2020"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "LA CROIX DES ARCHERS, 56200 LA GACILLY"
+        ],
+        [
+          "Activité :",
+          "Fabrication de parfums et de produits pour la toilette"
+        ],
+        [
+          "Effectif :",
+          "Entre 1 000 et 1 999 salariés(donnée 2022)"
+        ],
+        [
+          "Création :",
+          "19/12/2014"
+        ],
+        [
+          "Dirigeant :",
+          "Taglioni Vincent"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "808 528 731"
+        ],
+        [
+          "SIRET (siège) :",
+          "808 528 731 00025"
+        ],
+        [
+          "Numéro LEI :",
+          "5493006XLQR5VW4EEJ61"
+        ],
+        [
+          "Forme juridique :",
+          "SASU, société par actions simplifiée unipersonnelle"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR34808528731"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de VANNES , le 19/12/2014 )"
+        ],
+        [
+          "",
+          "Voir 1 observation du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 19/12/2014)"
+        ],
+        [
+          "Numéro RCS :",
+          "808 528 731 R.C.S. Vannes"
+        ],
+        [
+          "Capital social :",
+          "127 651 800,00 €"
+        ]
+      ],
+      "row_count": 10
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Fabrication de parfums et de produits pour la toilette"
+        ],
+        [
+          "Code NAF ou APE :",
+          "20.42Z(Fabrication de parfums et de produits pour la toilette)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Industrie chimique"
+        ],
+        [
+          "Forme d'exercice :",
+          "Libérale non réglementée"
+        ],
+        [
+          "Convention collective :",
+          "Industries chimiques et connexes - IDCC 44"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2024",
+          "2023",
+          "2022",
+          "2020"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "362M",
+          "383M",
+          "379M",
+          "382M"
+        ],
+        [
+          "Marge brute (€)",
+          "196M",
+          "213M",
+          "200M",
+          "198M"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "24M",
+          "24,9M",
+          "20M",
+          "22M"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "15,4M",
+          "17,8M",
+          "11,1M",
+          "11,4M"
+        ],
+        [
+          "Résultat net (€)",
+          "23M",
+          "16,5M",
+          "-2,91M",
+          "8,15M"
+        ],
+        [
+          "Croissance",
+          "2024",
+          "2023",
+          "2022",
+          "2020"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "-5,5",
+          "0,9",
+          "1,5",
+          "-13,1"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "54,2",
+          "55,8",
+          "52,6",
+          "51,9"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "6,6",
+          "6,5",
+          "5,3",
+          "5,8"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "4,2",
+          "4,7",
+          "2,9",
+          "3"
+        ],
+        [
+          "Gestion BFR",
+          "2024",
+          "2023",
+          "2022",
+          "2020"
+        ],
+        [
+          "BFR (€)",
+          "145M",
+          "140M",
+          "130M",
+          "139M"
+        ],
+        [
+          "BFR exploitation (€)",
+          "99,6M",
+          "121M",
+          "113M",
+          "115M"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "45,6M",
+          "19,4M",
+          "17,1M",
+          "23,7M"
+        ],
+        [
+          "BFR (j de CA)",
+          "147",
+          "134",
+          "125",
+          "133"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "101",
+          "115",
+          "109",
+          "110"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "46",
+          "18,5",
+          "16,4",
+          "22,6"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "65,1",
+          "64,2",
+          "76,5",
+          "67,3"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "71,1",
+          "59",
+          "78,9",
+          "68"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "85,5",
+          "95,7",
+          "91,9",
+          "94,4"
+        ],
+        [
+          "Autonomie financière",
+          "2024",
+          "2023",
+          "2022",
+          "2020"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "30M",
+          "26,7M",
+          "24,6M",
+          "24,2M"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "8,3",
+          "7",
+          "6,5",
+          "6,3"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "147M",
+          "144M",
+          "132M",
+          "140M"
+        ],
+        [
+          "Couverture du BFR",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "Trésorerie (€)",
+          "1,39M",
+          "3,8M",
+          "2,34M",
+          "1M"
+        ],
+        [
+          "Dettes financières (€)",
+          "28K",
+          "9K",
+          "202K",
+          "131K"
+        ],
+        [
+          "Capacité de remboursement",
+          "0",
+          "-0,1",
+          "-0,1",
+          "0"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Autonomie financière (%)",
+          "65,8",
+          "65,5",
+          "59,7",
+          "67"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "-0,1",
+          "-0,2",
+          "-0,1",
+          "0"
+        ],
+        [
+          "Solvabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2020"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "80,8M",
+          "71,2M",
+          "81,9M",
+          "74,4M"
+        ],
+        [
+          "Liquidité générale",
+          "2,8",
+          "3",
+          "2,6",
+          "2,9"
+        ],
+        [
+          "Couverture des dettes",
+          "-95,1",
+          "-39,6",
+          "-68,6",
+          "-174"
+        ],
+        [
+          "Fonds propres (€)",
+          "179M",
+          "174M",
+          "158M",
+          "179M"
+        ],
+        [
+          "Rentabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2020"
+        ],
+        [
+          "Marge nette (%)",
+          "6,3",
+          "4,3",
+          "-0,8",
+          "2,1"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "12,8",
+          "9,5",
+          "-1,8",
+          "4,6"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "8,4",
+          "6,2",
+          "-1,1",
+          "3"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "91,9M",
+          "96,6M",
+          "88,3M",
+          "90,8M"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "25,4",
+          "25,3",
+          "23,3",
+          "23,8"
+        ],
+        [
+          "Structure d'activité",
+          "2024",
+          "2023",
+          "2022",
+          "2020"
+        ],
+        [
+          "Effectif",
+          "",
+          "",
+          "",
+          "1,4K"
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "68,8M",
+          "71,6M",
+          "69M",
+          "68,5M"
+        ],
+        [
+          "Salaires / CA (%)",
+          "19",
+          "18,7",
+          "18,2",
+          "17,9"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "3,47M",
+          "3,46M",
+          "3,66M",
+          "5,55M"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "132M",
+          "162M",
+          "188M",
+          "201M"
+        ]
+      ],
+      "row_count": 49
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Sites internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "LA CROIX DES ARCHERS56200 LA GACILLY"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Formalités juridiques",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Commissaire aux comptes",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2024\n2023\n2022\n2020\nChiffre d'affaires (€)\n362M\n383M\n379M\n382M\nMarge brute (€)\n196M\n213M\n200M\n198M\nEBITDA - EBE (€)\n24M\n24,9M\n20M\n22M\nRésultat d'exploitation (€)\n15,4M\n17,8M\n11,1M\n11,4M\nRésultat net (€)\n23M\n16,5M\n-2,91M\n8,15M\nCroissance\n2024\n2023\n2022\n2020\nTaux de croissance du CA (%)\n-5,5\n0,9\n1,5\n-13,1\nTaux de marge brute (%)\n54,2\n55,8\n52,6\n51,9\nTaux de marge d'EBITDA (%)\n6,6\n6,5\n5,3\n5,8\nTaux de marge opérationnelle (%)\n4,2\n4,7\n2,9\n3\nGestion BFR\n2024\n2023\n2022\n2020\nBFR (€)\n145M\n140M\n130M\n139M\nBFR exploitation (€)\n99,6M\n121M\n113M\n115M\nBFR hors exploitation (€)\n45,6M\n19,4M\n17,1M\n23,7M\nBFR (j de CA)\n147\n134\n125\n133\nBFR exploitation (j de CA)\n101\n115\n109\n110\nBFR hors exploitation (j de CA)\n46\n18,5\n16,4\n22,6\nDélai de paiement clients (j)\n65,1\n64,2\n76,5\n67,3\nDélai de paiement fournisseurs (j)\n71,1\n59\n78,9\n68\nRatio des stocks / CA (j)\n85,5\n95,7\n91,9\n94,4\nAutonomie financière\n2024\n2023\n2022\n2020\nCapacité d'autofinancement (€)\n30M\n26,7M\n24,6M\n24,2M\nCapacité d'autofinancement / CA (%)\n8,3\n7\n6,5\n6,3\nFonds de roulement net global (€)\n147M\n144M\n132M\n140M\nCouverture du BFR\n1\n1\n1\n1\nTrésorerie (€)\n1,39M\n3,8M\n2,34M\n1M\nDettes financières (€)\n28K\n9K\n202K\n131K\nCapacité de remboursement\n0\n-0,1\n-0,1\n0\nRatio d'endettement (Gearing)\n0\n0\n0\n0\nAutonomie financière (%)\n65,8\n65,5\n59,7\n67\nTaux de levier (DFN/EBITDA)\n-0,1\n-0,2\n-0,1\n0\nSolvabilité\n2024\n2023\n2022\n2020\nÉtat des dettes à 1 an au plus (€)\n80,8M\n71,2M\n81,9M\n74,4M\nLiquidité générale\n2,8\n3\n2,6\n2,9\nCouverture des dettes\n-95,1\n-39,6\n-68,6\n-174\nFonds propres (€)\n179M\n174M\n158M\n179M\nRentabilité\n2024\n2023\n2022\n2020\nMarge nette (%)\n6,3\n4,3\n-0,8\n2,1\nRentabilité sur fonds propres (%)\n12,8\n9,5\n-1,8\n4,6\nRentabilité économique (%)\n8,4\n6,2\n-1,1\n3\nValeur ajoutée (€)\n91,9M\n96,6M\n88,3M\n90,8M\nValeur ajoutée / CA (%)\n25,4\n25,3\n23,3\n23,8\nStructure d'activité\n2024\n2023\n2022\n2020\nEffectif\n1,4K\nSalaires et charges sociales (€)\n68,8M\n71,6M\n69M\n68,5M\nSalaires / CA (%)\n19\n18,7\n18,2\n17,9\nImpôts et taxes (€)\n3,47M\n3,46M\n3,66M\n5,55M\nChiffre d'affaires à l'export (€)\n132M\n162M\n188M\n201M"
+    ],
+    "id_finances": "Finances de GROUPE ROCHER OPERATIONS\nChiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2024\n2023\n2022\n2020\nChiffre d'affaires (€)\n362M\n383M\n379M\n382M\nMarge brute (€)\n196M\n213M\n200M\n198M\nEBITDA - EBE (€)\n24M\n24,9M\n20M\n22M\nRésultat d'exploitation (€)\n15,4M\n17,8M\n11,1M\n11,4M\nRésultat net (€)\n23M\n16,5M\n-2,91M\n8,15M\nCroissance\n2024\n2023\n2022\n2020\nTaux de croissance du CA (%)\n-5,5\n0,9\n1,5\n-13,1\nTaux de marge brute (%)\n54,2\n55,8\n52,6\n51,9\nTaux de marge d'EBITDA (%)\n6,6\n6,5\n5,3\n5,8\nTaux de marge opérationnelle (%)\n4,2\n4,7\n2,9\n3\nGestion BFR\n2024\n2023\n2022\n2020\nBFR (€)\n145M\n140M\n130M\n139M\nBFR exploitation (€)\n99,6M\n121M\n113M\n115M\nBFR hors exploitation (€)\n45,6M\n19,4M\n17,1M\n23,7M\nBFR (j de CA)\n147\n134\n125\n133\nBFR exploitation (j de CA)\n101\n115\n109\n110\nBFR hors exploitation (j de CA)\n46\n18,5\n16,4\n22,6\nDélai de paiement clients (j)\n65,1\n64,2\n76,5\n67,3\nDélai de paiement fournisseurs (j)\n71,1\n59\n78,9\n68\nRatio des stocks / CA (j)\n85,5\n95,7\n91,9\n94,4\nAutonomie financière\n2024\n2023\n2022\n2020\nCapacité d'autofinancement (€)\n30M\n26,7M\n24,6M\n24,2M\nCapacité d'autofinancement / CA (%)\n8,3\n7\n6,5\n6,3\nFonds de roulement net global (€)\n147M\n144M\n132M\n140M\nCouverture du BFR\n1\n1\n1\n1\nTrésorerie (€)\n1,39M\n3,8M\n2,34M\n1M\nDettes financières (€)\n28K\n9K\n202K\n131K\nCapacité de remboursement\n0\n-0,1\n-0,1\n0\nRatio d'endettement (Gearing)\n0\n0\n0\n0\nAutonomie financière (%)\n65,8\n65,5\n59,7\n67\nTaux de levier (DFN/EBITDA)\n-0,1\n-0,2\n-0,1\n0\nSolvabilité\n2024\n2023\n2022\n2020\nÉtat des dettes à 1 an au plus (€)\n80,8M\n71,2M\n81,9M\n74,4M\nLiquidité générale\n2,8\n3\n2,6\n2,9\nCouverture des dettes\n-95,1\n-39,6\n-68,6\n-174\nFonds propres (€)\n179M\n174M\n158M\n179M\nRentabilité\n2024\n2023\n2022\n2020\nMarge nette (%)\n6,3\n4,3\n-0,8\n2,1\nRentabilité sur fonds propres (%)\n12,8\n9,5\n-1,8\n4,6\nRentabilité économique (%)\n8,4\n6,2\n-1,1\n3\nValeur ajoutée (€)\n91,9M\n96,6M\n88,3M\n90,8M\nValeur ajoutée / CA (%)\n25,4\n25,3\n23,3\n23,8\nStructure d'activité\n2024\n2023\n2022\n2020\nEffectif\n1,4K\nSalaires et charges sociales (€)\n68,8M\n71,6M\n69M\n68,5M\nSalaires / CA (%)\n19\n18,7\n18,2\n17,9\nImpôts et taxes (€)\n3,47M\n3,46M\n3,66M\n5,55M\nChiffre d'affaires à l'export (€)\n132M\n162M\n188M\n201M"
+  },
+  "full_text_length": 23558,
+  "full_text_preview": "Société GROUPE ROCHER OPERATIONS : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nGROUPE ROCHER OPERATIONS\n(LECC LABORATOIRE EUROPEEN DE CREATION COSMETIQUE)\n808 528 731\n·\nActive\nAdresse :\nLA CROIX DES ARCHERS, 56200 LA GACILLY\nActivité :\nFabrication de parfums et de produits pour la toilette\nEffectif :\nEntre 1 000 et 1 999 salariés\n(donnée 2022)\nCréation :\n19/12/2014\nDirigeant :\nTaglioni Vincent\nSuivre cette entreprise\nVoir les statuts\nVoir les comptes\nSolvabilité\nInformations juridiques de GROUPE ROCHER OPERATIONS\nSIREN :\n808 528 731\nSIRET (siège) :\n808 528 731 00025\nNuméro LEI :\n5493006XLQR5VW4EEJ61\nForme juridique :\nSASU, société par actions simplifiée unipersonnelle\nNuméro de TVA :\nF"
+}

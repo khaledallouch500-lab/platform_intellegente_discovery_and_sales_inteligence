@@ -1,0 +1,177 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\coexya_433624707_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T16:36:07.927918+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/coexya-433624707",
+      "scraped_at": "2026-03-31T16:36:07.354603+00:00",
+      "match_score": 60,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "COEXYA",
+      "siren": "433624707",
+      "siret": "43362470700017",
+      "vat_number": "FR52433624707",
+      "naf_code": "9500C",
+      "legal_form": "SAS, société par actions simplifiée",
+      "capital_raw": "3 471 250,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "9 AV CHARLES DE GAULLE, 69370 SAINT-DIDIER-AU-MONT-D OR",
+      "code_postal": "69370",
+      "ville": "SAINT-DIDIER-AU-MONT-D OR",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Conseil en systèmes et logiciels informatiques",
+      "naf_code": "9500C",
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "Entre 500 et 999 salariés",
+      "min": 999,
+      "max": 999,
+      "label": "ETI"
+    },
+    "dirigeants": [
+      {
+        "nom": "Talan Holding",
+        "titre": "Président",
+        "age": null,
+        "naissance": "8876",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "Le Calve Philippe",
+        "titre": "Directeur général",
+        "age": 61,
+        "naissance": "04/2020",
+        "is_pdg": false,
+        "is_dg": true
+      }
+    ],
+    "finances": {
+      "source": "html_table",
+      "annees_disponibles": [
+        "2024",
+        "2023",
+        "2022",
+        "2021"
+      ],
+      "historique": {
+        "2024": {
+          "ca": {
+            "value": 94100000,
+            "unit": "EUR",
+            "raw": "94,1M"
+          },
+          "ebitda": {
+            "value": 13000000,
+            "unit": "EUR",
+            "raw": "13M"
+          },
+          "dettes_financieres": {
+            "value": 19500,
+            "unit": "EUR",
+            "raw": "19,5K"
+          },
+          "capitaux_propres": {
+            "value": 14300000,
+            "unit": "EUR",
+            "raw": "14,3M"
+          },
+          "effectif": {
+            "value": 642,
+            "unit": "EUR",
+            "raw": "642"
+          }
+        },
+        "2023": {
+          "ca": {
+            "value": 88800000,
+            "unit": "EUR",
+            "raw": "88,8M"
+          },
+          "ebitda": {
+            "value": 10800000,
+            "unit": "EUR",
+            "raw": "10,8M"
+          },
+          "dettes_financieres": {
+            "value": 34800,
+            "unit": "EUR",
+            "raw": "34,8K"
+          },
+          "capitaux_propres": {
+            "value": 19300000,
+            "unit": "EUR",
+            "raw": "19,3M"
+          }
+        },
+        "2022": {
+          "ca": {
+            "value": 75300000,
+            "unit": "EUR",
+            "raw": "75,3M"
+          },
+          "ebitda": {
+            "value": 8860000,
+            "unit": "EUR",
+            "raw": "8,86M"
+          },
+          "dettes_financieres": {
+            "value": 45700,
+            "unit": "EUR",
+            "raw": "45,7K"
+          },
+          "capitaux_propres": {
+            "value": 20000000,
+            "unit": "EUR",
+            "raw": "20M"
+          },
+          "effectif": {
+            "value": 490,
+            "unit": "EUR",
+            "raw": "490"
+          }
+        },
+        "2021": {
+          "ca": {
+            "value": 63500000,
+            "unit": "EUR",
+            "raw": "63,5M"
+          },
+          "ebitda": {
+            "value": 7220000,
+            "unit": "EUR",
+            "raw": "7,22M"
+          },
+          "dettes_financieres": {
+            "value": 444000,
+            "unit": "EUR",
+            "raw": "444K"
+          },
+          "capitaux_propres": {
+            "value": 17100000,
+            "unit": "EUR",
+            "raw": "17,1M"
+          },
+          "effectif": {
+            "value": 461,
+            "unit": "EUR",
+            "raw": "461"
+          }
+        }
+      },
+      "derniere_annee": "2024",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 49.2
+}

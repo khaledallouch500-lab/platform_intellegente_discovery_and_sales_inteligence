@@ -1,0 +1,220 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/micropole-482798451",
+    "scraped_at": "2026-03-31T16:34:40.641280+00:00",
+    "match_score": 60,
+    "match_detail": "nom exact +40",
+    "match_level": "⚠️ Moyen"
+  },
+  "identite": {
+    "company_name_raw": "MICROPOLE",
+    "main_bloc_pairs": {
+      "Adresse ": "91 RUE DE BUCAREST, 13300 SALON-DE-PROVENCE",
+      "Activité ": "Autres organisations fonctionnant par adhésion volontaire",
+      "Effectif ": "0 salarié",
+      "Création ": "26/10/2000"
+    },
+    "siren_raw": "482 798 451",
+    "siret_raw": "482 798 451 00019",
+    "vat_raw": "FR95482798451",
+    "legal_form_raw": "Association déclarée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "91 RUE DE BUCAREST, 13300 SALON-DE-PROVENCE",
+    "activite_raw": "Adresse :"
+  },
+  "dirigeants": [],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "MICROPOLE"
+      },
+      {
+        "year": "2025",
+        "context": "Création :"
+      },
+      {
+        "year": "2000",
+        "context": "Suivre cette entreprise"
+      },
+      {
+        "year": "2000",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2008",
+        "context": "Etablissements de l'entreprise MICROPOLE"
+      },
+      {
+        "year": "2008",
+        "context": "Jugement d'ouverture"
+      },
+      {
+        "year": "2008",
+        "context": "Bodacc A n°20080217/1169"
+      },
+      {
+        "year": "2011",
+        "context": "Bodacc A n°20120015/1194"
+      },
+      {
+        "year": "2012",
+        "context": "RCS d'Aix-en-Provence"
+      },
+      {
+        "year": "2011",
+        "context": "Bodacc A n°20120015, annonce n°1194"
+      },
+      {
+        "year": "2008",
+        "context": "RCS d'Aix-en-Provence"
+      },
+      {
+        "year": "2008",
+        "context": "Bodacc A n°20080217, annonce n°1169"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "91 RUE DE BUCAREST, 13300 SALON-DE-PROVENCE"
+        ],
+        [
+          "Activité :",
+          "Autres organisations fonctionnant par adhésion volontaire"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2025)"
+        ],
+        [
+          "Création :",
+          "26/10/2000"
+        ]
+      ],
+      "row_count": 4
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "482 798 451"
+        ],
+        [
+          "SIRET (siège) :",
+          "482 798 451 00019"
+        ],
+        [
+          "Forme juridique :",
+          "Association déclarée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR95482798451"
+        ],
+        [
+          "Inscription au RNE :",
+          "Non inscrit"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Code NAF ou APE :",
+          "94.99Z(Autres organisations fonctionnant par adhésion volontaire)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités des organisations associatives"
+        ]
+      ],
+      "row_count": 2
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "91 RUE DE BUCAREST13300 SALON-DE-PROVENCE"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Assurance",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Banque",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Épargne",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de MICROPOLE\nAucune information financière disponible."
+  },
+  "full_text_length": 8295,
+  "full_text_preview": "MICROPOLE (482798451) : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos différentes solutions selon vos besoins\nDécouvrez les autres services Pappers\nFormalités d’entreprise\nAnnonces légales, création d'entreprise, registres dématérialisés\nPappers Services\nL'actualité institutionnelle\nTextes de lois, amendements, questions et députés\nPappers Politique\nVotre\nveille juridique\nConsultez la jurisprudence et activez une veille personnalisée\nPappers Justice\nToute la donnée immobilière\nProspectez et détecter des opportunités immobilières\nPappers Immobilier\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour INSEE : le 31/03/2026\nMICROPOLE\n482 798 451\n·\nAucun établissement en activité\nAdresse :\n91 RUE DE BUCAREST, 13300 SALON-DE-PROVENCE\nActivité :\nAutres organisations fonctionnant par adhésion volontaire\nEffectif :\n0 salarié\n(d"
+}

@@ -1,0 +1,60 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\theodo_498772680_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T16:23:56.671719+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/theodo-498772680",
+      "scraped_at": "2026-03-31T16:23:56.176167+00:00",
+      "match_score": 80,
+      "match_level": "✅ Excellent"
+    },
+    "identite": {
+      "company_name": "THEODO",
+      "siren": "498772680",
+      "siret": "49877268000050",
+      "vat_number": "FR29498772680",
+      "naf_code": null,
+      "legal_form": "SAS, société par actions simplifiée",
+      "capital_raw": "1 737,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "48 BOULEVARD DES BATIGNOLLES, 75017 PARIS",
+      "code_postal": "75017",
+      "ville": "PARIS",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Programmation informatique",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "Entre 100 et 199 salariés",
+      "min": 199,
+      "max": 199,
+      "label": "ME"
+    },
+    "dirigeants": [
+      {
+        "nom": "Parker Noémie",
+        "titre": "Président",
+        "age": null,
+        "naissance": "11/2024",
+        "is_pdg": false,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "regex_fallback",
+      "annees_disponibles": [],
+      "historique": {},
+      "derniere_annee": null,
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 31.7
+}

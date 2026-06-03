@@ -1,0 +1,70 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\confoline_927688176_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-04-28T17:35:12.344098+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/confoline-927688176",
+      "scraped_at": "2026-04-28T17:35:12.003636+00:00",
+      "match_score": 100,
+      "match_level": "✅ Excellent"
+    },
+    "identite": {
+      "company_name": "CONFOLINE",
+      "siren": "927688176",
+      "siret": "92768817600019",
+      "vat_number": "FR01927688176",
+      "naf_code": null,
+      "legal_form": "SAS, société par actions simplifiée",
+      "capital_raw": "5 000,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "6 RUE DES BATELIERS, 92110 CLICHY",
+      "code_postal": "92110",
+      "ville": "CLICHY",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Programmation informatique",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "0 salarié",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [
+      {
+        "nom": "Frikha Rania",
+        "titre": "Président",
+        "age": 35,
+        "naissance": "04/2024",
+        "is_pdg": false,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "regex_fallback",
+      "annees_disponibles": [
+        "2026"
+      ],
+      "historique": {
+        "2026": {
+          "ca_estimate": {
+            "value": 14.9,
+            "unit": "EUR",
+            "raw": "14,90€"
+          }
+        }
+      },
+      "derniere_annee": "2026",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 17.5
+}

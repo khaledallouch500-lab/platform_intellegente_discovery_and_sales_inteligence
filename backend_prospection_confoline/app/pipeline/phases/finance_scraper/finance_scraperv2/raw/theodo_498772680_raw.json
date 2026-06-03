@@ -1,0 +1,367 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/theodo-498772680",
+    "scraped_at": "2026-03-31T17:37:50.630123+00:00",
+    "match_score": 80,
+    "match_detail": "nom exact +40 | ville commune +20",
+    "match_level": "✅ Excellent"
+  },
+  "identite": {
+    "company_name_raw": "THEODO",
+    "main_bloc_pairs": {
+      "Adresse ": "48 BOULEVARD DES BATIGNOLLES, 75017 PARIS",
+      "Activité ": "Programmation informatique",
+      "Effectif ": "Entre 100 et 199 salariés",
+      "Création ": "07/06/2007",
+      "Dirigeants ": "Parker Noémie"
+    },
+    "siren_raw": "498 772 680",
+    "siret_raw": "498 772 680 00050",
+    "vat_raw": "FR29498772680",
+    "capital_raw": "1 737,00 €",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Entre 100 et 199 salariés",
+    "adresse_raw": "48 BOULEVARD DES BATIGNOLLES, 75017 PARIS",
+    "activite_raw": "Programmation informatique"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Parker Noémie",
+        "Président",
+        "Depuis le 01/11/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/recherche-dirigeants?q=No%C3%A9mie+Esther+Parker&amp;date_de_naissance_dirigeant_min=01-01-1991&amp;date_de_naissance_dirigeant_max=31-12-1991\"> Parker Noémie </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/11/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class="
+    },
+    {
+      "parts_raw": [
+        "BECOUZE",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "323470427",
+        "Depuis le 30/06/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"becouze-323470427\"> BECOUZE </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"becouze-323470427\">323470427</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 30/06/2021 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></"
+    },
+    {
+      "parts_raw": [
+        "Sauvegrain Caroline",
+        "Directeur général",
+        "Depuis le 31/12/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/recherche-dirigeants?q=Caroline+Sauvegrain&amp;date_de_naissance_dirigeant_min=01-01-1992&amp;date_de_naissance_dirigeant_max=31-12-1992\"> Sauvegrain Caroline </a></div><span class=\"qualite\"> Directeur général </span><div class=\"age-siren\"><span></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 31/12/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><"
+    },
+    {
+      "parts_raw": [
+        "PYRAMIDE",
+        "Autre",
+        "SIREN :",
+        "818029217",
+        "Depuis le 27/03/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"pyramide-818029217\" rel=\"nofollow\" title=\"PYRAMIDE\"> PYRAMIDE </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"pyramide-818029217\">818029217</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 27/03/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "THEODO"
+      },
+      {
+        "year": "2022",
+        "context": "Création :"
+      },
+      {
+        "year": "2007",
+        "context": "Dirigeants :"
+      },
+      {
+        "year": "2007",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2007",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2012",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2011",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2012",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2009",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2011",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2008",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2009",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2007",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2008",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2024",
+        "context": "Suivre"
+      },
+      {
+        "year": "2021",
+        "context": "Suivre"
+      },
+      {
+        "year": "2018",
+        "context": "Suivre"
+      },
+      {
+        "year": "2018",
+        "context": "Suivre"
+      },
+      {
+        "year": "2025",
+        "context": "Décision de modification certifiée conforme par le représentant légal"
+      },
+      {
+        "year": "2025",
+        "context": "Copie des statuts mis à jour"
+      },
+      {
+        "year": "2025",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2025",
+        "context": "PV ayant décidé et constaté la modification enregistrée, certifié conforme par le représentant légal"
+      },
+      {
+        "year": "2024",
+        "context": "Déclaration de régularité et de conformité"
+      },
+      {
+        "year": "2024",
+        "context": "PV ayant décidé et constaté la modification enregistrée, certifié conforme par le représentant légal"
+      },
+      {
+        "year": "2024",
+        "context": "Copie des statuts mis à jour"
+      },
+      {
+        "year": "2024",
+        "context": "Rapport du commissaire aux apports"
+      },
+      {
+        "year": "2024",
+        "context": "Projet de traité de fusion"
+      },
+      {
+        "year": "2024",
+        "context": "Extrait de procès-verbal"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "48 BOULEVARD DES BATIGNOLLES, 75017 PARIS"
+        ],
+        [
+          "Activité :",
+          "Programmation informatique"
+        ],
+        [
+          "Effectif :",
+          "Entre 100 et 199 salariés(donnée 2022)"
+        ],
+        [
+          "Création :",
+          "07/06/2007"
+        ],
+        [
+          "Dirigeants :",
+          "Parker Noémie,Sauvegrain Caroline"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "498 772 680"
+        ],
+        [
+          "SIRET (siège) :",
+          "498 772 680 00050"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR29498772680"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de PARIS , le 09/07/2007 )"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 09/07/2007)"
+        ],
+        [
+          "Numéro RCS :",
+          "498 772 680 R.C.S. Paris"
+        ],
+        [
+          "Capital social :",
+          "1 737,00 €"
+        ]
+      ],
+      "row_count": 8
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Toutes activités de services informatiques et internet, Toutes opérations se rattachant à la conception, le développement, et la commercialisation de logiciels et programmes informatiques, toutes activités...Voir plus"
+        ],
+        [
+          "Code NAF ou APE :",
+          "62.01Z(Programmation informatique)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Programmation, conseil et autres activités informatiques"
+        ],
+        [
+          "Formes d'exercice :",
+          "Commerciale, Libérale non réglementée"
+        ],
+        [
+          "Convention collective :",
+          "Bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Sites internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "48 BOULEVARD DES BATIGNOLLES75017 PARIS"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de THEODO\nAucune information financière disponible."
+  },
+  "full_text_length": 29843,
+  "full_text_preview": "Société THEODO (498772680) : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nTHEODO\n498 772 680\n·\nActive\nAdresse :\n48 BOULEVARD DES BATIGNOLLES, 75017 PARIS\nActivité :\nProgrammation informatique\nEffectif :\nEntre 100 et 199 salariés\n(donnée 2022)\nCréation :\n07/06/2007\nDirigeants :\nParker Noémie\n,\nSauvegrain Caroline\nSuivre cette entreprise\nVoir les statuts\nSolvabilité\nInformations juridiques de THEODO\nSIREN :\n498 772 680\nSIRET (siège) :\n498 772 680 00050\nForme juridique :\nSAS, société par actions simplifiée\nNuméro de TVA :\nFR29498772680\nInscription au RCS :\nINSCRIT\n(au greffe de PARIS , le 09/07/2007 )\nInscription au RNE :\nINSCRIT\n(le 09/07/2007)\nNuméro RCS :\n498 772 680 R.C.S. Paris\nCapita"
+}

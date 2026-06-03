@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_payfit_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_payfit_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_payfit_com_partners.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_payfit_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_payfit_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_payfit_com_technology.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "services": "https://payfit.com/fr/nos-offres",
+        "partners": "https://payfit.com/fr/partenaires-et-integrations",
+        "about": "https://payfit.com/fr/fiches-pratiques/calcul-solde-tout-compte",
+        "clients": "https://payfit.com/fr/fiches-pratiques/arret-maladie-et-conges-payes",
+        "technology": "https://payfit.com/fr/fiches-pratiques/calcul-taux-prelevement-a-la-source"
+    },
+    "scored_navigation": {
+        "services": {
+            "url": "https://payfit.com/fr/nos-offres",
+            "text": "**page Nos offres**",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "partners": {
+            "url": "https://payfit.com/fr/partenaires-et-integrations",
+            "text": "Voir toutes nos intégrations",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://payfit.com/fr/fiches-pratiques/calcul-solde-tout-compte",
+            "text": "**calculs de solde de tout compte**",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://payfit.com/fr/fiches-pratiques/arret-maladie-et-conges-payes",
+            "text": "congés",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://payfit.com/fr/fiches-pratiques/calcul-taux-prelevement-a-la-source",
+            "text": "calcul du taux de prélèvement à la source",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_payfit_com.html"
+}

@@ -1,0 +1,703 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/natixis-interepargne-692012669",
+    "scraped_at": "2026-03-31T17:50:35.003046+00:00",
+    "match_score": 65,
+    "match_detail": "nom partiel +25 | code postal exact (75013) +40",
+    "match_level": "⚠️ Moyen"
+  },
+  "identite": {
+    "company_name_raw": "NATIXIS INTEREPARGNE",
+    "main_bloc_pairs": {
+      "Adresse ": "59 AVENUE PIERRE MENDES FRANCE, 75013 PARIS",
+      "Activité ": "Autres intermédiations monétaires",
+      "Effectif ": "Entre 500 et 999 salariés",
+      "Création ": "01/01/1969",
+      "Dirigeants ": "CAISSE D'EPARGNE ET DE PREVOYANCE AQUITAINE POITOU CHARENTES"
+    },
+    "siren_raw": "692 012 669",
+    "siret_raw": "692 012 669 00218",
+    "vat_raw": "FR78692012669",
+    "naf_raw": "9500K",
+    "capital_raw": "8 890 784,00 €",
+    "legal_form_raw": "SA à conseil d'administration (s.a.i.)",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Entre 500 et 999 salariés",
+    "adresse_raw": "59 AVENUE PIERRE MENDES FRANCE, 75013 PARIS",
+    "activite_raw": "Autres intermédiations monétaires"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "CAISSE D'EPARGNE ET DE PREVOYANCE AQUITAINE POITOU CHARENTES",
+        "Administrateur",
+        "SIREN :",
+        "353821028",
+        "Depuis le 29/11/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"caisse-depargne-et-de-prevoyance-aquitaine-poitou-charentes-353821028\"> CAISSE D'EPARGNE ET DE PREVOYANCE AQUITAINE POITOU CHARENTES </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span>SIREN : <a href=\"caisse-depargne-et-de-prevoyance-aquitaine-poitou-charentes-353821028\">353821028</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 29/11/2023 </span><div cl"
+    },
+    {
+      "parts_raw": [
+        "Cleris Damien",
+        "Directeur général",
+        "48 ans - 10/1977",
+        "Depuis le 13/06/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/damien_cleris_1977-10\"> Cleris Damien </a></div><span class=\"qualite\"> Directeur général </span><div class=\"age-siren\"><span> 48 ans - 10/1977 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 13/06/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a>"
+    },
+    {
+      "parts_raw": [
+        "Eglizeau Christophe",
+        "Président du conseil d'administration",
+        "58 ans - 10/1967",
+        "Depuis le 01/12/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/christophe_eglizeau_1967-10\"> Eglizeau Christophe </a></div><span class=\"qualite\"> Président du conseil d'administration </span><div class=\"age-siren\"><span> 58 ans - 10/1967 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/12/2017 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1"
+    },
+    {
+      "parts_raw": [
+        "Dorchies Dominique",
+        "Directeur général délégué",
+        "60 ans - 08/1965",
+        "Depuis le 23/10/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/dominique_dorchies_1965-08\"> Dorchies Dominique </a></div><span class=\"qualite\"> Directeur général délégué </span><div class=\"age-siren\"><span> 60 ans - 08/1965 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 23/10/2017 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span"
+    },
+    {
+      "parts_raw": [
+        "FORVIS MAZARS SA",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "784824153",
+        "Depuis le 30/05/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"forvis-mazars-sa-784824153\"> FORVIS MAZARS SA </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"forvis-mazars-sa-784824153\">784824153</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 30/05/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right"
+    },
+    {
+      "parts_raw": [
+        "BANQUE POPULAIRE ALSACE LORRAINE CHAMPAGNE",
+        "Administrateur",
+        "SIREN :",
+        "356801571",
+        "Depuis le 01/02/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"banque-populaire-alsace-lorraine-champagne-356801571\"> BANQUE POPULAIRE ALSACE LORRAINE CHAMPAGNE </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span>SIREN : <a href=\"banque-populaire-alsace-lorraine-champagne-356801571\">356801571</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/02/2017 </span><div class=\"notification\"><a class=\"short-label button-whit"
+    },
+    {
+      "parts_raw": [
+        "CAISSE D'EPARGNE ET DE PREVOYANCE GRAND EST EUROPE",
+        "Administrateur",
+        "SIREN :",
+        "775618622",
+        "Depuis le 22/12/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"caisse-depargne-et-de-prevoyance-grand-est-europe-775618622\"> CAISSE D'EPARGNE ET DE PREVOYANCE GRAND EST EUROPE </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span>SIREN : <a href=\"caisse-depargne-et-de-prevoyance-grand-est-europe-775618622\">775618622</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 22/12/2016 </span><div class=\"notification\"><a class=\"s"
+    },
+    {
+      "parts_raw": [
+        "BPCE",
+        "Administrateur",
+        "SIREN :",
+        "493455042",
+        "Depuis le 19/09/2011",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"bpce-493455042\"> BPCE </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span>SIREN : <a href=\"bpce-493455042\">493455042</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 19/09/2011 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><di"
+    },
+    {
+      "parts_raw": [
+        "BRED BANQUE POPULAIRE",
+        "Administrateur",
+        "SIREN :",
+        "552091795",
+        "Depuis le 30/09/2010",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"bred-banque-populaire-552091795\"> BRED BANQUE POPULAIRE </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span>SIREN : <a href=\"bred-banque-populaire-552091795\">552091795</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 30/09/2010 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7p"
+    },
+    {
+      "parts_raw": [
+        "NATIXIS INVESTMENT MANAGERS INTERNATIONAL",
+        "Administrateur",
+        "SIREN :",
+        "329450738",
+        "Depuis le 30/09/2010",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"natixis-investment-managers-international-329450738\"> NATIXIS INVESTMENT MANAGERS INTERNATIONAL </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span>SIREN : <a href=\"natixis-investment-managers-international-329450738\">329450738</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 30/09/2010 </span><div class=\"notification\"><a class=\"short-label button-white-b"
+    },
+    {
+      "parts_raw": [
+        "DELOITTE & ASSOCIES",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "572028041",
+        "Depuis le 27/02/2007",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"deloitte-associes-572028041\"> DELOITTE &amp; ASSOCIES </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"deloitte-associes-572028041\">572028041</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 27/02/2007 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"mar"
+    },
+    {
+      "parts_raw": [
+        "NATIXIS",
+        "Administrateur",
+        "SIREN :",
+        "542044524",
+        "Depuis le 10/11/1998",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"natixis-542044524\"> NATIXIS </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span>SIREN : <a href=\"natixis-542044524\">542044524</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 10/11/1998 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</spa"
+    },
+    {
+      "parts_raw": [
+        "Ryan Timothy",
+        "Ancien président du conseil d'administration",
+        "56 ans - 06/1969",
+        "Du 10/06/2021 au 30/06/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/timothy_ryan_1969-06\"> Ryan Timothy </a></div><span class=\"qualite\"> Ancien président du conseil d'administration </span><div class=\"age-siren\"><span> 56 ans - 06/1969 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 10/06/2021 au 30/06/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin"
+    },
+    {
+      "parts_raw": [
+        "CAISSE D'EPARGNE ET DE PREVOYANCE ILE-DE-FRANCE",
+        "Ancien administrateur",
+        "SIREN :",
+        "382900942",
+        "Du 01/02/2017 au 30/06/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"caisse-depargne-et-de-prevoyance-ile-de-france-382900942\"> CAISSE D'EPARGNE ET DE PREVOYANCE ILE-DE-FRANCE </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span>SIREN : <a href=\"caisse-depargne-et-de-prevoyance-ile-de-france-382900942\">382900942</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 01/02/2017 au 30/06/2023 </span><div class=\"notification\""
+    },
+    {
+      "parts_raw": [
+        "Veaute Anne",
+        "Ancien commissaire aux comptes suppléant",
+        "62 ans - 04/1963",
+        "Du 11/07/2017 au 23/06/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/anne_veaute_1963-04\"> Veaute Anne </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span> 62 ans - 04/1963 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 11/07/2017 au 23/06/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: "
+    },
+    {
+      "parts_raw": [
+        "Raby Jean",
+        "Ancien président du conseil d'administration",
+        "61 ans - 10/1964",
+        "Du 13/09/2018 au 10/06/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jean_raby_1964-10\"> Raby Jean </a></div><span class=\"qualite\"> Ancien président du conseil d'administration </span><div class=\"age-siren\"><span> 61 ans - 10/1964 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 13/09/2018 au 10/06/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: "
+    },
+    {
+      "parts_raw": [
+        "Codet Francois",
+        "Ancien administrateur",
+        "59 ans - 05/1966",
+        "Du 18/12/2018 au 26/06/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/francois_codet_1966-05\"> Codet Francois </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 59 ans - 05/1966 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 18/12/2018 au 26/06/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><sp"
+    },
+    {
+      "parts_raw": [
+        "LAMBLIN Philippe",
+        "Ancien administrateur",
+        "71 ans - 12/1954",
+        "Du 01/02/2017 au 26/06/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/philippe_lamblin_1954-12\"> LAMBLIN Philippe </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 71 ans - 12/1954 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 01/02/2017 au 26/06/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i"
+    },
+    {
+      "parts_raw": [
+        "GARDE Catherine",
+        "(AMIN)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien administrateur",
+        "71 ans - 03/1955",
+        "Du 01/02/2017 au 26/06/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/catherine_amin_1955-03\"> GARDE Catherine <span class=\"personne-nom-usage\"> (AMIN) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 71 ans - 03/1955 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 01/02/2017 au 26/06/2020 </span><div class=\"notification\"><a class"
+    },
+    {
+      "parts_raw": [
+        "BOULANGER Jean",
+        "Ancien administrateur",
+        "78 ans - 06/1947",
+        "Du 01/02/2017 au 26/06/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jean_boulanger_1947-06\"> BOULANGER Jean </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 78 ans - 06/1947 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 01/02/2017 au 26/06/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><sp"
+    },
+    {
+      "parts_raw": [
+        "Bouvier Fabrice",
+        "Ancien administrateur",
+        "69 ans - 02/1957",
+        "Du 01/02/2017 au 26/06/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/fabrice_bouvier_1957-02\"> Bouvier Fabrice </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 69 ans - 02/1957 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 01/02/2017 au 26/06/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><"
+    },
+    {
+      "parts_raw": [
+        "Chauvois Pierre",
+        "Ancien administrateur",
+        "66 ans - 07/1959",
+        "Du 01/02/2017 au 26/06/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/pierre_chauvois_1959-07\"> Chauvois Pierre </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 66 ans - 07/1959 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 01/02/2017 au 26/06/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><"
+    },
+    {
+      "parts_raw": [
+        "ROUX Bernard",
+        "Ancien administrateur",
+        "08/1949 - 08/2025",
+        "Une personne avec le même nom et la même date de naissance est présente dans le fichier des personnes décédées",
+        "Du 01/02/2017 au 26/06/2020"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/bernard_roux_1949-08\"> ROUX Bernard </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 08/1949 - 08/2025 <span class=\"tooltip\"><i class=\"fa fa-info-circle\" style=\"margin-left: 3px; vertical-align: 1px;\"></i><span class=\"tooltiptext ttt-right ttt-bottom\" style=\"width: 195px;\">Une personne avec le même nom et la même date de naissance est présente dans le fichier "
+    },
+    {
+      "parts_raw": [
+        "Pouliquen Emmanuel",
+        "Ancien administrateur",
+        "77 ans - 10/1948",
+        "Du 01/02/2017 au 30/10/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/emmanuel_pouliquen_1948-10\"> Pouliquen Emmanuel </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 77 ans - 10/1948 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 01/02/2017 au 30/10/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\""
+    },
+    {
+      "parts_raw": [
+        "BEAS",
+        "Ancien commissaire aux comptes suppléant",
+        "SIREN :",
+        "315172445",
+        "Du 01/02/2017 au 09/01/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"beas-315172445\"> BEAS </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"beas-315172445\">315172445</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 01/02/2017 au 09/01/2019 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-t"
+    },
+    {
+      "parts_raw": [
+        "Dupouy Bernard",
+        "Ancien administrateur",
+        "70 ans - 09/1955",
+        "Du 01/02/2017 au 18/12/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/bernard_dupouy_1955-09\"> Dupouy Bernard </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 70 ans - 09/1955 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 01/02/2017 au 18/12/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><sp"
+    },
+    {
+      "parts_raw": [
+        "Berrous Gils",
+        "Ancien président du conseil d'administration",
+        "70 ans - 05/1955",
+        "Du 01/02/2017 au 13/09/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/gils_berrous_1955-05\"> Berrous Gils </a></div><span class=\"qualite\"> Ancien président du conseil d'administration </span><div class=\"age-siren\"><span> 70 ans - 05/1955 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 01/02/2017 au 13/09/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin"
+    },
+    {
+      "parts_raw": [
+        "CARCELES Jean",
+        "Ancien administrateur",
+        "71 ans - 08/1954",
+        "Du 01/02/2017 au 04/07/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jean_carceles_1954-08\"> CARCELES Jean </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 71 ans - 08/1954 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 01/02/2017 au 04/07/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span"
+    },
+    {
+      "parts_raw": [
+        "Caminati Stéphane",
+        "Ancien directeur général",
+        "63 ans - 06/1962",
+        "Du 01/02/2017 au 14/12/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/stephane_caminati_1962-06\"> Caminati Stéphane </a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"><span> 63 ans - 06/1962 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 01/02/2017 au 14/12/2017 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;"
+    },
+    {
+      "parts_raw": [
+        "Dixmier Stephan",
+        "Ancien directeur général délégué",
+        "59 ans - 06/1966",
+        "Du 01/02/2017 au 15/11/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/stephan_dixmier_1966-06\"> Dixmier Stephan </a></div><span class=\"qualite\"> Ancien directeur général délégué </span><div class=\"age-siren\"><span> 59 ans - 06/1966 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 01/02/2017 au 15/11/2017 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: "
+    },
+    {
+      "parts_raw": [
+        "FLEURY Bernard",
+        "Ancien administrateur",
+        "07/1946 - 06/2024",
+        "Une personne avec le même nom et la même date de naissance est présente dans le fichier des personnes décédées",
+        "Du 01/02/2017 au 11/07/2017"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/bernard_fleury_1946-07\"> FLEURY Bernard </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 07/1946 - 06/2024 <span class=\"tooltip\"><i class=\"fa fa-info-circle\" style=\"margin-left: 3px; vertical-align: 1px;\"></i><span class=\"tooltiptext ttt-right ttt-bottom\" style=\"width: 195px;\">Une personne avec le même nom et la même date de naissance est présente dans le fich"
+    },
+    {
+      "parts_raw": [
+        "KPMG AUDIT FS II",
+        "Ancien commissaire aux comptes suppléant",
+        "SIREN :",
+        "512802539",
+        "Du 01/02/2017 au 11/07/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"kpmg-audit-fs-ii-512802539\"> KPMG AUDIT FS II </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"kpmg-audit-fs-ii-512802539\">512802539</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 01/02/2017 au 11/07/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell"
+    },
+    {
+      "parts_raw": [
+        "KPMG S.A.",
+        "Ancien commissaire aux comptes titulaire",
+        "SIREN :",
+        "775726417",
+        "Du 01/02/2017 au 11/07/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"kpmg-sa-775726417\"> KPMG S.A. </a></div><span class=\"qualite\"> Ancien commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"kpmg-sa-775726417\">775726417</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 01/02/2017 au 11/07/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7p"
+    },
+    {
+      "parts_raw": [
+        "CAISSE D'EPARGNE ET DE PREVOYANCE DE LORRAINE CHAMPAGNE-ARDENNE",
+        "Ancien administrateur"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"#\"> CAISSE D'EPARGNE ET DE PREVOYANCE DE LORRAINE CHAMPAGNE-ARDENNE </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"></div></span><span class=\"dirigeant-right\"></span></li>"
+    },
+    {
+      "parts_raw": [
+        "NATIXIS INVESTMENT MANAGERS INTERNATIONAL",
+        "Administrateur",
+        "SIREN :",
+        "329450738",
+        "Du 12/04/2017 au 17/10/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"natixis-investment-managers-international-329450738\" rel=\"nofollow\" title=\"NATIXIS INVESTMENT MANAGERS INTERNATIONAL\"> NATIXIS INVESTMENT MANAGERS INTERNATIONAL </a></div><span class=\"qualite\">Administrateur</span><div class=\"age-siren\"><span>SIREN : <a href=\"natixis-investment-managers-international-329450738\">329450738</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 12/04/2017 au 17/"
+    },
+    {
+      "parts_raw": [
+        "NATIXIS INTERTITRES",
+        "Administrateur",
+        "SIREN :",
+        "718503386",
+        "Du 29/03/2017 au 10/07/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"natixis-intertitres-718503386\" rel=\"nofollow\" title=\"NATIXIS INTERTITRES\"> NATIXIS INTERTITRES </a></div><span class=\"qualite\">Administrateur</span><div class=\"age-siren\"><span>SIREN : <a href=\"natixis-intertitres-718503386\">718503386</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 29/03/2017 au 10/07/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\""
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "CA - 87 RUE DE RICHELIEU 75002 PARIS ALTAREIT 2 625 730,50 552 091 050 R.C.S. PARIS Société en Commandite par Actions - SCA - 87 RUE DE RICHELIEU 75002 PARIS ALTEDIA 4 418 120,50 411 787 567 R.C.S. PARIS Société anonyme TOUR CRISTAL - 7-11 QUAI ANDRE CITROEN - 75015 PARIS ALTUR INVESTISSEMENT 10 551 707,50 491 742 219 R.C.S. PARIS Société en Commandite par Actions - SCA - 9 RUE DE TEHERAN 75008 PARIS ALVEEN 894 132,00 353 508 336  R.C.S. AIX-EN-PROVENCE Société anonyme LES JARDINS DE LA DURANNE BT D 510 RUE RENÉ DESCARTES 13857 AIX-EN-PROVENCE CEDEX 3 AMOEBA 594 352,74 523 877 215  R.C.S. LYON Société anonyme à Conseil d'Administration 38 AVENUE DES FRÈRES MONTGOLFIER 69680 CHASSIEU AMPLITUDE SURGICAL 480 208,41 533 149 688 R.C.S. ROMANS Société par actions simplifiée 11 COURS JACQUES OFFENBACH 26000 VALENCE AMUNDI 509 650 327,50 314 222 902 R.C.S. PARIS Société anonyme 90 BOULEVARD PASTEUR 75015 PARIS AMUNDI ESR 24 000 000,00 433 221 074 R.C.S. PARIS SNC - Société en Nom Collectif 91-93 BOULEVARD PASTEUR 75015 PARIS AMUNDI ASSET MANAGEMENT 1 143 615 555,00 437 574 452 R.C.S.PARIS Société anonyme 91-93 BOULEVARD PASTEUR 75015 PARIS AMUNDI FINANCE 40 320 157,00 421 304 601 R.C.S. PARIS Société anonyme 91-93 BOULEVARD PASTEUR 75015 PARIS AMUNDI FINANCE EMISSIONS 2 225 008,00 529 236 085 R.C.S. PARIS Société anonyme 91-93 BOULEVARD PASTEUR 75015 PARIS AMUNDI IMMOBILIER 16 684 660,00 315 429 837 R.C.S. PARIS Société anonyme 91-93 BOULEVARD PASTEUR 75015 PARIS AMUNDI INDIA HOLDING 50 595 015,00 352 020 515 R.C.S. PARIS Société par actions simplifiée 91-93 BOULEVARD PASTEUR 75015 PARIS AMUNDI INTERMEDIATION 15 712 620,00 352 020 200 R.C.S. PARIS Société anonyme 91- 93 BOULEVARD PASTEUR - IMMEUBLE COTENTIN 75015 PARIS AMUNDI PME ISF 2017 55 645 100,00 828 526 715 R.C.S. PARIS Société anonyme 90 BOULEVARD PASTEUR 75015 PARIS AMUNDI PRIVATE EQUITY FUNDS 12 394 096,00 422 333 575 R.C.S. PARIS Société anonyme 91-93 BOULEVARD PASTEUR 75015 PARIS AMUNDI TRANSITION ENERGETIQUE 40 000,00 804 751 147 R.C.S. PARIS Société par actions simplifiée 91-93 BOULEVARD PASTEUR 75015 PARIS AMUNDI VENTURES 43 790 000,00 529 235 129 R.C.S. PARIS Société par actions simplifiée 91-93 BOULEVARD PASTEUR 75015 PARIS ANGLE NEUF 1 000 000,00 510 539 018 R.C.S. PARIS Société par actions simplifiée 19 BOULEVARD DES ITALIENS - IMMEUBLE 19 LCL 75002 PARIS ANTIN INFRASTRUCTURE PARTNERS 1 745 624,44 900 682 667  R.C.S. PARIS Société anonyme 374 RUE SAINT-HONORÉ 75001 PARIS ANTIN PARTICIPATION 5 193 851 051,00 433 891 678 R.C.S. PARIS Société par actions simplifiée à associé unique 1 BOULEVARD HAUSSMANN 75009 PARIS AQUILA 375 375,00 390 265 734 R.C.S. AVIGNON Société anonyme 980 RUE SAINTE GENEVIEVE - ZI DE COURTINE 84000 AVIGNON ARCHOS 41 543,68 343 902 821  R.C.S. EVRY Société anonyme 12 RUE AMPÈRE ZONE INDUSTRIELLE 91430 IGNY ARDIAN 184 086,00 403 081 714  R.C.S. PARIS Société par actions simplifiée 20 PLACE VENDOME 75001 PARIS ARDIAN France 269 447,00 403 201 882  R.C.S. PARIS Société anonyme 20 PLACE VENDOME 75001 PARIS ARDIAN HOLDING 83 214 987,00 752 778 159 R.C.S. PARIS Société par actions simplifiée 20 PLACE VENDOME 75001 PARIS ARGAN 45 902 580,00 393 430 608  R.C.S. NANTERRE Société anonyme à Directoire et Conseil de Surveillance 21 RUE BEFFROY 92200 NEUILLY-SUR-SEINE ARIANESPACE 372 069,01 318 516 457 R.C.S. EVRY Société par actions simplifiée à associé unique (SASU) BOULEVARD DE L'EUROPE - BP 177 91006 EVRY COURCOURONNES ARIANESPACE PARTICIPATION 3 937 982,99 350 012 522 R.C.S. EVRY Société anonyme BOULEVARD DE L'EUROPE - BP 177 91006 EVRY CEDEX ARKEMA 742 860 410,00 445 074 685  R.C.S. NANTERRE Société anonyme 420 RUE ESTIENNE D'ORVES 92700 COLOMBES ARTEA 29 813 712,00 384 098 364 R.C.S. PARIS Société anonyme 55, AVENUE MARCEAU 75116 PARIS ARTEGY 1 600 000,00 424 261 642 R.C.S. NANTERRE Société par actions simplifiée 12 RUE DU PORT 92000 NANTERRE ARVAL SERVICE LEASE 66 412 800,00 352 256 424 R.C.S. PARIS Société anonyme 1 BOULEVARD HAUSSMANN 75009 PARIS ARVAL TRADING 250 000,00 422 852 244 R.C.S. ANNECY Société par actions simplifiée à associé unique PARC D'ACTIVITÉS DE LA RAVOIRE 74370 EPAGNY METZ-TESSY AS en liquidation judiciaire 621 939,60 523 145 431 R.C.S. SAINT-BRIEUC Société anonyme 2 RUE DU POT D'ARGENT 22200 GUINGAMP ASHLER ET MANSON 317 650,00 532 700 648 R.C.S. BORDEAUX Société anonyme 2 ALLEE D'ORLEANS 33000 BORDEAUX ASSURANCES DU GROUPE BPCE 1 267 807 038,30 880 039 243 R.C.S. PARIS Société par actions simplifiée 50 AVENUE PIERRE MENDES FRANCE 75013 PARIS AST GROUPE 4 645 083,96 392 549 820 R.C.S. LYON Société anonyme 78 RUE ELISEE RECLUS 69150 DECINES-CHARPIEU ATARI 3 825 342,86 341 699 106 R.C.S. PARIS Société anonyme 25 RUE GODOT DE MAUROY 75009 PARIS ATELIER SERVICES 1 137 309,58 433 912 862 R.C.S. PARIS Société par actions simplifiée à associé unique 1 BOULEVARD HAUSSMANN 75009 PARIS ATLANTIS-HAUSSMANN SCI 9 660 299,70 499 859 445 R.C.S. PARIS Sociétés Civiles Immobilières 35 AVENUE VICTOR HUGO - BP 266 75770 PARIS AUDACIA 594 256,75 492 471 792 R.C.S. PARIS Société par actions simplifiée 58 RUE D'HAUTEVILLE 75010 PARIS AUGROS COSMETICS PACKAGING 199 844,12 592 045 504 R.C.S. PONTOISE Société anonyme ZA du Londeau - rue de l'expansion 61000 ALENCON AUGUSTE THOUARD EXPERTISE 40 000,00 487 532 004 R.C.S. NANTERRE Société par actions simplifiée 50 COURS DE L ÎLE SEGUIN 92100 BOULOGNE-BILLANCOURT AUREA 12 130 311,60 562 122 226 R.C.S. PARIS Société anonyme 3 AVENUE BERTIE ALBRECHT 75008 PARIS AURES TECHNOLOGIES 1 000 000,00 352 310 767 R.C.S. EVRY Société anonyme 24 BIS RUE LEONARD DE VINCI - ZAC DES FOLIES 91090 LISSES AUTOP OCEAN INDIEN 224 000,00 379 293 400 R.C.S. SAINT-DENIS-DE-LA-REUNION Société anonyme à Conseil d'Administration 22 RUE PIERRE AUBERT SAINTE-CLOTILDE 97490 SAINT-DENIS AVENIR TELECOM 8 364 405,60 351 980 925 R.C.S. MARSEILLE Société anonyme 208 BLD DES PLOMBIÈRES 13581 MARSEILLE CEDEX AXA 5 350 121 618,50 572 093 920  R.C.S. PARIS Société anonyme 25 AVENUE MATIGNON 75008 PARIS AXA INVESTMENT MANAGERS 52 842 561,50 393 051 826 R.C.S. NANTERRE Société anonyme TOUR MAJUNGA-LA DÉFENSE 9 - 6 PLACE DE LA PYRAMIDE 92800 PUTEAUX AXA INVESTMENT MANAGERS PARIS 1 421 906,00 353 534 506 R.C.S. NANTERRE Société anonyme TOUR MAJUNGA-LA DÉFENSE 9 - 6 PLACE DE LA PYRAMIDE 92800 PUTEAUX AXA REIM France 240 000,00 397 991 670 R.C.S. NANTERRE Société anonyme TOUR MAJUNGA-LA DÉFENSE 9 - 6 PLACE DE LA PYRAMIDE 92800 PUTEAUX AXA REIM SGP 1 132 700,00 500 838 214 R.C.S. NANTERRE Société anonyme TOUR MAJUNGA-LA DÉFENSE 9 - 6 PLACE DE LA PYRAMIDE 92800 PUTEAUX BALMAIN 1 757 659,75 305 870 701 R.C.S. PARIS Société anonyme 44 RUE FRANÇOIS 1ER 75008 PARIS BALYO 2 700 446,96 483 563 029 R.C.S. CRETEIL Société anonyme 3 RUE PAUL MAZY 94200 IVRY SUR SEINE BANQUE NEUFLIZE OBC 383 507 453,00 552 003 261 R.C.S. PARIS Société anonyme 3 AVENUE HOCHE 75008 PARIS BANQUE POPULAIRE CREATION SAS 8 400 500,00 487 706 418 R.C.S.PARIS Société anonyme 5/7 RUE DE MONTESSUY 75007 PARIS BANQUE POPULAIRE DEVELOPPEMENT 456 042 928,00 378 537 690 R.C.S. PARIS Société anonyme 5/7 RUE DE MONTESSUY 75007 PARIS BARBARA BUI 1 079 440,00 325 445 963 R.C.S. PARIS Société anonyme 43 RUE DES FRANCS BOURGEOIS 75004 PARIS BASTIDE LE CONFORT MEDICAL 3 307 917,60 305 635 039 R.C.S. NIMES Société anonyme Centre Activité Euro 2000 - 12 avenue de la Dame 30132 CAISSARGUES BD MULTIMEDIA 5 149 336,00 334 517 562 R.C.S. PARIS Société anonyme 16 CITE JOLY 75011 PARIS BELIEVE 480 663,51 481 625 853  R.C.S. PARIS Société anonyme 24 RUE TOULOUSE LAUTREC 75017 PARIS BENETEAU 8 278 984,00 487 080 194 R.C.S. LA ROCHE SUR YON Société anonyme LES EMBRUNS - 16, BOULEVARD DE LA MER 85803 SAINT-GILLES-CROIX-DE-VIE CEDEX BERNARD LOISEAU 2 274 818,75 016 050 023 R.C.S. DIJON Société anonyme 2 RUE D'ARGENTINE 21210 SAULIEU BFT INVESTMENT MANAGERS 1 600 000,00 334 316 965 R.C.S. PARIS Société anonyme 91-93 BOULEVARD PASTEUR 75015 PARIS BIGBEN INTERACTIVE 37 399 466,00 320 992 977 R.C.S. LILLE Société anonyme à Conseil d'Administration 396 RUE DE LA VOYETTE 59273 FRETIN BIMPLI 1 002 700,00 833 672 413 R.C.S. PARIS Société par actions simplifiée 110 AVENUE DE FRANCE 75013 PARIS BIOCORP PRODUCTION 220 614,30 453 541 054 R.C.S. CLERMONT-FERRAND Société anonyme Z-I DE LAVAUR LA BECHADE 63500 ISSOIRE BIOMERIEUX 12 160 332,00 673 620 399  R.C.S. LYON Société anonyme à Conseil d'Administration 69280 MARCY-L'ÉTOILE BIOPHYTIS 40 135 141,60 492 002 225 R.C.S. PARIS Société anonyme 14 AVENUE DE L'OPERA 75001 PARIS BIOSYNEX 1 025 258,00 481 075 703 R.C.S. STRABOURG Société anonyme 22 BOULEVARD SEBASTIEN BRANT 67400 ILLKIRCH GRAFFENSTADEN BIO-UV GROUP 10 346 993,00 527 626 055 R.C.S. MONTPELLIER Société anonyme 850 AVENUE LOUIS MEDARD 34400 LUNEL BLEECKER SA 20 787 356,70 572 920 650 R.C.S. PARIS Société anonyme 39 AVENUE GEORGE V 75008 PARIS BLUE SHARK POWER SYSTEM 1 100 000,00 792 479 974 R.C.S. BORDEAUX Société par actions simplifiée 5 ALLEE DE TOURNY 33000 BORDEAUX BNP PARIBAS 2 468 663 292,00 662 042 449 R.C.S. Paris Société anonyme 16 BOULEVARD DES ITALIENS 75009 PARIS BNP PARIBAS AGILITY CAPITAL 8 300 000,00 844 801 613 R.C.S. PARIS Société par actions simplifiée à associé unique 1 BOULEVARD HAUSSMANN 75009 PARIS BNP PARIBAS ANTILLES-GUYANE 13 829 320,00 393 095 757 R.C.S. POINTE-A-PITRE Société anonyme ANGLE RUE ACHILLE RENÉ BOISNEUF ET NOZIÈRE 97110 POINTE-À-PITRE BNP PARIBAS ASSET MANAGEMENT 170 573 424,00 319 378 832 R.C.S. PARIS Société par actions simplifiée à associé unique 1 BOULEVARD HAUSSMANN 75009 PARIS BNP PARIBAS ASSET MANAGEMENT HOLDING 23 041 936,00 682 001 904 R.C.S. PARIS Société anonyme 1 BOULEVARD HAUSSMANN 75009 PARIS BNP PARIBAS ASSET MANAGEMENT PARTICIPATIONS 4 170 000,00 390 265 536 R.C.S. PARIS Société par actions simplifiée 1 BOULEVARD HAUSSMANN 75009 PARIS BNP PARIBAS CARDIF 149 959 051,20 382 983 922 R.C.S. PARIS Société anonyme 1 BOULEVARD HAUSSMANN 75009 PARIS BNP PARIBAS DEALING SERVICES 9 112 000,00 454 084 237 R.C.S. PARIS Société anonyme 1 BOULEVARD HAUSSMANN 75009 PARIS BNP PARIBAS DEVELOPPEMENT 128 190 000,00 348 540 592 R.C.S. PARIS Société anonyme 1 BOULEVARD HAUSSMANN 75009 PARIS BNP PARIBAS HOME LOAN 285 000 000,00 454 084 211 R.C.S. PARIS Société anonyme 1 BOULEVARD HAUSSMANN 75009 PARIS BNP PARIBAS IMMOBILIER PROMOTION 8 354 720,00 441 052 735 R.C.S. NANTERRE Société par actions simplifiée 50 COURS DE L ÎLE SEGUIN 92100 BOULOGNE-BILLANCOURT BNP PARIBAS IMMOBILIER RESIDENCES SERVICES 1 000 000,00 378 888 796 R.C.S. ROMANS Société par actions simplifiée à associé unique IMMEUBLE VALVERT AVENUE DE LA GARE 26300 ALIXAN BNP PARIBAS IRB PARTICIPATIONS 45 960 784,00 433 891 983 R.C.S. PARIS Société par actions simplifiée à associé unique 1 BOULEVARD HAUSSMANN 75009 PARIS BNP PARIBAS LEASE GROUP 285 079 248,00 632 017 513 R.C.S. NANTERRE Société anonyme 12 RUE DU PORT 92000 NANTERRE BNP PARIBAS PERSONAL FINANCE 546 601 552,00 542 097 902 R.C.S. PARIS Société anonyme 1 BOULEVARD HAUSSMANN 75009 PARIS BNP PARIBAS PICTURE 550 000,00 824 480 404 R.C.S. PARIS Société par actions simplifiée à associé unique 1 BOULEVARD HAUSSMANN 75009 PARIS BNP PARIBAS PROCUREMENT TECH 40 000,00 433 891 652 R.C.S. PARIS Société par actions simplifiée à associé unique 3 RUE D'ANTIN 75002 PARIS BNP PARIBAS PUBLIC SECTOR 24 040 000,00 433 932 811 R.C.S. PARIS Société anonyme 1 BOULEVARD HAUSSMANN 75009 PARIS BNP PARIBAS REAL ESTATE 383 071 696,00 692 012 180 R.C.S. NANTERRE Société par actions simplifiée à associé unique 50 COURS DE L'ILE SEGUIN 92100 BOULOGNE-BILLANCOURT BNP PARIBAS REAL ESTATE FINANCIAL PARTNER 7 000 000,00 400 071 981 R.C.S. NANTERRE Société par actions simplifiée à associé unique 50 COURS DE L'ILE SEGUIN 92100 BOULOGNE-BILLANCOURT BNP PARIBAS REAL ESTATE INVESTEMENT MANAGEMENT France 4 309 200,00 300 794 278 R.C.S. NANTERRE Société anonyme à Directoire et Conseil de Surveillance 50 COURS DE L'ILE SEGUIN 92100 BOULOGNE-BILLANCOURT BNP PARIBAS REAL ESTATE PROPERTY MANAGEMENT SAS 1 500 000,00 337 953 459 R.C.S. NANTERRE Société par actions simplifiée à associé unique 50 COURS DE L'ILE SEGUIN 92100 BOULOGNE-BILLANCOURT BNP PARIBAS REAL ESTATE VALUATION France 58 978,80 327 657 169 R.C.S. NANTERRE Société par actions simplifiée 50 COURS DE L ÎLE SEGUIN 92100 BOULOGNE-BILLANCOURT BNP PARIBAS REUNION 24 934 510,00 428 633 408 R.C.S. PARIS Société anonyme 1 BOULEVARD HAUSSMANN 75009 PARIS BNP PARIBAS SERVICES MONETIQUES 40 000,00 906 050 299 R.C.S. PARIS Société par actions simplifiée à associé unique 1 BOULEVARD HAUSSMANN 75009 PARIS BOA CONCEPT 972 775,00 752 025 908 R.C.S. SAINT ETIENNE Société par actions simplifiée 22 RUE DE MEONS 42000 SAINT-ETIENNE BODY ONE 2 076 800,00 420 050 916 R.C.S. BOBIGNY Société anonyme 47-49 RUE CARTIER-BRESSON 93500 PANTIN BOIRON 17 545 408,00 967 504 697  R.C.S. LYON Société anonyme à Conseil d'Administration 2 AVENUE DE L'OUEST LYONNAIS 69510 MESSIMY BOLLORE SE 472 062 299,84 055 804 124 R.C.S. QUIMPER SE - Societas Europaea (Société Européenne) ODET - 29500 ERGUE GABERIC BOOSTHEAT 661 520,55 531 404 275 R.C.S. LYON Société anonyme à Conseil d'Administration 41 BD MARCEL SEMBAT 69200 VENISSIEUX BOURRELIER GROUP 31 106 715,00 957 504 608 R.C.S CRETEIL Société anonyme 5 RUE JEAN MONNET 94130 NOGENT-SUR-MARNE BOURSE DIRECT 13 499 844,75 408 790 608 R.C.S. PARIS Société anonyme 374 RUE SAINT-HONORE 75001 PARIS BPCE ASSURANCES 1 267 807 038,30 880 039 243 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 88 AVENUE DE FRANCE 75641 PARIS BPCE BAIL 154 868 220,00 309 112 605 R.C.S PARIS Société anonyme 50 AVENUE PIERRE MENDES FRANCE 75013 PARIS BPCE CAR LEASE 5 184 440,00 977 150 309 R.C.S. TOULOUSE Société par actions simplifiée 8 RUE DE VIDAILHAN 31130 BALMA BPCE ENERGECO 8 320 000,00 322 828 484 R.C.S. PARIS Société anonyme 50 AVENUE PIERRE MENDES FRANCE 75013 PARIS BPCE FACTOR 19 915 600,00 379 160 070 R.C.S. PARIS Société anonyme 50 AVENUE PIERRE MENDES FRANCE 75013 PARIS BPCE FINANCEMENT 73 801 950,00 439 869 587 R.C.S. PARIS Société anonyme 50 AVENUE PIERRE MENDES FRANCE 75013 PARIS BPCE IARD 50 000 000,00 401 380 472 R.C.S. NIORT Société anonyme CHABAN DE CHAURAY - 79000 NIORT BPCE IMMO EXPLOITATION 26 860 638,00 352 784 227 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS BPCE LEASE 354 096 074,00 379 155 369 R.C.S. PARIS Société anonyme 50 AVENUE PIERRE MENDES FRANCE 75013 PARIS BPCE LEASE IMMO 62 029 232,00 333 384 311 R.C.S. PARIS Société anonyme 50 AVENUE PIERRE MENDES FRANCE 75013 PARIS BPCE LEASE NOUMEA 262 534 400,00 000 020 107 R.C.S. NOUMEA Société anonyme 10 AVENUE DU MARECHAL FOCH - 98800 NOUMEA BPCE LEASE REUNION 7 999 915,00 310 836 614 R.C.S. SAINT DENIS DE LA REUNION Société anonyme 32 BOULEVARD DU CHAUDRON - 97490 SAINT-DENIS DE LA REUNION BPCE LEASE TAHITI 341 957 000,00 R.C.S. PAPEETE TPI 74 39 B Société anonyme RUE CARDELLA - BP 90 - 98713 PAPEETE TAHITI BPCE PAYMENT SERVICES 53 559 264,00 345 155 337 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS BPCE PAYMENTS 126 014 164,47 880 031 653 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 50 AVENUE PIERRE MENDES FRANCE 75013 PARIS BPCE PERSONAL CAR LEASE 8 000 000,00 440 330 876 R.C.S. PARIS Société anonyme 50 AVENUE PIERRE MENDES FRANCE - 75013 PARIS BPCE PREVOYANCE 13 042 257,50 352 259 717 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS BPCE VIE 161 469 776,00 349 004 341 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE - 75013 PARIS BPH 111 571 366,90 823 867 403 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS BRED BANQUE INTERNATIONALE DU COMMERCE 169 000 000,00 552 065 609 R.C.S. PARIS Société anonyme 16 QUAI DE LA RAPÉE 75012 PARIS BUREAU VERITAS 54 293 334,48 775 690 621 R.C.S NANTERRE Société anonyme IMMEUBLE NEWTIME, 40/52 BOULEVARD DU PARC 92200 NEUILLY-SUR-SEINE C.F.D.I. 4 573 471,00 328 559 679 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES-FRANCE 75013 PARIS C2i 2011 3 210 458,00 531 792 067 R.C.S. PARIS Société par actions simplifiée 1 / 3 RUE DES ITALIENS 75009 PARIS C2i 2012 1 171 900,00 752 707 034 R.C.S. PARIS Société par actions simplifiée 1 / 3 RUE DES ITALIENS 75009 PARIS CA CIB AIRFINANCE 20 000 000,00 342 176 443 R.C.S. NANTERRE Société anonyme 12 PLACE DES ETATS UNIS - CS 70052 92547 MONTROUGE CA CONSUMER FINANCE 554 482 422,00 542 097 522 R.C.S. EVRY Société anonyme 1 RUE VICTOR BASCH - CS 70001 91068 MASSY CEDEX CABASSE 605 810,50 Brest B 352 826 960 Société anonyme 210 RUE RENE DESCARTES 29280 PLOUZANE CACEIS BANK 1 280 677 691,03 692 024 722 R.C.S. NANTERRE Société anonyme 89 91 RUE GABRIEL PERI - COORDINATION FCPR FCPI - FLA 02 92120 MONTROUGE CACEIS FUND ADMINISTRATION 5 800 000,00 420 929 481 R.C.S. NANTERRE Société anonyme 89 91 RUE GABRIEL PERI 92120 MONTROUGE CACEIS SA 941 008 309,02 437 580 160 R.C.S. NANTERRE Société par actions simplifiée 89 91 RUE GABRIEL PERI 92120 MONTROUGE CACIF 687 621 568,00 353 849 599 R.C.S. NANTERRE Société anonyme 12 PLACE DES ETATS UNIS - 92127 MONTROUGE CEDEX PARIS CAFINEO 8 295 000,00 501 103 337 R.C.S. POINTE-A-PITRE Société anonyme RUE RENÉ RABAT ZI DE JARRY 97122 BAIE-MAHAULT CAFOM 47 912 776,20 422 323 303 R.C.S. PARIS Société anonyme 3 AVENUE HOCHE 75008 PARIS CAI RISK SOLUTIONS ASSURANCE 50 000 000,00 422 549 956 R.C.S. NANTERRE Société anonyme 12 PLACE DES ETATS UNIS - CS 70052 92120 MONTROUGE CEDEX CAISSE REGIONALE DE CREDIT AGRICOLE MUTUEL ALPES PROVENCE 10 995 478,75 381 976 448 R.C.S. AIX-EN-PROVENCE Société Coopérative (Caisses Régionales) 25 CHEMIN DES TROIS CYPRES - 13097 AIX EN PROVENCE CEDEX CAPGEMINI 1 388 656 904,00 330 703 844 R.C.S. PARIS SE - Societas Europaea (Société Européenne) 11, RUE DE TILSITT - PLACE DE L'ETOILE 75017 PARIS CARBIOS 7 869 866,20 531 530 228 R.C.S. CLERMONT-FERRAND Société anonyme Pépiniére d'Entreprises de la CCIT du Puy-de-Dôme - Parc d'activités du Biopôle Clermont-Limagne 63360 SAINT-BEAUZIRE CARDIF ASSURANCE RISQUES DIVERS 21 602 240,00 308 896 547 R.C.S. PARIS Société anonyme 1 BOULEVARD HAUSSMANN 75009 PARIS CARDIF ASSURANCE VIE 719 167 488,00 732 028 154 R.C.S. PARIS Société anonyme 1 BOULEVARD HAUSSMANN 75009 PARIS CARDIF RETRAITE 200 000,00 903 364 321 R.C.S. PARIS Société anonyme 1 BOULEVARD HAUSSMANN 75009 PARIS CARDIF SERVICES 597 000,00 504 342 171 R.C.S. PARIS Société par actions simplifiée 1 BOULEVARD HAUSSMANN 75009 PARIS CARITAS HABITAT 15 013 500,00 813 316 320 R.C.S. PARIS Société en Commandite par Actions - SCA - 106 RUE DU BAC 75007 PARIS CARMAT 905 651,16 504 937 905 R.C.S. VERSAILLES Société anonyme 36 AVENUE DE L EUROPE - IMMEUBLE L ETENDARD ENERGY 3 78140 VELIZY VILLACOUBLAY CARMILA 862 226 370,00 381 844 471 R.C.S. NANTERRE Société anonyme 58 AVENUE EMILIE ZOLA 92100 BOULOGNE BILLANCOURT CASINO GUICHARD-PERRACHON 165 892 131,90 554 501 171  R.C.S. SAINT-ETIENNE Société anonyme à Conseil d'Administration 1 COURS ANTOINE GUICHARD 42000 SAINT-ÉTIENNE CAST 7 333 916,80 493 807 473 R.C.S. NANTES Société par actions simplifiée 3, RUE MARCEL ALLEGOT 92190 MEUDON CATANA GROUP 15 353 089,00 390 406 320 R.C.S. PERPIGNAN Société anonyme ZONE TECHNIQUE LE PORT - 66140 CANET-EN-ROUSSILLON CBI EXPRESS 1 537 600,00 504 681 933 R.C.S. PARIS Société anonyme 30 AVENUE KLÉBER 75116 PARIS CBI ORIENT 2 096 000,00 504 676 693 R.C.S. PARIS Société par actions simplifiée 30 AVENUE KLÉBER 75116 PARIS CBO TERRITORIA 48 242 560,08 452 038 805  R.C.S. SAINT-DENIS-DE-LA-REUNION Société anonyme à Conseil d'Administration COUR DE L'USINE BP 105 LA MARE 97438 SAINTE-MARIE CDEA-LA CHAMPENOISE DE DISTRIBUTION D'EAU ET D'ASSAINISSEMENT 1 517 264,00 095 650 206 R.C.S. REIMS Société en Commandite par Actions - SCA - 2 AVENUE DU VERCORS 51200 EPERNAY CE DEVELOPPEMENT 99 000 000,00 809 502 032 R.C.S. PARIS Société par actions simplifiée 5-7 RUE DE MONTTESSUY 75007 PARIS CE DEVELOPPEMENT II 62 121 340,00 884 472 044 R.C.S. PARIS Société par actions simplifiée 5-7 RUE DE MONTTESSUY 75007 PARIS CEBH-COMPAGNIE DES EAUX DE LA BANLIEUE DU HAVRE 4 288 725,00 357 501 816 R.C.S. LE HAVRE Société en Commandite par Actions - SCA - 63 RUE DU PONT VI 76600 LE HAVRE CERINNOV GROUP 899 283,80 419 772 181 R.C.S. LIMOGES Société anonyme 2 RUE COLUMBIA 87000 LIMOGES CESAR 8 631 540,00 381 178 797 R.C.S. ANGERS Société anonyme 154, Boulevard Jean MOULIN - Zone Industrielle Clos Bonnet 49400 SAUMUR CFDP SAS 2 529 176,00 410 265 235 R.C.S. LYON Société anonyme 62 RUE DE BONNEL 69003 LYON CFI 247 724,96 542 033 295  R.C.S. PARIS Société en Commandite par Actions - SCA - 28-32 AVENUE VICTOR HUGO 75116 PARIS CFSP-COMPAGNIE FERMIERE DE SERVICES PUBLICS 5 749 380,00 575 750 161 R.C.S. NANTES Société en Commandite par Actions - SCA - 9 RUE DES FRESNES - ZAC DE LA POINTE - 72190 SARGE-LES-LE-MANS CGG 7 123 563,41 969 202 241  R.C.S. EVRY Société anonyme 27 AVENUE CARNOT 91300 MASSY CHARGEURS 3 984 539,04 390 474 898  R.C.S. PARIS Société anonyme 7 RUE KEPLER 75116 PARIS CHARWOOD ENERGY 51 984,07 751 660 341 R.C.S. VANNES Société anonyme PA DE KERBOULARD 1 RUE BENJAMIN FRANKLIN - 56250 SAINT-NOLFF CHEOPS TECHNOLOGY FRANCE 230 000,00 415 050 681 R.C.S. BORDEAUX Société anonyme 37 RUE THOMAS EDISON 33610 CANEJAN CHRISTIAN DIOR 361 015 032,00 582 110 987 R.C.S. PARIS SE - Societas Europaea (Société Européenne) 30 AVENUE MONTAIGNE - 75008 PARIS CIBOX INTER@CTIVE 2 598 650,52 400 244 968 R.C.S. CRETEIL Société anonyme 17 ALLEE JEAN-BAPTISTE PREUX 94140 ALFORTVILLE CICOBAIL 103 886 940,00 722 004 355 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS CIE DES EAUX DE ROYAN 1 792 000,00 715 550 091  R.C.S. SAINTES Société anonyme 13 RUE PAUL EMILE VICTOR 17640 VAUX-SUR-MER CIE EUROPEENNE DE GARANTIES ET CAUTIONS 160 995 996,00 382 506 079 R.C.S. NANTERRE Société anonyme 16 RUE HOCHE - TOUR KUPKA B - 92919 PARIS LA DEFENSE CEDEX CINECAP 3 000 000,00 828 497 180 R.C.S. PARIS Société anonyme 9 RUE JEAN MERMOZ 75008 PARIS CINECAP 2 4 000 000,00 838 291 052 R.C.S. PARIS Société anonyme 9 RUE JEAN MERMOZ 75008 PARIS CINECAP 3 4 000 000,00 848 664 983 R.C.S. PARIS Société anonyme 9 RUE JEAN MERMOZ 75008 PARIS CINECAP 4 4 034 000,00 882 568 223 R.C.S. PARIS Société anonyme 9 RUE JEAN MERMOZ 75008 PARIS CINECAP 5 3 270 000,00 895 159 978 R.C.S. PARIS Société anonyme 9 RUE JEAN MERMOZ 75008 PARIS CINECAP 6 4 119 000,00 911 905 263 R.C.S. PARIS Société anonyme 9 RUE JEAN MERMOZ 75008 PARIS CINEMAGE 11 9 600 000,00 818 195 224 R.C.S. PARIS SOFICA 9 RUE REAUMUR 75003 PARIS CINEMAGE 12 9 600 000,00 827 453 697 R.C.S PARIS SOFICA 9 RUE REAUMUR 75003 PARIS CINEMAGE 13 9 100 000,00 835 039 330 R.C.S. PARIS SOFICA 9 RUE REAUMUR 75003 PARIS CINEMAGE 14 8 600 000,00 848 561 619 R.C.S. PARIS SOFICA 9 RUE REAUMUR 75003 PARIS CINEMAGE 15 9 038 000,00 881 420 467 R.C.S. PARIS SOFICA 9 RUE REAUMUR 75003 PARIS CINEMAGE 16 10 200 000,00 893 850 412 R.C.S. PARIS Société anonyme 9 RUE REAUMUR 75003 PARIS CINEMAGE 17 12 543 000,00 910 517 887 R.C.S. PARIS SOFICA 9 RUE REAUMUR 75003 PARIS CINEMAGE 18 12 350 000,00 948 644 919 R.C.S. PARIS SOFICA 9 RUE REAUMUR 75003 PARIS CIS CATERING INTERNATIONAL SERVICES 1 608 208,00 384 621 215 R.C.S. MARSEILLE Société anonyme 40C RUE DE HAMBOURG 13008 Marseille CLIFAP 50 000 000,00 341 575 595 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 12 PLACE DES ETATS-UNIS - CS 70052 92547 MONTROUGE CEDEX CLINFIM 1 524 491,00 702 049 552 R.C.S. NANTERRE Société par actions simplifiée à associé unique (SASU) 12 PLACE DES ETATS-UNIS - CS 70052 92547 MONTROUGE CEDEX CLINIQUE ROND POINT CHAMP ELYSEE 1 626 240,00 313 150 393 R.C.S. PARIS Société anonyme 61 AVENUE FRANKLIN D. ROOSEVELT 75008 PARIS CLVC 210 305,00 434 465 514 R.C.S. PARIS Société anonyme 37-41 RUE DU ROCHER 75008 PARIS CMESE-COMPAGNIE MEDITERRANEENNE D'EXPLOITATION DES SERVICES D'EAU 6 097 300,00 780 153 292 R.C.S. MARSEILLE Société en Commandite par Actions - SCA - 1 RUE ALBERT COHEN - IMMEUBLE PLEIN OUEST - 13016 MARSEILLE CMG CLEANTECH 6 159 757,00 813 598 232 R.C.S. PARIS Société anonyme 6 PLACE DE LA MADELEINE 75008 PARIS CNIM GROUPE 6 056 220,00 662 043 595 R.C.S. PARIS Société anonyme 64 RUE ANATOLE FRANCE 92300 LEVALLOIS-PERRET CNP ASSURANCES 686 618 477,00 341 737 062 R.C.S. PARIS Société anonyme 4 PLACE RAOUL DAUTRY 75015 PARIS CO-ASSUR CONSEIL ASSURANCES COURTAGE 40 000,00 351 825 146 R.C.S. PARIS Société anonyme 50 AVENUE PIERRE MENDES FRANCE 75013 PARIS COFACE SA 300 359 584,00 432 413 599 R.C.S. NANTERRE Société anonyme 1 PLACE COSTES ET BELLONTE 92270 BOIS COLOMBES COFICA BAIL 14 485 544,00 399 181 924 R.C.S. PARIS Société anonyme 1 BOULEVARD HAUSSMANN 75009 PARIS COFILOISIRS 17 272 404,00 722 037 983 R.C.S. PARIS Société anonyme 9 RUE JEAN MERMOZ 75008 PARIS COFIMAGE 28 4 000 000,00 818 864 944 R.C.S. PARIS SOFICA 6 RUE DE L'AMIRAL HAMELIN 75116 PARIS COFIMAGE 29 4 000 000,00 827 900 523 R.C.S. PARIS SOFICA 6 RUE DE L'AMIRAL HAMELIN 75116 PARIS COFIMAGE 30 4 500 000,00 837 662 113 R.C.S. PARIS SOFICA 6 RUE DE L'AMIRAL HAMELIN 75116 PARIS COFIMAGE 31 4 400 000,00 849 346 002 R.C.S. PARIS SOFICA 6 RUE DE L'AMIRAL HAMELIN 75116 PARIS COFIMAGE 32 4 070 000,00 882 206 535 R.C.S. PARIS SOFICA 6 RUE DE L'AMIRAL HAMELIN 75116 PARIS COFIMAGE 33 5 470 000,00 897 711 651 R.C.S. PARIS SOFICA 6 RUE DE L'AMIRAL HAMELIN 75116 PARIS COFIMAGE 34 6 000 000,00 911 742 013 R.C.S. PARIS SOFICA 5-7 RUE MONTESSUY 75007 PARIS COGELEC 4 004 121,60 433 034 782 R.C.S. LA ROCHE-SUR-YON Société anonyme 370 RUE DE MAUNIT - 85290 MORTAGNE-SUR SEVRE COGRA 48 2 570 080,50 324 894 666 R.C.S. MENDE Société anonyme Gardes - 48000 MENDE COHERIS 2 274 230,00 399 467 927 R.C.S. NANTERRE Société anonyme 4 RUE DU PORT AUX VINS 92150 SURESNES COLISEE GERANCE 2 007 213,00 437 666 142 R.C.S. NANTERRE Société par actions simplifiée TOUR MAJUNGA-LA DÉFENSE 9 - 6 PLACE DE LA PYRAMIDE 92800 PUTEAUX COLISEE HORIZON 5 121 000,00 414 942 813 R.C.S. NANTERRE Société par actions simplifiée TOUR MAJUNGA-LA DÉFENSE 9 - 6 PLACE DE LA PYRAMIDE 92800 PUTEAUX COLISEE LAFFITTE 6 012 500,00 399 305 663 R.C.S. NANTERRE Société par actions simplifiée TOUR MAJUNGA-LA DÉFENSE 9 - 6 PLACE DE LA PYRAMIDE 92800 PUTEAUX COLISEE SAINT SEBASTIEN 4 505,28 403 287 253 R.C.S. NANTERRE Société par actions simplifiée TOUR MAJUNGA-LA DÉFENSE 9 - 6 PLACE DE LA PYRAMIDE 92800 PUTEAUX COMPAGNIE DE CHEMINS FERS DEPARTEMENTAUX 1 000 000,00 542 100 086 R.C.S. NANTERRE Société anonyme 29 BOULEVARD DE COURCELLES 75008 PARIS COMPAGNIE DE L'ODET 105 375 840,00 056 801 046 R.C.S. QUIMPER SE - Societas Europaea (Société Européenne) ODET - 29500 ERGUE-GABERIC COMPAGNIE DE SAINT-GOBAIN 2 080 248 152,00 542 039 532  R.C.S. NANTERRE Société anonyme TOUR SAINT-GOBAIN 12 PLACE DE L'IRIS 92400 COURBEVOIE COMPAGNIE DES ALPES 25 221 806,00 349 577 908 R.C.S. PARIS Société anonyme 50 / 52 BOULEVARD HAUSSMANN - 75009 PARIS COMPAGNIE FRANCAISE D'ASSURANCE POUR LE COMMERCE EXTERIEUR 137 052 417,06 552 069 791 R.C.S. NANTERRE Société anonyme 1 Place Costes et Bellonte - 92270 BOIS COLOMBE COMPAGNIE PLASTIC OMNIUM 8 731 329,18 955 512 611 R.C.S. Lyon Société européenne 19 BOULEVARD JULES CARTERET 69007 LYON CONSORT NT 1 760 980,00 389 488 016 R.C.S. PARIS Société anonyme 58 Boulevard Gouvion-Saint-Cyr - Immeuble Cap Etoile 75017 PARIS CONSTELLIUM SE 2 886 031,84 831 763 743 R.C.S.PARIS SE - Societas Europaea (Société Européenne) 40/44 RUE WASHINGTON 75008 PARIS CONTANGO TRADING SA 13 325 480,00 434 211 843 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS COPARTIS 17 000 000,00 420 625 238 R.C.S. NANTERRE Société anonyme 22-24 RUE DES DEUX GARES 92500 RUEIL-MALMAISON CORAIL VERT 9 984 950,00 791 576 143  R.C.S. PARIS Société anonyme 16 RUE DE HANOVRE 75002 PARIS COREP LIGHTING 822 820,00 343 915 856 R.C.S. BORDEAUX Société anonyme RUE RADIO-LONDRES - 33130 BEGLES CPR ASSET MANAGEMENT 53 445 705,00 399 392 141 R.C.S. PARIS Société anonyme 91-93 BOULEVARD PASTEUR - 75015 PARIS CRCAM ATLANTIQUE VENDEE 19 008 179,50 440 242 469 R.C.S. NANTES Société Coopérative (Caisses Régionales) ROUTE DE PARIS - LA GARDE 44949 NANTES CEDEX CRCAM BRIE PICARDIE 83 264 560,00 487 625 436 RCS AMIENS Société Coopérative (Caisses Régionales) 500 RUE SAINT FUSCIEN - 80000 AMIENS CRCAM DE LA LOIRE ET HAUTE LOIRE 3 832 224,00 380 386 854 R.C.S. SAINT-ETIENNE Société Coopérative (Caisses Régionales) 94 RUE BERGSON - 42007 SAINT ETIENNE CRCAM DE LA TOURAINE ET DU POITOU 16 236 797,00 399 780 097 R.C.S. POITIERS Société Coopérative (Caisses Régionales) 11 RUE SALVADOR ALLENDE 86000 POITIERS CRCAM DE PARIS ET D'ILE DE FRANCE 32 903 180,00 775 665 615 R.C.S. PARIS Société Coopérative (Caisses Régionales) 26 QUAI DE LA RAPEE 75012 PARIS CRCAM DU LANGUEDOC 18 933 980,00 492 826 417 R.C.S. MONTPELLIER Société Coopérative (Caisses Régionales) AVENUE DU MONTPELLIERET MAURIN 34977 LATTES CEDEX CRCAM DU MIDI TOULOUSAIN 22 804 000,00 776 916 207 R.C.S. TOULOUSE Société Coopérative (Caisses Régionales) 6 PLACE JEANNE D'ARC - BP 325 - 31005 TOULOUSE CRCAM ILLE ET VILAINE 34 589 348,50 775 590 847 R.C.S. RENNES Société Coopérative (Caisses Régionales) 4 Rue LOUIS BRAILLE - CS 64017 35136 SAINT-JACQUES-DE-LA-LANDE CRCAM MORBIHAN 24 340 982,50 777 903 816 R.C.S. NANTES Société Coopérative (Caisses Régionales) AVENUE DE KERANGUEN - 56006 VANNES CEDEX CRCAM NORD DE FRANCE 52 184 944,90 440 676 559 R.C.S. LILLE Société Coopérative (Caisses Régionales) 10 AVENUE FOCH - BP 369 59020 LILLE CEDEX CRCAM NORMANDIE SEINE 16 067 674,50 433 786 738 R.C.S. ROUEN Société Coopérative (Caisses Régionales) BP 800 - 76238 BOIS GUILLAUME CEDEX CRCAM SUD RHONE ALPES 10 108 142,25 402 121 958 R.C.S. GRENOBLE Société Coopérative (Caisses Régionales) 12 PLACE DE LA RESISTANCE - 38041 GRENOBLE CEDEX CREDIT AGRICOLE CORPORATE AND INVESTMENT BANK 7 851 636 342,00 304 187 701 R.C.S. NANTERRE Société anonyme 12 PLACE DES ETATS UNIS - CS 70052 92547 MONTROUGE CEDEX CREDIT AGRICOLE LEASING & FACTORING 195 257 220,00 692 029 457 R.C.S. NANTERRE Société anonyme 12 PLACE DES ETATS UNIS 92548 MONTROUGE Cedex CREDIT AGRICOLE S.A. 9 127 682 148,00 784 608 416 R.C.S. NANTERRE Société anonyme 12 PLACE DES ETATS UNIS 92548 MONTROUGE Cedex CREDIT LYONNAIS 2 037 713 591,00 954 509 741 R.C.S. LYON Société anonyme 18 RUE DE LA RÉPUBLIQUE 69002 LYON CREDIT LYONNAIS DEVELOPPEMENT ECONOMIQUE 18 293 883,00 353 255 656 R.C.S. CRETEIL Société par actions simplifiée à associé unique (SASU) 19 BOULEVARD DES ITALIENS 75002 PARIS CRISTAL NEGOCIATIONS 37 000,00 451 229 959 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS CRITEO 1 624 036,40 484 786 249  R.C.S. PARIS Société anonyme 32 RUE BLANCHE 75009 PARIS CRM COMPANY GROUP en liquidation judiciaire 2 439 875,16 440 274 280 R.C.S. PARIS Société anonyme 15, PLACE DU GENERAL CATROUX 75017 PARIS CYBERGUN 4 616 418,00 337 643 795 R.C.S. NANTERRE Société anonyme 40 BOULEVARD HENRI-SELLIER 92150 SURESNES D2L GROUP 225 000,00 519 113 054 R.C.S. BOURG-EN-BRES Société anonyme ROUTE DE NEUVILLE - LE FAVROT 01390 SAINT-ANDRE-DE-CORCY DANONE 168 959 483,00 552 032 534  R.C.S. PARIS Société anonyme 17 BOULEVARD HAUSSMANN 75009 PARIS DBT 2 242 464,36 379 365 208 R.C.S. PARIS Société anonyme PARC HORIZON - 62117 BREBIERES DEDALUS FRANCE 32 211 105,35 319 557 237 R.C.S. NANTERRE Société anonyme 22 AVENUE GALILEE 92350 LE-PLESSIS-ROBINSON DEINOVE 660 158,18 492 272 521 R.C.S. MONTPELLIER Société anonyme 1682 RUE DE LA VASIERE - CAP SIGMA - ZAC Euromédecine II 34790 GRABELS DELTA DRONE 443 209,79 530 740 562  R.C.S. LYON Société anonyme à Conseil d'Administration 27 CHEMIN DES PEUPLIERS MULTIPARC DU JUBIN 69570 DARDILLY DELTA PLUS GROUP 3 679 354,00 334 631 868 R.C.S. AVIGNON Société anonyme Lieu dit La Peyrolière - BP 140 84405 APT CEDEX DEM 9 39 508,00 428 689 848 R.C.S. PARIS Société par actions simplifiée 38 AVENUE KLEBER 75116 PARIS DEMPAR 1 38 113,00 421 088 030 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 38 AVENUE KLEBER 75116 PARIS DNCA FINANCE 1 634 319,43 432 518 041 R.C.S. PARIS Société anonyme 19 PLACE VENDOME 75001 PARIS DOCKS DES PETROLES D'AMBES 748 170,00 585 420 078  R.C.S. BORDEAUX Société anonyme 33530 BASSENS DOMIA GROUP 14 329 359,16 349 367 557 R.C.S. PARIS Société anonyme 7 RUE DE LA BAUME 75008 PARIS DOMOFINANCE 53 000 010,00 450 275 490 R.C.S. PARIS Société anonyme 1 BOULEVARD HAUSSMANN 75009 PARIS DON'T NOD ENTERTAINMENT 168 853,52 504 161 902  R.C.S. PARIS Société anonyme PARC DU PONT DE FLANDRE \"LE BEAUVAISIS\" 11 RUE DE CAMBRAI 75019 PARIS DRALUX SA 38 000,00 562 109 983  R.C.S. PARIS Société anonyme à Conseil d'Administration 21 RUE CLÉMENT MAROT 75008 PARIS DRONE VOLT 14 453 559,84 531 970 051 R.C.S. BOBIGNY Société anonyme 14 RUE DE LA PERDRIX 93420 VILLEPINTE EBIZCUSS.COM en liquidation judiciaire 1 504 381,30 388 081 390 R.C.S. PARIS Société anonyme 115 RUE CARDINET 75017 PARIS ECOMIAM 676 337,60 512 944 745  R.C.S. QUIMPER Société anonyme à Conseil d'Administration 161 ROUTE DE BREST 29000 QUIMPER ECRINVEST 12 37 000,00 501 158 935 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 13 37 000,00 501 053 045 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 19 37 000,00 501 081 848 R.C.S.PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 22 37 000,00 823 892 781 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 23 37 000,00 823 892 120 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 24 37 000,00 833 685 241 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 27 37 000,00 904 670 734 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 28 37 000,00 904 767 647 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS EDAP TMS 4 818 480,03 316 488 204 R.C.S. LYON Société anonyme 4 RUE DU DAUPHINÉ - PARC D'ACTIVITE LA POUDRETTE LAMARTINE 69120 VAULX EN VELIN EDF 1 942 983 572,50 552 081 317  R.C.S. PARIS Société anonyme 22-30 AVENUE DE WAGRAM 75008 PARIS EDITIONS DU SIGNE 1 425 000,00 343 433 678 R.C.S. STRASBOURG Société anonyme 1 RUE ALFRED KASTLER 67201 ECKBOLSHEIM EGIS PARTENAIRES 121 805 400,00 905 239 687 R.C.S. VERSAILLES Société par actions simplifiée à associé unique (SASU) 15 AVENUE DU CENTRE 78280 GUYANCOURT EIFFAGE 392 000 000,00 709 802 094  R.C.S. VERSAILLES Société anonyme 3/7 PLACE DE L'EUROPE 78140 VÉLIZY-VILLACOUBLAY ELECTRICITE DE STRASBOURG 71 693 860,00 558 501 912  R.C.S. STRASBOURG Société anonyme 26 BOULEVARD DU PRÉSIDENT WILSON 67000 STRASBOURG ELIOR GROUP 1 727 135,07 408 168 003  R.C.S. NANTERRE Société anonyme 9-11 ALLÉE DE L'ARCHE 92032 PARIS LA DÉFENSE CEDEX ELIS 230 147 257,00 499 668 440  R.C.S. NANTERRE Société anonyme 5 BOULEVARD LOUIS LOUCHEUR 92210 SAINT-CLOUD ELITHIS GROUPE 3 711 240,00 885 215 210 R.C.S. DIJON Société par actions simplifiée TOUR ELITHIS 1 C BOULEVARD DE CHAMPAGNE - 21000 DIJON EMERIA EUROPE 54 188 867,20 424 641 066 R.C.S. NANTERRE Société anonyme 13 AVENUE LEBRUN 92160 ANTONY EMPYREE 321 392,00 410 293 492 R.C.S. PARIS Société par actions simplifiée à associé unique 1 BOULEVARD HAUSSMANN 75009 PARIS ENENSYS TECHNOLOGIES 1 942 843,75 452 854 326 R.C.S. RENNES Société anonyme 4A RUE DES BUTTES 35510 CESSON-SEVIGNE ENERGISME 846 732,60 452 659 782 R.C.S. NANTERRE Société anonyme 88 AVENUE DE GENERAL LECLERC 92100 BOULOGNE BILLANCOURT ENTEROME 7 709 392,12 508 580 289  R.C.S. PARIS Société anonyme 94-96 AVENUE LEDRU-ROLLIN 75011 PARIS ENTREPARTICULIERS.COM 354 045,00 433 503 851 R.C.S. PARIS Société anonyme 20 RUE CAMBON 75001 PARIS ENTREPRENDRE 257 801,46 403 216 617 R.C.S. NANTERRE Société anonyme 53 RUE DU CHEMIN VERT 92100 BOULOGNE BILLANCOURT EO2 2 551 209,00 493 169 932 R.C.S. NANTERRE Société anonyme 36 RUE PIERRE BROSSOLETTE 92240 MALAKOFF EOL 4 287 000,00 843 243 361 R.C.S. VANNES Société anonyme KERLUREC - 56450 THEIX-NOYALO EPISKIN 13 608 807,00 412 127 565  R.C.S. LYON Société anonyme à Conseil d'Administration 4 RUE ALEXANDER FLEMING 69366 LYON EQUASENS 3 034 825,00 403 561 137  R.C.S. NANCY Société anonyme TECHNOPOLE DE NANCY BRABOIS-5, ALLÉE DE SAINT-CLOUD 54600 VILLERS-LÈS-NANCY ERAMET 87 702 893,35 632 045 381  R.C.S. PARIS Société anonyme 10 BOULEVARD DE GRENELLE 75015 PARIS ERIM PARTICIPATIONS 112 500,00 387 740 210 R.C.S. NANTERRE Société anonyme TOUR MAJUNGA-LA DÉFENSE 9 - 6 PLACE DE LA PYRAMIDE 92800 PUTEAUX EROLD 614 403,80 412 001 547 R.C.S. PARIS Société anonyme 93 RUE DE LA VICTOIRE 75009 PARIS ESKER 11 971 480,00 331 518 498  R.C.S. LYON Société anonyme à Directoire et Conseil de Surveillance 113 BOULEVARD DE LA BATAILLE DE STALINGRAD 69100 VILLEURBANNE ESSILOR LUXOTTICA 80 576 519,40 712 049 618  R.C.S. CRETEIL Société anonyme 147 RUE DE PARIS 94220 CHARENTON-LE-PONT ETABLISSEMENTS MAUREL & PROM 154 971 408,90 457 202 331 R.C.S. PARIS Société anonyme 51 RUE D'ANJOU 75008 PARIS ETABLISSEMENTS PEUGEOT FRERES 10 839 200,00 875 750 317 R.C.S. NANTERRE Société anonyme 66 AVENUE CHARLES DE GAULLE 92200 NEUILLY-SUR-SEINE ETOILE GESTION 29 000 010,00 784 393 688 R.C.S. PARIS Société anonyme 91-93 BOULEVARD PASTEUR 75015 PARIS ETS PERRET 17 163 319,62 340 596 147 R.C.S. NIMES Société anonyme CHEMIN DES LIMITES L'ETANG NORD - 30330 TRESQUES EULER HERMES GROUP 13 645 323,20 552 040 594  R.C.S. NANTERRE Société par actions simplifiée 1 PLACE DES SAISONS 92048 PARIS LA DÉFENSE CEDEX EURAZEO 241 634 825,21 692 030 992  R.C.S. PARIS Société européenne 1 RUE GEORGES BERGER 75017 PARIS EURO SECURED NOTES ISSUER 300,00 801 199 027 R.C.S. PARIS Société par actions simplifiée à capital variable 3 AVENUE DE L'OPÉRA 75001 PARIS EUROAPI 94 549 488,00 890 974 413  R.C.S. PARIS Société anonyme 15 RUE TRAVERSIÈRE 75012 PARIS EUROFINS-CEREP 75 660,00 353 189 848  R.C.S. POITIERS Société anonyme LE BOIS L'EVÊQUE 86600 CELLE-LÉVESCAULT EUROGERM 431 502,10 349 927 012 R.C.S. DIJON Société anonyme PARC D'ACTIVITÉ DU BOIS GUILLAUME - 2 RUE CHAMP DORÉ 21850 SAINT APOLLINAIRE EUROLAND CORPORATE 634 613,70 422 760 371 R.C.S. PARIS Société anonyme 17 AVENUE GEORGES V 75008 PARIS EUROMEDIS GROUPE 6 017 476,00 407 535 517 R.C.S. BEAUVAIS Société anonyme Z.A de la Tuilerie - ZONE INDUSTRIELLE 60290 NEUILLY sous CLERMONT EUROPACORP 41 862 290,22 384 824 041 R.C.S. BOBIGNY Société anonyme 20 RUE AMPERE 93200 SAINT-DENIS EUROPCAR MOBILITY GROUP 50 156 400,81 489 099 903 R.C.S. PARIS Société anonyme à Conseil d'Administration 13 TER BOULEVARD BERTHIER 75017 PARIS EUROPLASMA 4 087 578,06 384 256 095 R.C.S. MONT DE MARSAN Société anonyme 471 ROUTE DE CANTEGRIT EST - ZONE ARTISANALE DE CANTEGRIT EST 40110 MORCENX LA NOUVELLE EVERITE S.A. 7 333 886,00 542 100 169 R.C.S. NANTERRE Société anonyme 12 PLACE DE L'IRIS TOUR SAINT-GOBAIN 92400 COURBEVOIE EXCLUSIVE NETWORKS 1 001 234,00 401 196 464 R.C.S. NANTERRE Société par actions simplifiée à associé unique 20 QUAI DU POINT DU JOUR 92100 BOULOGNE-BILLANCOURT EXTENDAM PME INVEST 4 999,00 828 879 493 R.C.S PARIS Société par actions simplifiée 79 RUE DE LA BOETIE 75008 PARIS F. MARC DE LACHARRIERE (FIMALAC) 109 651 080,00 542 044 136 R.C.S. PARIS SE - Societas Europaea (Société Européenne) 97 RUE DE LILLE 75007 PARIS F.I.E.B.M 2 913 300,39 069 805 539 R.C.S. AIX-EN-PROVENCE Société anonyme 5 AVENUE DRAÏO DE LA MAR 13620 CARRY LE ROUET FAURECIA 1 379 625 380,00 542 005 376 R.C.S. NANTERRE SE - Societas Europaea (Société Européenne) 23-27 AVENUE DES CHAMPS PIERREUX 92000 NANTERRE FAYENCERIES DE SARREGUEMINES 4 582 625,00 562 047 605 R.C.S. PARIS Société anonyme 5 RUE HELDER 75009 PARIS FD 251 900,00 444 690 465 R.C.S. SAINT-ETIENNE Société anonyme 76 AVENUE ALBERT RAIMOND 42270 SAINT-PRIEST-EN-JAREZ FIGEAC AERO 4 967 165,28 349 357 343 R.C.S. CAHORS Société anonyme ZI DE L'AIGUILLE 46100 FIGEAC FINAMUR 227 221 164,00 340 446 707 R.C.S. NANTERRE Société anonyme 12 PLACES DES ETATS UNIS - CS 30002 92548 MONTROUGE Cedex FINANCIERE DE STRASBOURG 106 755 998,00 842 195 349 R.C.S. NANTERRE Société par actions simplifiée à associé unique (SASU) 109-111 RUE VICTOR HUGO 92300 LEVALLOIS-PERRET FINANCIERE DES ITALIENS 412 040 000,00 422 994 954 R.C.S. PARIS Société par actions simplifiée à associé unique 41 AVENUE DE L'OPÉRA 75002 PARIS FINATIS 84 646 545,00 712 039 163 R.C.S. PARIS Société anonyme GROUPE EURIS - 83, RUE DU FAUBOURG SAINT HONORÉ 75008 PARIS FINAXO ENVIRONNEMENT 362 224,60 398 296 483 R.C.S. REIMS Société anonyme 12 ALLEES DES MISSIONS 51170 FISMES FININVEST 4 650 510,00 672 010 527 R.C.S. NANTERRE Société anonyme 12 PLACE DES ETATS-UNIS - CS 70052 92547 MONTROUGE CEDEX FLANDRES CONTENTIEUX S.A. 119 136,00 885 580 118 R.C.S. PARIS Société anonyme 38 AVENUE KLEBER 75116 PARIS FNAC DARTY 26 871 853,00 055 800 296 R.C.S. CRETEIL Société anonyme 9 RUE DES BATEAUX LAVOIRS - ZAC PORT D'IVRY 94200 IVRY SUR SEINE FOCUS ENTERTAINMENT 7 785 811,20 399 856 277 R.C.S. PARIS Société par actions simplifiée 11 rue Cambrai - Parc de Flandre Le Beauvaisis 75019 PARIS FONCIERE 7 INVESTISSEMENT 1 120 000,00 486 820 152 R.C.S. PARIS Société anonyme 55 RUE PIERRE CHARRON 75008 PARIS FONCIERE ELYSEES 14 043 260,00 712 039 023 R.C.S. PARIS Société par actions simplifiée 38 AVENUE KLEBER 75116 PARIS FONCIERE EURIS 148 699 245,00 702 023 508 R.C.S. PARIS Société anonyme 83 RUE DU FAUBOURG SAINT-HONORÉ - 75008 PARIS FONCIERE INEA 156 003 141,20 420 580 508 R.C.S. NANTERRE Société anonyme 7 RUE DE FOSSE BLANC 92230 GENNEVILLIERS FONCIERE KUPKA 10 000 000,00 351 465 935 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS FONCIERE PARIS OPERA 9 999 904,98 382 268 613 R.C.S. PARIS Société anonyme 42 AVENUE GEORGE V 75008 PARIS FONCIERE WAGRAM 4 306 155,00 562 012 724 R.C.S. NANTERRE Société par actions simplifiée TOUR MAJUNGA-LA DÉFENSE 9 - 6 PLACE DE LA PYRAMIDE 92800 PUTEAUX FORCES MOTRICES DU FORON 80 000,00 605 721 083 R.C.S. ANNECY Société anonyme 20 RUE DU MARTINET - BP 82 74950 SCIONZIER FOUNTAINE PAJOT 1 916 958,00 307 309 898  R.C.S. LA ROCHELLE Société anonyme ZONE INDUSTRIELLE 17290 AIGREFEUILLE-D'AUNIS FRANCLIM 150 000,00 395 354 418 R.C.S. CRETIEL Société par actions simplifiée à associé unique (SASU) 20 AVENUE DE PARIS 94800 VILLEJUIF FREELANCE.COM 4 494 356,32 384 174 348 R.C.S. NANTERRE Société anonyme 1 PARVIS DE LA DEFENSE 92800 PUTEAUX FRENCH BEE 10 960 390,00 520 168 030 R.C.S. LA ROCHE Société par actions simplifiée ACTIPOLE 85 BELLEVILLE-SUR-VIE - 85170 BELLEVIGNY FUCHS LUBRIFIANT FRANCE 12 032 287,50 403 144 355 R.C.S. NANTERRE Société anonyme 1 RUE LAVOISIER 92000 NANTERRE FUNDQUEST ADIVSOR 3 000 000,00 398 663 401 R.C.S. PARIS Société par actions simplifiée à associé unique 1 BOULEVARD HAUSSMANN 75009 PARIS GALIMMO 25 927 356,00 784 364 150  R.C.S. PARIS Société en Commandite par Actions - SCA - 37 RUE DE LA VICTOIRE 75009 PARIS GAUMONT 24 959 384,00 562 018 002  R.C.S. NANTERRE Société anonyme 30 AVENUE CHARLES DE GAULLE 92200 NEUILLY-SUR-SEINE GAZTRANSPORT & TECHNIGAZ 370 783,57 662 001 403  R.C.S. VERSAILLES Société anonyme 1 ROUTE DE VERSAILLES 78470 SAINT-RÉMY-LÈS-CHEVREUSE GECI INTERNATIONAL 1 729 772,97 326 300 969 R.C.S. PARIS Société anonyme 37 - 39 RUE BOISSIERE 75016 PARIS GENERIX GROUP 11 351 931,50 377 619 150 R.C.S LILLE METROPOLE Société anonyme 2 RUE DES PEUPLIERS - L'ARTEPARC DE LILLE-LESQUIN 59810 LESQUIN GENFIT 12 453 872,25 424 341 907  R.C.S. LILLE METROPOLE Société anonyme 885 AVENUE EUGÈNE AVINÉE PARC EURASANTÉ 59120 LOOS GENOWAY 5 451 954,00 422 123 125 R.C.S. LYON Société anonyme 31 RUE SAINT JEAN DE DIEU 69007 LYON GENSIGHT BIOLOGICS 1 158 389,78 751 164 757  R.C.S. PARIS Société anonyme 74 RUE DU FAUBOURG SAINT-ANTOINE 75012 PARIS GÉRARD PERRIER INDUSTRIE 1 986 574,00 349 315 143 R.C.S. LYON Société anonyme 160 RUE DE NORVEGE - AIRPARC - LYON SAINT EXUPERY AEROPORT 69124 COLOMBIER-SAUGNIEU GIAC 2 940 944,00 622 003 267 R.C.S. PARIS Société anonyme 30 AVENUE FRANKLIN D. ROOSEVELT 75008 PARIS GIFI 32 332 470,00 347 410 011 R.C.S. AGEN Société anonyme ZONE INDUSTRIELLE LA BOULBENE - BP 40 47300 VILLENEUVE SUR LOT GIRIC 152 500,00 309 360 477 R.C.S. NANTERRE Société par actions simplifiée 9 QUAI DU PRESIDENT PAUL DOUMER 92400 COURBEVOIE GOLD BY GOLD 269 446,20 384 229 756 R.C.S. PARIS Société anonyme 111 AVENUE VICTOR HUGO 75116 PARIS GRANDE ARMEE INVESTISSEMENT (G.A.I) 553 200,00 388 261 794 R.C.S. PARIS Société anonyme 35 RUE DU LOUVRE 75002 PARIS GRENOBLOISE D ELECTRONIQUE ET D AUTOMATISMES 2 393 694,23 071 501 803 R.C.S. GRENOBLE Société anonyme CHEMIN MALACHER 38240 MEYLAN GROUPE BERKEM 39 791 306,25 820 941 490 R.C.S. BORDEAUX Société anonyme 20 RUE JEAN DUVERT 33290 BLANQUEFORT GROUPE CARNIVOR 8 964 246,13 394 275 028 R.C.S. TOULON Société anonyme MAISON DE LA BOUCHERIE - QTIER LAGOUBRAN 83200 TOULON GROUPE CIOA 1 500 000,00 423 079 540 R.C.S. TOULON Société anonyme AVENUE DE L'UNIVERSITE - IMMEUBLE LE NOBEL 83160 LA VALETTE-DU-VAR GROUPE CONFLUENT 6 707 585,00 814 633 236 R.C.S. NANTES Société par actions simplifiée 4 RUE ERIC TABARLY 44277 NANTES CEDEX GROUPE CRIT 4 050 000,00 622 045 383 R.C.S. PARIS Société anonyme 6 RUE TOULOUSE LAUTREC 75017 PARIS GROUPE FLO 38 257 860,00 349 763 375 R.C.S. NANTERRE Société anonyme 5-6 PLACE DE L'IRIS - TOUR MANHATTAN 92400 COURBEVOIE GROUPE GORGE 17 424 747,00 348 541 186 R.C.S. NANTERRE Société anonyme 30 RUE GRAMONT 75002 PARIS GROUPE GUILLIN 11 487 825,00 349 846 303 R.C.S. BESANCON Société anonyme GROUPE GUILLIN - AV MAL LATTRE TASSIGNY ZI 25290 ORNANS GROUPE OKWIND 8 232 426,00 824 331 045 R.C.S. RENNES Société par actions simplifiée ZONE DU HAUT MONTIGNÉ 35370 TORCÉ GROUPE PAROT 10 267 806,40 349 214 825 R.C.S. BORDEAUX Société anonyme ZAC DE FIEUSAL RUE DE FIEUSAL 33520 BRUGES GROUPE PIZZORNO ENVIRONNEMENT 21 416 000,00 429 574 395 R.C.S. DRAGUIGNAN Société anonyme 109 RUE JEAN AICARD 83300 DRAGUIGNAN GROUPE SFPI 89 386 111,80 393 588 595 R.C.S. PARIS Société anonyme 20 RUE DE L'ARC DE TRIOMPHE 75017 PARIS GROUPE TERA 827 848,50 789 680 485 R.C.S. GRENOBLE Société par actions simplifiée 628 RUE CHARLES DE GAULLE 38920 CROLLES GUERBET 12 641 115,00 308 491 521  R.C.S. BOBIGNY Société anonyme 15 RUE DES VANESSES 93420 VILLEPINTE BP 57400 95943 ROISSY CDG CEDEX GUILLEMOT CORPORATION 11 771 359,60 B 414 196 758 R.C.S RENNES Société anonyme GUILLEMOT CORPORATION SA - Place du Granier 35135 CHANTEPIE HACHETTE FILIPACCHI PRESSE 201 478 800,00 582 101 424 R.C.S. NANTERRE Société anonyme 3 / 9 AVENUE ANDRE MALRAUX - IMMEUBLE SEXTANT - 92300 LEVALLOIS PERRET HAUVOIE 2 200 104,00 829 614 742 R.C.S. PARIS Société par actions simplifiée 12 COURS CHARLEMAGNE 69002 LYON HERMES INTERNATIONAL 53 840 400,12 572 076 396  R.C.S. PARIS Société en Commandite par Actions - SCA - 24 RUE DU FG SAINT-HONORE 75008 PARIS HI CAB 243 813,15 530 869 171 R.C.S. NANTERRE Société anonyme 1 PLACE PAUL VERLAINE 92100 BOULOGNE-BILLANCOURT HIGH CO 10 227 701,50 353 113 566 R.C.S. AIX-EN-PROVENCE Société anonyme 365 AVENUE ARCHIMEDE 13799 AIX-EN-PROVENCE HIPAY GROUP 19 843 896,00 810 246 421 R.C.S. PARIS Société anonyme 94 RUE DE VILLIERS - 92300 LEVALLOIS-PERRET HOFFMANN GREEN CEMENT TECHNOLOGIES 14 636 693,00 809 705 304  R.C.S. LA ROCHE-SUR-YON Société anonyme à Directoire et Conseil de Surveillance 6 LA BRETAUDIÈRE CHAILLÉ-SOUS-LES-ORMEAUX 85310 RIVES DE L'YON HOLDING CAPITAL FRANCE 2017 21 220 592,00 825 395 742 R.C.S. PARIS Société anonyme 79 RUE DE LA BOETIE 75008 PARIS HOLDING NOVAXIA ISF 2015 9 687 502,00 811 381 581 R.C.S. PARIS Société par actions simplifiée 1 / 3 RUE DES ITALIENS 75009 PARIS HOLY DIS 501 342,00 348 366 535 R.C.S. NANTERRE Société anonyme HOLY DIS - 14 RUE DE MANTES 92700 COLOMBES HOME CONCEPT FRANCE 9 286 000,00 791 827 181 R.C.S. CRETEIL Société anonyme 38 BOULEVARD DE VINCENNES 94120 FONTENAY-SOUS-BOIS HOPENING 360 478,50 349 611 921 R.C.S. NANTERRE Société anonyme 4 RUE BERNARD PALISSY 92800 PUTEAUX HOTEL DES ECRINS 3 525 923,00 802 608 604 R.C.S. GRENOBLE Société par actions simplifiée 116 COURS DE LA LIBERATION 38100 GRENOBLE HOTEL ERMITAGE 3 644 278,00 802 073 726 R.C.S. VERSAILLES Société par actions simplifiée 11 AVENUE DES LOGES 78100 SAINT-GERMAIN-EN-LAYE HOTEL JOFFRE 2 499 310,00 792 869 976 R.C.S. MULHOUSE Société par actions simplifiée 4 PLACE DU GENERAL DE GAULLE 68100 MULHOUSE HSBC ASSURANCES VIE FRANCE 115 200 000,00 338 075 062 R.C.S. NANTERRE Société anonyme 110 ESPLANADE DU GENERAL DE GAULLE - IMMEUBLE COEUR DEFENSE 92400 COURBEVOIE HSBC CONTINENTAL EUROPE 1 062 332 775,00 775 670 284 R.C.S. PARIS Société anonyme 38 AVENUE KLÉBER 75116 PARIS HSBC EPARGNE ENTREPRISE 31 000 000,00 672 049 525 R.C.S. NANTERRE Société anonyme 110 ESPLANADE DU GENERAL DE GAULLE - IMMEUBLE COEUR DEFENSE 92400 COURBEVOIE HSBC FACTORING (FRANCE) 9 240 000,00 414 141 846 R.C.S. PARIS Société anonyme 38 AVENUE KLÉBER 75116 PARIS HSBC GLOBAL ASSET MANAGEMENT (FRANCE) 8 050 320,00 421 345 489 R.C.S. NANTERRE Société anonyme COEUR DEFENSE - 110 ESPLANADE DU GENERAL DE GAULLE - LA DEFENSE 4 92400 COURBEVOIE HSBC LEASING (FRANCE) 168 527 700,00 414 885 202 R.C.S. PARIS Société anonyme 38 AVENUE KLÉBER 75116 PARIS HSBC REAL ESTATE LEASING (FRANCE) 38 255 112,72 420 933 665 R.C.S. PARIS Société anonyme 38 AVENUE KLÉBER 75116 PARIS HSBC REIM (FRANCE) 230 000,00 722 028 206 R.C.S. NANTERRE Société anonyme 110 ESPLANADE DU GENERAL DE GAULLE - IMMEUBLE COEUR DEFENSE 92400 COURBEVOIE HSBC SERVICES (FRANCE) 2 045 984,50 572 216 067 R.C.S. PARIS Société anonyme 38 AVENUE KLÉBER 75116 PARIS HSBC SFH (FRANCE) 113 250 000,00 480 034 917 R.C.S. NANTERRE Société anonyme 110 ESPLANADE DU GENERAL DE GAULLE - IMMEUBLE COEUR DEFENSE 92400 COURBEVOIE HUMENSIS 642 978,30 791 917 230  R.C.S. PARIS Société anonyme 170 BIS BOULEVARD DU MONTPARNASSE 75680 PARIS CEDEX 14 HYBRIGENICS SA 2 737 435,04 415 121 854 R.C.S. PARIS Société anonyme 9 AVENUE DU CANAL PHILIPPE LAMOUR 30660 GALLARGUES-LE-MONTUEUX HYDRO EXPLOITATIONS 1 968 000,00 775 554 595 R.C.S. PARIS Société anonyme 9 AVENUE BUGEAUD - CHEZ OPPORTUNITES 75116 PARIS HYDROGENE DE FRANCE 2 744 290,80 789 585 956 R.C.S. BORDEAUX Société anonyme 20 RUE JEAN JAURES 33310 MORMONT HYPNOS 6 791 578,00 810 548 123 R.C.S. EVRY Société par actions simplifiée 3 RUE DU RIO SALADO - ZONE D'ACTIVITE DE COURTABOEUF 91940 LES ULIS I.CERAM 590 914,00 487 597 569 R.C.S LIMOGES Société anonyme 1 RUE COLUMBIA - PARC d'ESTER - 87280 LIMOGES I2S 1 334 989,54 315 387 688 R.C.S. BORDEAUX Société anonyme 28-30 RUE JEAN PERRIN - 33608 PESSAC CEDEX ID LOGISTICS GROUP 2 843 079,50 439 418 922 R.C.S. TARASCON Société anonyme 55 CHEMIN DES ENGRANAUDS 13660 ORGON IDES INVESTISSEMENTS SA 47 162 560,00 327 645 057 R.C.S. PARIS Société anonyme 22 RUE JOUBERT 75009 PARIS IDI 51 423 020,90 328 479 753 R.C.S. PARIS Société en Commandite par Actions - SCA - 18 AVENUE MATIGNON 75008 PARIS IDINVEST EXPANSION 2015 10 411 000,00 810 668 129 R.C.S. PARIS Société anonyme 117 AVENUE DES CHAMPS ELYSEES 75008 PARIS IDINVEST EXPANSION 2016 17 706 000,00 818 911 414 R.C.S. PARIS Société anonyme 117 AVENUE DES CHAMPS ELYSEES 75008 PARIS IDINVEST EXPANSION 2017 20 922 400,00 828 343 566 R.C.S. PARIS Société anonyme 117 AVENUE DES CHAMPS ELYSEES 75008 PARIS IDRI/SORIDEC 60 944 000,00 321 969 297 R.C.S. TOULOUSE Société anonyme 18 PLACE DOMINIQUE MARTIN DUPUY - HOTEL MAZARES - 31000 TOULOUSE IDSUD 5 508 858,00 057 804 783 R.C.S. MARSEILLE Société anonyme 3 PLACE DU GENERAL DE GAULLE 13001 MARSEILLE IGE+ XAO 5 021 866,85 338 514 987 R.C.S. TOULOUSE Société anonyme 16 BOULEVARD DEODAT DE SEVERAC 31770 COLOMIERS IKONISYS 18 963 454,00 899 843 239 R.C.S. PARIS Société anonyme 62 RUE CAUMARTIN 75009 PARIS IMERYS SA 169 881 910,00 562 008 151 R.C.S. PARIS Société anonyme 43 QUAI DE GRENELLE 75015 PARIS IMMERSION 634 145,00 394 879 308 R.C.S. BORDEAUX Société anonyme 3 RUE RAYMOND LAVIGNE 33100 BORDEAUX IMMO BLOCKCHAIN 7 866 712,00 824 187 579 R.C.S. NANTERRE Société anonyme 8, rue Barthélémy d’Anjou – 92100 BOULOGNE-BILLANCOURT IMMOBILIERE DASSAULT SA 41 075 295,50 783 989 551  R.C.S. PARIS Société anonyme 9 ROND POINT DES CHAMPS ELYSEES - MARCEL DASSAULT 75008 PARIS IMMOBILIERE NATIXIS 987 498,00 351 448 758 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS IMMOFI CACIB 9 150 000,00 378 650 212 R.C.S. NANTERRE Société anonyme 12 PLACE DES ETATS UNIS - 92120 MONTROUGE IMPALA SAS 5 116 925,00 562 004 614 R.C.S. PARIS Société par actions simplifiée 4 RUE EULER - 75008 PARIS IMPLANET 311 808,38 493 845 341 R.C.S. BORDEAUX Société anonyme TECHNOPOLE BORDEAU MONTESQUIEU - ALLEE F. MAGENDIE 33650 MARTILLAC INETUM 134 695 416,00 385 365 713 R.C.S. BOBIGNY Société anonyme GFI INFORMATIQUE - 145 BOULEVARD VICTOR HUGO 93400 SAINT OUEN SUR SEINE INNELEC MULTIMEDIA 4 605 456,06 327 948 626 R.C.S. BOBIGNY Société anonyme Centre d'activité de l'Ourcq - 45 rue Delizy 93692 PANTIN Cedex INTEXA 1 619 200,00 340 453 463  R.C.S. SAINT-ETIENNE Société anonyme à Conseil d'Administration 1 COURS ANTOINE GUICHARD 42000 SAINT-ÉTIENNE INVEST ALPHA 240 000,00 352 784 151 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVEST DELTA 248 000,00 352 784 060 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 3 38 500,00 434 271 060 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 6 690 922,00 440 143 451 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 68 50 000,00 501 394 969 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 75 50 000,00 823 893 201 R.C.S. PARIS Société à Responsabilité Limitée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 76 50 000,00 823 892 237 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 77 37 000,00 823 892 419 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 78 37 000,00 904 578 184 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 79 37 000,00 904 578 242 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIPHARM 11 200 000,00 351 419 254 R.C.S. NANCY Société anonyme 5 ALLÉE DE SAINT-CLOUD 54600 VILLERS-LES-NANCY IPC PETROLEUM France 25 827 825,00 572 199 164  R.C.S. REIMS Société anonyme MACLAUNAY 51210 MONTMIRAIL ISEROISE 444 100,00 810 506 337 R.C.S. PARIS Société par actions simplifiée 9 RUE DE TEHERAN 75008 PARIS IT LINK 882 173,00 412 460 354 R.C.S. CRETEIL Société anonyme 67 AVENUE DE FONTAINEBLE 94270 LE KREMLIN-BICETRE ITESOFT 368 029,68 330 265 323 R.C.S. NIMES Société anonyme Parc d'Andron, le Sequoia - 30470 AIMARGUES IVALIS 262 076,60 381 503 531 R.C.S. VERSAILLES Société anonyme 60 AVENUE DU CENTRE 78180 MONTIGNY-LE-BRETONNEUX JACQUES BOGART SA 1 194 750,10 304 396 047 R.C.S. PARIS Société anonyme 76-78 AVENUE DES CHAMPS ELYSÉES 75008 PARIS JC DECAUX SA 3 245 684,82 307 570 747 R.C.S. VERSAILLES Société anonyme SAINTE APPOLINE 78370 PLAISIR KALRAY 61 381 870,00 507 620 557  R.C.S. GRENOBLE Société anonyme à Directoire et Conseil de Surveillance 180 AVENUE DE L'EUROPE IMMEUBLE LE SUN 38330 MONTBONNOT-SAINT-MARTIN KAUFMAN & BROAD S.A. 5 619 385,72 702 022 724 R.C.S. NANTERRE Société anonyme 127 AVENUE CHARLES DE GAULLE 92000 NEUILLY SUR SEINE KEDI ENGINE FINANCE 4 350 000,00 789 915 501  R.C.S. PARIS Société par actions simplifiée à associé unique 16 RUE DE HANOVRE 75002 PARIS KERLINK 2 008 631,79 477 840 441 R.C.S RENNES Société par actions simplifiée 1 Rue Jacqueline Auriol - 35235 THORIGNE-FOUILLARD KEYRUS 4 319 467,50 400 149 647 R.C.S. NANTERRE Société anonyme 155 rue Anatole France - 92593 LEVALLOIS PERRET CEDEX KKO INTERNATIONAL 12 197 691,30 841 862 287 R.C.S. PARIS Société anonyme 9 AVENUE BUGEAUD 75116 PARIS KONE 10 410 015,00 592 052 302 R.C.S. NICE Société anonyme ZAC DE L'ARENAS - BAT. AEROPOLE - 455 PROMENADE DES ANGLAIS 06200 NICE KORIAN 532 526 030,00 447 800 475 R.C.S. PARIS Société anonyme 21-25 RUE DE BLAZAC 75008 PARIS KUMULUS VAPE 144 843,30 752 371 237 R.C.S. LYON Société anonyme 21 RUE MARCEL MERIEUX - 69960 CORBAS LA BANQUE POSTALE IMAGE 10 6 000 000,00 818 270 282 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA BANQUE POSTALE IMAGE 11 6 000 000,00 827 647 173 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA BANQUE POSTALE IMAGE 12 6 000 000,00 835 190 885 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA BANQUE POSTALE IMAGE 13 5 370 000,00 848 181 376 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA BANQUE POSTALE IMAGE 14 5 400 000,00 881 597 611 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA BANQUE POSTALE IMAGE 15 4 500 000,00 895 024 420 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA BANQUE POSTALE IMAGE 16 4 000 000,00 910 389 162 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA CHAUSSERIA 1 830 020,87 660 800 798  R.C.S. PARIS Société anonyme 68 RUE DE PASSY 75016 PARIS LA CONSTRUCTION FRANCAISE 1 950 150,00 622 042 380 R.C.S. NANTERRE Société anonyme TOUR MAJUNGA-LA DÉFENSE 9 - 6 PLACE DE LA PYRAMIDE 92800 PUTEAUX LA FONCIERE VERTE 9 450 811,50 552 051 302 R.C.S. PARIS Société anonyme 7 rue du Docteur LANCEREAUX 75008 PARIS LA FRANCAISE DES JEUX 76 400 000,00 315 065 292 R.C.S. NANTERRE Société anonyme d'économie mixte 3-7 QUAI DU POINT DU JOUR 92100 BOULOGNE-BILLANCOURT LA POSTE 5 364 851 364,00 356 000 000 R.C.S. PARIS Etablissement Public (EPIC) 44 BOULEVARD DE VAUGIRARD 75015 PARIS LA SAVONNERIE DE NYONS 225 500,00 750 286 379 R.C.S. ROMANS Société anonyme ZAC LES LAURONS II - 26110 NYONS LAFARGE 1 160 623 852,00 542 105 572  R.C.S. NANTERRE Société anonyme 14-16 BOULEVARD GARIBALDI 92130 ISSY LES MOULINEAUX LAFUMA 56 885 352,00 380 192 807 R.C.S. ANNECY Société anonyme 3 Impasse des Prairies - 74940 ANNECY LE VIEUX LAGUNE 369 219,57 318 045 069 R.C.S. PARIS Société par actions simplifiée 9 RUE DE L'AMIRAL-HAMELIN 75116 PARIS LAIROISE DE PARTICIPATIONS 10 040 000,00 420 711 715 R.C.S. PARIS Société anonyme 1 BOULEVARD HAUSSMANN 75009 PARIS LARGO 71 005,96 821 173 572 R.C.S. NANTES Société anonyme 4 RUE JEAN MERMOZ 44980 SAINTE LUCE SUR LOIRE LATECOERE 23 686 238,00 572 050 169 R.C.S. TOULOUSE Société anonyme 135 RUE DE PERIOLE - BP 25 211 31079 TOULOUSE CEDEX LAURENT PERRIER 44 200 815,83 351 306 022  R.C.S. REIMS Société par actions simplifiée 32 AVENUE DE CHAMPAGNE 51150 TOURS-SUR-MARNE LCA 1 829 388,00 349 093 427  R.C.S. NANTERRE Société anonyme à Conseil d'Administration 11 RUE S.DE ROTHSCHILD 92150 SURESNES LCL EMISSIONS 2 225 008,00 529 234 940 R.C.S. PARIS Société anonyme 91 -93 BOULEVARD PASTEUR 75015 PARIS LE PRINTEMPS IMMOBILIER 56 220 832,80 491 379 764 R.C.S. PARIS Société anonyme 102 RUE DE PROVENCE 75009 PARIS LEASE EXPANSION 1 580 000,00 352 613 103 R.C.S. PARIS Société anonyme 50 AVENUE PIERRE MENDES FRANCE 75013 PARIS LEPALAIS 3 000 117,00 829 614 890 R.C.S. ANNECY Société par actions simplifiée 13 RUE PERRIERE 74000 ANNECY LHYFE 479 004,48 850 415 290 R.C.S. NANTES Société par actions simplifiée 30 RUE JEAN JAURÈS 44000 NANTES LINEDATA SERVICES 6 060 807,00 414 945 089 R.C.S. NANTERRE Société anonyme 27 RUE D'ORLÉANS 92200 NEUILLY SUR SEINE LISI 21 645\nBulletin BALO n°36 du 24/03/2023, affaire n°2300644",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "Résultat net\nPerformance",
+      "Résultat net (€)\n32,3M",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBER 75116 PARIS DEMPAR 1 38 113,00 421 088 030 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 38 AVENUE KLEBER 75116 PARIS DNCA FINANCE 1 634 319,43 432 518 041 R.C.S. PARIS Société anonyme 19 PLACE VENDOME 75001 PARIS DOCKS DES PETROLES D'AMBES 748 170,00 585 420 078  R.C.S. BORDEAUX Société anonyme 33530 BASSENS DOMIA GROUP 14 329 359,16 349 367 557 R.C.S. PARIS Société anonyme 7 RUE DE LA BAUME 75008 PARIS DOMOFINANCE 53 000 010,00 450 275 490 R.C.S. PARIS Société anonyme 1 BOULEVARD HAUSSMANN 75009 PARIS DON'T NOD ENTERTAINMENT 168 853,52 504 161 902  R.C.S. PARIS Société anonyme PARC DU PONT DE FLANDRE \"LE BEAUVAISIS\" 11 RUE DE CAMBRAI 75019 PARIS DRALUX SA 38 000,00 562 109 983  R.C.S. PARIS Société anonyme à Conseil d'Administration 21 RUE CLÉMENT MAROT 75008 PARIS DRONE VOLT 14 453 559,84 531 970 051 R.C.S. BOBIGNY Société anonyme 14 RUE DE LA PERDRIX 93420 VILLEPINTE EBIZCUSS.COM en liquidation judiciaire 1 504 381,30 388 081 390 R.C.S. PARIS Société anonyme 115 RUE CARDINET 75017 PARIS ECOMIAM 676 337,60 512 944 745  R.C.S. QUIMPER Société anonyme à Conseil d'Administration 161 ROUTE DE BREST 29000 QUIMPER ECRINVEST 12 37 000,00 501 158 935 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 13 37 000,00 501 053 045 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 19 37 000,00 501 081 848 R.C.S.PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 22 37 000,00 823 892 781 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 23 37 000,00 823 892 120 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 24 37 000,00 833 685 241 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 27 37 000,00 904 670 734 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 28 37 000,00 904 767 647 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS EDAP TMS 4 818 480,03 316 488 204 R.C.S. LYON Société anonyme 4 RUE DU DAUPHINÉ - PARC D'ACTIVITE LA POUDRETTE LAMARTINE 69120 VAULX EN VELIN EDF 1 942 983 572,50 552 081 317  R.C.S. PARIS Société anonyme 22-30 AVENUE DE WAGRAM 75008 PARIS EDITIONS DU SIGNE 1 425 000,00 343 433 678 R.C.S. STRASBOURG Société anonyme 1 RUE ALFRED KASTLER 67201 ECKBOLSHEIM EGIS PARTENAIRES 121 805 400,00 905 239 687 R.C.S. VERSAILLES Société par actions simplifiée à associé unique (SASU) 15 AVENUE DU CENTRE 78280 GUYANCOURT EIFFAGE 392 000 000,00 709 802 094  R.C.S. VERSAILLES Société anonyme 3/7 PLACE DE L'EUROPE 78140 VÉLIZY-VILLACOUBLAY ELECTRICITE DE STRASBOURG 71 693 860,00 558 501 912  R.C.S. STRASBOURG Société anonyme 26 BOULEVARD DU PRÉSIDENT WILSON 67000 STRASBOURG ELIOR GROUP 1 727 135,07 408 168 003  R.C.S. NANTERRE Société anonyme 9-11 ALLÉE DE L'ARCHE 92032 PARIS LA DÉFENSE CEDEX ELIS 230 147 257,00 499 668 440  R.C.S. NANTERRE Société anonyme 5 BOULEVARD LOUIS LOUCHEUR 92210 SAINT-CLOUD ELITHIS GROUPE 3 711 240,00 885 215 210 R.C.S. DIJON Société par actions simplifiée TOUR ELITHIS 1 C BOULEVARD DE CHAMPAGNE - 21000 DIJON EMERIA EUROPE 54 188 867,20 424 641 066 R.C.S. NANTERRE Société anonyme 13 AVENUE LEBRUN 92160 ANTONY EMPYREE 321 392,00 410 293 492 R.C.S. PARIS Société par actions simplifiée à associé unique 1 BOULEVARD HAUSSMANN 75009 PARIS ENENSYS TECHNOLOGIES 1 942 843,75 452 854 326 R.C.S. RENNES Société anonyme 4A RUE DES BUTTES 35510 CESSON-SEVIGNE ENERGISME 846 732,60 452 659 782 R.C.S. NANTERRE Société anonyme 88 AVENUE DE GENERAL LECLERC 92100 BOULOGNE BILLANCOURT ENTEROME 7 709 392,12 508 580 289  R.C.S. PARIS Société anonyme 94-96 AVENUE LEDRU-ROLLIN 75011 PARIS ENTREPARTICULIERS.COM 354 045,00 433 503 851 R.C.S. PARIS Société anonyme 20 RUE CAMBON 75001 PARIS ENTREPRENDRE 257 801,46 403 216 617 R.C.S. NANTERRE Société anonyme 53 RUE DU CHEMIN VERT 92100 BOULOGNE BILLANCOURT EO2 2 551 209,00 493 169 932 R.C.S. NANTERRE Société anonyme 36 RUE PIERRE BROSSOLETTE 92240 MALAKOFF EOL 4 287 000,00 843 243 361 R.C.S. VANNES Société anonyme KERLUREC - 56450 THEIX-NOYALO EPISKIN 13 608 807,00 412 127 565  R.C.S. LYON Société anonyme à Conseil d'Administration 4 RUE ALEXANDER FLEMING 69366 LYON EQUASENS 3 034 825,00 403 561 137  R.C.S. NANCY Société anonyme TECHNOPOLE DE NANCY BRABOIS-5, ALLÉE DE SAINT-CLOUD 54600 VILLERS-LÈS-NANCY ERAMET 87 702 893,35 632 045 381  R.C.S. PARIS Société anonyme 10 BOULEVARD DE GRENELLE 75015 PARIS ERIM PARTICIPATIONS 112 500,00 387 740 210 R.C.S. NANTERRE Société anonyme TOUR MAJUNGA-LA DÉFENSE 9 - 6 PLACE DE LA PYRAMIDE 92800 PUTEAUX EROLD 614 403,80 412 001 547 R.C.S. PARIS Société anonyme 93 RUE DE LA VICTOIRE 75009 PARIS ESKER 11 971 480,00 331 518 498  R.C.S. LYON Société anonyme à Directoire et Conseil de Surveillance 113 BOULEVARD DE LA BATAILLE DE STALINGRAD 69100 VILLEURBANNE ESSILOR LUXOTTICA 80 576 519,40 712 049 618  R.C.S. CRETEIL Société anonyme 147 RUE DE PARIS 94220 CHARENTON-LE-PONT ETABLISSEMENTS MAUREL & PROM 154 971 408,90 457 202 331 R.C.S. PARIS Société anonyme 51 RUE D'ANJOU 75008 PARIS ETABLISSEMENTS PEUGEOT FRERES 10 839 200,00 875 750 317 R.C.S. NANTERRE Société anonyme 66 AVENUE CHARLES DE GAULLE 92200 NEUILLY-SUR-SEINE ETOILE GESTION 29 000 010,00 784 393 688 R.C.S. PARIS Société anonyme 91-93 BOULEVARD PASTEUR 75015 PARIS ETS PERRET 17 163 319,62 340 596 147 R.C.S. NIMES Société anonyme CHEMIN DES LIMITES L'ETANG NORD - 30330 TRESQUES EULER HERMES GROUP 13 645 323,20 552 040 594  R.C.S. NANTERRE Société par actions simplifiée 1 PLACE DES SAISONS 92048 PARIS LA DÉFENSE CEDEX EURAZEO 241 634 825,21 692 030 992  R.C.S. PARIS Société européenne 1 RUE GEORGES BERGER 75017 PARIS EURO SECURED NOTES ISSUER 300,00 801 199 027 R.C.S. PARIS Société par actions simplifiée à capital variable 3 AVENUE DE L'OPÉRA 75001 PARIS EUROAPI 94 549 488,00 890 974 413  R.C.S. PARIS Société anonyme 15 RUE TRAVERSIÈRE 75012 PARIS EUROFINS-CEREP 75 660,00 353 189 848  R.C.S. POITIERS Société anonyme LE BOIS L'EVÊQUE 86600 CELLE-LÉVESCAULT EUROGERM 431 502,10 349 927 012 R.C.S. DIJON Société anonyme PARC D'ACTIVITÉ DU BOIS GUILLAUME - 2 RUE CHAMP DORÉ 21850 SAINT APOLLINAIRE EUROLAND CORPORATE 634 613,70 422 760 371 R.C.S. PARIS Société anonyme 17 AVENUE GEORGES V 75008 PARIS EUROMEDIS GROUPE 6 017 476,00 407 535 517 R.C.S. BEAUVAIS Société anonyme Z.A de la Tuilerie - ZONE INDUSTRIELLE 60290 NEUILLY sous CLERMONT EUROPACORP 41 862 290,22 384 824 041 R.C.S. BOBIGNY Société anonyme 20 RUE AMPERE 93200 SAINT-DENIS EUROPCAR MOBILITY GROUP 50 156 400,81 489 099 903 R.C.S. PARIS Société anonyme à Conseil d'Administration 13 TER BOULEVARD BERTHIER 75017 PARIS EUROPLASMA 4 087 578,06 384 256 095 R.C.S. MONT DE MARSAN Société anonyme 471 ROUTE DE CANTEGRIT EST - ZONE ARTISANALE DE CANTEGRIT EST 40110 MORCENX LA NOUVELLE EVERITE S.A. 7 333 886,00 542 100 169 R.C.S. NANTERRE Société anonyme 12 PLACE DE L'IRIS TOUR SAINT-GOBAIN 92400 COURBEVOIE EXCLUSIVE NETWORKS 1 001 234,00 401 196 464 R.C.S. NANTERRE Société par actions simplifiée à associé unique 20 QUAI DU POINT DU JOUR 92100 BOULOGNE-BILLANCOURT EXTENDAM PME INVEST 4 999,00 828 879 493 R.C.S PARIS Société par actions simplifiée 79 RUE DE LA BOETIE 75008 PARIS F. MARC DE LACHARRIERE (FIMALAC) 109 651 080,00 542 044 136 R.C.S. PARIS SE - Societas Europaea (Société Européenne) 97 RUE DE LILLE 75007 PARIS F.I.E.B.M 2 913 300,39 069 805 539 R.C.S. AIX-EN-PROVENCE Société anonyme 5 AVENUE DRAÏO DE LA MAR 13620 CARRY LE ROUET FAURECIA 1 379 625 380,00 542 005 376 R.C.S. NANTERRE SE - Societas Europaea (Société Européenne) 23-27 AVENUE DES CHAMPS PIERREUX 92000 NANTERRE FAYENCERIES DE SARREGUEMINES 4 582 625,00 562 047 605 R.C.S. PARIS Société anonyme 5 RUE HELDER 75009 PARIS FD 251 900,00 444 690 465 R.C.S. SAINT-ETIENNE Société anonyme 76 AVENUE ALBERT RAIMOND 42270 SAINT-PRIEST-EN-JAREZ FIGEAC AERO 4 967 165,28 349 357 343 R.C.S. CAHORS Société anonyme ZI DE L'AIGUILLE 46100 FIGEAC FINAMUR 227 221 164,00 340 446 707 R.C.S. NANTERRE Société anonyme 12 PLACES DES ETATS UNIS - CS 30002 92548 MONTROUGE Cedex FINANCIERE DE STRASBOURG 106 755 998,00 842 195 349 R.C.S. NANTERRE Société par actions simplifiée à associé unique (SASU) 109-111 RUE VICTOR HUGO 92300 LEVALLOIS-PERRET FINANCIERE DES ITALIENS 412 040 000,00 422 994 954 R.C.S. PARIS Société par actions simplifiée à associé unique 41 AVENUE DE L'OPÉRA 75002 PARIS FINATIS 84 646 545,00 712 039 163 R.C.S. PARIS Société anonyme GROUPE EURIS - 83, RUE DU FAUBOURG SAINT HONORÉ 75008 PARIS FINAXO ENVIRONNEMENT 362 224,60 398 296 483 R.C.S. REIMS Société anonyme 12 ALLEES DES MISSIONS 51170 FISMES FININVEST 4 650 510,00 672 010 527 R.C.S. NANTERRE Société anonyme 12 PLACE DES ETATS-UNIS - CS 70052 92547 MONTROUGE CEDEX FLANDRES CONTENTIEUX S.A. 119 136,00 885 580 118 R.C.S. PARIS Société anonyme 38 AVENUE KLEBER 75116 PARIS FNAC DARTY 26 871 853,00 055 800 296 R.C.S. CRETEIL Société anonyme 9 RUE DES BATEAUX LAVOIRS - ZAC PORT D'IVRY 94200 IVRY SUR SEINE FOCUS ENTERTAINMENT 7 785 811,20 399 856 277 R.C.S. PARIS Société par actions simplifiée 11 rue Cambrai - Parc de Flandre Le Beauvaisis 75019 PARIS FONCIERE 7 INVESTISSEMENT 1 120 000,00 486 820 152 R.C.S. PARIS Société anonyme 55 RUE PIERRE CHARRON 75008 PARIS FONCIERE ELYSEES 14 043 260,00 712 039 023 R.C.S. PARIS Société par actions simplifiée 38 AVENUE KLEBER 75116 PARIS FONCIERE EURIS 148 699 245,00 702 023 508 R.C.S. PARIS Société anonyme 83 RUE DU FAUBOURG SAINT-HONORÉ - 75008 PARIS FONCIERE INEA 156 003 141,20 420 580 508 R.C.S. NANTERRE Société anonyme 7 RUE DE FOSSE BLANC 92230 GENNEVILLIERS FONCIERE KUPKA 10 000 000,00 351 465 935 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS FONCIERE PARIS OPERA 9 999 904,98 382 268 613 R.C.S. PARIS Société anonyme 42 AVENUE GEORGE V 75008 PARIS FONCIERE WAGRAM 4 306 155,00 562 012 724 R.C.S. NANTERRE Société par actions simplifiée TOUR MAJUNGA-LA DÉFENSE 9 - 6 PLACE DE LA PYRAMIDE 92800 PUTEAUX FORCES MOTRICES DU FORON 80 000,00 605 721 083 R.C.S. ANNECY Société anonyme 20 RUE DU MARTINET - BP 82 74950 SCIONZIER FOUNTAINE PAJOT 1 916 958,00 307 309 898  R.C.S. LA ROCHELLE Société anonyme ZONE INDUSTRIELLE 17290 AIGREFEUILLE-D'AUNIS FRANCLIM 150 000,00 395 354 418 R.C.S. CRETIEL Société par actions simplifiée à associé unique (SASU) 20 AVENUE DE PARIS 94800 VILLEJUIF FREELANCE.COM 4 494 356,32 384 174 348 R.C.S. NANTERRE Société anonyme 1 PARVIS DE LA DEFENSE 92800 PUTEAUX FRENCH BEE 10 960 390,00 520 168 030 R.C.S. LA ROCHE Société par actions simplifiée ACTIPOLE 85 BELLEVILLE-SUR-VIE - 85170 BELLEVIGNY FUCHS LUBRIFIANT FRANCE 12 032 287,50 403 144 355 R.C.S. NANTERRE Société anonyme 1 RUE LAVOISIER 92000 NANTERRE FUNDQUEST ADIVSOR 3 000 000,00 398 663 401 R.C.S. PARIS Société par actions simplifiée à associé unique 1 BOULEVARD HAUSSMANN 75009 PARIS GALIMMO 25 927 356,00 784 364 150  R.C.S. PARIS Société en Commandite par Actions - SCA - 37 RUE DE LA VICTOIRE 75009 PARIS GAUMONT 24 959 384,00 562 018 002  R.C.S. NANTERRE Société anonyme 30 AVENUE CHARLES DE GAULLE 92200 NEUILLY-SUR-SEINE GAZTRANSPORT & TECHNIGAZ 370 783,57 662 001 403  R.C.S. VERSAILLES Société anonyme 1 ROUTE DE VERSAILLES 78470 SAINT-RÉMY-LÈS-CHEVREUSE GECI INTERNATIONAL 1 729 772,97 326 300 969 R.C.S. PARIS Société anonyme 37 - 39 RUE BOISSIERE 75016 PARIS GENERIX GROUP 11 351 931,50 377 619 150 R.C.S LILLE METROPOLE Société anonyme 2 RUE DES PEUPLIERS - L'ARTEPARC DE LILLE-LESQUIN 59810 LESQUIN GENFIT 12 453 872,25 424 341 907  R.C.S. LILLE METROPOLE Société anonyme 885 AVENUE EUGÈNE AVINÉE PARC EURASANTÉ 59120 LOOS GENOWAY 5 451 954,00 422 123 125 R.C.S. LYON Société anonyme 31 RUE SAINT JEAN DE DIEU 69007 LYON GENSIGHT BIOLOGICS 1 158 389,78 751 164 757  R.C.S. PARIS Société anonyme 74 RUE DU FAUBOURG SAINT-ANTOINE 75012 PARIS GÉRARD PERRIER INDUSTRIE 1 986 574,00 349 315 143 R.C.S. LYON Société anonyme 160 RUE DE NORVEGE - AIRPARC - LYON SAINT EXUPERY AEROPORT 69124 COLOMBIER-SAUGNIEU GIAC 2 940 944,00 622 003 267 R.C.S. PARIS Société anonyme 30 AVENUE FRANKLIN D. ROOSEVELT 75008 PARIS GIFI 32 332 470,00 347 410 011 R.C.S. AGEN Société anonyme ZONE INDUSTRIELLE LA BOULBENE - BP 40 47300 VILLENEUVE SUR LOT GIRIC 152 500,00 309 360 477 R.C.S. NANTERRE Société par actions simplifiée 9 QUAI DU PRESIDENT PAUL DOUMER 92400 COURBEVOIE GOLD BY GOLD 269 446,20 384 229 756 R.C.S. PARIS Société anonyme 111 AVENUE VICTOR HUGO 75116 PARIS GRANDE ARMEE INVESTISSEMENT (G.A.I) 553 200,00 388 261 794 R.C.S. PARIS Société anonyme 35 RUE DU LOUVRE 75002 PARIS GRENOBLOISE D ELECTRONIQUE ET D AUTOMATISMES 2 393 694,23 071 501 803 R.C.S. GRENOBLE Société anonyme CHEMIN MALACHER 38240 MEYLAN GROUPE BERKEM 39 791 306,25 820 941 490 R.C.S. BORDEAUX Société anonyme 20 RUE JEAN DUVERT 33290 BLANQUEFORT GROUPE CARNIVOR 8 964 246,13 394 275 028 R.C.S. TOULON Société anonyme MAISON DE LA BOUCHERIE - QTIER LAGOUBRAN 83200 TOULON GROUPE CIOA 1 500 000,00 423 079 540 R.C.S. TOULON Société anonyme AVENUE DE L'UNIVERSITE - IMMEUBLE LE NOBEL 83160 LA VALETTE-DU-VAR GROUPE CONFLUENT 6 707 585,00 814 633 236 R.C.S. NANTES Société par actions simplifiée 4 RUE ERIC TABARLY 44277 NANTES CEDEX GROUPE CRIT 4 050 000,00 622 045 383 R.C.S. PARIS Société anonyme 6 RUE TOULOUSE LAUTREC 75017 PARIS GROUPE FLO 38 257 860,00 349 763 375 R.C.S. NANTERRE Société anonyme 5-6 PLACE DE L'IRIS - TOUR MANHATTAN 92400 COURBEVOIE GROUPE GORGE 17 424 747,00 348 541 186 R.C.S. NANTERRE Société anonyme 30 RUE GRAMONT 75002 PARIS GROUPE GUILLIN 11 487 825,00 349 846 303 R.C.S. BESANCON Société anonyme GROUPE GUILLIN - AV MAL LATTRE TASSIGNY ZI 25290 ORNANS GROUPE OKWIND 8 232 426,00 824 331 045 R.C.S. RENNES Société par actions simplifiée ZONE DU HAUT MONTIGNÉ 35370 TORCÉ GROUPE PAROT 10 267 806,40 349 214 825 R.C.S. BORDEAUX Société anonyme ZAC DE FIEUSAL RUE DE FIEUSAL 33520 BRUGES GROUPE PIZZORNO ENVIRONNEMENT 21 416 000,00 429 574 395 R.C.S. DRAGUIGNAN Société anonyme 109 RUE JEAN AICARD 83300 DRAGUIGNAN GROUPE SFPI 89 386 111,80 393 588 595 R.C.S. PARIS Société anonyme 20 RUE DE L'ARC DE TRIOMPHE 75017 PARIS GROUPE TERA 827 848,50 789 680 485 R.C.S. GRENOBLE Société par actions simplifiée 628 RUE CHARLES DE GAULLE 38920 CROLLES GUERBET 12 641 115,00 308 491 521  R.C.S. BOBIGNY Société anonyme 15 RUE DES VANESSES 93420 VILLEPINTE BP 57400 95943 ROISSY CDG CEDEX GUILLEMOT CORPORATION 11 771 359,60 B 414 196 758 R.C.S RENNES Société anonyme GUILLEMOT CORPORATION SA - Place du Granier 35135 CHANTEPIE HACHETTE FILIPACCHI PRESSE 201 478 800,00 582 101 424 R.C.S. NANTERRE Société anonyme 3 / 9 AVENUE ANDRE MALRAUX - IMMEUBLE SEXTANT - 92300 LEVALLOIS PERRET HAUVOIE 2 200 104,00 829 614 742 R.C.S. PARIS Société par actions simplifiée 12 COURS CHARLEMAGNE 69002 LYON HERMES INTERNATIONAL 53 840 400,12 572 076 396  R.C.S. PARIS Société en Commandite par Actions - SCA - 24 RUE DU FG SAINT-HONORE 75008 PARIS HI CAB 243 813,15 530 869 171 R.C.S. NANTERRE Société anonyme 1 PLACE PAUL VERLAINE 92100 BOULOGNE-BILLANCOURT HIGH CO 10 227 701,50 353 113 566 R.C.S. AIX-EN-PROVENCE Société anonyme 365 AVENUE ARCHIMEDE 13799 AIX-EN-PROVENCE HIPAY GROUP 19 843 896,00 810 246 421 R.C.S. PARIS Société anonyme 94 RUE DE VILLIERS - 92300 LEVALLOIS-PERRET HOFFMANN GREEN CEMENT TECHNOLOGIES 14 636 693,00 809 705 304  R.C.S. LA ROCHE-SUR-YON Société anonyme à Directoire et Conseil de Surveillance 6 LA BRETAUDIÈRE CHAILLÉ-SOUS-LES-ORMEAUX 85310 RIVES DE L'YON HOLDING CAPITAL FRANCE 2017 21 220 592,00 825 395 742 R.C.S. PARIS Société anonyme 79 RUE DE LA BOETIE 75008 PARIS HOLDING NOVAXIA ISF 2015 9 687 502,00 811 381 581 R.C.S. PARIS Société par actions simplifiée 1 / 3 RUE DES ITALIENS 75009 PARIS HOLY DIS 501 342,00 348 366 535 R.C.S. NANTERRE Société anonyme HOLY DIS - 14 RUE DE MANTES 92700 COLOMBES HOME CONCEPT FRANCE 9 286 000,00 791 827 181 R.C.S. CRETEIL Société anonyme 38 BOULEVARD DE VINCENNES 94120 FONTENAY-SOUS-BOIS HOPENING 360 478,50 349 611 921 R.C.S. NANTERRE Société anonyme 4 RUE BERNARD PALISSY 92800 PUTEAUX HOTEL DES ECRINS 3 525 923,00 802 608 604 R.C.S. GRENOBLE Société par actions simplifiée 116 COURS DE LA LIBERATION 38100 GRENOBLE HOTEL ERMITAGE 3 644 278,00 802 073 726 R.C.S. VERSAILLES Société par actions simplifiée 11 AVENUE DES LOGES 78100 SAINT-GERMAIN-EN-LAYE HOTEL JOFFRE 2 499 310,00 792 869 976 R.C.S. MULHOUSE Société par actions simplifiée 4 PLACE DU GENERAL DE GAULLE 68100 MULHOUSE HSBC ASSURANCES VIE FRANCE 115 200 000,00 338 075 062 R.C.S. NANTERRE Société anonyme 110 ESPLANADE DU GENERAL DE GAULLE - IMMEUBLE COEUR DEFENSE 92400 COURBEVOIE HSBC CONTINENTAL EUROPE 1 062 332 775,00 775 670 284 R.C.S. PARIS Société anonyme 38 AVENUE KLÉBER 75116 PARIS HSBC EPARGNE ENTREPRISE 31 000 000,00 672 049 525 R.C.S. NANTERRE Société anonyme 110 ESPLANADE DU GENERAL DE GAULLE - IMMEUBLE COEUR DEFENSE 92400 COURBEVOIE HSBC FACTORING (FRANCE) 9 240 000,00 414 141 846 R.C.S. PARIS Société anonyme 38 AVENUE KLÉBER 75116 PARIS HSBC GLOBAL ASSET MANAGEMENT (FRANCE) 8 050 320,00 421 345 489 R.C.S. NANTERRE Société anonyme COEUR DEFENSE - 110 ESPLANADE DU GENERAL DE GAULLE - LA DEFENSE 4 92400 COURBEVOIE HSBC LEASING (FRANCE) 168 527 700,00 414 885 202 R.C.S. PARIS Société anonyme 38 AVENUE KLÉBER 75116 PARIS HSBC REAL ESTATE LEASING (FRANCE) 38 255 112,72 420 933 665 R.C.S. PARIS Société anonyme 38 AVENUE KLÉBER 75116 PARIS HSBC REIM (FRANCE) 230 000,00 722 028 206 R.C.S. NANTERRE Société anonyme 110 ESPLANADE DU GENERAL DE GAULLE - IMMEUBLE COEUR DEFENSE 92400 COURBEVOIE HSBC SERVICES (FRANCE) 2 045 984,50 572 216 067 R.C.S. PARIS Société anonyme 38 AVENUE KLÉBER 75116 PARIS HSBC SFH (FRANCE) 113 250 000,00 480 034 917 R.C.S. NANTERRE Société anonyme 110 ESPLANADE DU GENERAL DE GAULLE - IMMEUBLE COEUR DEFENSE 92400 COURBEVOIE HUMENSIS 642 978,30 791 917 230  R.C.S. PARIS Société anonyme 170 BIS BOULEVARD DU MONTPARNASSE 75680 PARIS CEDEX 14 HYBRIGENICS SA 2 737 435,04 415 121 854 R.C.S. PARIS Société anonyme 9 AVENUE DU CANAL PHILIPPE LAMOUR 30660 GALLARGUES-LE-MONTUEUX HYDRO EXPLOITATIONS 1 968 000,00 775 554 595 R.C.S. PARIS Société anonyme 9 AVENUE BUGEAUD - CHEZ OPPORTUNITES 75116 PARIS HYDROGENE DE FRANCE 2 744 290,80 789 585 956 R.C.S. BORDEAUX Société anonyme 20 RUE JEAN JAURES 33310 MORMONT HYPNOS 6 791 578,00 810 548 123 R.C.S. EVRY Société par actions simplifiée 3 RUE DU RIO SALADO - ZONE D'ACTIVITE DE COURTABOEUF 91940 LES ULIS I.CERAM 590 914,00 487 597 569 R.C.S LIMOGES Société anonyme 1 RUE COLUMBIA - PARC d'ESTER - 87280 LIMOGES I2S 1 334 989,54 315 387 688 R.C.S. BORDEAUX Société anonyme 28-30 RUE JEAN PERRIN - 33608 PESSAC CEDEX ID LOGISTICS GROUP 2 843 079,50 439 418 922 R.C.S. TARASCON Société anonyme 55 CHEMIN DES ENGRANAUDS 13660 ORGON IDES INVESTISSEMENTS SA 47 162 560,00 327 645 057 R.C.S. PARIS Société anonyme 22 RUE JOUBERT 75009 PARIS IDI 51 423 020,90 328 479 753 R.C.S. PARIS Société en Commandite par Actions - SCA - 18 AVENUE MATIGNON 75008 PARIS IDINVEST EXPANSION 2015 10 411 000,00 810 668 129 R.C.S. PARIS Société anonyme 117 AVENUE DES CHAMPS ELYSEES 75008 PARIS IDINVEST EXPANSION 2016 17 706 000,00 818 911 414 R.C.S. PARIS Société anonyme 117 AVENUE DES CHAMPS ELYSEES 75008 PARIS IDINVEST EXPANSION 2017 20 922 400,00 828 343 566 R.C.S. PARIS Société anonyme 117 AVENUE DES CHAMPS ELYSEES 75008 PARIS IDRI/SORIDEC 60 944 000,00 321 969 297 R.C.S. TOULOUSE Société anonyme 18 PLACE DOMINIQUE MARTIN DUPUY - HOTEL MAZARES - 31000 TOULOUSE IDSUD 5 508 858,00 057 804 783 R.C.S. MARSEILLE Société anonyme 3 PLACE DU GENERAL DE GAULLE 13001 MARSEILLE IGE+ XAO 5 021 866,85 338 514 987 R.C.S. TOULOUSE Société anonyme 16 BOULEVARD DEODAT DE SEVERAC 31770 COLOMIERS IKONISYS 18 963 454,00 899 843 239 R.C.S. PARIS Société anonyme 62 RUE CAUMARTIN 75009 PARIS IMERYS SA 169 881 910,00 562 008 151 R.C.S. PARIS Société anonyme 43 QUAI DE GRENELLE 75015 PARIS IMMERSION 634 145,00 394 879 308 R.C.S. BORDEAUX Société anonyme 3 RUE RAYMOND LAVIGNE 33100 BORDEAUX IMMO BLOCKCHAIN 7 866 712,00 824 187 579 R.C.S. NANTERRE Société anonyme 8, rue Barthélémy d’Anjou – 92100 BOULOGNE-BILLANCOURT IMMOBILIERE DASSAULT SA 41 075 295,50 783 989 551  R.C.S. PARIS Société anonyme 9 ROND POINT DES CHAMPS ELYSEES - MARCEL DASSAULT 75008 PARIS IMMOBILIERE NATIXIS 987 498,00 351 448 758 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS IMMOFI CACIB 9 150 000,00 378 650 212 R.C.S. NANTERRE Société anonyme 12 PLACE DES ETATS UNIS - 92120 MONTROUGE IMPALA SAS 5 116 925,00 562 004 614 R.C.S. PARIS Société par actions simplifiée 4 RUE EULER - 75008 PARIS IMPLANET 311 808,38 493 845 341 R.C.S. BORDEAUX Société anonyme TECHNOPOLE BORDEAU MONTESQUIEU - ALLEE F. MAGENDIE 33650 MARTILLAC INETUM 134 695 416,00 385 365 713 R.C.S. BOBIGNY Société anonyme GFI INFORMATIQUE - 145 BOULEVARD VICTOR HUGO 93400 SAINT OUEN SUR SEINE INNELEC MULTIMEDIA 4 605 456,06 327 948 626 R.C.S. BOBIGNY Société anonyme Centre d'activité de l'Ourcq - 45 rue Delizy 93692 PANTIN Cedex INTEXA 1 619 200,00 340 453 463  R.C.S. SAINT-ETIENNE Société anonyme à Conseil d'Administration 1 COURS ANTOINE GUICHARD 42000 SAINT-ÉTIENNE INVEST ALPHA 240 000,00 352 784 151 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVEST DELTA 248 000,00 352 784 060 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 3 38 500,00 434 271 060 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 6 690 922,00 440 143 451 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 68 50 000,00 501 394 969 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 75 50 000,00 823 893 201 R.C.S. PARIS Société à Responsabilité Limitée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 76 50 000,00 823 892 237 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 77 37 000,00 823 892 419 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 78 37 000,00 904 578 184 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 79 37 000,00 904 578 242 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIPHARM 11 200 000,00 351 419 254 R.C.S. NANCY Société anonyme 5 ALLÉE DE SAINT-CLOUD 54600 VILLERS-LES-NANCY IPC PETROLEUM France 25 827 825,00 572 199 164  R.C.S. REIMS Société anonyme MACLAUNAY 51210 MONTMIRAIL ISEROISE 444 100,00 810 506 337 R.C.S. PARIS Société par actions simplifiée 9 RUE DE TEHERAN 75008 PARIS IT LINK 882 173,00 412 460 354 R.C.S. CRETEIL Société anonyme 67 AVENUE DE FONTAINEBLE 94270 LE KREMLIN-BICETRE ITESOFT 368 029,68 330 265 323 R.C.S. NIMES Société anonyme Parc d'Andron, le Sequoia - 30470 AIMARGUES IVALIS 262 076,60 381 503 531 R.C.S. VERSAILLES Société anonyme 60 AVENUE DU CENTRE 78180 MONTIGNY-LE-BRETONNEUX JACQUES BOGART SA 1 194 750,10 304 396 047 R.C.S. PARIS Société anonyme 76-78 AVENUE DES CHAMPS ELYSÉES 75008 PARIS JC DECAUX SA 3 245 684,82 307 570 747 R.C.S. VERSAILLES Société anonyme SAINTE APPOLINE 78370 PLAISIR KALRAY 61 381 870,00 507 620 557  R.C.S. GRENOBLE Société anonyme à Directoire et Conseil de Surveillance 180 AVENUE DE L'EUROPE IMMEUBLE LE SUN 38330 MONTBONNOT-SAINT-MARTIN KAUFMAN & BROAD S.A. 5 619 385,72 702 022 724 R.C.S. NANTERRE Société anonyme 127 AVENUE CHARLES DE GAULLE 92000 NEUILLY SUR SEINE KEDI ENGINE FINANCE 4 350 000,00 789 915 501  R.C.S. PARIS Société par actions simplifiée à associé unique 16 RUE DE HANOVRE 75002 PARIS KERLINK 2 008 631,79 477 840 441 R.C.S RENNES Société par actions simplifiée 1 Rue Jacqueline Auriol - 35235 THORIGNE-FOUILLARD KEYRUS 4 319 467,50 400 149 647 R.C.S. NANTERRE Société anonyme 155 rue Anatole France - 92593 LEVALLOIS PERRET CEDEX KKO INTERNATIONAL 12 197 691,30 841 862 287 R.C.S. PARIS Société anonyme 9 AVENUE BUGEAUD 75116 PARIS KONE 10 410 015,00 592 052 302 R.C.S. NICE Société anonyme ZAC DE L'ARENAS - BAT. AEROPOLE - 455 PROMENADE DES ANGLAIS 06200 NICE KORIAN 532 526 030,00 447 800 475 R.C.S. PARIS Société anonyme 21-25 RUE DE BLAZAC 75008 PARIS KUMULUS VAPE 144 843,30 752 371 237 R.C.S. LYON Société anonyme 21 RUE MARCEL MERIEUX - 69960 CORBAS LA BANQUE POSTALE IMAGE 10 6 000 000,00 818 270 282 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA BANQUE POSTALE IMAGE 11 6 000 000,00 827 647 173 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA BANQUE POSTALE IMAGE 12 6 000 000,00 835 190 885 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA BANQUE POSTALE IMAGE 13 5 370 000,00 848 181 376 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA BANQUE POSTALE IMAGE 14 5 400 000,00 881 597 611 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA BANQUE POSTALE IMAGE 15 4 500 000,00 895 024 420 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA BANQUE POSTALE IMAGE 16 4 000 000,00 910 389 162 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA CHAUSSERIA 1 830 020,87 660 800 798  R.C.S. PARIS Société anonyme 68 RUE DE PASSY 75016 PARIS LA CONSTRUCTION FRANCAISE 1 950 150,00 622 042 380 R.C.S. NANTERRE Société anonyme TOUR MAJUNGA-LA DÉFENSE 9 - 6 PLACE DE LA PYRAMIDE 92800 PUTEAUX LA FONCIERE VERTE 9 450 811,50 552 051 302 R.C.S. PARIS Société anonyme 7 rue du Docteur LANCEREAUX 75008 PARIS LA FRANCAISE DES JEUX 76 400 000,00 315 065 292 R.C.S. NANTERRE Société anonyme d'économie mixte 3-7 QUAI DU POINT DU JOUR 92100 BOULOGNE-BILLANCOURT LA POSTE 5 364 851 364,00 356 000 000 R.C.S. PARIS Etablissement Public (EPIC) 44 BOULEVARD DE VAUGIRARD 75015 PARIS LA SAVONNERIE DE NYONS 225 500,00 750 286 379 R.C.S. ROMANS Société anonyme ZAC LES LAURONS II - 26110 NYONS LAFARGE 1 160 623 852,00 542 105 572  R.C.S. NANTERRE Société anonyme 14-16 BOULEVARD GARIBALDI 92130 ISSY LES MOULINEAUX LAFUMA 56 885 352,00 380 192 807 R.C.S. ANNECY Société anonyme 3 Impasse des Prairies - 74940 ANNECY LE VIEUX LAGUNE 369 219,57 318 045 069 R.C.S. PARIS Société par actions simplifiée 9 RUE DE L'AMIRAL-HAMELIN 75116 PARIS LAIROISE DE PARTICIPATIONS 10 040 000,00 420 711 715 R.C.S. PARIS Société anonyme 1 BOULEVARD HAUSSMANN 75009 PARIS LARGO 71 005,96 821 173 572 R.C.S. NANTES Société anonyme 4 RUE JEAN MERMOZ 44980 SAINTE LUCE SUR LOIRE LATECOERE 23 686 238,00 572 050 169 R.C.S. TOULOUSE Société anonyme 135 RUE DE PERIOLE - BP 25 211 31079 TOULOUSE CEDEX LAURENT PERRIER 44 200 815,83 351 306 022  R.C.S. REIMS Société par actions simplifiée 32 AVENUE DE CHAMPAGNE 51150 TOURS-SUR-MARNE LCA 1 829 388,00 349 093 427  R.C.S. NANTERRE Société anonyme à Conseil d'Administration 11 RUE S.DE ROTHSCHILD 92150 SURESNES LCL EMISSIONS 2 225 008,00 529 234 940 R.C.S. PARIS Société anonyme 91 -93 BOULEVARD PASTEUR 75015 PARIS LE PRINTEMPS IMMOBILIER 56 220 832,80 491 379 764 R.C.S. PARIS Société anonyme 102 RUE DE PROVENCE 75009 PARIS LEASE EXPANSION 1 580 000,00 352 613 103 R.C.S. PARIS Société anonyme 50 AVENUE PIERRE MENDES FRANCE 75013 PARIS LEPALAIS 3 000 117,00 829 614 890 R.C.S. ANNECY Société par actions simplifiée 13 RUE PERRIERE 74000 ANNECY LHYFE 479 004,48 850 415 290 R.C.S. NANTES Société par actions simplifiée 30 RUE JEAN JAURÈS 44000 NANTES LINEDATA SERVICES 6 060 807,00 414 945 089 R.C.S. NANTERRE Société anonyme 27 RUE D'ORLÉANS 92200 NEUILLY SUR SEINE LISI 21 645\nBulletin BALO n°36 du 24/03/2023, affaire n°2300644"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "NATIXIS INTEREPARGNE"
+      },
+      {
+        "year": "2022",
+        "context": "Création :"
+      },
+      {
+        "year": "2012",
+        "context": "Inscription au RCS :"
+      },
+      {
+        "year": "2026",
+        "context": "Inscriptions à l'"
+      },
+      {
+        "year": "2021",
+        "context": "Voir plus"
+      },
+      {
+        "year": "2019",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2014",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2014",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2012",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2010",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2008",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2022",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2006",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2019",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2004",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2010",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2002",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2008",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2001",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2002",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2001",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2014",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2004",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2012",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2023",
+        "context": "2022"
+      },
+      {
+        "year": "2021",
+        "context": "Résultat net (€)"
+      },
+      {
+        "year": "2023",
+        "context": "Suivre"
+      },
+      {
+        "year": "2023",
+        "context": "Suivre"
+      },
+      {
+        "year": "2017",
+        "context": "Suivre"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "59 AVENUE PIERRE MENDES FRANCE, 75013 PARIS"
+        ],
+        [
+          "Activité :",
+          "Autres intermédiations monétaires"
+        ],
+        [
+          "Effectif :",
+          "Entre 500 et 999 salariés(donnée 2022)"
+        ],
+        [
+          "Création :",
+          "01/01/1969"
+        ],
+        [
+          "Dirigeants :",
+          "CAISSE D'EPARGNE ET DE PREVOYANCE AQUITAINE POITOU CHARENTES,Cleris Damien,Eglizeau Christophe,Dorchies Dominique,BANQUE POPULAIRE ALSACE LORRAINE CHAMPAGNE, et5 autres."
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "692 012 669"
+        ],
+        [
+          "SIRET (siège) :",
+          "692 012 669 00218"
+        ],
+        [
+          "Numéro LEI :",
+          "969500K5E8ZEUGFEJ896"
+        ],
+        [
+          "Forme juridique :",
+          "SA à conseil d'administration (s.a.i.)"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR78692012669"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de PARIS , le 20/03/1969 )"
+        ],
+        [
+          "",
+          "Voir 13 observations du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 20/03/1969)"
+        ],
+        [
+          "Numéro RCS :",
+          "692 012 669 R.C.S. Paris"
+        ],
+        [
+          "Capital social :",
+          "8 890 784,00 €"
+        ]
+      ],
+      "row_count": 10
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Toutes opérations de banque services d'investissement prestations de services gestion ingénierie financière. Courtage d'assurance."
+        ],
+        [
+          "Code NAF ou APE :",
+          "64.19Z(Autres intermédiations monétaires)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités des services financiers, hors assurance et caisses de retraite"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collective :",
+          "Banque - IDCC 2120"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ],
+        [
+          "Inscriptions à l'ORIAS, sous le numéro 10058367:",
+          "Mandataire d'Intermédiaire en Assurance (MIA) sans maniement de fonds :RADIÉdepuis le 26/03/2021Voir plus"
+        ]
+      ],
+      "row_count": 7
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Résultat net (€)",
+          "32,3M",
+          "20,3M",
+          "20,1M"
+        ]
+      ],
+      "row_count": 2
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "59 AVENUE PIERRE MENDES FRANCE75013 PARIS"
+        ]
+      ],
+      "row_count": 5
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Résultat net\nPerformance\n2023\n2022\n2021\nRésultat net (€)\n32,3M\n20,3M\n20,1M"
+    ],
+    "id_finances": "Finances de NATIXIS INTEREPARGNE\nRésultat net\nPerformance\n2023\n2022\n2021\nRésultat net (€)\n32,3M\n20,3M\n20,1M"
+  },
+  "full_text_length": 146860,
+  "full_text_preview": "Société NATIXIS INTEREPARGNE : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nNATIXIS INTEREPARGNE\n692 012 669\n·\nActive\nAdresse :\n59 AVENUE PIERRE MENDES FRANCE, 75013 PARIS\nActivité :\nAutres intermédiations monétaires\nEffectif :\nEntre 500 et 999 salariés\n(donnée 2022)\nCréation :\n01/01/1969\nDirigeants :\nCAISSE D'EPARGNE ET DE PREVOYANCE AQUITAINE POITOU CHARENTES\n,\nCleris Damien\n,\nEglizeau Christophe\n,\nDorchies Dominique\n,\nBANQUE POPULAIRE ALSACE LORRAINE CHAMPAGNE\n, et\n5 autres\n.\nSuivre cette entreprise\nVoir les statuts\nVoir les comptes\nSolvabilité\nInformations juridiques de NATIXIS INTEREPARGNE\nSIREN :\n692 012 669\nSIRET (siège) :\n692 012 669 00218\nNuméro LEI :\n969500K5E8ZEUGFEJ896\nForme"
+}

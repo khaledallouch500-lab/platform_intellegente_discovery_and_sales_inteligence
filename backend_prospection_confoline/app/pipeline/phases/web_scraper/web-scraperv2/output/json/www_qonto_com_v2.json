@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_qonto_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_qonto_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_qonto_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_qonto_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_qonto_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_qonto_com_clients.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://qonto.com/fr/contact-form",
+        "about": "https://qonto.com/fr/start-a-business",
+        "team": "https://qonto.com/fr/finance-management",
+        "services": "https://qonto.com/fr/financing",
+        "clients": "https://qonto.com/fr/customers"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://qonto.com/fr/contact-form",
+            "text": "Contact",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://qonto.com/fr/start-a-business",
+            "text": "Toutes les créations d'entreprise",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://qonto.com/fr/finance-management",
+            "text": "Découvrir tous les outils",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://qonto.com/fr/financing",
+            "text": "Offres de financement",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://qonto.com/fr/customers",
+            "text": "Nos cas clients",
+            "score": 1.08,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_qonto_com.html"
+}

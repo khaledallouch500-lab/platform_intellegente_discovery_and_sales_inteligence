@@ -1,0 +1,98 @@
+[
+    {
+        "company_id": "dbb71165-0459-4690-9a5f-8931c55a45d2",
+        "company_name": "Proxym Group",
+        "website_url": "https://www.proxym-group.com",
+        "logo_url": "https://www.proxym-group.com/wp-content/uploads/2024/10/allianz-logo-300x150.png",
+        "linkedin_url": "https://www.linkedin.com/company/proxym",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Retail Banking",
+            "Corporate Banking",
+            "Microfinance",
+            "Non-Life Insurance",
+            "Life Insurance"
+        ],
+        "partners": [
+            "B4Bank",
+            "Arab Bank",
+            "Allianz",
+            "BSIC",
+            "Adib",
+            "AGB",
+            "Star Assurance",
+            "Societe Generale"
+        ],
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": null
+    },
+    {
+        "company_id": "90591e23-8397-41f1-b332-8efb72606fee",
+        "company_name": "ESPRIT",
+        "website_url": "https://www.esprit.tn",
+        "logo_url": "https://www.esprit.tn/wp-content/themes/esprit/assets/img/Logo_ESPRIT.svg",
+        "linkedin_url": "https://www.linkedin.com/company/esprit_2",
+        "email": "contact@esprit.tn",
+        "phone": "+216 70 250 000",
+        "address": "2 rue André Ampère - 2083 - Pôle Technologique - El Ghazala. ]",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "ESPRIT : Une formation d'ingénieurs pour l'avenir",
+            "Se former autrement",
+            "Voies d’accès à ESPRIT",
+            "Lien rapide",
+            "Formation en ingénierie",
+            "Masters professionnels",
+            "Admission",
+            "Espace étudiant",
+            "Stages et entreprises",
+            "Partenariats",
+            "Visite Virtuelle",
+            "Étudiants internationaux",
+            "Clubs Alumni",
+            "Cellule d’écoute",
+            "Règlement intérieur"
+        ],
+        "partners": null,
+        "clients": [
+            "Digiart Living",
+            "ETANDEX",
+            "ESPRIT",
+            "Huawei",
+            "NVIDIA",
+            "Orange"
+        ],
+        "team_members": null,
+        "founded_year": 2003,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "APP/PBL",
+            "Data Science",
+            "Business Computing",
+            "Business Analytics",
+            "Wall Street English"
+        ]
+    }
+]

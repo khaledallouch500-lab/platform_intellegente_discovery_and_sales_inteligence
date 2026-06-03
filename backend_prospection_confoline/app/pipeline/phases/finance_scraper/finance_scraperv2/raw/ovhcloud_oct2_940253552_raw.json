@@ -1,0 +1,330 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/ovhcloud-oct2-940253552",
+    "scraped_at": "2026-05-02T18:08:09.750118+00:00",
+    "match_score": 65,
+    "match_detail": "nom inclus +65",
+    "match_level": "⚠️ Moyen"
+  },
+  "identite": {
+    "company_name_raw": "OVHCLOUD OCT2",
+    "main_bloc_pairs": {
+      "Adresse ": "2 RUE KELLERMANN, 59100 ROUBAIX",
+      "Activité ": "Traitement de données, hébergement et activités connexes",
+      "Effectif ": "0 salarié",
+      "Création ": "24/01/2025",
+      "Dirigeant ": "Klaba Octave"
+    },
+    "siren_raw": "940 253 552",
+    "siret_raw": "940 253 552 00019",
+    "vat_raw": "FR86940253552",
+    "capital_raw": "1 000,00 €",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Découvrez Pappers IA, votre as",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "2 RUE KELLERMANN, 59100 ROUBAIX",
+    "activite_raw": "Traitement de données, hébergement et activités connexes"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Klaba Octave",
+        "Président",
+        "51 ans - 01/1975",
+        "Depuis le 17/10/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/octave_klaba_1975-01\"> Klaba Octave </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span> 51 ans - 01/1975 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 17/10/2025 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div class"
+    },
+    {
+      "parts_raw": [
+        "KPMG S.A",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "775726417",
+        "Depuis le 24/01/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"kpmg-sa-775726417\"> KPMG S.A </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"kpmg-sa-775726417\">775726417</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 24/01/2025 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"><"
+    },
+    {
+      "parts_raw": [
+        "Revcolevschi Benjamin",
+        "Ancien président",
+        "52 ans - 04/1974",
+        "Du 05/02/2025 au 05/02/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/benjamin_revcolevschi_1974-04\"> Revcolevschi Benjamin </a></div><span class=\"qualite\"> Ancien président </span><div class=\"age-siren\"><span> 52 ans - 04/1974 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 05/02/2025 au 05/02/2025 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nDécouvrez Pappers IA, votre assistant entraîné sur les données Pappers",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 02/05/2026"
+      },
+      {
+        "year": "2026",
+        "context": "OVHCLOUD OCT2"
+      },
+      {
+        "year": "2026",
+        "context": "Création :"
+      },
+      {
+        "year": "2025",
+        "context": "Dirigeant :"
+      },
+      {
+        "year": "2025",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2026",
+        "context": "Domiciliez votre entreprise dès 14,90 € ht/mois."
+      },
+      {
+        "year": "2025",
+        "context": "Etablissements de l'entreprise OVHCLOUD OCT2"
+      },
+      {
+        "year": "2025",
+        "context": "Suivre"
+      },
+      {
+        "year": "2025",
+        "context": "Suivre"
+      },
+      {
+        "year": "2025",
+        "context": "Suivre"
+      },
+      {
+        "year": "2025",
+        "context": "Liste des souscripteurs"
+      },
+      {
+        "year": "2025",
+        "context": "Copie des statuts"
+      },
+      {
+        "year": "2025",
+        "context": "Attestation de dépôt des fonds"
+      },
+      {
+        "year": "2025",
+        "context": "Rechercher dans les documents"
+      },
+      {
+        "year": "2025",
+        "context": "RCS de Lille Métropole"
+      },
+      {
+        "year": "2025",
+        "context": "CRÉATION"
+      },
+      {
+        "year": "2025",
+        "context": "RCS de Lille Métropole"
+      },
+      {
+        "year": "2025",
+        "context": "Rédiger et publier une annonce légale sur Pappers Services"
+      },
+      {
+        "year": "2025",
+        "context": "Nature"
+      },
+      {
+        "year": "2025",
+        "context": "Nature"
+      },
+      {
+        "year": "2025",
+        "context": "Nature"
+      },
+      {
+        "year": "2025",
+        "context": "Nature"
+      },
+      {
+        "year": "2026",
+        "context": "Actualiser la validation"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "2 RUE KELLERMANN, 59100 ROUBAIX"
+        ],
+        [
+          "Activité :",
+          "Traitement de données, hébergement et activités connexes"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2026)"
+        ],
+        [
+          "Création :",
+          "24/01/2025"
+        ],
+        [
+          "Dirigeant :",
+          "Klaba Octave"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "940 253 552"
+        ],
+        [
+          "SIRET (siège) :",
+          "940 253 552 00019"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR86940253552"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de LILLEMETROPOLE , le 05/02/2025 )"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT"
+        ],
+        [
+          "Numéro RCS :",
+          "940 253 552 R.C.S. Lillemetropole"
+        ],
+        [
+          "Capital social :",
+          "1 000,00 €"
+        ]
+      ],
+      "row_count": 8
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "L'étude, la conception, la commercialisation et l'exploitation de tous services de télécommunication, d'informatique en nuage et d'infogérance. L'étude, la conception, le développement, et la mise à disposition...Voir plus"
+        ],
+        [
+          "Code NAF ou APE :",
+          "63.11Z(Traitement de données, hébergement et activités connexes)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Services d'information"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que OVHCLOUD OCT2 applique soit différente.:",
+          "Bureaux d'études techniques et sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/08/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "2 RUE KELLERMANN59100 ROUBAIX"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de OVHCLOUD OCT2\nAucune information financière disponible."
+  },
+  "full_text_length": 10045,
+  "full_text_preview": "Société OVHCLOUD OCT2 : Chiffre d'affaires, statuts, extrait d'immatriculation\nDécouvrez Pappers IA, votre assistant entraîné sur les données Pappers\nInterrogez en langage naturel nos bases de données entreprise, justice, immobilier et politique. La fiabilité des données Pappers, la puissance de l’IA.\nEn savoir plus\nDécouvir les meilleurs cas d’usage\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 02/05/2026\nMise à jour RNE : le 02/05/2026\nMise à jour INSEE : le 02/05/2026\nOVHCLOUD OCT2\n940 253 552\n·\nActive\nAdresse :\n2 RUE KELLERMANN, 59100 ROUBAIX\nActivité :\nTraitement de données, hébergement et activités connexes\nEffectif :\n0 salarié\n(donnée 2026)\nCréation :\n24/01/2025\nDirigeant :\nKlaba Octave\nSuivre cette entreprise\nVoir les statuts\nSolvabilité\nInformations juridiques de OVHCLOUD OCT2\nSIREN :\n940 253 552\nSIRET (siège) :\n940 253 552 00019\nForme juridique :\nSAS, société par actions simplifiée\nNuméro de TVA :\nFR86940253552\nInscription au RCS :\nINSCRIT\n(au greffe de LILLEMETROPOLE , le 05/02/2025 )\nInscription au RNE :\nINSCRIT\nNuméro RCS :\n940 253 552 R.C.S. Lillemetropole\nCapital social :\n1 000,00 €\nAvis situation SIRENE"
+}

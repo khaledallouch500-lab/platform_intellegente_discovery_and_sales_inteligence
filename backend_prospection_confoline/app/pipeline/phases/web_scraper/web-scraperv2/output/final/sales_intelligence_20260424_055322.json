@@ -1,0 +1,48 @@
+[
+    {
+        "company_id": null,
+        "company_name": "Proxym",
+        "website_url": "https://www.proxym-group.com",
+        "logo_url": "https://www.proxym-group.com/wp-content/uploads/2022/04/MicrosoftTeams-image-36-300x71.png",
+        "linkedin_url": "https://www.linkedin.com/company/proxym",
+        "email": null,
+        "phone": "+216 36 01 50 50",
+        "address": null,
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Retail Banking",
+            "Corporate Banking",
+            "Microfinance",
+            "Non-Life Insurance",
+            "Life Insurance",
+            "Digital Engagement Platform",
+            "Omnichannel Experience",
+            "Digital Engage",
+            "Digital Branch",
+            "Digital Onboarding"
+        ],
+        "partners": null,
+        "clients": [
+            "Arab Bank",
+            "Allianz",
+            "BSIC",
+            "ADIB",
+            "Star Assurance",
+            "Societe Generale",
+            "QIIB",
+            "OPEC"
+        ],
+        "team_members": null,
+        "founded_year": 2006,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": null
+    }
+]

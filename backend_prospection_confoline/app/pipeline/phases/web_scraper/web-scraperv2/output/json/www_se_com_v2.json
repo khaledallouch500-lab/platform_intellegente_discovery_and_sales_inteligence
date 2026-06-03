@@ -1,0 +1,19 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_se_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_se_com_services.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "services": "https://www.se.com/ww/fr"
+    },
+    "scored_navigation": {
+        "services": {
+            "url": "https://www.se.com/ww/fr",
+            "text": "FRENCH",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_se_com.html"
+}

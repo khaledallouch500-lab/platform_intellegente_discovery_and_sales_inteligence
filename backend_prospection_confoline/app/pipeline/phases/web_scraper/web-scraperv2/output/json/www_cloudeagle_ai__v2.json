@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cloudeagle_ai_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cloudeagle_ai__contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cloudeagle_ai__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cloudeagle_ai__clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cloudeagle_ai__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cloudeagle_ai__services.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://www.cloudeagle.ai/contact",
+        "about": "https://www.cloudeagle.ai/about-us",
+        "clients": "https://www.cloudeagle.ai/customers",
+        "team": "https://www.cloudeagle.ai/product/saas-management",
+        "services": "https://www.cloudeagle.ai/renew/outsource-procurement"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.cloudeagle.ai/contact",
+            "text": "Contact Us Connect with us to streamline your SaaS stack.",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.cloudeagle.ai/about-us",
+            "text": "About Us See how it all started and what drives us every day.",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.cloudeagle.ai/customers",
+            "text": "Customers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.cloudeagle.ai/product/saas-management",
+            "text": "SaaS Management Optimize your SaaS stack to ensure you are paying only for what you use. Learn More",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.cloudeagle.ai/renew/outsource-procurement",
+            "text": "Outsourced Procurement",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_cloudeagle_ai_.html"
+}

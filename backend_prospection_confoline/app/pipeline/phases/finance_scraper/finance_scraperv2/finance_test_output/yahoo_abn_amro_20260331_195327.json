@@ -1,0 +1,25 @@
+{
+  "source": "yahoo",
+  "data": {
+    "exchange": "AMS",
+    "shortname": "ABNAMRO BANK 1% 13APR2016-31",
+    "quoteType": "EQUITY",
+    "symbol": "XS1394791492.AS",
+    "index": "quotes",
+    "score": 20000.0,
+    "typeDisp": "equity",
+    "exchDisp": "Amsterdam",
+    "isYahooFinance": true,
+    "shortName": "ABNAMRO BANK 1% 13APR2016-31",
+    "currency": "EUR",
+    "regularMarketPrice": 92.22,
+    "_match_score": 0.582,
+    "_match_method": "domain",
+    "_match_level": "moyen",
+    "_domain": "abnamro.com",
+    "_website_url": "https://www.abnamro.com",
+    "_cached_at": 1774979607.4128377
+  },
+  "error": null,
+  "_elapsed_s": 4.3
+}

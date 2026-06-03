@@ -1,0 +1,736 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/micropole-rhone-alpes-443487947",
+    "scraped_at": "2026-03-31T16:34:30.286504+00:00",
+    "match_score": 25,
+    "match_detail": "nom partiel +25",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "MICROPOLE RHONE ALPES",
+    "main_bloc_pairs": {
+      "Adresse ": "91-95, 91 RUE CARNOT, 92300 LEVALLOIS-PERRET",
+      "Activité ": "Conseil en systèmes et logiciels informatiques",
+      "Effectif ": "Entre 100 et 199 salariés",
+      "Création ": "01/10/2002",
+      "Dirigeant ": "MICROPOLE"
+    },
+    "siren_raw": "443 487 947",
+    "siret_raw": "443 487 947 00048",
+    "vat_raw": "FR19443487947",
+    "capital_raw": "50 000,00 €",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Entre 100 et 199 salariés",
+    "adresse_raw": "91-95, 91 RUE CARNOT, 92300 LEVALLOIS-PERRET",
+    "activite_raw": "Conseil en systèmes et logiciels informatiques"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "MICROPOLE",
+        "Président",
+        "SIREN :",
+        "341765295",
+        "Depuis le 30/05/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"micropole-341765295\"> MICROPOLE </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span>SIREN : <a href=\"micropole-341765295\">341765295</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 30/05/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</sp"
+    },
+    {
+      "parts_raw": [
+        "INSTITUT DE GESTION ET D'EXPERTISE COMPTABLE - IGEC",
+        "Commissaire aux comptes suppléant",
+        "SIREN :",
+        "662000512",
+        "Depuis le 30/05/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"institut-de-gestion-et-dexpertise-comptable-igec-662000512\"> INSTITUT DE GESTION ET D'EXPERTISE COMPTABLE - IGEC </a></div><span class=\"qualite\"> Commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"institut-de-gestion-et-dexpertise-comptable-igec-662000512\">662000512</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 30/05/2016 </span><div class=\"notific"
+    },
+    {
+      "parts_raw": [
+        "GRANT THORNTON",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "632013843",
+        "Depuis le 30/05/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"grant-thornton-632013843\"> GRANT THORNTON </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"grant-thornton-632013843\">632013843</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 30/05/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px;"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n17,9M",
+      "CA (%)\n4,7",
+      "CA)\n-20,9",
+      "CA)\n-35,5",
+      "CA)\n14,6",
+      "CA (j)\n0",
+      "CA (%)\n0,5",
+      "CA (%)\n53,6"
+    ],
+    "resultat_lines": [
+      "Résultat net\nEffectif",
+      "Résultat net (€)\n-21,1K",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n-93,5K",
+      "EBITDA (%)\n-0,5",
+      "EBITDA)\n3"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n419K",
+      "fonds propres (%)\n-5"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n254K",
+      "endettement (Gearing)\n-0,7"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "MICROPOLE RHONE ALPES"
+      },
+      {
+        "year": "2026",
+        "context": "Adresse :"
+      },
+      {
+        "year": "2023",
+        "context": "Création :"
+      },
+      {
+        "year": "2002",
+        "context": "Dirigeant :"
+      },
+      {
+        "year": "2026",
+        "context": "Voir 2 observations du greffe"
+      },
+      {
+        "year": "2025",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2010",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2025",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2023",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2025",
+        "context": "Établissement principal"
+      },
+      {
+        "year": "2022",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2025",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2017",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2022",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2008",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2016",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2005",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2010",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2002",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2005",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "91-95, 91 RUE CARNOT, 92300 LEVALLOIS-PERRET"
+        ],
+        [
+          "Activité :",
+          "Conseil en systèmes et logiciels informatiques"
+        ],
+        [
+          "Effectif :",
+          "Entre 100 et 199 salariés(donnée 2023)"
+        ],
+        [
+          "Création :",
+          "01/10/2002"
+        ],
+        [
+          "Dirigeant :",
+          "MICROPOLE"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "443 487 947"
+        ],
+        [
+          "SIRET (siège) :",
+          "443 487 947 00048"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR19443487947"
+        ],
+        [
+          "Inscription au RCS :",
+          "RADIÉ(du greffe de NANTERRE, le 12/02/2026)"
+        ],
+        [
+          "",
+          "Voir 2 observations du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "RADIÉ(le 31/12/2025)"
+        ],
+        [
+          "Numéro RCS :",
+          "443 487 947 R.C.S. Nanterre"
+        ],
+        [
+          "Capital social :",
+          "50 000,00 €"
+        ]
+      ],
+      "row_count": 9
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Conseil organisation formation mise en œuvre de projets et toutes prestations de services dans le domaine des progiciels intégrés ou tout autre produit informatique la vente la distribution de tout type...Voir plus"
+        ],
+        [
+          "Code NAF ou APE :",
+          "62.02A(Conseil en systèmes et logiciels informatiques)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Programmation, conseil et autres activités informatiques"
+        ],
+        [
+          "Formes d'exercice :",
+          "Commerciale, Libérale non réglementée"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que MICROPOLE RHONE ALPES applique soit différente.:",
+          "Bureaux d'études techniques et sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31 Décembre"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "17,9M",
+          "17,1M",
+          "14,7M",
+          "12,8M"
+        ],
+        [
+          "Marge brute (€)",
+          "17,9M",
+          "17,2M",
+          "14,7M",
+          "13,1M"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "-93,5K",
+          "86,7K",
+          "-262K",
+          "-564K"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "-125K",
+          "70,7K",
+          "-242K",
+          "-497K"
+        ],
+        [
+          "Résultat net (€)",
+          "-21,1K",
+          "390K",
+          "45,5K",
+          "-137K"
+        ],
+        [
+          "Croissance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "4,7",
+          "16,5",
+          "14,6",
+          "-3,6"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "99,9",
+          "100",
+          "100",
+          "102"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "-0,5",
+          "0,5",
+          "-1,8",
+          "-4,4"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "-0,7",
+          "0,4",
+          "-1,6",
+          "-3,9"
+        ],
+        [
+          "Gestion BFR",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "BFR (€)",
+          "-1,02M",
+          "-324K",
+          "-1,72M",
+          "-1,55M"
+        ],
+        [
+          "BFR exploitation (€)",
+          "-1,74M",
+          "1,29M",
+          "688K",
+          "1,13M"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "718K",
+          "-1,61M",
+          "-2,41M",
+          "-2,68M"
+        ],
+        [
+          "BFR (j de CA)",
+          "-20,9",
+          "-6,9",
+          "-42,8",
+          "-44,1"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "-35,5",
+          "27,4",
+          "17,1",
+          "32,1"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "14,6",
+          "-34,3",
+          "-59,9",
+          "-76,2"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "91,2",
+          "108",
+          "124",
+          "149"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "273",
+          "181",
+          "247",
+          "316"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Autonomie financière",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "84,4K",
+          "406K",
+          "2,42K",
+          "-136K"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "0,5",
+          "2,4",
+          "0",
+          "-1,1"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "-490K",
+          "263K",
+          "-1,53M",
+          "-1,36M"
+        ],
+        [
+          "Couverture du BFR",
+          "0,5",
+          "-0,8",
+          "0,9",
+          "0,9"
+        ],
+        [
+          "Trésorerie (€)",
+          "534K",
+          "587K",
+          "196K",
+          "192K"
+        ],
+        [
+          "Dettes financières (€)",
+          "254K",
+          "1,01M",
+          "676",
+          "147K"
+        ],
+        [
+          "Capacité de remboursement",
+          "-3,3",
+          "1",
+          "-80,6",
+          "0,3"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "-0,7",
+          "1",
+          "0,5",
+          "0,1"
+        ],
+        [
+          "Autonomie financière (%)",
+          "3,7",
+          "4,9",
+          "-4,9",
+          "-4,7"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "3",
+          "4,9",
+          "0,7",
+          "0,1"
+        ],
+        [
+          "Solvabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "10,8M",
+          "8,54M",
+          "7,96M",
+          "9,34M"
+        ],
+        [
+          "Liquidité générale",
+          "0,9",
+          "0,9",
+          "0,8",
+          "0,8"
+        ],
+        [
+          "Couverture des dettes",
+          "-4,2",
+          "2,8",
+          "-5,9",
+          "-25,1"
+        ],
+        [
+          "Fonds propres (€)",
+          "419K",
+          "440K",
+          "-375K",
+          "-421K"
+        ],
+        [
+          "Rentabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Marge nette (%)",
+          "-0,1",
+          "2,3",
+          "0,3",
+          "-1,1"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "-5",
+          "88,6",
+          "-12,1",
+          "32,5"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "-0,2",
+          "4,3",
+          "0,6",
+          "-1,5"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "9,6M",
+          "9,53M",
+          "8,33M",
+          "8,13M"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "53,6",
+          "55,7",
+          "56,7",
+          "63,4"
+        ],
+        [
+          "Structure d'activité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Effectif",
+          "",
+          "131",
+          "",
+          "133"
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "9,52M",
+          "9,28M",
+          "8,37M",
+          "8,47M"
+        ],
+        [
+          "Salaires / CA (%)",
+          "53,1",
+          "54,2",
+          "57",
+          "66"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "191K",
+          "221K",
+          "222K",
+          "221K"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "192K",
+          "46,8K",
+          "117K",
+          "151K"
+        ]
+      ],
+      "row_count": 49
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "91-9591 RUE CARNOT92300 LEVALLOIS-PERRET"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n17,9M\n17,1M\n14,7M\n12,8M\nMarge brute (€)\n17,9M\n17,2M\n14,7M\n13,1M\nEBITDA - EBE (€)\n-93,5K\n86,7K\n-262K\n-564K\nRésultat d'exploitation (€)\n-125K\n70,7K\n-242K\n-497K\nRésultat net (€)\n-21,1K\n390K\n45,5K\n-137K\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n4,7\n16,5\n14,6\n-3,6\nTaux de marge brute (%)\n99,9\n100\n100\n102\nTaux de marge d'EBITDA (%)\n-0,5\n0,5\n-1,8\n-4,4\nTaux de marge opérationnelle (%)\n-0,7\n0,4\n-1,6\n-3,9\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n-1,02M\n-324K\n-1,72M\n-1,55M\nBFR exploitation (€)\n-1,74M\n1,29M\n688K\n1,13M\nBFR hors exploitation (€)\n718K\n-1,61M\n-2,41M\n-2,68M\nBFR (j de CA)\n-20,9\n-6,9\n-42,8\n-44,1\nBFR exploitation (j de CA)\n-35,5\n27,4\n17,1\n32,1\nBFR hors exploitation (j de CA)\n14,6\n-34,3\n-59,9\n-76,2\nDélai de paiement clients (j)\n91,2\n108\n124\n149\nDélai de paiement fournisseurs (j)\n273\n181\n247\n316\nRatio des stocks / CA (j)\n0\n0\n0\n0\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n84,4K\n406K\n2,42K\n-136K\nCapacité d'autofinancement / CA (%)\n0,5\n2,4\n0\n-1,1\nFonds de roulement net global (€)\n-490K\n263K\n-1,53M\n-1,36M\nCouverture du BFR\n0,5\n-0,8\n0,9\n0,9\nTrésorerie (€)\n534K\n587K\n196K\n192K\nDettes financières (€)\n254K\n1,01M\n676\n147K\nCapacité de remboursement\n-3,3\n1\n-80,6\n0,3\nRatio d'endettement (Gearing)\n-0,7\n1\n0,5\n0,1\nAutonomie financière (%)\n3,7\n4,9\n-4,9\n-4,7\nTaux de levier (DFN/EBITDA)\n3\n4,9\n0,7\n0,1\nSolvabilité\n2024\n2023\n2022\n2021\nÉtat des dettes à 1 an au plus (€)\n10,8M\n8,54M\n7,96M\n9,34M\nLiquidité générale\n0,9\n0,9\n0,8\n0,8\nCouverture des dettes\n-4,2\n2,8\n-5,9\n-25,1\nFonds propres (€)\n419K\n440K\n-375K\n-421K\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n-0,1\n2,3\n0,3\n-1,1\nRentabilité sur fonds propres (%)\n-5\n88,6\n-12,1\n32,5\nRentabilité économique (%)\n-0,2\n4,3\n0,6\n-1,5\nValeur ajoutée (€)\n9,6M\n9,53M\n8,33M\n8,13M\nValeur ajoutée / CA (%)\n53,6\n55,7\n56,7\n63,4\nStructure d'activité\n2024\n2023\n2022\n2021\nEffectif\n131\n133\nSalaires et charges sociales (€)\n9,52M\n9,28M\n8,37M\n8,47M\nSalaires / CA (%)\n53,1\n54,2\n57\n66\nImpôts et taxes (€)\n191K\n221K\n222K\n221K\nChiffre d'affaires à l'export (€)\n192K\n46,8K\n117K\n151K"
+    ],
+    "id_finances": "Finances de MICROPOLE RHONE ALPES\nChiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n17,9M\n17,1M\n14,7M\n12,8M\nMarge brute (€)\n17,9M\n17,2M\n14,7M\n13,1M\nEBITDA - EBE (€)\n-93,5K\n86,7K\n-262K\n-564K\nRésultat d'exploitation (€)\n-125K\n70,7K\n-242K\n-497K\nRésultat net (€)\n-21,1K\n390K\n45,5K\n-137K\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n4,7\n16,5\n14,6\n-3,6\nTaux de marge brute (%)\n99,9\n100\n100\n102\nTaux de marge d'EBITDA (%)\n-0,5\n0,5\n-1,8\n-4,4\nTaux de marge opérationnelle (%)\n-0,7\n0,4\n-1,6\n-3,9\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n-1,02M\n-324K\n-1,72M\n-1,55M\nBFR exploitation (€)\n-1,74M\n1,29M\n688K\n1,13M\nBFR hors exploitation (€)\n718K\n-1,61M\n-2,41M\n-2,68M\nBFR (j de CA)\n-20,9\n-6,9\n-42,8\n-44,1\nBFR exploitation (j de CA)\n-35,5\n27,4\n17,1\n32,1\nBFR hors exploitation (j de CA)\n14,6\n-34,3\n-59,9\n-76,2\nDélai de paiement clients (j)\n91,2\n108\n124\n149\nDélai de paiement fournisseurs (j)\n273\n181\n247\n316\nRatio des stocks / CA (j)\n0\n0\n0\n0\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n84,4K\n406K\n2,42K\n-136K\nCapacité d'autofinancement / CA (%)\n0,5\n2,4\n0\n-1,1\nFonds de roulement net global (€)\n-490K\n263K\n-1,53M\n-1,36M\nCouverture du BFR\n0,5\n-0,8\n0,9\n0,9\nTrésorerie (€)\n534K\n587K\n196K\n192K\nDettes financières (€)\n254K\n1,01M\n676\n147K\nCapacité de remboursement\n-3,3\n1\n-80,6\n0,3\nRatio d'endettement (Gearing)\n-0,7\n1\n0,5\n0,1\nAutonomie financière (%)\n3,7\n4,9\n-4,9\n-4,7\nTaux de levier (DFN/EBITDA)\n3\n4,9\n0,7\n0,1\nSolvabilité\n2024\n2023\n2022\n2021\nÉtat des dettes à 1 an au plus (€)\n10,8M\n8,54M\n7,96M\n9,34M\nLiquidité générale\n0,9\n0,9\n0,8\n0,8\nCouverture des dettes\n-4,2\n2,8\n-5,9\n-25,1\nFonds propres (€)\n419K\n440K\n-375K\n-421K\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n-0,1\n2,3\n0,3\n-1,1\nRentabilité sur fonds propres (%)\n-5\n88,6\n-12,1\n32,5\nRentabilité économique (%)\n-0,2\n4,3\n0,6\n-1,5\nValeur ajoutée (€)\n9,6M\n9,53M\n8,33M\n8,13M\nValeur ajoutée / CA (%)\n53,6\n55,7\n56,7\n63,4\nStructure d'activité\n2024\n2023\n2022\n2021\nEffectif\n131\n133\nSalaires et charges sociales (€)\n9,52M\n9,28M\n8,37M\n8,47M\nSalaires / CA (%)\n53,1\n54,2\n57\n66\nImpôts et taxes (€)\n191K\n221K\n222K\n221K\nChiffre d'affaires à l'export (€)\n192K\n46,8K\n117K\n151K"
+  },
+  "full_text_length": 23453,
+  "full_text_preview": "Société MICROPOLE RHONE ALPES : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nMICROPOLE RHONE ALPES\n443 487 947\n·\nRadiée depuis le 12/02/2026\nAdresse :\n91-95, 91 RUE CARNOT, 92300 LEVALLOIS-PERRET\nActivité :\nConseil en systèmes et logiciels informatiques\nEffectif :\nEntre 100 et 199 salariés\n(donnée 2023)\nCréation :\n01/10/2002\nDirigeant :\nMICROPOLE\nSuivre cette entreprise\nVoir les statuts\nVoir les comptes\nSolvabilité\nInformations juridiques de MICROPOLE RHONE ALPES\nSIREN :\n443 487 947\nSIRET (siège) :\n443 487 947 00048\nForme juridique :\nSAS, société par actions simplifiée\nNuméro de TVA :\nFR19443487947\nInscription au RCS :\nRADIÉ\n(du greffe de NANTERRE, le 12/02/2026)\nVoir 2 observations du "
+}

@@ -1,0 +1,51 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\notion_rh_910330158_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-05-01T18:50:33.004740+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/notion-rh-910330158",
+      "scraped_at": "2026-05-01T18:50:32.700675+00:00",
+      "match_score": 65,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "NOTION RH(L'AUTRE RH)",
+      "siren": "910330158",
+      "siret": "91033015800015",
+      "vat_number": "FR09910330158",
+      "naf_code": null,
+      "legal_form": "SASU, société par actions simplifiée unipersonnelle",
+      "capital_raw": "250,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "15 RUE EDOUARD MANET, 92500 RUEIL-MALMAISON",
+      "code_postal": "92500",
+      "ville": "RUEIL-MALMAISON",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Conseil pour les affaires et autres conseils de gestion",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "0 salarié",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [],
+    "finances": {
+      "source": "regex_fallback",
+      "annees_disponibles": [],
+      "historique": {},
+      "derniere_annee": null,
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 16.1
+}

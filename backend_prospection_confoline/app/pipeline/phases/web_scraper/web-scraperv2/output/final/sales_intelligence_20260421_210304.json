@@ -1,0 +1,28 @@
+[
+    {
+        "company_id": "e5f312f0-ba29-4106-afc9-437b899483f4",
+        "company_name": null,
+        "website_url": "https://www.fogits.com",
+        "logo_url": "https://www.fogits.com/wp-content/uploads/2020/02/logo-01-50x15.png",
+        "linkedin_url": "https://www.linkedin.com/company/fogits-solutions",
+        "email": "helpdesk@fogits.com",
+        "phone": "+216 70 29 60 61",
+        "address": "1, Rue Jameleddine Afghani, 3002 Sfax, Tunisie",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": null,
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": null
+    }
+]

@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_b2m-it_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_b2m-it_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_b2m-it_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_b2m-it_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_b2m-it_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_b2m-it_com_clients.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://b2m-it.com/contactez-nous",
+        "about": "https://b2m-it.com/presentation",
+        "team": "https://b2m-it.com/dms-dealer-management-system",
+        "services": "https://b2m-it.com/solution-mobile",
+        "clients": "https://b2m-it.com/references"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://b2m-it.com/contactez-nous",
+            "text": "Contact",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://b2m-it.com/presentation",
+            "text": "Qui sommes-nous ?",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://b2m-it.com/dms-dealer-management-system",
+            "text": "DMS (Dealer Management System)",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://b2m-it.com/solution-mobile",
+            "text": "Solutions Mobiles",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://b2m-it.com/references",
+            "text": "Références",
+            "score": 1.08,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_b2m-it_com.html"
+}

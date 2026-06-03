@@ -1,0 +1,66 @@
+[
+    {
+        "company_id": "c0bc6a5f-3770-46c5-90cb-e8f34a72ef12",
+        "company_name": "Confoline",
+        "website_url": "https://www.confoline.com",
+        "logo_url": "https://www.confoline.com/images/confoline-logo.png",
+        "linkedin_url": "https://www.linkedin.com/company/confoline",
+        "email": null,
+        "phone": null,
+        "address": "6 RUE DES BATELIERS, 92110 CLICHY, France",
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Professional Services",
+            "Managed Services",
+            "AI-Driven Managed Services",
+            "Business Value Assessment",
+            "Next-generation IT services"
+        ],
+        "partners": [
+            "openobserve",
+            "sciencelogic",
+            "broadcom",
+            "manageengine",
+            "netbraintech",
+            "thousandeyes",
+            "centreon",
+            "uipath",
+            "cisco",
+            "ibm",
+            "opentext",
+            "keysight",
+            "splunk",
+            "gitLab",
+            "zabbix",
+            "tricentis",
+            "elastic",
+            "newrelic",
+            "Confoline"
+        ],
+        "clients": [
+            "Ooredoo Group",
+            "MTN Group",
+            "Carrefour",
+            "Vodafone Group",
+            "Zitouna Bank",
+            "Micron",
+            "Djezzy",
+            "Baobab Group"
+        ],
+        "team_members": null,
+        "founded_year": 2019,
+        "company_size": "50+",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Observability",
+            "Intelligent automation"
+        ]
+    }
+]

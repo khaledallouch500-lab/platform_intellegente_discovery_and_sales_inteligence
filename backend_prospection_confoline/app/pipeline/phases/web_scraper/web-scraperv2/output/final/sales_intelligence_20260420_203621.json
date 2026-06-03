@@ -1,0 +1,38 @@
+[
+    {
+        "company_id": "dca4f0bb-5e8e-4328-bc8c-f1c0cb3bfe0a",
+        "company_name": "Edeal IT",
+        "website_url": "https://www.edealit.com",
+        "logo_url": "https://www.edealit.com/templates/captain/img/interface/logo.svg",
+        "linkedin_url": "https://www.linkedin.com/company/11430160/admin",
+        "email": "contact@edeal-it.com",
+        "phone": "+33488801238",
+        "address": "470 rue des Valets, 01120 Montluel",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Infogérance",
+            "Hébergement",
+            "Messagerie hébergée",
+            "Firewall/VPN",
+            "Supervision & anti-virus"
+        ],
+        "partners": null,
+        "clients": [
+            "Plus de 80 clients satisfaits"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Microsoft 365"
+        ]
+    }
+]

@@ -1,0 +1,96 @@
+{
+    "company_name": "HOKODO",
+    "services": [
+        "paiement différé",
+        "paiement à 30, 60 et 90 jours",
+        "paiement fractionné",
+        "paiement comptant et paiement différé",
+        "Digital Trade Credit solutions",
+        "Payment terms at checkout",
+        "Direct API integration",
+        "E-commerce apps and plugins",
+        "Hosted checkout"
+    ],
+    "clients": [
+        "Vice Golf",
+        "Ankorstore",
+        "Monin",
+        "Yardlink",
+        "Hydr",
+        "Vision Linens",
+        "Penny",
+        "Maison and Objet",
+        "Vroomly",
+        "Hived"
+    ],
+    "technologies": [
+        "API",
+        "portail développeurs",
+        "documentation",
+        "Lloyd's of London",
+        "REST API endpoints",
+        "SDK (software development kit)",
+        "Adobe Commerce (Formerly Magento)",
+        "Shopify",
+        "SparkLayer"
+    ],
+    "founded_year": null,
+    "company_size": null,
+    "linkedin_url": "https://www.linkedin.com/company/hokodo",
+    "address": "39-41 rue de la Chaussée d’Antin 75009 Paris France À PROPOS Qui nous",
+    "country": "France",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "logo_url": null,
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hokodo_co_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hokodo_co__contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hokodo_co__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hokodo_co__services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hokodo_co__clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hokodo_co__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hokodo_co__technology.md"
+    ],
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.hokodo.co/fr/nous-contacter",
+            "text": "Nous contacter",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.hokodo.co/fr/carrieres",
+            "text": "Nous rejoindre",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.hokodo.co/fr/produits-pharmaceutiques",
+            "text": "Produits pharmaceutiques",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.hokodo.co/fr/compte-client",
+            "text": "Compte client",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.hokodo.co/fr/qui-nous-sommes",
+            "text": "Qui nous sommes",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://www.hokodo.co/fr/integrations",
+            "text": "Options d'intégration",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.hokodo.co",
+    "region": "Europe"
+}

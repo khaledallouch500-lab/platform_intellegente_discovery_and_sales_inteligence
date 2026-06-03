@@ -1,0 +1,14 @@
+2026-05-04 22:07:31,416 [INFO] [Phase 3] OK siren=None revenue=None
+2026-05-04 22:07:31,417 [INFO] [Phase 4] Reviews → OVHcloud
+2026-05-04 22:07:44,793 [INFO] [Phase 4] ✅ rating=3,9 reviews=7 029
+2026-05-04 22:07:44,794 [INFO] [Phase 5] Articles -> OVHcloud
+2026-05-04 22:07:56,816 [INFO] [Phase 5] OK 10 articles (gnews=10, blog=0)
+2026-05-04 22:20:12,223 [INFO] [Phase 3] OK siren=None revenue=None
+2026-05-04 22:20:12,224 [INFO] [Phase 4] Reviews → OVHcloud
+2026-05-04 22:20:24,256 [INFO] [Phase 4] ✅ rating=3,9 reviews=7 029
+2026-05-04 22:20:24,256 [INFO] [Phase 5] Articles -> OVHcloud
+2026-05-04 22:20:38,103 [INFO] [Phase 5] OK 10 articles (gnews=10, blog=0)
+2026-05-04 22:20:38,104 [INFO] [Phase 6] Tech Stack -> OVHcloud
+2026-05-04 22:20:39,077 [INFO] [WappalyzerDB] Cache trouvé : C:\Users\khaled\Contacts Script\backend\app\pipeline\phases\ecommerce_detector\wappalyzer_cache.json
+2026-05-04 22:20:39,146 [INFO] [WappalyzerDB] 3920 technologies chargées
+2026-05-04 22:21:12,456 [INFO] [Phase 6] OK is_ecommerce=True confidence=32.5% techs=16

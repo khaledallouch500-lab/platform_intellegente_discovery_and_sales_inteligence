@@ -1,0 +1,516 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/insight-by-coexya-794117358",
+    "scraped_at": "2026-03-31T16:35:41.187265+00:00",
+    "match_score": 25,
+    "match_detail": "nom partiel +25",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "INSIGHT BY COEXYA",
+    "main_bloc_pairs": {
+      "Adresse ": "9 AV CHARLES DE GAULLE, 69370 SAINT DIDIER AU MONT D'OR",
+      "Activité ": "Conseil en systèmes et logiciels informatiques",
+      "Effectif ": "0 salarié",
+      "Création ": "25/06/2013",
+      "Dirigeant ": "Coexya Group"
+    },
+    "siren_raw": "794 117 358",
+    "siret_raw": "794 117 358 00026",
+    "vat_raw": "FR76794117358",
+    "capital_raw": "50 000,00 €",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "9 AV CHARLES DE GAULLE, 69370 SAINT DIDIER AU MONT D'OR",
+    "activite_raw": "Conseil en systèmes et logiciels informatiques"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Coexya Group",
+        "Autre",
+        "SIREN :",
+        "881592265",
+        "Depuis le 29/09/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"coexya-group-881592265\"> Coexya Group </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"coexya-group-881592265\">881592265</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 29/09/2020 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivr"
+    },
+    {
+      "parts_raw": [
+        "DELOITTE & ASSOCIES",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "572028041",
+        "Depuis le 22/03/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"deloitte-associes-572028041\"> DELOITTE &amp; ASSOCIES </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"deloitte-associes-572028041\">572028041</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 22/03/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"mar"
+    },
+    {
+      "parts_raw": [
+        "BEAS",
+        "Commissaire aux comptes suppléant",
+        "SIREN :",
+        "315172445",
+        "Depuis le 22/03/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"beas-315172445\"> BEAS </a></div><span class=\"qualite\"> Commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"beas-315172445\">315172445</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 22/03/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>S"
+    },
+    {
+      "parts_raw": [
+        "GACHON Pierre",
+        "Ancien président",
+        "52 ans - 03/1973",
+        "Du 22/03/2017 au 21/12/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/pierre_gachon_1973-03\"> GACHON Pierre </a></div><span class=\"qualite\"> Ancien président </span><div class=\"age-siren\"><span> 52 ans - 03/1973 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/03/2017 au 21/12/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suiv"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "Résultat net\nEffectif",
+      "Résultat net (€)\n74,7K",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n382K"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n13,6K",
+      "endettement (Gearing)\n-1,1"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "INSIGHT BY COEXYA"
+      },
+      {
+        "year": "2023",
+        "context": "Adresse :"
+      },
+      {
+        "year": "2023",
+        "context": "Création :"
+      },
+      {
+        "year": "2013",
+        "context": "Dirigeant :"
+      },
+      {
+        "year": "2023",
+        "context": "Voir 1 observation du greffe"
+      },
+      {
+        "year": "2023",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2014",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2023",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2013",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2021",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2022",
+        "context": "En savoir plus"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2020",
+        "context": "2019"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2020",
+        "context": "2019"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2020",
+        "context": "2019"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2020",
+        "context": "2019"
+      },
+      {
+        "year": "2020",
+        "context": "Suivre"
+      },
+      {
+        "year": "2028",
+        "context": "Depuis le 22/03/2017"
+      },
+      {
+        "year": "2017",
+        "context": "Suivre"
+      },
+      {
+        "year": "2017",
+        "context": "Suivre"
+      },
+      {
+        "year": "2023",
+        "context": "Projet de traité de fusion"
+      },
+      {
+        "year": "2023",
+        "context": "Traité de fusion"
+      },
+      {
+        "year": "2023",
+        "context": "Décision(s) de l'associé unique"
+      },
+      {
+        "year": "2021",
+        "context": "Décision(s) de l'associé unique"
+      },
+      {
+        "year": "2020",
+        "context": "Procès-verbal d'assemblée générale mixte"
+      },
+      {
+        "year": "2017",
+        "context": "Décision(s) du président"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "9 AV CHARLES DE GAULLE, 69370 SAINT DIDIER AU MONT D'OR"
+        ],
+        [
+          "Activité :",
+          "Conseil en systèmes et logiciels informatiques"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2023)"
+        ],
+        [
+          "Création :",
+          "25/06/2013"
+        ],
+        [
+          "Dirigeant :",
+          "Coexya Group"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "794 117 358"
+        ],
+        [
+          "SIRET (siège) :",
+          "794 117 358 00026"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR76794117358"
+        ],
+        [
+          "Inscription au RCS :",
+          "RADIÉ(du greffe de LYON, le 03/08/2023)"
+        ],
+        [
+          "",
+          "Voir 1 observation du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "RADIÉ(le 30/06/2023)"
+        ],
+        [
+          "Numéro RCS :",
+          "794 117 358 R.C.S. Lyon"
+        ],
+        [
+          "Capital social :",
+          "50 000,00 €"
+        ]
+      ],
+      "row_count": 9
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Conseil formation prestations services informatique intelligence artificielle génie logiciel approche qualité"
+        ],
+        [
+          "Code NAF ou APE :",
+          "62.02A(Conseil en systèmes et logiciels informatiques)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Programmation, conseil et autres activités informatiques"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que INSIGHT BY COEXYA applique soit différente.:",
+          "Bureaux d'études techniques et sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31 Décembre"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "Résultat net (€)",
+          "74,7K",
+          "42,3K",
+          "59,3K",
+          "158K"
+        ],
+        [
+          "Gestion BFR",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "BFR (€)",
+          "-44K",
+          "26K",
+          "47,4K",
+          "189K"
+        ],
+        [
+          "BFR exploitation (€)",
+          "17,4K",
+          "126K",
+          "84,5K",
+          "304K"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-61,4K",
+          "-99,9K",
+          "-37,1K",
+          "-115K"
+        ],
+        [
+          "Autonomie financière",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "396K",
+          "363K",
+          "345K",
+          "253K"
+        ],
+        [
+          "Couverture du BFR",
+          "-9",
+          "14",
+          "7,3",
+          "1,3"
+        ],
+        [
+          "Trésorerie (€)",
+          "440K",
+          "337K",
+          "298K",
+          "63,3K"
+        ],
+        [
+          "Dettes financières (€)",
+          "13,6K",
+          "15,3K",
+          "5",
+          ""
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "-1,1",
+          "-0,9",
+          "-0,8",
+          "-0,2"
+        ],
+        [
+          "Autonomie financière (%)",
+          "55,2",
+          "52,2",
+          "62,9",
+          "52,4"
+        ],
+        [
+          "Solvabilité",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "310K",
+          "319K",
+          "212K",
+          "273K"
+        ],
+        [
+          "Liquidité générale",
+          "2,2",
+          "2,1",
+          "2,6",
+          "1,9"
+        ],
+        [
+          "Couverture des dettes",
+          "0",
+          "0",
+          "0",
+          "-0,7"
+        ],
+        [
+          "Fonds propres (€)",
+          "382K",
+          "348K",
+          "359K",
+          "300K"
+        ]
+      ],
+      "row_count": 18
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "9 AV CHARLES DE GAULLE69370 SAINT DIDIER AU MONT D'OR"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2022\n2021\n2020\n2019\nRésultat net (€)\n74,7K\n42,3K\n59,3K\n158K\nGestion BFR\n2022\n2021\n2020\n2019\nBFR (€)\n-44K\n26K\n47,4K\n189K\nBFR exploitation (€)\n17,4K\n126K\n84,5K\n304K\nBFR hors exploitation (€)\n-61,4K\n-99,9K\n-37,1K\n-115K\nAutonomie financière\n2022\n2021\n2020\n2019\nFonds de roulement net global (€)\n396K\n363K\n345K\n253K\nCouverture du BFR\n-9\n14\n7,3\n1,3\nTrésorerie (€)\n440K\n337K\n298K\n63,3K\nDettes financières (€)\n13,6K\n15,3K\n5\nRatio d'endettement (Gearing)\n-1,1\n-0,9\n-0,8\n-0,2\nAutonomie financière (%)\n55,2\n52,2\n62,9\n52,4\nSolvabilité\n2022\n2021\n2020\n2019\nÉtat des dettes à 1 an au plus (€)\n310K\n319K\n212K\n273K\nLiquidité générale\n2,2\n2,1\n2,6\n1,9\nCouverture des dettes\n0\n0\n0\n-0,7\nFonds propres (€)\n382K\n348K\n359K\n300K"
+    ],
+    "id_finances": "Finances de INSIGHT BY COEXYA\nCette entreprise a disposé de la confidentialité partielle de ses comptes en 2022 car elle ne dépassait pas certains critères financiers.\nEn savoir plus\nChiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2022\n2021\n2020\n2019\nRésultat net (€)\n74,7K\n42,3K\n59,3K\n158K\nGestion BFR\n2022\n2021\n2020\n2019\nBFR (€)\n-44K\n26K\n47,4K\n189K\nBFR exploitation (€)\n17,4K\n126K\n84,5K\n304K\nBFR hors exploitation (€)\n-61,4K\n-99,9K\n-37,1K\n-115K\nAutonomie financière\n2022\n2021\n2020\n2019\nFonds de roulement net global (€)\n396K\n363K\n345K\n253K\nCouverture du BFR\n-9\n14\n7,3\n1,3\nTrésorerie (€)\n440K\n337K\n298K\n63,3K\nDettes financières (€)\n13,6K\n15,3K\n5\nRatio d'endettement (Gearing)\n-1,1\n-0,9\n-0,8\n-0,2\nAutonomie financière (%)\n55,2\n52,2\n62,9\n52,4\nSolvabilité\n2022\n2021\n2020\n2019\nÉtat des dettes à 1 an au plus (€)\n310K\n319K\n212K\n273K\nLiquidité générale\n2,2\n2,1\n2,6\n1,9\nCouverture des dettes\n0\n0\n0\n-0,7\nFonds propres (€)\n382K\n348K\n359K\n300K"
+  },
+  "full_text_length": 18055,
+  "full_text_preview": "Société INSIGHT BY COEXYA : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nINSIGHT BY COEXYA\n794 117 358\n·\nRadiée depuis le 03/08/2023\nAdresse :\n9 AV CHARLES DE GAULLE, 69370 SAINT DIDIER AU MONT D'OR\nActivité :\nConseil en systèmes et logiciels informatiques\nEffectif :\n0 salarié\n(donnée 2023)\nCréation :\n25/06/2013\nDirigeant :\nCoexya Group\nSuivre cette entreprise\nVoir les statuts\nVoir les comptes\nInformations juridiques de INSIGHT BY COEXYA\nSIREN :\n794 117 358\nSIRET (siège) :\n794 117 358 00026\nForme juridique :\nSAS, société par actions simplifiée\nNuméro de TVA :\nFR76794117358\nInscription au RCS :\nRADIÉ\n(du greffe de LYON, le 03/08/2023)\nVoir 1 observation du greffe\nInscription au RNE :\nRAD"
+}

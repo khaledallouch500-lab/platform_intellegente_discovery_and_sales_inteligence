@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_accenture_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_accenture_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_accenture_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_accenture_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_accenture_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_accenture_com_clients.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "services": "https://www.accenture.com/de-de/services",
+        "about": "https://www.accenture.com/de-de/about/company-index",
+        "team": "https://www.accenture.com/de-de/services/finance-risk",
+        "contact": "https://www.accenture.com/de-de/search",
+        "clients": "https://www.accenture.com/de-de/industries/banking"
+    },
+    "scored_navigation": {
+        "services": {
+            "url": "https://www.accenture.com/de-de/services",
+            "text": "Unsere Kompetenzen",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.accenture.com/de-de/about/company-index",
+            "text": "Über Accenture",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.accenture.com/de-de/services/finance-risk",
+            "text": "Finanzen und Risikomanagement",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://www.accenture.com/de-de/search",
+            "text": "Search",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.accenture.com/de-de/industries/banking",
+            "text": "Banken",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_accenture_com.html"
+}

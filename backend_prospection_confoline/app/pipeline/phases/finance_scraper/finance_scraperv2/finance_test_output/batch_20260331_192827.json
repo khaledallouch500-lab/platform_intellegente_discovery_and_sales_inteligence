@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Capgemini",
+    "country": "France",
+    "cas": "Grande ETI française cotée — nom exact simple",
+    "source": "pappers",
+    "score": 100,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "LVMH",
+    "country": "France",
+    "cas": "Groupe luxe — sigle connu, siège Paris",
+    "source": "pappers",
+    "score": 60,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "Confoline",
+    "country": "France",
+    "cas": "PME peu connue — nom rare, pas de résultats évidents",
+    "source": "pappers",
+    "score": 100,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "BNP Paribas",
+    "country": "France",
+    "cas": "Grande banque — nom composé avec espace",
+    "source": "pappers",
+    "score": 65,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "Société Générale",
+    "country": "France",
+    "cas": "Banque — nom avec accent et caractère spécial",
+    "source": "pappers",
+    "score": null,
+    "resultat": "❌ erreur",
+    "error": "no_results"
+  },
+  {
+    "name": "Airbus",
+    "country": "France",
+    "cas": "Industriel — siège en province, pas Paris",
+    "source": "pappers",
+    "score": 60,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "L'Oréal",
+    "country": "France",
+    "cas": "Nom avec apostrophe et accent — cas orthographe spéciale",
+    "source": "pappers",
+    "score": 40,
+    "resultat": "⚠️ score bas",
+    "error": null
+  },
+  {
+    "name": "Decathlon",
+    "country": "France",
+    "cas": "Retail — adresse ville complexe avec apostrophe",
+    "source": "pappers",
+    "score": 100,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "Veolia Environnement",
+    "country": "France",
+    "cas": "Nom composé — entreprise renommée (ex-Vivendi)",
+    "source": "pappers",
+    "score": 60,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "TotalEnergies",
+    "country": "France",
+    "cas": "Nom fusionné récent (ex-Total) — test si Pappers suit les rebranding",
+    "source": "pappers",
+    "score": 65,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "Lactalis",
+    "country": "France",
+    "cas": "ETI non cotée — données financières potentiellement limitées",
+    "source": "pappers",
+    "score": 65,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "Doctolib",
+    "country": "France",
+    "cas": "Startup récente — peu d'historique financier",
+    "source": "pappers",
+    "score": null,
+    "resultat": "❌ erreur",
+    "error": "no_results"
+  },
+  {
+    "name": "SAS Institute",
+    "country": "France",
+    "cas": "Filiale française d'un groupe US — matching ambigu",
+    "source": "pappers",
+    "score": 60,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "Orange",
+    "country": "France",
+    "cas": "Nom générique très court — risque de faux positifs",
+    "source": "pappers",
+    "score": 60,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "Bolloré Logistics",
+    "country": "France",
+    "cas": "Filiale d'un groupe — nom composé avec activité",
+    "source": "pappers",
+    "score": 43,
+    "resultat": "⚠️ score bas",
+    "error": null
+  },
+  {
+    "name": "Danone",
+    "country": "France",
+    "cas": "Agroalimentaire coté — données financières riches attendues",
+    "source": "pappers",
+    "score": 100,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "XYZ Conseil",
+    "country": "France",
+    "cas": "Nom fictif générique — test zéro résultat attendu",
+    "source": "pappers",
+    "score": 60,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "Schneider Electric",
+    "country": "France",
+    "cas": "Industriel — nom composé, adresse banlieue",
+    "source": "pappers",
+    "score": 65,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "Groupe Rocher",
+    "country": "France",
+    "cas": "Entreprise familiale non cotée — ville très petite",
+    "source": "pappers",
+    "score": 65,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "Michelin",
+    "country": "France",
+    "cas": "Industriel — ville province, nom simple mais homonyme possible",
+    "source": "pappers",
+    "score": null,
+    "resultat": "❌ erreur",
+    "error": "no_results"
+  }
+]

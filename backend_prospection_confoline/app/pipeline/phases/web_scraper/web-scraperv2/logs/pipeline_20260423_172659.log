@@ -1,0 +1,82 @@
+2026-04-23 17:26:59,582 [INFO] Initialisation du scorer LLM (Ollama)...
+2026-04-23 17:26:59,583 [INFO] Scorer LLM prêt — modèle : llama3.1:8b
+2026-04-23 17:26:59,583 [INFO] Pipeline démarré (Stratégie B) — 1 URL(s)
+2026-04-23 17:26:59,583 [INFO]   HTML welcome → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html
+2026-04-23 17:26:59,583 [INFO]   Markdown     → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md
+2026-04-23 17:26:59,583 [INFO]   JSON final   → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\final
+2026-04-23 17:26:59,588 [INFO] [1/1] https://www.olivesoft.fr
+2026-04-23 17:26:59,588 [INFO] 
+2026-04-23 17:26:59,588 [INFO] ============================================================
+2026-04-23 17:26:59,589 [INFO] TRAITEMENT : https://www.olivesoft.fr
+2026-04-23 17:26:59,589 [INFO] ============================================================
+2026-04-23 17:26:59,589 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-23 17:26:59,589 [INFO] Scrapper 1 → https://www.olivesoft.fr
+2026-04-23 17:26:59,598 [INFO]   Crawl4AI : https://www.olivesoft.fr
+2026-04-23 17:27:13,233 [INFO]   Contenu valide (crawl4ai)
+2026-04-23 17:27:13,234 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_olivesoft_fr.md
+2026-04-23 17:27:13,234 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_olivesoft_fr.md  [méthode: crawl4ai]
+2026-04-23 17:27:13,234 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-23 17:27:25,514 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_olivesoft_fr.html
+2026-04-23 17:27:25,717 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-23 17:27:25,734 [INFO]   LLM scorer — 10 liens à classifier (modèle: llama3.1:8b)
+2026-04-23 17:27:25,735 [INFO]   [regex] [services] (score=1.08) https://www.olivesoft.fr/fr/services
+2026-04-23 17:27:25,735 [INFO]   [regex] [services] (score=1.08) https://www.olivesoft.fr/services
+2026-04-23 17:27:25,735 [INFO]   [skip] article/news : https://www.olivesoft.fr/fr/article/reinventer-les-previsions-grace-aux-tableaux-de-bord-ia-et-lintegration
+2026-04-23 17:27:25,735 [INFO]   [skip] article/news : https://www.olivesoft.fr/fr/article/mise-en-place-dune-solution-rh-centralisee-simplifiee-des-employes
+2026-04-23 17:27:25,735 [INFO]   [skip] article/news : https://www.olivesoft.fr/fr/article/passer-de-donnees-fragmentees-une-croissance-optimisee-grace-la-data
+2026-04-23 17:27:25,736 [INFO]   [skip] article/news : https://www.olivesoft.fr/fr/article/detection-de-contrefacons-et-marche-gris-sur-les-plateformes-sociales-et-de-seconde-main
+2026-04-23 17:27:25,736 [INFO]   [skip] article/news : https://www.olivesoft.fr/fr/article/de-la-surcharge-de-donnees-une-vision-client-unifiee-lhistoire-de-la-nouvelle-plateforme
+2026-04-23 17:27:25,736 [INFO]   2 classifiés par regex, 3 envoyés à Ollama
+2026-04-23 17:27:47,060 [INFO]   [llm]   [about] https://www.olivesoft.fr/fr/propos-de-nous
+2026-04-23 17:27:47,060 [WARNING]   [scorer] Aucune page contact classifiée — fallback URL
+2026-04-23 17:27:47,061 [INFO]   3 pages sélectionnées (contact=0, autres=3) : ['about', 'services', 'services']
+2026-04-23 17:27:47,061 [INFO]   3 pages sélectionnées :
+2026-04-23 17:27:47,062 [INFO]     [services] score=1.08  https://www.olivesoft.fr/fr/services
+2026-04-23 17:27:47,062 [INFO]     [about] score=0.92  https://www.olivesoft.fr/fr/propos-de-nous
+2026-04-23 17:27:47,062 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-04-23 17:27:47,063 [INFO]   ? — 2 pages internes — methode: crawl4ai
+2026-04-23 17:27:47,063 [INFO]   [services] https://www.olivesoft.fr/fr/services
+2026-04-23 17:27:47,064 [INFO]     Crawl4AI : https://www.olivesoft.fr/fr/services
+2026-04-23 17:28:01,397 [INFO]     Contenu valide (valid)
+2026-04-23 17:28:01,397 [INFO]     Pause 2.0s
+2026-04-23 17:28:03,413 [INFO]   [about] https://www.olivesoft.fr/fr/propos-de-nous
+2026-04-23 17:28:03,416 [INFO]     Crawl4AI : https://www.olivesoft.fr/fr/propos-de-nous
+2026-04-23 17:28:18,645 [INFO]     Contenu valide (valid)
+2026-04-23 17:28:18,645 [INFO]     Pause 4.2s
+2026-04-23 17:28:22,840 [INFO]   2/2 pages scrapees
+2026-04-23 17:28:22,841 [INFO]   OK : 2/2 pages scrapées
+2026-04-23 17:28:22,843 [INFO]   Sauvegardé : www_olivesoft_fr_services.md
+2026-04-23 17:28:22,845 [INFO]   Sauvegardé : www_olivesoft_fr_about.md
+2026-04-23 17:28:22,845 [INFO]   Scraping terminé : 3 fichier(s) markdown
+2026-04-23 17:28:22,846 [INFO] EXTRACTION — Phase unique (regex + Ollama + validation)
+2026-04-23 17:28:22,847 [INFO]   [extract] Page [welcome] : www_olivesoft_fr.md
+2026-04-23 17:28:22,928 [INFO]     [regex] email=None | phone=None
+2026-04-23 17:28:22,929 [INFO]     [Ollama] appel sur 10050 chars...
+2026-04-23 17:28:39,408 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-23 17:28:39,409 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-23 17:28:39,410 [INFO]     [extract] company_name=None | services=5 | clients=0
+2026-04-23 17:28:39,410 [INFO]   [extract] Page [services] : www_olivesoft_fr_services.md
+2026-04-23 17:28:39,454 [INFO]     [regex] email=None | phone=None
+2026-04-23 17:28:39,454 [INFO]     [Ollama] appel sur 13413 chars...
+2026-04-23 17:29:06,169 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-23 17:29:06,169 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-23 17:29:06,170 [INFO]     [extract] company_name=OliveSoft | services=5 | clients=0
+2026-04-23 17:29:06,171 [INFO]   [extract] Page [about] : www_olivesoft_fr_about.md
+2026-04-23 17:29:06,205 [INFO]     [regex] email=None | phone=None
+2026-04-23 17:29:06,206 [INFO]     [Ollama] appel sur 3615 chars...
+2026-04-23 17:29:22,151 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-23 17:29:22,151 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-23 17:29:22,152 [INFO]     [extract] company_name=None | services=5 | clients=0
+2026-04-23 17:29:22,152 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-04-23 17:29:22,153 [INFO]   Extraction OK : company_name=OliveSoft
+2026-04-23 17:29:22,153 [WARNING]   [post-processing] champs vides : ['email', 'phone', 'address']
+2026-04-23 17:29:22,153 [INFO]   ✅ SUCCÈS : https://www.olivesoft.fr
+2026-04-23 17:29:22,161 [INFO] Dataset final : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\final\sales_intelligence_20260423_172922.json
+2026-04-23 17:29:22,161 [INFO] 
+2026-04-23 17:29:22,161 [INFO] ============================================================
+2026-04-23 17:29:22,162 [INFO] PIPELINE TERMINÉ — Stratégie B
+2026-04-23 17:29:22,162 [INFO] Succès  : 1/1
+2026-04-23 17:29:22,162 [INFO] Échecs  : 0
+2026-04-23 17:29:22,162 [INFO] Skipped : 0
+2026-04-23 17:29:22,162 [INFO] HTML sauvegardés dans : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html
+2026-04-23 17:29:22,162 [INFO] ============================================================

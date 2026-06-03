@@ -1,0 +1,18 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hyperline_xyz_.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "about": "https://www.hyperline.xyz/about-us"
+    },
+    "scored_navigation": {
+        "about": {
+            "url": "https://www.hyperline.xyz/about-us",
+            "text": "About",
+            "score": 1.08,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_hyperline_xyz_.html"
+}

@@ -1,0 +1,73 @@
+[
+  {
+    "slug": "confoline",
+    "nom": "Confoline",
+    "taille": "51-200 employees",
+    "secteur": "Business Consulting and Services",
+    "specialites": "Observability, IT Consulting, AI-Driven Assessment, AIOps, FinOps, and Service Management",
+    "services": "IT Consulting, Architecture, Software Testing, Custom Software Development, Program Management, Budgeting",
+    "site_web": "https://www.confoline.com",
+    "membres": [
+      {
+        "nom": "Rania REKHIS",
+        "poste": "Marketing Professional ✨| Exploring opportunities in Marketing & Branding",
+        "profil_url": "https://www.linkedin.com/in/rania-rekhis"
+      },
+      {
+        "nom": "aymen abid",
+        "poste": "Software Engineer | Web Development | .NET & Angular | FastApi & Next.Js Developer",
+        "profil_url": "https://www.linkedin.com/in/aymen-abid-8b833127a"
+      },
+      {
+        "nom": "Maya Salhi",
+        "poste": "Marketing Consultant | Digital Marketing Specialist | Branding & Strategy",
+        "profil_url": "https://www.linkedin.com/in/maya-salhi-0325a82a6"
+      },
+      {
+        "nom": "mohamed loukil",
+        "poste": "--",
+        "profil_url": "https://www.linkedin.com/in/mohamed-loukil-618020240"
+      },
+      {
+        "nom": "Ahmed Krid",
+        "poste": "Fullstack developer | Computer Science student | CyberSecurity enthusiast",
+        "profil_url": "https://www.linkedin.com/in/ahmed-krid-485b20311"
+      },
+      {
+        "nom": "Noureddine KRICHEN",
+        "poste": "Ingénieur Full Stack",
+        "profil_url": "https://www.linkedin.com/in/noureddine-krichen-448533218"
+      },
+      {
+        "nom": "imen sammoud",
+        "poste": "Business Intelligence Student | Aspiring BI Engineer | Data Analytics Enthusiast",
+        "profil_url": "https://www.linkedin.com/in/imen-sammoud-8615a4284"
+      },
+      {
+        "nom": "Farouk Aouadi",
+        "poste": "Full-Stack JavaScript Developer | Experience in React & Node.js | CNAM Paris Engineer",
+        "profil_url": "https://www.linkedin.com/in/farouk-aouadi"
+      },
+      {
+        "nom": "Amine Yazidi",
+        "poste": "Former Product Management Director at Mastercard, skilled in building relationship with strong experience in strategic account management and high-value partnerships, focused on driving long-term business growth.",
+        "profil_url": "https://www.linkedin.com/in/amine-yazidi-828084119"
+      },
+      {
+        "nom": "Mohamed BARKIA",
+        "poste": "Software Engineer | Full-Stack Developer",
+        "profil_url": "https://www.linkedin.com/in/mohamedbarkia22"
+      },
+      {
+        "nom": "Yasmine Ben Soltane",
+        "poste": "CRM and Digital Marketing | Business Engineering | Passionate About Customer Experience and Innovation",
+        "profil_url": "https://www.linkedin.com/in/yasmine-ben-soltane-29896924a"
+      },
+      {
+        "nom": "Rania Frikha",
+        "poste": "General Manager",
+        "profil_url": "https://www.linkedin.com/in/raniafrikha"
+      }
+    ]
+  }
+]

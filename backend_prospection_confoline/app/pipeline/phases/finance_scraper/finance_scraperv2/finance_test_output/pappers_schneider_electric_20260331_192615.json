@@ -1,0 +1,51 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\schneider_electric_holding_europe_444578256_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T17:26:15.937710+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/schneider-electric-holding-europe-444578256",
+      "scraped_at": "2026-03-31T17:26:15.352524+00:00",
+      "match_score": 65,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "SCHNEIDER ELECTRIC HOLDING EUROPE",
+      "siren": "444578256",
+      "siret": "44457825600026",
+      "vat_number": "FR09444578256",
+      "naf_code": "9500Z",
+      "legal_form": "SAS, société par actions simplifiée",
+      "capital_raw": "64.30"
+    },
+    "localisation": {
+      "adresse_raw": "35 RUE JOSEPH MONIER, 92500 RUEIL-MALMAISON",
+      "code_postal": "92500",
+      "ville": "RUEIL-MALMAISON",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Fonds de placement et entités financières similaires",
+      "naf_code": "9500Z",
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "0 salarié",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [],
+    "finances": {
+      "source": "regex_fallback",
+      "annees_disponibles": [],
+      "historique": {},
+      "derniere_annee": null,
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 27.6
+}

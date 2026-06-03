@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_scalian_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_scalian_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_scalian_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_scalian_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_scalian_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_scalian_com_technology.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://www.scalian.com/contact",
+        "services": "https://www.scalian.com/expertises",
+        "about": "https://www.scalian.com/expertise/mission-critical-software",
+        "team": "https://www.scalian.com/expertise/project-management",
+        "technology": "https://www.scalian.com/secteurs/defense-securite"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.scalian.com/contact",
+            "text": "Contact",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.scalian.com/expertises",
+            "text": "Expertises",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.scalian.com/expertise/mission-critical-software",
+            "text": "Mission Critical Software",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.scalian.com/expertise/project-management",
+            "text": "Project Management",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://www.scalian.com/secteurs/defense-securite",
+            "text": "Défense et sécurité",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_scalian_com.html"
+}

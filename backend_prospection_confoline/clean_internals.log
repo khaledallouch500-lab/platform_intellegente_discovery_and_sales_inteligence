@@ -1,0 +1,1838 @@
+2026-05-02 02:44:57,829 [ERROR] [Phase 1] Erreur scraper: process_company() missing 1 required positional argument: 'logger'
+2026-05-02 02:44:57,830 [INFO] [Phase 1] ✅ company_name=None country=None
+2026-05-02 02:46:40,005 [INFO] 
+2026-05-02 02:46:40,006 [INFO] ============================================================
+2026-05-02 02:46:40,006 [INFO] TRAITEMENT : https://www.doctolib.fr
+2026-05-02 02:46:40,006 [INFO] ============================================================
+2026-05-02 02:46:40,006 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-05-02 02:46:40,006 [INFO] Scrapper 1 → https://www.doctolib.fr
+2026-05-02 02:46:40,053 [INFO]   Crawl4AI : https://www.doctolib.fr
+2026-05-02 02:46:52,686 [INFO]   Contenu valide (crawl4ai)
+2026-05-02 02:46:52,688 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_doctolib_fr.md
+2026-05-02 02:46:52,688 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_doctolib_fr.md  [méthode: crawl4ai]
+2026-05-02 02:46:52,688 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-05-02 02:47:04,152 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_doctolib_fr.html
+2026-05-02 02:47:04,456 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-05-02 02:47:04,484 [INFO]   LLM scorer — 79 liens à classifier (modèle: llama3.1:8b)
+2026-05-02 02:47:04,484 [INFO]   [skip] domaine différent : https://info.doctolib.fr?origin=home-header&utm_button=header&utm_campaign=content_b2c_homepage&utm_content-group=homepage&utm_medium=referral&utm_source=doctolib&utm_website=doctolib_patients
+2026-05-02 02:47:04,485 [INFO]   [skip] domaine différent : https://info.doctolib.fr/?utm_button=body_desktop_unlogged&utm_content-group=homepage&utm_website=doctolib_patients&utm_source=doctolib&utm_medium=referral&utm_campaign=content_b2c_homepage
+2026-05-02 02:47:04,485 [INFO]   [skip] domaine différent : https://careers.doctolib.fr
+2026-05-02 02:47:04,485 [INFO]   [skip] domaine différent : https://about.doctolib.fr/?origin=home-footer&utm_button=footer&utm_content-group=homepage&utm_website=doctolib_patients
+2026-05-02 02:47:04,486 [INFO]   [skip] domaine différent : https://careers.doctolib.fr/?origin=home-footer&utm_button=footer&utm_content-group=homepage&utm_website=doctolib_patients
+2026-05-02 02:47:04,486 [INFO]   [skip] domaine différent : https://about.doctolib.fr/press/?origin=home-footer&utm_button=footer&utm_content-group=homepage&utm_page-url={page-url}&utm_website=doctolib_patients
+2026-05-02 02:47:04,486 [INFO]   [skip] domaine différent : https://info.doctolib.fr?origin=home-footer&utm_button=footer&utm_campaign=content_b2c_other&utm_content-group=other&utm_medium=referral&utm_source=doctolib&utm_website=doctolib_patients
+2026-05-02 02:47:04,486 [INFO]   [skip] domaine différent : https://community.doctolib.fr
+2026-05-02 02:47:04,487 [INFO]   [regex] [services] (score=1.08) https://www.doctolib.fr/skills
+2026-05-02 02:47:04,488 [INFO]   1 classifiés par regex, 70 envoyés à Ollama
+2026-05-02 02:48:15,416 [INFO]   [llm]   [services] https://www.doctolib.fr/sante/messagerie-patient-kinesitherapeute/?utm_campaign=cms_FR_B2C_MarketingCards_Homepage_messagerie-patient-kinesitherapeute_20250714&utm_source=placements&utm_medium=MarketingCards
+2026-05-02 02:48:15,416 [INFO]   [llm]   [clients] https://www.doctolib.fr/video_consultation
+2026-05-02 02:48:15,417 [INFO]   [llm]   [about] https://www.doctolib.fr/sante
+2026-05-02 02:48:15,418 [INFO]   [llm]   [team] https://www.doctolib.fr/infirmier
+2026-05-02 02:48:15,418 [INFO]   [llm]   [services] https://www.doctolib.fr/dentiste
+2026-05-02 02:48:15,419 [INFO]   [llm]   [clients] https://www.doctolib.fr/gynecologue-8d003f6e-7bcb-4bc6-b7a0-9c5466318c46
+2026-05-02 02:48:15,419 [INFO]   [llm]   [contact] https://www.doctolib.fr/infirmier-a-domicile
+2026-05-02 02:48:15,419 [INFO]   [llm]   [technology] https://www.doctolib.fr/medecin-generaliste
+2026-05-02 02:48:15,420 [INFO]   [llm]   [partners] https://www.doctolib.fr/pediatre
+2026-05-02 02:48:15,420 [INFO]   [llm]   [services] https://www.doctolib.fr/ophtalmologue
+2026-05-02 02:48:15,421 [INFO]   [llm]   [clients] https://www.doctolib.fr/dermatologue
+2026-05-02 02:48:15,421 [INFO]   [llm]   [services] https://www.doctolib.fr/masseur-kinesitherapeute
+2026-05-02 02:48:15,421 [INFO]   [llm]   [clients] https://www.doctolib.fr/opticien-lunetier
+2026-05-02 02:48:15,421 [INFO]   [llm]   [services] https://www.doctolib.fr/pedicure-podologue
+2026-05-02 02:48:15,421 [INFO]   [llm]   [clients] https://www.doctolib.fr/sage-femme
+2026-05-02 02:48:15,422 [INFO]   [llm]   [services] https://www.doctolib.fr/orl-oto-rhino-laryngologie
+2026-05-02 02:48:15,422 [INFO]   [llm]   [clients] https://www.doctolib.fr/allergologue
+2026-05-02 02:48:15,422 [INFO]   [llm]   [technology] https://www.doctolib.fr/chirurgien-urologue
+2026-05-02 02:48:15,422 [INFO]   [llm]   [partners] https://www.doctolib.fr/rhumatologue
+2026-05-02 02:48:15,422 [INFO]   [llm]   [services] https://www.doctolib.fr/stomatologue
+2026-05-02 02:48:15,422 [INFO]   [llm]   [clients] https://www.doctolib.fr/endocrinologue
+2026-05-02 02:48:15,422 [INFO]   [llm]   [technology] https://www.doctolib.fr/chirurgien-orthopediste
+2026-05-02 02:48:15,423 [INFO]   [llm]   [team] https://www.doctolib.fr/dieteticien
+2026-05-02 02:48:15,423 [INFO]   [llm]   [about] https://www.doctolib.fr/psychologue
+2026-05-02 02:48:15,423 [INFO]   [llm]   [technology] https://www.doctolib.fr/neurologue
+2026-05-02 02:48:15,423 [INFO]   [llm]   [about] https://www.doctolib.fr/psychiatre
+2026-05-02 02:48:15,423 [INFO]   [llm]   [technology] https://www.doctolib.fr/radiologue
+2026-05-02 02:48:15,423 [INFO]   [llm]   [partners] https://www.doctolib.fr/cardiologue
+2026-05-02 02:48:15,424 [INFO]   [llm]   [about] https://www.doctolib.fr/specialities
+2026-05-02 02:48:15,424 [INFO]   [llm]   [services] https://www.doctolib.fr/dentiste/paris
+2026-05-02 02:48:15,424 [INFO]   [llm]   [clients] https://www.doctolib.fr/infirmier/paris
+2026-05-02 02:48:15,424 [INFO]   [llm]   [contact] https://www.doctolib.fr/medecin-generaliste/paris
+2026-05-02 02:48:15,424 [INFO]   [llm]   [services] https://www.doctolib.fr/pediatre/paris
+2026-05-02 02:48:15,424 [INFO]   [llm]   [clients] https://www.doctolib.fr/ophtalmologue/paris
+2026-05-02 02:48:15,425 [INFO]   [llm]   [services] https://www.doctolib.fr/dermatologue/paris
+2026-05-02 02:48:15,425 [INFO]   [llm]   [clients] https://www.doctolib.fr/osteopathe/paris
+2026-05-02 02:48:15,425 [INFO]   [llm]   [technology] https://www.doctolib.fr/masseur-kinesitherapeute/paris
+2026-05-02 02:48:55,219 [INFO]   [llm]   [contact] https://www.doctolib.fr/opticien-lunetier/paris
+2026-05-02 02:48:55,220 [INFO]   [llm]   [contact] https://www.doctolib.fr/pedicure-podologue/paris
+2026-05-02 02:48:55,220 [INFO]   [llm]   [about] https://www.doctolib.fr/directory/y
+2026-05-02 02:48:55,220 [INFO]   [llm]   [about] https://www.doctolib.fr/directory/z
+2026-05-02 02:48:55,220 [INFO]   [llm]   [contact] https://www.doctolib.fr/patient_support_requests/new?preselect=contenu-illicite
+2026-05-02 02:48:55,221 [INFO]   9 pages sélectionnées (contact=2, autres=7) : ['contact', 'contact', 'about', 'about', 'team', 'team', 'services', 'services', 'clients']
+2026-05-02 02:48:55,221 [INFO]   9 pages sélectionnées :
+2026-05-02 02:48:55,221 [INFO]     [services] score=1.08  https://www.doctolib.fr/skills
+2026-05-02 02:48:55,222 [INFO]     [contact] score=0.92  https://www.doctolib.fr/infirmier-a-domicile
+2026-05-02 02:48:55,222 [INFO]     [about] score=0.92  https://www.doctolib.fr/sante
+2026-05-02 02:48:55,222 [INFO]     [team] score=0.92  https://www.doctolib.fr/infirmier
+2026-05-02 02:48:55,222 [INFO]     [clients] score=0.92  https://www.doctolib.fr/video_consultation
+2026-05-02 02:48:55,222 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-05-02 02:48:55,223 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-05-02 02:48:55,223 [INFO]   [services] https://www.doctolib.fr/skills
+2026-05-02 02:48:55,284 [INFO]     Crawl4AI : https://www.doctolib.fr/skills
+2026-05-02 02:49:08,275 [WARNING]     Contenu invalide (too_short)
+2026-05-02 02:49:08,276 [INFO]     Pause 2.0s
+2026-05-02 02:49:10,299 [INFO]   [contact] https://www.doctolib.fr/infirmier-a-domicile
+2026-05-02 02:49:10,303 [INFO]     Crawl4AI contact (networkidle) : https://www.doctolib.fr/infirmier-a-domicile
+2026-05-02 02:49:56,566 [INFO]     Pause 2.6s
+2026-05-02 02:49:59,125 [INFO]   [about] https://www.doctolib.fr/sante
+2026-05-02 02:49:59,127 [INFO]     Crawl4AI : https://www.doctolib.fr/sante
+2026-05-02 02:50:11,990 [INFO]     Contenu valide (valid)
+2026-05-02 02:50:11,991 [INFO]     Pause 4.5s
+2026-05-02 02:50:16,465 [INFO]   [team] https://www.doctolib.fr/infirmier
+2026-05-02 02:50:16,476 [INFO]     Crawl4AI : https://www.doctolib.fr/infirmier
+2026-05-02 02:50:28,443 [WARNING]     Contenu invalide (too_short)
+2026-05-02 02:50:28,443 [INFO]     Pause 4.5s
+2026-05-02 02:50:32,973 [INFO]   [clients] https://www.doctolib.fr/video_consultation
+2026-05-02 02:50:32,975 [INFO]     Crawl4AI : https://www.doctolib.fr/video_consultation
+2026-05-02 02:50:45,328 [WARNING]     Contenu invalide (too_short)
+2026-05-02 02:50:45,328 [INFO]     Pause 4.7s
+2026-05-02 02:50:50,050 [INFO]   1/5 pages scrapees
+2026-05-02 02:50:50,050 [INFO]   OK : 1/5 pages scrapées
+2026-05-02 02:50:50,057 [INFO]   Sauvegardé : www_doctolib_fr_about.md
+2026-05-02 02:50:50,059 [INFO]   Scraping terminé : 2 fichier(s) markdown
+2026-05-02 02:50:50,070 [INFO] EXTRACTION — NLP + Regex + Ollama + Validation
+2026-05-02 02:50:50,075 [INFO]   [extract] Page [welcome] : www_doctolib_fr.md
+2026-05-02 02:50:50,124 [INFO]     [regex] email=None | phone=None
+2026-05-02 02:50:50,126 [INFO]     [Ollama] appel sur 4859 chars...
+2026-05-02 02:51:14,232 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-02 02:51:14,235 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-02 02:51:14,251 [INFO]     [extract] company_name=None | services=6 | clients=0
+2026-05-02 02:51:14,252 [INFO]   [extract] Page [about] : www_doctolib_fr_about.md
+2026-05-02 02:51:14,399 [INFO]     [regex] email=None | phone=None
+2026-05-02 02:51:14,400 [INFO]     [Ollama] appel sur 11902 chars...
+2026-05-02 02:51:38,317 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-02 02:51:38,318 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-02 02:51:38,362 [INFO]     [extract] company_name=None | services=5 | clients=0
+2026-05-02 02:51:38,363 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-05-02 02:51:38,363 [INFO]   [NLP] Enrichissement des champs null...
+2026-05-02 02:51:48,119 [INFO]   spaCy EN : en_core_web_lg
+2026-05-02 02:51:48,127 [INFO]   Phase NLP — Enrichissement spaCy + regex
+2026-05-02 02:51:48,157 [INFO]   Pages analysées : ['welcome', 'about']
+2026-05-02 02:51:49,134 [INFO]   NER → 66 personnes | 134 orgs | 7 lieux
+2026-05-02 02:51:49,155 [INFO]   [clients] 20 organisations détectées
+2026-05-02 02:51:49,158 [INFO]   NLP terminé — 1 champs enrichis
+2026-05-02 02:51:49,159 [INFO]   [fallback] company_name depuis URL : DOCTOLIB
+2026-05-02 02:51:49,165 [INFO]   Extraction OK : company_name=DOCTOLIB
+2026-05-02 02:51:49,170 [WARNING]   [post-processing] champs vides : ['email', 'phone']
+2026-05-02 02:51:49,173 [INFO] [Phase 1] ✅ company_name=Doctolib country=France
+2026-05-02 20:36:48,536 [INFO] 
+2026-05-02 20:36:48,538 [INFO] ============================================================
+2026-05-02 20:36:48,538 [INFO] TRAITEMENT : https://www.doctolib.fr
+2026-05-02 20:36:48,538 [INFO] ============================================================
+2026-05-02 20:36:48,539 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-05-02 20:36:48,539 [INFO] Scrapper 1 → https://www.doctolib.fr
+2026-05-02 20:36:48,570 [INFO]   Crawl4AI : https://www.doctolib.fr
+2026-05-02 20:37:01,662 [INFO]   Contenu valide (crawl4ai)
+2026-05-02 20:37:01,663 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_doctolib_fr.md
+2026-05-02 20:37:01,664 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_doctolib_fr.md  [méthode: crawl4ai]
+2026-05-02 20:37:01,664 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-05-02 20:37:14,672 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_doctolib_fr.html
+2026-05-02 20:37:14,966 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-05-02 20:37:14,999 [INFO]   LLM scorer — 79 liens à classifier (modèle: llama3.1:8b)
+2026-05-02 20:37:15,000 [INFO]   [skip] domaine différent : https://info.doctolib.fr?origin=home-header&utm_button=header&utm_campaign=content_b2c_homepage&utm_content-group=homepage&utm_medium=referral&utm_source=doctolib&utm_website=doctolib_patients
+2026-05-02 20:37:15,000 [INFO]   [skip] domaine différent : https://info.doctolib.fr/?utm_button=body_desktop_unlogged&utm_content-group=homepage&utm_website=doctolib_patients&utm_source=doctolib&utm_medium=referral&utm_campaign=content_b2c_homepage
+2026-05-02 20:37:15,001 [INFO]   [skip] domaine différent : https://careers.doctolib.fr
+2026-05-02 20:37:15,001 [INFO]   [skip] domaine différent : https://about.doctolib.fr/?origin=home-footer&utm_button=footer&utm_content-group=homepage&utm_website=doctolib_patients
+2026-05-02 20:37:15,002 [INFO]   [skip] domaine différent : https://careers.doctolib.fr/?origin=home-footer&utm_button=footer&utm_content-group=homepage&utm_website=doctolib_patients
+2026-05-02 20:37:15,002 [INFO]   [skip] domaine différent : https://about.doctolib.fr/press/?origin=home-footer&utm_button=footer&utm_content-group=homepage&utm_page-url={page-url}&utm_website=doctolib_patients
+2026-05-02 20:37:15,002 [INFO]   [skip] domaine différent : https://info.doctolib.fr?origin=home-footer&utm_button=footer&utm_campaign=content_b2c_other&utm_content-group=other&utm_medium=referral&utm_source=doctolib&utm_website=doctolib_patients
+2026-05-02 20:37:15,002 [INFO]   [skip] domaine différent : https://community.doctolib.fr
+2026-05-02 20:37:15,003 [INFO]   [regex] [services] (score=1.08) https://www.doctolib.fr/skills
+2026-05-02 20:37:15,005 [INFO]   1 classifiés par regex, 70 envoyés à Ollama
+2026-05-02 20:38:27,295 [INFO]   [llm]   [services] https://www.doctolib.fr/sante/messagerie-patient-kinesitherapeute/?utm_campaign=cms_FR_B2C_MarketingCards_Homepage_messagerie-patient-kinesitherapeute_20250714&utm_source=placements&utm_medium=MarketingCards
+2026-05-02 20:38:27,295 [INFO]   [llm]   [clients] https://www.doctolib.fr/video_consultation
+2026-05-02 20:38:27,295 [INFO]   [llm]   [about] https://www.doctolib.fr/sante
+2026-05-02 20:38:27,295 [INFO]   [llm]   [team] https://www.doctolib.fr/infirmier
+2026-05-02 20:38:27,296 [INFO]   [llm]   [services] https://www.doctolib.fr/dentiste
+2026-05-02 20:38:27,296 [INFO]   [llm]   [clients] https://www.doctolib.fr/gynecologue-8d003f6e-7bcb-4bc6-b7a0-9c5466318c46
+2026-05-02 20:38:27,296 [INFO]   [llm]   [contact] https://www.doctolib.fr/infirmier-a-domicile
+2026-05-02 20:38:27,296 [INFO]   [llm]   [technology] https://www.doctolib.fr/medecin-generaliste
+2026-05-02 20:38:27,296 [INFO]   [llm]   [partners] https://www.doctolib.fr/pediatre
+2026-05-02 20:38:27,296 [INFO]   [llm]   [services] https://www.doctolib.fr/ophtalmologue
+2026-05-02 20:38:27,296 [INFO]   [llm]   [clients] https://www.doctolib.fr/dermatologue
+2026-05-02 20:38:27,296 [INFO]   [llm]   [services] https://www.doctolib.fr/masseur-kinesitherapeute
+2026-05-02 20:38:27,296 [INFO]   [llm]   [clients] https://www.doctolib.fr/opticien-lunetier
+2026-05-02 20:38:27,297 [INFO]   [llm]   [services] https://www.doctolib.fr/pedicure-podologue
+2026-05-02 20:38:27,297 [INFO]   [llm]   [clients] https://www.doctolib.fr/sage-femme
+2026-05-02 20:38:27,297 [INFO]   [llm]   [services] https://www.doctolib.fr/orl-oto-rhino-laryngologie
+2026-05-02 20:38:27,297 [INFO]   [llm]   [clients] https://www.doctolib.fr/allergologue
+2026-05-02 20:38:27,297 [INFO]   [llm]   [technology] https://www.doctolib.fr/chirurgien-urologue
+2026-05-02 20:38:27,297 [INFO]   [llm]   [partners] https://www.doctolib.fr/rhumatologue
+2026-05-02 20:38:27,298 [INFO]   [llm]   [services] https://www.doctolib.fr/stomatologue
+2026-05-02 20:38:27,298 [INFO]   [llm]   [clients] https://www.doctolib.fr/endocrinologue
+2026-05-02 20:38:27,298 [INFO]   [llm]   [technology] https://www.doctolib.fr/chirurgien-orthopediste
+2026-05-02 20:38:27,298 [INFO]   [llm]   [team] https://www.doctolib.fr/dieteticien
+2026-05-02 20:38:27,298 [INFO]   [llm]   [about] https://www.doctolib.fr/psychologue
+2026-05-02 20:38:27,298 [INFO]   [llm]   [technology] https://www.doctolib.fr/neurologue
+2026-05-02 20:38:27,298 [INFO]   [llm]   [about] https://www.doctolib.fr/psychiatre
+2026-05-02 20:38:27,298 [INFO]   [llm]   [technology] https://www.doctolib.fr/radiologue
+2026-05-02 20:38:27,298 [INFO]   [llm]   [partners] https://www.doctolib.fr/cardiologue
+2026-05-02 20:38:27,299 [INFO]   [llm]   [about] https://www.doctolib.fr/specialities
+2026-05-02 20:38:27,299 [INFO]   [llm]   [services] https://www.doctolib.fr/dentiste/paris
+2026-05-02 20:38:27,299 [INFO]   [llm]   [clients] https://www.doctolib.fr/infirmier/paris
+2026-05-02 20:38:27,299 [INFO]   [llm]   [contact] https://www.doctolib.fr/medecin-generaliste/paris
+2026-05-02 20:38:27,299 [INFO]   [llm]   [services] https://www.doctolib.fr/pediatre/paris
+2026-05-02 20:38:27,299 [INFO]   [llm]   [clients] https://www.doctolib.fr/ophtalmologue/paris
+2026-05-02 20:38:27,299 [INFO]   [llm]   [services] https://www.doctolib.fr/dermatologue/paris
+2026-05-02 20:38:27,299 [INFO]   [llm]   [clients] https://www.doctolib.fr/osteopathe/paris
+2026-05-02 20:38:27,299 [INFO]   [llm]   [technology] https://www.doctolib.fr/masseur-kinesitherapeute/paris
+2026-05-02 20:39:00,413 [INFO]   [llm]   [contact] https://www.doctolib.fr/opticien-lunetier/paris
+2026-05-02 20:39:00,413 [INFO]   [llm]   [contact] https://www.doctolib.fr/pedicure-podologue/paris
+2026-05-02 20:39:00,413 [INFO]   [llm]   [about] https://www.doctolib.fr/directory/y
+2026-05-02 20:39:00,413 [INFO]   [llm]   [about] https://www.doctolib.fr/directory/z
+2026-05-02 20:39:00,413 [INFO]   [llm]   [contact] https://www.doctolib.fr/patient_support_requests/new?preselect=contenu-illicite
+2026-05-02 20:39:00,414 [INFO]   9 pages sélectionnées (contact=2, autres=7) : ['contact', 'contact', 'about', 'about', 'team', 'team', 'services', 'services', 'clients']
+2026-05-02 20:39:00,414 [INFO]   9 pages sélectionnées :
+2026-05-02 20:39:00,414 [INFO]     [services] score=1.08  https://www.doctolib.fr/skills
+2026-05-02 20:39:00,415 [INFO]     [contact] score=0.92  https://www.doctolib.fr/infirmier-a-domicile
+2026-05-02 20:39:00,415 [INFO]     [about] score=0.92  https://www.doctolib.fr/sante
+2026-05-02 20:39:00,415 [INFO]     [team] score=0.92  https://www.doctolib.fr/infirmier
+2026-05-02 20:39:00,415 [INFO]     [clients] score=0.92  https://www.doctolib.fr/video_consultation
+2026-05-02 20:39:00,415 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-05-02 20:39:00,415 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-05-02 20:39:00,415 [INFO]   [services] https://www.doctolib.fr/skills
+2026-05-02 20:39:00,416 [INFO]     Crawl4AI : https://www.doctolib.fr/skills
+2026-05-02 20:39:14,522 [INFO]     Contenu valide (valid)
+2026-05-02 20:39:14,522 [INFO]     Pause 4.1s
+2026-05-02 20:39:18,642 [INFO]   [contact] https://www.doctolib.fr/infirmier-a-domicile
+2026-05-02 20:39:18,644 [INFO]     Crawl4AI contact (networkidle) : https://www.doctolib.fr/infirmier-a-domicile
+2026-05-02 20:40:04,592 [INFO]     Pause 4.0s
+2026-05-02 20:40:08,635 [INFO]   [about] https://www.doctolib.fr/sante
+2026-05-02 20:40:08,646 [INFO]     Crawl4AI : https://www.doctolib.fr/sante
+2026-05-02 20:40:20,163 [WARNING]     Contenu invalide (too_short)
+2026-05-02 20:40:20,163 [INFO]     Pause 2.3s
+2026-05-02 20:40:22,492 [INFO]   [team] https://www.doctolib.fr/infirmier
+2026-05-02 20:40:22,505 [INFO]     Crawl4AI : https://www.doctolib.fr/infirmier
+2026-05-02 20:40:34,832 [INFO]     Contenu valide (valid)
+2026-05-02 20:40:34,832 [INFO]     Pause 3.1s
+2026-05-02 20:40:37,902 [INFO]   [clients] https://www.doctolib.fr/video_consultation
+2026-05-02 20:40:37,933 [INFO]     Crawl4AI : https://www.doctolib.fr/video_consultation
+2026-05-02 20:40:49,822 [INFO]     Contenu valide (valid)
+2026-05-02 20:40:49,823 [INFO]     Pause 2.8s
+2026-05-02 20:40:52,605 [INFO]   3/5 pages scrapees
+2026-05-02 20:40:52,606 [INFO]   OK : 3/5 pages scrapées
+2026-05-02 20:40:52,610 [INFO]   Sauvegardé : www_doctolib_fr_services.md
+2026-05-02 20:40:52,611 [INFO]   Sauvegardé : www_doctolib_fr_team.md
+2026-05-02 20:40:52,614 [INFO]   Sauvegardé : www_doctolib_fr_clients.md
+2026-05-02 20:40:52,614 [INFO]   Scraping terminé : 4 fichier(s) markdown
+2026-05-02 20:40:52,617 [INFO] EXTRACTION — NLP + Regex + Ollama + Validation
+2026-05-02 20:40:52,618 [INFO]   [extract] Page [welcome] : www_doctolib_fr.md
+2026-05-02 20:40:52,640 [INFO]     [regex] email=None | phone=None
+2026-05-02 20:40:52,640 [INFO]     [Ollama] appel sur 4859 chars...
+2026-05-02 20:41:15,098 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-02 20:41:15,099 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-02 20:41:15,103 [INFO]     [extract] company_name=None | services=6 | clients=0
+2026-05-02 20:41:15,103 [INFO]   [extract] Page [services] : www_doctolib_fr_services.md
+2026-05-02 20:41:15,179 [INFO]     [regex] email=None | phone=None
+2026-05-02 20:41:15,179 [INFO]     [Ollama] appel sur 38192 chars...
+2026-05-02 20:41:42,003 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-02 20:41:42,004 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-02 20:41:42,008 [WARNING]   [validate] HALLUCINATION — 'services' item 'respecter la vie privée des utilisateurs' absent → supprimé
+2026-05-02 20:41:42,013 [WARNING]   [validate] HALLUCINATION — 'services' item 'utiliser des cookies et des technologies analogues pour assurer le bon fonctionnement et la sécurité du site et de l'application' absent → supprimé
+2026-05-02 20:41:42,018 [WARNING]   [validate] HALLUCINATION — 'services' item 'mesurer et analyser l'audience et la performance des campagnes publicitaires et de prévention' absent → supprimé
+2026-05-02 20:41:42,025 [WARNING]   [validate] HALLUCINATION — 'services' item 'à des fins d'analyse' absent → supprimé
+2026-05-02 20:41:42,040 [INFO]     [extract] company_name=None | services=1 | clients=0
+2026-05-02 20:41:42,040 [INFO]   [extract] Page [team] : www_doctolib_fr_team.md
+2026-05-02 20:41:42,076 [INFO]     [regex] email=None | phone=None
+2026-05-02 20:41:42,076 [INFO]     [Ollama] appel sur 5980 chars...
+2026-05-02 20:41:56,448 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-02 20:41:56,449 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-02 20:41:56,452 [INFO]     [extract] company_name=None | services=2 | clients=0
+2026-05-02 20:41:56,453 [INFO]   [extract] Page [clients] : www_doctolib_fr_clients.md
+2026-05-02 20:41:56,486 [INFO]     [regex] email=None | phone=None
+2026-05-02 20:41:56,487 [INFO]     [Ollama] appel sur 19704 chars...
+2026-05-02 20:42:16,051 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-02 20:42:16,051 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-02 20:42:16,059 [INFO]     [extract] company_name=None | services=5 | clients=0
+2026-05-02 20:42:16,059 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-05-02 20:42:16,060 [INFO]   [NLP] Enrichissement des champs null...
+2026-05-02 20:42:21,210 [INFO]   spaCy EN : en_core_web_lg
+2026-05-02 20:42:21,213 [INFO]   Phase NLP — Enrichissement spaCy + regex
+2026-05-02 20:42:21,244 [INFO]   Pages analysées : ['welcome', 'services', 'team', 'clients']
+2026-05-02 20:42:22,419 [INFO]   NER → 356 personnes | 739 orgs | 54 lieux
+2026-05-02 20:42:22,421 [INFO]   [team_members] 1 → ['Mathilde Faglain']
+2026-05-02 20:42:22,426 [INFO]   [clients] 20 organisations détectées
+2026-05-02 20:42:22,427 [INFO]   NLP terminé — 2 champs enrichis
+2026-05-02 20:42:22,427 [INFO]   [fallback] company_name depuis URL : DOCTOLIB
+2026-05-02 20:42:22,429 [INFO]   Extraction OK : company_name=DOCTOLIB
+2026-05-02 20:42:22,430 [WARNING]   [post-processing] champs vides : ['email', 'phone']
+2026-05-02 20:42:22,430 [INFO] [Phase 1] ✅ company_name=Doctolib country=France
+2026-05-02 20:42:22,431 [INFO] [Job test-finance-split] Phase 1 → done company=Doctolib
+2026-05-02 20:42:22,431 [INFO] [Job test-finance-split] Phase 2 → running 
+2026-05-02 20:42:22,431 [INFO] [Phase 2] LinkedIn → Doctolib
+2026-05-02 20:42:53,690 [WARNING] [Phase 2] LinkedIn erreur: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.linkedin.com/feed/", waiting until "domcontentloaded"
+
+2026-05-02 20:42:53,691 [INFO] [Job test-finance-split] Phase 2 → done 
+2026-05-02 20:42:53,692 [INFO] [Job test-finance-split] Phase 3 → running 
+2026-05-02 20:42:53,692 [INFO] [Phase 3] Finance → Doctolib | route=PAPPERS
+2026-05-02 20:44:21,991 [INFO] 
+2026-05-02 20:44:21,992 [INFO] ============================================================
+2026-05-02 20:44:21,992 [INFO] TRAITEMENT : https://www.doctolib.fr
+2026-05-02 20:44:21,992 [INFO] ============================================================
+2026-05-02 20:44:21,992 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-05-02 20:44:21,993 [INFO] Scrapper 1 → https://www.doctolib.fr
+2026-05-02 20:44:22,023 [INFO]   Crawl4AI : https://www.doctolib.fr
+2026-05-02 20:44:33,695 [WARNING]   Crawl4AI insuffisant → FlareSolverr
+2026-05-02 20:44:37,736 [ERROR]   FlareSolverr echoue : https://www.doctolib.fr
+2026-05-02 20:44:37,737 [ERROR]   ÉCHEC scraping : Scraper1 échec total sur https://www.doctolib.fr
+2026-05-02 20:44:37,747 [ERROR] Traceback (most recent call last):
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 1011, in process_company
+    md_paths, metadata = await scrape_all(url, logger)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 484, in scrape_all
+    raise RuntimeError(f"Scraper1 échec total sur {url}")
+RuntimeError: Scraper1 échec total sur https://www.doctolib.fr
+
+2026-05-02 20:44:37,748 [ERROR] [Job test-final] Phase 1 FAIL: 'NoneType' object has no attribute 'get'
+2026-05-02 20:44:37,749 [INFO] [Job test-final] Phase 1 → failed 'NoneType' object has no attribute 'get'
+2026-05-02 20:44:37,749 [INFO] [Job test-final] Phase 2 → running 
+2026-05-02 20:44:37,749 [INFO] [Phase 2] LinkedIn → UNKNOWN
+2026-05-02 20:45:08,738 [WARNING] [Phase 2] LinkedIn erreur: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.linkedin.com/feed/", waiting until "domcontentloaded"
+
+2026-05-02 20:45:08,739 [INFO] [Job test-final] Phase 2 → done 
+2026-05-02 20:45:08,739 [INFO] [Job test-final] Phase 3 → running 
+2026-05-02 20:45:08,739 [INFO] [Phase 3] Finance → Unknown | route=YAHOO_FINANCE
+2026-05-02 20:46:03,682 [INFO] 
+2026-05-02 20:46:03,682 [INFO] ============================================================
+2026-05-02 20:46:03,682 [INFO] TRAITEMENT : https://www.doctolib.fr
+2026-05-02 20:46:03,683 [INFO] ============================================================
+2026-05-02 20:46:03,683 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-05-02 20:46:03,683 [INFO] Scrapper 1 → https://www.doctolib.fr
+2026-05-02 20:46:03,687 [INFO]   Crawl4AI : https://www.doctolib.fr
+2026-05-02 20:46:16,080 [INFO]   Contenu valide (crawl4ai)
+2026-05-02 20:46:16,081 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_doctolib_fr.md
+2026-05-02 20:46:16,082 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_doctolib_fr.md  [méthode: crawl4ai]
+2026-05-02 20:46:16,082 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-05-02 20:46:28,224 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_doctolib_fr.html
+2026-05-02 20:46:28,399 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-05-02 20:46:28,424 [INFO]   LLM scorer — 77 liens à classifier (modèle: llama3.1:8b)
+2026-05-02 20:46:28,424 [INFO]   [skip] domaine différent : https://info.doctolib.fr?origin=home-header&utm_button=header&utm_campaign=content_b2c_homepage&utm_content-group=homepage&utm_medium=referral&utm_source=doctolib&utm_website=doctolib_patients
+2026-05-02 20:46:28,425 [INFO]   [skip] domaine différent : https://info.doctolib.fr/?utm_button=body_desktop_unlogged&utm_content-group=homepage&utm_website=doctolib_patients&utm_source=doctolib&utm_medium=referral&utm_campaign=content_b2c_homepage
+2026-05-02 20:46:28,425 [INFO]   [skip] domaine différent : https://careers.doctolib.fr
+2026-05-02 20:46:28,425 [INFO]   [skip] domaine différent : https://about.doctolib.fr/?origin=home-footer&utm_button=footer&utm_content-group=homepage&utm_website=doctolib_patients
+2026-05-02 20:46:28,425 [INFO]   [skip] domaine différent : https://careers.doctolib.fr/?origin=home-footer&utm_button=footer&utm_content-group=homepage&utm_website=doctolib_patients
+2026-05-02 20:46:28,425 [INFO]   [skip] domaine différent : https://about.doctolib.fr/press/?origin=home-footer&utm_button=footer&utm_content-group=homepage&utm_page-url={page-url}&utm_website=doctolib_patients
+2026-05-02 20:46:28,425 [INFO]   [skip] domaine différent : https://info.doctolib.fr?origin=home-footer&utm_button=footer&utm_campaign=content_b2c_other&utm_content-group=other&utm_medium=referral&utm_source=doctolib&utm_website=doctolib_patients
+2026-05-02 20:46:28,425 [INFO]   [skip] domaine différent : https://community.doctolib.fr
+2026-05-02 20:46:28,426 [INFO]   [regex] [services] (score=1.08) https://www.doctolib.fr/skills
+2026-05-02 20:46:28,426 [INFO]   1 classifiés par regex, 68 envoyés à Ollama
+2026-05-02 20:47:15,487 [INFO]   [llm]   [services] https://www.doctolib.fr/video_consultation
+2026-05-02 20:47:15,487 [INFO]   [llm]   [clients] https://www.doctolib.fr/sante
+2026-05-02 20:47:15,487 [INFO]   [llm]   [team] https://www.doctolib.fr/infirmier
+2026-05-02 20:47:15,487 [INFO]   [llm]   [services] https://www.doctolib.fr/dentiste
+2026-05-02 20:47:15,488 [INFO]   [llm]   [services] https://www.doctolib.fr/gynecologue-8d003f6e-7bcb-4bc6-b7a0-9c5466318c46
+2026-05-02 20:47:15,489 [INFO]   [llm]   [services] https://www.doctolib.fr/infirmier-a-domicile
+2026-05-02 20:47:15,489 [INFO]   [llm]   [services] https://www.doctolib.fr/medecin-generaliste
+2026-05-02 20:47:15,489 [INFO]   [llm]   [services] https://www.doctolib.fr/pediatre
+2026-05-02 20:47:15,489 [INFO]   [llm]   [services] https://www.doctolib.fr/ophtalmologue
+2026-05-02 20:47:15,489 [INFO]   [llm]   [services] https://www.doctolib.fr/dermatologue
+2026-05-02 20:47:15,490 [INFO]   [llm]   [services] https://www.doctolib.fr/osteopathe
+2026-05-02 20:47:15,490 [INFO]   [llm]   [services] https://www.doctolib.fr/masseur-kinesitherapeute
+2026-05-02 20:47:15,490 [INFO]   [llm]   [services] https://www.doctolib.fr/opticien-lunetier
+2026-05-02 20:47:15,490 [INFO]   [llm]   [services] https://www.doctolib.fr/pedicure-podologue
+2026-05-02 20:47:15,490 [INFO]   [llm]   [clients] https://www.doctolib.fr/sage-femme
+2026-05-02 20:47:15,490 [INFO]   [llm]   [clients] https://www.doctolib.fr/orl-oto-rhino-laryngologie
+2026-05-02 20:47:15,491 [INFO]   [llm]   [team] https://www.doctolib.fr/allergologue
+2026-05-02 20:47:15,491 [INFO]   [llm]   [team] https://www.doctolib.fr/chirurgien-urologue
+2026-05-02 20:47:15,491 [INFO]   [llm]   [team] https://www.doctolib.fr/rhumatologue
+2026-05-02 20:47:15,491 [INFO]   [llm]   [team] https://www.doctolib.fr/stomatologue
+2026-05-02 20:47:15,491 [INFO]   [llm]   [team] https://www.doctolib.fr/endocrinologue
+2026-05-02 20:47:15,491 [INFO]   [llm]   [team] https://www.doctolib.fr/chirurgien-orthopediste
+2026-05-02 20:47:15,491 [INFO]   [llm]   [team] https://www.doctolib.fr/dieteticien
+2026-05-02 20:47:15,491 [INFO]   [llm]   [team] https://www.doctolib.fr/psychologue
+2026-05-02 20:47:15,491 [INFO]   [llm]   [team] https://www.doctolib.fr/neurologue
+2026-05-02 20:47:15,491 [INFO]   [llm]   [team] https://www.doctolib.fr/psychiatre
+2026-05-02 20:47:15,491 [INFO]   [llm]   [technology] https://www.doctolib.fr/radiologue
+2026-05-02 20:47:15,491 [INFO]   [llm]   [technology] https://www.doctolib.fr/cardiologue
+2026-05-02 20:47:15,491 [INFO]   [llm]   [technology] https://www.doctolib.fr/gastro-enterologue
+2026-05-02 20:47:15,491 [INFO]   [llm]   [about] https://www.doctolib.fr/dentiste/paris
+2026-05-02 20:47:15,492 [INFO]   [llm]   [about] https://www.doctolib.fr/infirmier/paris
+2026-05-02 20:47:15,492 [INFO]   [llm]   [about] https://www.doctolib.fr/medecin-generaliste/paris
+2026-05-02 20:47:15,492 [INFO]   [llm]   [about] https://www.doctolib.fr/pediatre/paris
+2026-05-02 20:47:15,492 [INFO]   [llm]   [about] https://www.doctolib.fr/ophtalmologue/paris
+2026-05-02 20:47:15,492 [INFO]   [llm]   [about] https://www.doctolib.fr/dermatologue/paris
+2026-05-02 20:47:15,492 [INFO]   [llm]   [about] https://www.doctolib.fr/osteopathe/paris
+2026-05-02 20:47:15,492 [INFO]   [llm]   [about] https://www.doctolib.fr/masseur-kinesitherapeute/paris
+2026-05-02 20:47:15,493 [INFO]   [llm]   [about] https://www.doctolib.fr/opticien-lunetier/paris
+2026-05-02 20:47:15,493 [INFO]   [llm]   [about] https://www.doctolib.fr/pedicure-podologue/paris
+2026-05-02 20:47:45,633 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory
+2026-05-02 20:47:45,633 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/b
+2026-05-02 20:47:45,634 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/c
+2026-05-02 20:47:45,634 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/d
+2026-05-02 20:47:45,634 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/e
+2026-05-02 20:47:45,634 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/f
+2026-05-02 20:47:45,634 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/g
+2026-05-02 20:47:45,634 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/h
+2026-05-02 20:47:45,634 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/i
+2026-05-02 20:47:45,634 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/j
+2026-05-02 20:47:45,634 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/k
+2026-05-02 20:47:45,634 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/l
+2026-05-02 20:47:45,634 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/m
+2026-05-02 20:47:45,634 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/n
+2026-05-02 20:47:45,635 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/o
+2026-05-02 20:47:45,635 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/p
+2026-05-02 20:47:45,635 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/q
+2026-05-02 20:47:45,635 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/r
+2026-05-02 20:47:45,635 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/s
+2026-05-02 20:47:45,635 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/t
+2026-05-02 20:47:45,635 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/u
+2026-05-02 20:47:45,635 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/v
+2026-05-02 20:47:45,635 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/w
+2026-05-02 20:47:45,635 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/x
+2026-05-02 20:47:45,635 [INFO]   [llm]   [contact] https://www.doctolib.fr/directory/y
+2026-05-02 20:47:45,635 [INFO]   [llm]   [about] https://www.doctolib.fr/directory/z
+2026-05-02 20:47:45,636 [INFO]   9 pages sélectionnées (contact=1, autres=8) : ['contact', 'about', 'about', 'team', 'team', 'services', 'services', 'clients', 'clients']
+2026-05-02 20:47:45,636 [INFO]   9 pages sélectionnées :
+2026-05-02 20:47:45,636 [INFO]     [services] score=1.08  https://www.doctolib.fr/skills
+2026-05-02 20:47:45,636 [INFO]     [contact] score=0.92  https://www.doctolib.fr/directory/y
+2026-05-02 20:47:45,636 [INFO]     [about] score=0.92  https://www.doctolib.fr/dentiste/paris
+2026-05-02 20:47:45,636 [INFO]     [team] score=0.92  https://www.doctolib.fr/infirmier
+2026-05-02 20:47:45,636 [INFO]     [clients] score=0.92  https://www.doctolib.fr/sante
+2026-05-02 20:47:45,636 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-05-02 20:47:45,636 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-05-02 20:47:45,636 [INFO]   [services] https://www.doctolib.fr/skills
+2026-05-02 20:47:45,636 [INFO]     Crawl4AI : https://www.doctolib.fr/skills
+2026-05-02 20:47:57,157 [WARNING]     Contenu invalide (too_short)
+2026-05-02 20:47:57,157 [INFO]     Pause 4.6s
+2026-05-02 20:48:01,799 [INFO]   [contact] https://www.doctolib.fr/directory/y
+2026-05-02 20:48:01,801 [INFO]     Crawl4AI contact (networkidle) : https://www.doctolib.fr/directory/y
+2026-05-02 20:48:47,735 [INFO]     Pause 3.7s
+2026-05-02 20:48:51,454 [INFO]   [about] https://www.doctolib.fr/dentiste/paris
+2026-05-02 20:48:51,456 [INFO]     Crawl4AI : https://www.doctolib.fr/dentiste/paris
+2026-05-02 20:49:02,932 [WARNING]     Contenu invalide (too_short)
+2026-05-02 20:49:02,932 [INFO]     Pause 2.8s
+2026-05-02 20:49:05,767 [INFO]   [team] https://www.doctolib.fr/infirmier
+2026-05-02 20:49:05,769 [INFO]     Crawl4AI : https://www.doctolib.fr/infirmier
+2026-05-02 20:49:18,521 [INFO]     Contenu valide (valid)
+2026-05-02 20:49:18,521 [INFO]     Pause 2.9s
+2026-05-02 20:49:21,387 [INFO]   [clients] https://www.doctolib.fr/sante
+2026-05-02 20:49:21,432 [INFO]     Crawl4AI : https://www.doctolib.fr/sante
+2026-05-02 20:49:32,884 [WARNING]     Contenu invalide (too_short)
+2026-05-02 20:49:32,884 [INFO]     Pause 4.1s
+2026-05-02 20:49:36,993 [INFO]   1/5 pages scrapees
+2026-05-02 20:49:36,994 [INFO]   OK : 1/5 pages scrapées
+2026-05-02 20:49:36,998 [INFO]   Sauvegardé : www_doctolib_fr_team.md
+2026-05-02 20:49:36,998 [INFO]   Scraping terminé : 2 fichier(s) markdown
+2026-05-02 20:49:37,001 [INFO] EXTRACTION — NLP + Regex + Ollama + Validation
+2026-05-02 20:49:37,002 [INFO]   [extract] Page [welcome] : www_doctolib_fr.md
+2026-05-02 20:49:37,023 [INFO]     [regex] email=None | phone=None
+2026-05-02 20:49:37,023 [INFO]     [Ollama] appel sur 4678 chars...
+2026-05-02 20:49:57,086 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-02 20:49:57,087 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-02 20:49:57,089 [WARNING]   [validate] HALLUCINATION — 'services' item 'recherchez un spécialiste' absent → supprimé
+2026-05-02 20:49:57,091 [INFO]     [extract] company_name=None | services=5 | clients=0
+2026-05-02 20:49:57,091 [INFO]   [extract] Page [team] : www_doctolib_fr_team.md
+2026-05-02 20:49:57,118 [INFO]     [regex] email=None | phone=None
+2026-05-02 20:49:57,118 [INFO]     [Ollama] appel sur 5980 chars...
+2026-05-02 20:50:12,229 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-02 20:50:12,230 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-02 20:50:12,233 [INFO]     [extract] company_name=None | services=2 | clients=0
+2026-05-02 20:50:12,234 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-05-02 20:50:12,234 [INFO]   [NLP] Enrichissement des champs null...
+2026-05-02 20:50:15,298 [INFO]   spaCy EN : en_core_web_lg
+2026-05-02 20:50:15,305 [INFO]   Phase NLP — Enrichissement spaCy + regex
+2026-05-02 20:50:15,311 [INFO]   Pages analysées : ['welcome', 'team']
+2026-05-02 20:50:15,509 [INFO]   NER → 62 personnes | 104 orgs | 17 lieux
+2026-05-02 20:50:15,511 [INFO]   [team_members] 1 → ['Mathilde Faglain']
+2026-05-02 20:50:15,513 [INFO]   [clients] 20 organisations détectées
+2026-05-02 20:50:15,513 [INFO]   NLP terminé — 2 champs enrichis
+2026-05-02 20:50:15,514 [INFO]   [fallback] company_name depuis URL : DOCTOLIB
+2026-05-02 20:50:15,515 [INFO]   Extraction OK : company_name=DOCTOLIB
+2026-05-02 20:50:15,516 [WARNING]   [post-processing] champs vides : ['email', 'phone']
+2026-05-02 20:50:15,517 [INFO] [Phase 1] ✅ company_name=Doctolib country=France
+2026-05-02 20:50:15,517 [INFO] [Job test-final2] Phase 1 → done company=Doctolib
+2026-05-02 20:50:15,517 [INFO] [Job test-final2] Phase 2 → running 
+2026-05-02 20:50:15,517 [INFO] [Phase 2] LinkedIn → Doctolib
+2026-05-02 20:50:46,701 [WARNING] [Phase 2] LinkedIn erreur: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.linkedin.com/feed/", waiting until "domcontentloaded"
+
+2026-05-02 20:50:46,701 [INFO] [Job test-final2] Phase 2 → done 
+2026-05-02 20:50:46,701 [INFO] [Job test-final2] Phase 3 → running 
+2026-05-02 20:50:46,702 [INFO] [Phase 3] Finance → Doctolib | route=PAPPERS
+2026-05-02 20:55:52,400 [INFO] 
+2026-05-02 20:55:52,401 [INFO] ============================================================
+2026-05-02 20:55:52,401 [INFO] TRAITEMENT : https://www.doctolib.fr
+2026-05-02 20:55:52,401 [INFO] ============================================================
+2026-05-02 20:55:52,402 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-05-02 20:55:52,402 [INFO] Scrapper 1 → https://www.doctolib.fr
+2026-05-02 20:55:52,438 [INFO]   Crawl4AI : https://www.doctolib.fr
+2026-05-02 20:56:08,777 [INFO]   Contenu valide (crawl4ai)
+2026-05-02 20:56:08,780 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_doctolib_fr.md
+2026-05-02 20:56:08,781 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_doctolib_fr.md  [méthode: crawl4ai]
+2026-05-02 20:56:08,781 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-05-02 20:56:21,325 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_doctolib_fr.html
+2026-05-02 20:56:21,599 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-05-02 20:56:21,642 [INFO]   LLM scorer — 77 liens à classifier (modèle: llama3.1:8b)
+2026-05-02 20:56:21,643 [INFO]   [skip] domaine différent : https://info.doctolib.fr?origin=home-header&utm_button=header&utm_campaign=content_b2c_homepage&utm_content-group=homepage&utm_medium=referral&utm_source=doctolib&utm_website=doctolib_patients
+2026-05-02 20:56:21,643 [INFO]   [skip] domaine différent : https://info.doctolib.fr/?utm_button=body_desktop_unlogged&utm_content-group=homepage&utm_website=doctolib_patients&utm_source=doctolib&utm_medium=referral&utm_campaign=content_b2c_homepage
+2026-05-02 20:56:21,644 [INFO]   [skip] domaine différent : https://careers.doctolib.fr
+2026-05-02 20:56:21,644 [INFO]   [skip] domaine différent : https://about.doctolib.fr/?origin=home-footer&utm_button=footer&utm_content-group=homepage&utm_website=doctolib_patients
+2026-05-02 20:56:21,645 [INFO]   [skip] domaine différent : https://careers.doctolib.fr/?origin=home-footer&utm_button=footer&utm_content-group=homepage&utm_website=doctolib_patients
+2026-05-02 20:56:21,646 [INFO]   [skip] domaine différent : https://about.doctolib.fr/press/?origin=home-footer&utm_button=footer&utm_content-group=homepage&utm_page-url={page-url}&utm_website=doctolib_patients
+2026-05-02 20:56:21,646 [INFO]   [skip] domaine différent : https://info.doctolib.fr?origin=home-footer&utm_button=footer&utm_campaign=content_b2c_other&utm_content-group=other&utm_medium=referral&utm_source=doctolib&utm_website=doctolib_patients
+2026-05-02 20:56:21,647 [INFO]   [skip] domaine différent : https://community.doctolib.fr
+2026-05-02 20:56:21,649 [INFO]   [regex] [services] (score=1.08) https://www.doctolib.fr/skills
+2026-05-02 20:56:21,652 [INFO]   1 classifiés par regex, 68 envoyés à Ollama
+2026-05-02 20:57:27,828 [INFO]   [llm]   [services] https://www.doctolib.fr/video_consultation
+2026-05-02 20:57:27,828 [INFO]   [llm]   [clients] https://www.doctolib.fr/sante
+2026-05-02 20:57:27,828 [INFO]   [llm]   [team] https://www.doctolib.fr/infirmier
+2026-05-02 20:57:27,828 [INFO]   [llm]   [services] https://www.doctolib.fr/dentiste
+2026-05-02 20:57:27,829 [INFO]   [llm]   [services] https://www.doctolib.fr/gynecologue-8d003f6e-7bcb-4bc6-b7a0-9c5466318c46
+2026-05-02 20:57:27,829 [INFO]   [llm]   [services] https://www.doctolib.fr/infirmier-a-domicile
+2026-05-02 20:57:27,829 [INFO]   [llm]   [services] https://www.doctolib.fr/medecin-generaliste
+2026-05-02 20:57:27,829 [INFO]   [llm]   [services] https://www.doctolib.fr/pediatre
+2026-05-02 20:57:27,829 [INFO]   [llm]   [services] https://www.doctolib.fr/ophtalmologue
+2026-05-02 20:57:27,829 [INFO]   [llm]   [services] https://www.doctolib.fr/dermatologue
+2026-05-02 20:57:27,829 [INFO]   [llm]   [services] https://www.doctolib.fr/osteopathe
+2026-05-02 20:57:27,829 [INFO]   [llm]   [services] https://www.doctolib.fr/masseur-kinesitherapeute
+2026-05-02 20:57:27,829 [INFO]   [llm]   [services] https://www.doctolib.fr/opticien-lunetier
+2026-05-02 20:57:27,829 [INFO]   [llm]   [services] https://www.doctolib.fr/pedicure-podologue
+2026-05-02 20:57:27,829 [INFO]   [llm]   [clients] https://www.doctolib.fr/sage-femme
+2026-05-02 20:57:27,829 [INFO]   [llm]   [clients] https://www.doctolib.fr/orl-oto-rhino-laryngologie
+2026-05-02 20:57:27,829 [INFO]   [llm]   [team] https://www.doctolib.fr/allergologue
+2026-05-02 20:57:27,829 [INFO]   [llm]   [team] https://www.doctolib.fr/chirurgien-urologue
+2026-05-02 20:57:27,829 [INFO]   [llm]   [team] https://www.doctolib.fr/rhumatologue
+2026-05-02 20:57:27,830 [INFO]   [llm]   [team] https://www.doctolib.fr/stomatologue
+2026-05-02 20:57:27,830 [INFO]   [llm]   [team] https://www.doctolib.fr/endocrinologue
+2026-05-02 20:57:27,830 [INFO]   [llm]   [team] https://www.doctolib.fr/chirurgien-orthopediste
+2026-05-02 20:57:27,830 [INFO]   [llm]   [team] https://www.doctolib.fr/dieteticien
+2026-05-02 20:57:27,830 [INFO]   [llm]   [about] https://www.doctolib.fr/psychologue
+2026-05-02 20:57:27,830 [INFO]   [llm]   [team] https://www.doctolib.fr/neurologue
+2026-05-02 20:57:27,830 [INFO]   [llm]   [team] https://www.doctolib.fr/psychiatre
+2026-05-02 20:57:27,830 [INFO]   [llm]   [technology] https://www.doctolib.fr/radiologue
+2026-05-02 20:57:27,830 [INFO]   [llm]   [technology] https://www.doctolib.fr/cardiologue
+2026-05-02 20:57:27,830 [INFO]   [llm]   [technology] https://www.doctolib.fr/gastro-enterologue
+2026-05-02 20:57:27,830 [INFO]   [llm]   [clients] https://www.doctolib.fr/dentiste/paris
+2026-05-02 20:57:27,830 [INFO]   [llm]   [clients] https://www.doctolib.fr/infirmier/paris
+2026-05-02 20:57:27,830 [INFO]   [llm]   [clients] https://www.doctolib.fr/medecin-generaliste/paris
+2026-05-02 20:57:27,830 [INFO]   [llm]   [clients] https://www.doctolib.fr/pediatre/paris
+2026-05-02 20:57:27,831 [INFO]   [llm]   [clients] https://www.doctolib.fr/ophtalmologue/paris
+2026-05-02 20:57:27,831 [INFO]   [llm]   [clients] https://www.doctolib.fr/dermatologue/paris
+2026-05-02 20:57:27,831 [INFO]   [llm]   [team] https://www.doctolib.fr/osteopathe/paris
+2026-05-02 20:57:27,831 [INFO]   [llm]   [team] https://www.doctolib.fr/masseur-kinesitherapeute/paris
+2026-05-02 20:57:27,831 [INFO]   [llm]   [services] https://www.doctolib.fr/opticien-lunetier/paris
+2026-05-02 20:57:27,831 [INFO]   [llm]   [services] https://www.doctolib.fr/pedicure-podologue/paris
+2026-05-02 20:57:58,391 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory
+2026-05-02 20:57:58,391 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/b
+2026-05-02 20:57:58,391 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/c
+2026-05-02 20:57:58,391 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/d
+2026-05-02 20:57:58,392 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/e
+2026-05-02 20:57:58,392 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/f
+2026-05-02 20:57:58,392 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/g
+2026-05-02 20:57:58,392 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/h
+2026-05-02 20:57:58,392 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/i
+2026-05-02 20:57:58,392 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/j
+2026-05-02 20:57:58,392 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/k
+2026-05-02 20:57:58,392 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/l
+2026-05-02 20:57:58,392 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/m
+2026-05-02 20:57:58,392 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/n
+2026-05-02 20:57:58,392 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/o
+2026-05-02 20:57:58,392 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/p
+2026-05-02 20:57:58,393 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/q
+2026-05-02 20:57:58,393 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/r
+2026-05-02 20:57:58,393 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/s
+2026-05-02 20:57:58,393 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/t
+2026-05-02 20:57:58,393 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/u
+2026-05-02 20:57:58,393 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/v
+2026-05-02 20:57:58,393 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/w
+2026-05-02 20:57:58,393 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/x
+2026-05-02 20:57:58,393 [INFO]   [llm]   [contact] https://www.doctolib.fr/directory/y
+2026-05-02 20:57:58,394 [INFO]   [llm]   [about] https://www.doctolib.fr/directory/z
+2026-05-02 20:57:58,394 [INFO]   9 pages sélectionnées (contact=1, autres=8) : ['contact', 'about', 'about', 'team', 'team', 'services', 'services', 'clients', 'clients']
+2026-05-02 20:57:58,394 [INFO]   9 pages sélectionnées :
+2026-05-02 20:57:58,394 [INFO]     [services] score=1.08  https://www.doctolib.fr/skills
+2026-05-02 20:57:58,394 [INFO]     [contact] score=0.92  https://www.doctolib.fr/directory/y
+2026-05-02 20:57:58,394 [INFO]     [about] score=0.92  https://www.doctolib.fr/psychologue
+2026-05-02 20:57:58,394 [INFO]     [team] score=0.92  https://www.doctolib.fr/infirmier
+2026-05-02 20:57:58,394 [INFO]     [clients] score=0.92  https://www.doctolib.fr/sante
+2026-05-02 20:57:58,394 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-05-02 20:57:58,395 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-05-02 20:57:58,395 [INFO]   [services] https://www.doctolib.fr/skills
+2026-05-02 20:57:58,432 [INFO]     Crawl4AI : https://www.doctolib.fr/skills
+2026-05-02 20:58:10,589 [WARNING]     Contenu invalide (too_short)
+2026-05-02 20:58:10,590 [INFO]     Pause 4.7s
+2026-05-02 20:58:15,302 [INFO]   [contact] https://www.doctolib.fr/directory/y
+2026-05-02 20:58:15,304 [INFO]     Crawl4AI contact (networkidle) : https://www.doctolib.fr/directory/y
+2026-05-02 20:59:01,286 [INFO]     Pause 4.3s
+2026-05-02 20:59:05,579 [INFO]   [about] https://www.doctolib.fr/psychologue
+2026-05-02 20:59:05,590 [INFO]     Crawl4AI : https://www.doctolib.fr/psychologue
+2026-05-02 20:59:17,096 [WARNING]     Contenu invalide (too_short)
+2026-05-02 20:59:17,096 [INFO]     Pause 4.9s
+2026-05-02 20:59:22,054 [INFO]   [team] https://www.doctolib.fr/infirmier
+2026-05-02 20:59:22,056 [INFO]     Crawl4AI : https://www.doctolib.fr/infirmier
+2026-05-02 20:59:33,368 [WARNING]     Contenu invalide (too_short)
+2026-05-02 20:59:33,368 [INFO]     Pause 3.4s
+2026-05-02 20:59:36,789 [INFO]   [clients] https://www.doctolib.fr/sante
+2026-05-02 20:59:36,792 [INFO]     Crawl4AI : https://www.doctolib.fr/sante
+2026-05-02 20:59:49,050 [INFO]     Contenu valide (valid)
+2026-05-02 20:59:49,051 [INFO]     Pause 4.3s
+2026-05-02 20:59:53,358 [INFO]   1/5 pages scrapees
+2026-05-02 20:59:53,359 [INFO]   OK : 1/5 pages scrapées
+2026-05-02 20:59:53,362 [INFO]   Sauvegardé : www_doctolib_fr_clients.md
+2026-05-02 20:59:53,362 [INFO]   Scraping terminé : 2 fichier(s) markdown
+2026-05-02 20:59:53,365 [INFO] EXTRACTION — NLP + Regex + Ollama + Validation
+2026-05-02 20:59:53,365 [INFO]   [extract] Page [welcome] : www_doctolib_fr.md
+2026-05-02 20:59:53,388 [INFO]     [regex] email=None | phone=None
+2026-05-02 20:59:53,388 [INFO]     [Ollama] appel sur 4678 chars...
+2026-05-02 21:00:13,441 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-02 21:00:13,442 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-02 21:00:13,444 [WARNING]   [validate] HALLUCINATION — 'services' item 'recherchez un spécialiste' absent → supprimé
+2026-05-02 21:00:13,445 [INFO]     [extract] company_name=None | services=5 | clients=0
+2026-05-02 21:00:13,446 [INFO]   [extract] Page [clients] : www_doctolib_fr_clients.md
+2026-05-02 21:00:13,486 [INFO]     [regex] email=None | phone=None
+2026-05-02 21:00:13,487 [INFO]     [Ollama] appel sur 11902 chars...
+2026-05-02 21:00:34,877 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-02 21:00:34,878 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-02 21:00:34,895 [INFO]     [extract] company_name=None | services=5 | clients=0
+2026-05-02 21:00:34,895 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-05-02 21:00:34,896 [INFO]   [NLP] Enrichissement des champs null...
+2026-05-02 21:00:39,978 [INFO]   spaCy EN : en_core_web_lg
+2026-05-02 21:00:39,983 [INFO]   Phase NLP — Enrichissement spaCy + regex
+2026-05-02 21:00:39,993 [INFO]   Pages analysées : ['welcome', 'clients']
+2026-05-02 21:00:40,357 [INFO]   NER → 62 personnes | 132 orgs | 7 lieux
+2026-05-02 21:00:40,359 [INFO]   [clients] 20 organisations détectées
+2026-05-02 21:00:40,360 [INFO]   NLP terminé — 1 champs enrichis
+2026-05-02 21:00:40,360 [INFO]   [fallback] company_name depuis URL : DOCTOLIB
+2026-05-02 21:00:40,361 [INFO]   Extraction OK : company_name=DOCTOLIB
+2026-05-02 21:00:40,362 [WARNING]   [post-processing] champs vides : ['email', 'phone']
+2026-05-02 21:00:40,413 [INFO] [Phase 1] ✅ company_name=Doctolib country=France
+2026-05-02 21:00:40,414 [INFO] [Job test-final3] Phase 1 → done company=Doctolib
+2026-05-02 21:00:40,414 [INFO] [Job test-final3] Phase 2 → running 
+2026-05-02 21:00:40,414 [INFO] [Phase 2] LinkedIn → Doctolib
+2026-05-02 21:01:11,472 [WARNING] [Phase 2] LinkedIn erreur: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.linkedin.com/feed/", waiting until "domcontentloaded"
+
+2026-05-02 21:01:11,472 [INFO] [Job test-final3] Phase 2 → done 
+2026-05-02 21:01:11,473 [INFO] [Job test-final3] Phase 3 → running 
+2026-05-02 21:01:11,473 [INFO] [Phase 3] Finance → Doctolib | route=PAPPERS
+2026-05-02 21:10:43,382 [INFO] 
+2026-05-02 21:10:43,382 [INFO] ============================================================
+2026-05-02 21:10:43,382 [INFO] TRAITEMENT : https://www.doctolib.fr
+2026-05-02 21:10:43,383 [INFO] ============================================================
+2026-05-02 21:10:43,383 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-05-02 21:10:43,383 [INFO] Scrapper 1 → https://www.doctolib.fr
+2026-05-02 21:10:43,456 [INFO]   Crawl4AI : https://www.doctolib.fr
+2026-05-02 21:10:57,572 [INFO]   Contenu valide (crawl4ai)
+2026-05-02 21:10:57,573 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_doctolib_fr.md
+2026-05-02 21:10:57,573 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_doctolib_fr.md  [méthode: crawl4ai]
+2026-05-02 21:10:57,573 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-05-02 21:11:08,776 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_doctolib_fr.html
+2026-05-02 21:11:09,021 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-05-02 21:11:09,047 [INFO]   LLM scorer — 79 liens à classifier (modèle: llama3.1:8b)
+2026-05-02 21:11:09,047 [INFO]   [skip] domaine différent : https://info.doctolib.fr?origin=home-header&utm_button=header&utm_campaign=content_b2c_homepage&utm_content-group=homepage&utm_medium=referral&utm_source=doctolib&utm_website=doctolib_patients
+2026-05-02 21:11:09,047 [INFO]   [skip] domaine différent : https://info.doctolib.fr/?utm_button=body_desktop_unlogged&utm_content-group=homepage&utm_website=doctolib_patients&utm_source=doctolib&utm_medium=referral&utm_campaign=content_b2c_homepage
+2026-05-02 21:11:09,048 [INFO]   [skip] domaine différent : https://careers.doctolib.fr
+2026-05-02 21:11:09,048 [INFO]   [skip] domaine différent : https://about.doctolib.fr/?origin=home-footer&utm_button=footer&utm_content-group=homepage&utm_website=doctolib_patients
+2026-05-02 21:11:09,048 [INFO]   [skip] domaine différent : https://careers.doctolib.fr/?origin=home-footer&utm_button=footer&utm_content-group=homepage&utm_website=doctolib_patients
+2026-05-02 21:11:09,049 [INFO]   [skip] domaine différent : https://about.doctolib.fr/press/?origin=home-footer&utm_button=footer&utm_content-group=homepage&utm_page-url={page-url}&utm_website=doctolib_patients
+2026-05-02 21:11:09,049 [INFO]   [skip] domaine différent : https://info.doctolib.fr?origin=home-footer&utm_button=footer&utm_campaign=content_b2c_other&utm_content-group=other&utm_medium=referral&utm_source=doctolib&utm_website=doctolib_patients
+2026-05-02 21:11:09,050 [INFO]   [skip] domaine différent : https://community.doctolib.fr
+2026-05-02 21:11:09,051 [INFO]   [regex] [services] (score=1.08) https://www.doctolib.fr/skills
+2026-05-02 21:11:09,051 [INFO]   1 classifiés par regex, 70 envoyés à Ollama
+2026-05-02 21:12:12,267 [INFO]   [llm]   [services] https://www.doctolib.fr/sante/messagerie-patient-kinesitherapeute/?utm_campaign=cms_FR_B2C_MarketingCards_Homepage_messagerie-patient-kinesitherapeute_20250714&utm_source=placements&utm_medium=MarketingCards
+2026-05-02 21:12:12,267 [INFO]   [llm]   [clients] https://www.doctolib.fr/video_consultation
+2026-05-02 21:12:12,268 [INFO]   [llm]   [about] https://www.doctolib.fr/sante
+2026-05-02 21:12:12,268 [INFO]   [llm]   [team] https://www.doctolib.fr/infirmier
+2026-05-02 21:12:12,268 [INFO]   [llm]   [services] https://www.doctolib.fr/dentiste
+2026-05-02 21:12:12,268 [INFO]   [llm]   [services] https://www.doctolib.fr/gynecologue-8d003f6e-7bcb-4bc6-b7a0-9c5466318c46
+2026-05-02 21:12:12,268 [INFO]   [llm]   [services] https://www.doctolib.fr/infirmier-a-domicile
+2026-05-02 21:12:12,268 [INFO]   [llm]   [services] https://www.doctolib.fr/medecin-generaliste
+2026-05-02 21:12:12,268 [INFO]   [llm]   [services] https://www.doctolib.fr/pediatre
+2026-05-02 21:12:12,268 [INFO]   [llm]   [services] https://www.doctolib.fr/ophtalmologue
+2026-05-02 21:12:12,268 [INFO]   [llm]   [services] https://www.doctolib.fr/dermatologue
+2026-05-02 21:12:12,268 [INFO]   [llm]   [services] https://www.doctolib.fr/osteopathe
+2026-05-02 21:12:12,268 [INFO]   [llm]   [services] https://www.doctolib.fr/masseur-kinesitherapeute
+2026-05-02 21:12:12,268 [INFO]   [llm]   [services] https://www.doctolib.fr/opticien-lunetier
+2026-05-02 21:12:12,268 [INFO]   [llm]   [services] https://www.doctolib.fr/pedicure-podologue
+2026-05-02 21:12:12,268 [INFO]   [llm]   [clients] https://www.doctolib.fr/sage-femme
+2026-05-02 21:12:12,268 [INFO]   [llm]   [clients] https://www.doctolib.fr/orl-oto-rhino-laryngologie
+2026-05-02 21:12:12,268 [INFO]   [llm]   [clients] https://www.doctolib.fr/allergologue
+2026-05-02 21:12:12,269 [INFO]   [llm]   [clients] https://www.doctolib.fr/chirurgien-urologue
+2026-05-02 21:12:12,269 [INFO]   [llm]   [clients] https://www.doctolib.fr/rhumatologue
+2026-05-02 21:12:12,269 [INFO]   [llm]   [clients] https://www.doctolib.fr/stomatologue
+2026-05-02 21:12:12,269 [INFO]   [llm]   [clients] https://www.doctolib.fr/endocrinologue
+2026-05-02 21:12:12,269 [INFO]   [llm]   [clients] https://www.doctolib.fr/chirurgien-orthopediste
+2026-05-02 21:12:12,269 [INFO]   [llm]   [team] https://www.doctolib.fr/dieteticien
+2026-05-02 21:12:12,269 [INFO]   [llm]   [about] https://www.doctolib.fr/psychologue
+2026-05-02 21:12:12,269 [INFO]   [llm]   [services] https://www.doctolib.fr/neurologue
+2026-05-02 21:12:12,269 [INFO]   [llm]   [services] https://www.doctolib.fr/psychiatre
+2026-05-02 21:12:12,269 [INFO]   [llm]   [services] https://www.doctolib.fr/radiologue
+2026-05-02 21:12:12,269 [INFO]   [llm]   [services] https://www.doctolib.fr/cardiologue
+2026-05-02 21:12:12,269 [INFO]   [llm]   [services] https://www.doctolib.fr/gastro-enterologue
+2026-05-02 21:12:12,269 [INFO]   [llm]   [contact] https://www.doctolib.fr/dentiste/paris
+2026-05-02 21:12:12,269 [INFO]   [llm]   [contact] https://www.doctolib.fr/infirmier/paris
+2026-05-02 21:12:12,269 [INFO]   [llm]   [contact] https://www.doctolib.fr/medecin-generaliste/paris
+2026-05-02 21:12:12,269 [INFO]   [llm]   [contact] https://www.doctolib.fr/pediatre/paris
+2026-05-02 21:12:12,270 [INFO]   [llm]   [clients] https://www.doctolib.fr/ophtalmologue/paris
+2026-05-02 21:12:12,270 [INFO]   [llm]   [clients] https://www.doctolib.fr/dermatologue/paris
+2026-05-02 21:12:12,270 [INFO]   [llm]   [clients] https://www.doctolib.fr/osteopathe/paris
+2026-05-02 21:12:12,270 [INFO]   [llm]   [clients] https://www.doctolib.fr/masseur-kinesitherapeute/paris
+2026-05-02 21:12:45,116 [INFO]   [llm]   [contact] https://www.doctolib.fr/opticien-lunetier/paris
+2026-05-02 21:12:45,117 [INFO]   [llm]   [clients] https://www.doctolib.fr/pedicure-podologue/paris
+2026-05-02 21:12:45,118 [INFO]   [llm]   [about] https://www.doctolib.fr/directory/o
+2026-05-02 21:12:45,118 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/p
+2026-05-02 21:12:45,119 [INFO]   [llm]   [services] https://www.doctolib.fr/directory/q
+2026-05-02 21:12:45,119 [INFO]   [llm]   [technology] https://www.doctolib.fr/directory/r
+2026-05-02 21:12:45,119 [INFO]   [llm]   [partners] https://www.doctolib.fr/directory/s
+2026-05-02 21:12:45,120 [INFO]   [llm]   [team] https://www.doctolib.fr/directory/t
+2026-05-02 21:12:45,120 [INFO]   [llm]   [about] https://www.doctolib.fr/directory/u
+2026-05-02 21:12:45,120 [INFO]   [llm]   [contact] https://www.doctolib.fr/directory/v
+2026-05-02 21:12:45,120 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/w
+2026-05-02 21:12:45,121 [INFO]   [llm]   [services] https://www.doctolib.fr/directory/x
+2026-05-02 21:12:45,121 [INFO]   [llm]   [technology] https://www.doctolib.fr/directory/y
+2026-05-02 21:12:45,121 [INFO]   [llm]   [partners] https://www.doctolib.fr/directory/z
+2026-05-02 21:12:45,122 [INFO]   9 pages sélectionnées (contact=2, autres=7) : ['contact', 'contact', 'about', 'about', 'team', 'team', 'services', 'services', 'clients']
+2026-05-02 21:12:45,122 [INFO]   9 pages sélectionnées :
+2026-05-02 21:12:45,122 [INFO]     [services] score=1.08  https://www.doctolib.fr/skills
+2026-05-02 21:12:45,123 [INFO]     [contact] score=0.92  https://www.doctolib.fr/dentiste/paris
+2026-05-02 21:12:45,123 [INFO]     [about] score=0.92  https://www.doctolib.fr/sante
+2026-05-02 21:12:45,123 [INFO]     [team] score=0.92  https://www.doctolib.fr/infirmier
+2026-05-02 21:12:45,123 [INFO]     [clients] score=0.92  https://www.doctolib.fr/video_consultation
+2026-05-02 21:12:45,124 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-05-02 21:12:45,124 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-05-02 21:12:45,124 [INFO]   [services] https://www.doctolib.fr/skills
+2026-05-02 21:12:45,125 [INFO]     Crawl4AI : https://www.doctolib.fr/skills
+2026-05-02 21:12:58,742 [INFO]     Contenu valide (valid)
+2026-05-02 21:12:58,742 [INFO]     Pause 2.1s
+2026-05-02 21:13:00,875 [INFO]   [contact] https://www.doctolib.fr/dentiste/paris
+2026-05-02 21:13:00,879 [INFO]     Crawl4AI contact (networkidle) : https://www.doctolib.fr/dentiste/paris
+2026-05-02 21:13:07,341 [INFO]     Contenu valide (valid)
+2026-05-02 21:13:07,342 [INFO]     Pause 3.2s
+2026-05-02 21:13:10,539 [INFO]   [about] https://www.doctolib.fr/sante
+2026-05-02 21:13:10,540 [INFO]     Crawl4AI : https://www.doctolib.fr/sante
+2026-05-02 21:13:22,063 [WARNING]     Contenu invalide (too_short)
+2026-05-02 21:13:22,063 [INFO]     Pause 3.7s
+2026-05-02 21:13:25,820 [INFO]   [team] https://www.doctolib.fr/infirmier
+2026-05-02 21:13:25,822 [INFO]     Crawl4AI : https://www.doctolib.fr/infirmier
+2026-05-02 21:13:37,270 [WARNING]     Contenu invalide (too_short)
+2026-05-02 21:13:37,270 [INFO]     Pause 2.4s
+2026-05-02 21:13:39,692 [INFO]   [clients] https://www.doctolib.fr/video_consultation
+2026-05-02 21:13:39,694 [INFO]     Crawl4AI : https://www.doctolib.fr/video_consultation
+2026-05-02 21:13:52,047 [WARNING]     Contenu invalide (too_short)
+2026-05-02 21:13:52,047 [INFO]     Pause 3.4s
+2026-05-02 21:13:55,430 [INFO]   2/5 pages scrapees
+2026-05-02 21:13:55,431 [INFO]   OK : 2/5 pages scrapées
+2026-05-02 21:13:55,436 [INFO]   Sauvegardé : www_doctolib_fr_services.md
+2026-05-02 21:13:55,438 [INFO]   Sauvegardé : www_doctolib_fr_contact.md
+2026-05-02 21:13:55,439 [INFO]   Scraping terminé : 3 fichier(s) markdown
+2026-05-02 21:13:55,442 [INFO] EXTRACTION — NLP + Regex + Ollama + Validation
+2026-05-02 21:13:55,443 [INFO]   [extract] Page [welcome] : www_doctolib_fr.md
+2026-05-02 21:13:55,467 [INFO]     [regex] email=None | phone=None
+2026-05-02 21:13:55,468 [INFO]     [Ollama] appel sur 4889 chars...
+2026-05-02 21:14:19,552 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-02 21:14:19,552 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-02 21:14:19,556 [INFO]     [extract] company_name=None | services=4 | clients=0
+2026-05-02 21:14:19,556 [INFO]   [extract] Page [services] : www_doctolib_fr_services.md
+2026-05-02 21:14:19,625 [INFO]     [regex] email=None | phone=None
+2026-05-02 21:14:19,625 [INFO]     [Ollama] appel sur 38192 chars...
+2026-05-02 21:14:47,793 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-02 21:14:47,793 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-02 21:14:47,797 [WARNING]   [validate] HALLUCINATION — 'services' item 'respecter la vie privée des utilisateurs' absent → supprimé
+2026-05-02 21:14:47,801 [WARNING]   [validate] HALLUCINATION — 'services' item 'utiliser des cookies et des technologies analogues pour assurer le bon fonctionnement et la sécurité du site et de l'application' absent → supprimé
+2026-05-02 21:14:47,805 [WARNING]   [validate] HALLUCINATION — 'services' item 'mesurer et analyser l'audience et la performance des campagnes publicitaires et de prévention' absent → supprimé
+2026-05-02 21:14:47,813 [WARNING]   [validate] HALLUCINATION — 'services' item 'à des fins d'analyse' absent → supprimé
+2026-05-02 21:14:47,828 [INFO]     [extract] company_name=None | services=1 | clients=0
+2026-05-02 21:14:47,828 [INFO]   [extract] Page [contact] : www_doctolib_fr_contact.md
+2026-05-02 21:14:47,854 [INFO]     [regex] email=None | phone=None
+2026-05-02 21:14:47,854 [INFO]     [Ollama] appel sur 1213 chars...
+2026-05-02 21:14:56,955 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-02 21:14:56,956 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-02 21:14:56,956 [INFO]     [extract] company_name=None | services=0 | clients=0
+2026-05-02 21:14:56,956 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-05-02 21:14:56,956 [INFO]   [NLP] Enrichissement des champs null...
+2026-05-02 21:15:02,010 [INFO]   spaCy EN : en_core_web_lg
+2026-05-02 21:15:02,013 [INFO]   Phase NLP — Enrichissement spaCy + regex
+2026-05-02 21:15:02,035 [INFO]   Pages analysées : ['welcome', 'services', 'contact']
+2026-05-02 21:15:02,753 [INFO]   NER → 250 personnes | 470 orgs | 40 lieux
+2026-05-02 21:15:02,759 [INFO]   [clients] 20 organisations détectées
+2026-05-02 21:15:02,760 [INFO]   NLP terminé — 1 champs enrichis
+2026-05-02 21:15:02,760 [INFO]   [fallback] company_name depuis URL : DOCTOLIB
+2026-05-02 21:15:02,761 [INFO]   Extraction OK : company_name=DOCTOLIB
+2026-05-02 21:15:02,763 [WARNING]   [post-processing] champs vides : ['email', 'phone']
+2026-05-02 21:15:02,766 [INFO] [Phase 1] ✅ company_name=Doctolib country=France
+2026-05-02 21:15:02,766 [INFO] [Job test-final4] Phase 1 → done company=Doctolib
+2026-05-02 21:15:02,766 [INFO] [Job test-final4] Phase 2 → running 
+2026-05-02 21:15:02,766 [INFO] [Phase 2] LinkedIn → Doctolib
+2026-05-02 21:15:33,813 [WARNING] [Phase 2] LinkedIn erreur: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.linkedin.com/feed/", waiting until "domcontentloaded"
+
+2026-05-02 21:15:33,814 [INFO] [Job test-final4] Phase 2 → done 
+2026-05-02 21:15:33,814 [INFO] [Job test-final4] Phase 3 → running 
+2026-05-02 21:15:33,814 [INFO] [Phase 3] Finance → Doctolib | route=PAPPERS
+2026-05-02 21:23:36,692 [INFO] 
+2026-05-02 21:23:36,692 [INFO] ============================================================
+2026-05-02 21:23:36,692 [INFO] TRAITEMENT : https://www.doctolib.fr
+2026-05-02 21:23:36,692 [INFO] ============================================================
+2026-05-02 21:23:36,692 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-05-02 21:23:36,693 [INFO] Scrapper 1 → https://www.doctolib.fr
+2026-05-02 21:23:36,752 [INFO]   Crawl4AI : https://www.doctolib.fr
+2026-05-02 21:23:49,242 [INFO]   Contenu valide (crawl4ai)
+2026-05-02 21:23:49,243 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_doctolib_fr.md
+2026-05-02 21:23:49,243 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_doctolib_fr.md  [méthode: crawl4ai]
+2026-05-02 21:23:49,243 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-05-02 21:24:00,513 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_doctolib_fr.html
+2026-05-02 21:24:00,723 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-05-02 21:24:00,748 [INFO]   LLM scorer — 77 liens à classifier (modèle: llama3.1:8b)
+2026-05-02 21:24:00,749 [INFO]   [skip] domaine différent : https://info.doctolib.fr?origin=home-header&utm_button=header&utm_campaign=content_b2c_homepage&utm_content-group=homepage&utm_medium=referral&utm_source=doctolib&utm_website=doctolib_patients
+2026-05-02 21:24:00,749 [INFO]   [skip] domaine différent : https://info.doctolib.fr/?utm_button=body_desktop_unlogged&utm_content-group=homepage&utm_website=doctolib_patients&utm_source=doctolib&utm_medium=referral&utm_campaign=content_b2c_homepage
+2026-05-02 21:24:00,749 [INFO]   [skip] domaine différent : https://careers.doctolib.fr
+2026-05-02 21:24:00,749 [INFO]   [skip] domaine différent : https://about.doctolib.fr/?origin=home-footer&utm_button=footer&utm_content-group=homepage&utm_website=doctolib_patients
+2026-05-02 21:24:00,749 [INFO]   [skip] domaine différent : https://careers.doctolib.fr/?origin=home-footer&utm_button=footer&utm_content-group=homepage&utm_website=doctolib_patients
+2026-05-02 21:24:00,750 [INFO]   [skip] domaine différent : https://about.doctolib.fr/press/?origin=home-footer&utm_button=footer&utm_content-group=homepage&utm_page-url={page-url}&utm_website=doctolib_patients
+2026-05-02 21:24:00,750 [INFO]   [skip] domaine différent : https://info.doctolib.fr?origin=home-footer&utm_button=footer&utm_campaign=content_b2c_other&utm_content-group=other&utm_medium=referral&utm_source=doctolib&utm_website=doctolib_patients
+2026-05-02 21:24:00,750 [INFO]   [skip] domaine différent : https://community.doctolib.fr
+2026-05-02 21:24:00,751 [INFO]   [regex] [services] (score=1.08) https://www.doctolib.fr/skills
+2026-05-02 21:24:00,751 [INFO]   1 classifiés par regex, 68 envoyés à Ollama
+2026-05-02 21:25:00,783 [INFO]   [llm]   [services] https://www.doctolib.fr/video_consultation
+2026-05-02 21:25:00,783 [INFO]   [llm]   [clients] https://www.doctolib.fr/sante
+2026-05-02 21:25:00,784 [INFO]   [llm]   [team] https://www.doctolib.fr/infirmier
+2026-05-02 21:25:00,784 [INFO]   [llm]   [services] https://www.doctolib.fr/dentiste
+2026-05-02 21:25:00,784 [INFO]   [llm]   [services] https://www.doctolib.fr/gynecologue-8d003f6e-7bcb-4bc6-b7a0-9c5466318c46
+2026-05-02 21:25:00,784 [INFO]   [llm]   [services] https://www.doctolib.fr/infirmier-a-domicile
+2026-05-02 21:25:00,785 [INFO]   [llm]   [services] https://www.doctolib.fr/medecin-generaliste
+2026-05-02 21:25:00,786 [INFO]   [llm]   [services] https://www.doctolib.fr/pediatre
+2026-05-02 21:25:00,786 [INFO]   [llm]   [services] https://www.doctolib.fr/ophtalmologue
+2026-05-02 21:25:00,786 [INFO]   [llm]   [services] https://www.doctolib.fr/dermatologue
+2026-05-02 21:25:00,786 [INFO]   [llm]   [services] https://www.doctolib.fr/osteopathe
+2026-05-02 21:25:00,786 [INFO]   [llm]   [services] https://www.doctolib.fr/masseur-kinesitherapeute
+2026-05-02 21:25:00,786 [INFO]   [llm]   [services] https://www.doctolib.fr/opticien-lunetier
+2026-05-02 21:25:00,786 [INFO]   [llm]   [services] https://www.doctolib.fr/pedicure-podologue
+2026-05-02 21:25:00,786 [INFO]   [llm]   [clients] https://www.doctolib.fr/sage-femme
+2026-05-02 21:25:00,787 [INFO]   [llm]   [clients] https://www.doctolib.fr/orl-oto-rhino-laryngologie
+2026-05-02 21:25:00,787 [INFO]   [llm]   [team] https://www.doctolib.fr/allergologue
+2026-05-02 21:25:00,787 [INFO]   [llm]   [team] https://www.doctolib.fr/chirurgien-urologue
+2026-05-02 21:25:00,787 [INFO]   [llm]   [team] https://www.doctolib.fr/rhumatologue
+2026-05-02 21:25:00,787 [INFO]   [llm]   [team] https://www.doctolib.fr/stomatologue
+2026-05-02 21:25:00,787 [INFO]   [llm]   [team] https://www.doctolib.fr/endocrinologue
+2026-05-02 21:25:00,787 [INFO]   [llm]   [team] https://www.doctolib.fr/chirurgien-orthopediste
+2026-05-02 21:25:00,787 [INFO]   [llm]   [team] https://www.doctolib.fr/dieteticien
+2026-05-02 21:25:00,787 [INFO]   [llm]   [about] https://www.doctolib.fr/psychologue
+2026-05-02 21:25:00,787 [INFO]   [llm]   [team] https://www.doctolib.fr/neurologue
+2026-05-02 21:25:00,788 [INFO]   [llm]   [team] https://www.doctolib.fr/psychiatre
+2026-05-02 21:25:00,788 [INFO]   [llm]   [technology] https://www.doctolib.fr/radiologue
+2026-05-02 21:25:00,788 [INFO]   [llm]   [technology] https://www.doctolib.fr/cardiologue
+2026-05-02 21:25:00,788 [INFO]   [llm]   [technology] https://www.doctolib.fr/gastro-enterologue
+2026-05-02 21:25:00,788 [INFO]   [llm]   [clients] https://www.doctolib.fr/dentiste/paris
+2026-05-02 21:25:00,788 [INFO]   [llm]   [clients] https://www.doctolib.fr/infirmier/paris
+2026-05-02 21:25:00,788 [INFO]   [llm]   [clients] https://www.doctolib.fr/medecin-generaliste/paris
+2026-05-02 21:25:00,788 [INFO]   [llm]   [clients] https://www.doctolib.fr/pediatre/paris
+2026-05-02 21:25:00,788 [INFO]   [llm]   [clients] https://www.doctolib.fr/ophtalmologue/paris
+2026-05-02 21:25:00,788 [INFO]   [llm]   [clients] https://www.doctolib.fr/dermatologue/paris
+2026-05-02 21:25:00,788 [INFO]   [llm]   [team] https://www.doctolib.fr/osteopathe/paris
+2026-05-02 21:25:00,788 [INFO]   [llm]   [team] https://www.doctolib.fr/masseur-kinesitherapeute/paris
+2026-05-02 21:25:00,788 [INFO]   [llm]   [services] https://www.doctolib.fr/opticien-lunetier/paris
+2026-05-02 21:25:00,788 [INFO]   [llm]   [services] https://www.doctolib.fr/pedicure-podologue/paris
+2026-05-02 21:25:31,714 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory
+2026-05-02 21:25:31,715 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/b
+2026-05-02 21:25:31,715 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/c
+2026-05-02 21:25:31,715 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/d
+2026-05-02 21:25:31,715 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/e
+2026-05-02 21:25:31,715 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/f
+2026-05-02 21:25:31,715 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/g
+2026-05-02 21:25:31,716 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/h
+2026-05-02 21:25:31,716 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/i
+2026-05-02 21:25:31,716 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/j
+2026-05-02 21:25:31,717 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/k
+2026-05-02 21:25:31,717 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/l
+2026-05-02 21:25:31,717 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/m
+2026-05-02 21:25:31,717 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/n
+2026-05-02 21:25:31,717 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/o
+2026-05-02 21:25:31,717 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/p
+2026-05-02 21:25:31,717 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/q
+2026-05-02 21:25:31,717 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/r
+2026-05-02 21:25:31,718 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/s
+2026-05-02 21:25:31,718 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/t
+2026-05-02 21:25:31,718 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/u
+2026-05-02 21:25:31,718 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/v
+2026-05-02 21:25:31,718 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/w
+2026-05-02 21:25:31,718 [INFO]   [llm]   [clients] https://www.doctolib.fr/directory/x
+2026-05-02 21:25:31,718 [INFO]   [llm]   [contact] https://www.doctolib.fr/directory/y
+2026-05-02 21:25:31,718 [INFO]   [llm]   [about] https://www.doctolib.fr/directory/z
+2026-05-02 21:25:31,718 [INFO]   9 pages sélectionnées (contact=1, autres=8) : ['contact', 'about', 'about', 'team', 'team', 'services', 'services', 'clients', 'clients']
+2026-05-02 21:25:31,718 [INFO]   9 pages sélectionnées :
+2026-05-02 21:25:31,718 [INFO]     [services] score=1.08  https://www.doctolib.fr/skills
+2026-05-02 21:25:31,718 [INFO]     [contact] score=0.92  https://www.doctolib.fr/directory/y
+2026-05-02 21:25:31,718 [INFO]     [about] score=0.92  https://www.doctolib.fr/psychologue
+2026-05-02 21:25:31,718 [INFO]     [team] score=0.92  https://www.doctolib.fr/infirmier
+2026-05-02 21:25:31,718 [INFO]     [clients] score=0.92  https://www.doctolib.fr/sante
+2026-05-02 21:25:31,718 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-05-02 21:25:31,719 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-05-02 21:25:31,719 [INFO]   [services] https://www.doctolib.fr/skills
+2026-05-02 21:25:31,719 [INFO]     Crawl4AI : https://www.doctolib.fr/skills
+2026-05-02 21:25:44,180 [WARNING]     Contenu invalide (too_short)
+2026-05-02 21:25:44,180 [INFO]     Pause 3.0s
+2026-05-02 21:25:47,173 [INFO]   [contact] https://www.doctolib.fr/directory/y
+2026-05-02 21:25:47,175 [INFO]     Crawl4AI contact (networkidle) : https://www.doctolib.fr/directory/y
+2026-05-02 21:26:33,139 [INFO]     Pause 2.7s
+2026-05-02 21:26:35,821 [INFO]   [about] https://www.doctolib.fr/psychologue
+2026-05-02 21:26:35,823 [INFO]     Crawl4AI : https://www.doctolib.fr/psychologue
+2026-05-02 21:26:47,374 [WARNING]     Contenu invalide (too_short)
+2026-05-02 21:26:47,374 [INFO]     Pause 3.1s
+2026-05-02 21:26:50,472 [INFO]   [team] https://www.doctolib.fr/infirmier
+2026-05-02 21:26:50,474 [INFO]     Crawl4AI : https://www.doctolib.fr/infirmier
+2026-05-02 21:27:02,097 [WARNING]     Contenu invalide (too_short)
+2026-05-02 21:27:02,098 [INFO]     Pause 2.2s
+2026-05-02 21:27:04,281 [INFO]   [clients] https://www.doctolib.fr/sante
+2026-05-02 21:27:04,283 [INFO]     Crawl4AI : https://www.doctolib.fr/sante
+2026-05-02 21:27:16,910 [INFO]     Contenu valide (valid)
+2026-05-02 21:27:16,911 [INFO]     Pause 4.5s
+2026-05-02 21:27:21,472 [INFO]   1/5 pages scrapees
+2026-05-02 21:27:21,473 [INFO]   OK : 1/5 pages scrapées
+2026-05-02 21:27:21,477 [INFO]   Sauvegardé : www_doctolib_fr_clients.md
+2026-05-02 21:27:21,478 [INFO]   Scraping terminé : 2 fichier(s) markdown
+2026-05-02 21:27:21,479 [INFO] EXTRACTION — NLP + Regex + Ollama + Validation
+2026-05-02 21:27:21,479 [INFO]   [extract] Page [welcome] : www_doctolib_fr.md
+2026-05-02 21:27:21,504 [INFO]     [regex] email=None | phone=None
+2026-05-02 21:27:21,505 [INFO]     [Ollama] appel sur 4678 chars...
+2026-05-02 21:27:41,657 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-02 21:27:41,657 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-02 21:27:41,659 [WARNING]   [validate] HALLUCINATION — 'services' item 'recherchez un spécialiste' absent → supprimé
+2026-05-02 21:27:41,661 [INFO]     [extract] company_name=None | services=5 | clients=0
+2026-05-02 21:27:41,661 [INFO]   [extract] Page [clients] : www_doctolib_fr_clients.md
+2026-05-02 21:27:41,700 [INFO]     [regex] email=None | phone=None
+2026-05-02 21:27:41,700 [INFO]     [Ollama] appel sur 11902 chars...
+2026-05-02 21:28:02,986 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-02 21:28:02,987 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-02 21:28:03,004 [INFO]     [extract] company_name=None | services=5 | clients=0
+2026-05-02 21:28:03,005 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-05-02 21:28:03,005 [INFO]   [NLP] Enrichissement des champs null...
+2026-05-02 21:28:07,925 [INFO]   spaCy EN : en_core_web_lg
+2026-05-02 21:28:07,929 [INFO]   Phase NLP — Enrichissement spaCy + regex
+2026-05-02 21:28:07,938 [INFO]   Pages analysées : ['welcome', 'clients']
+2026-05-02 21:28:08,302 [INFO]   NER → 62 personnes | 132 orgs | 7 lieux
+2026-05-02 21:28:08,304 [INFO]   [clients] 20 organisations détectées
+2026-05-02 21:28:08,305 [INFO]   NLP terminé — 1 champs enrichis
+2026-05-02 21:28:08,305 [INFO]   [fallback] company_name depuis URL : DOCTOLIB
+2026-05-02 21:28:08,306 [INFO]   Extraction OK : company_name=DOCTOLIB
+2026-05-02 21:28:08,307 [WARNING]   [post-processing] champs vides : ['email', 'phone']
+2026-05-02 21:28:08,309 [INFO] [Phase 1] ✅ company_name=Doctolib country=France
+2026-05-02 21:28:08,310 [INFO] [Job test-final5] Phase 1 → done company=Doctolib
+2026-05-02 21:28:08,310 [INFO] [Job test-final5] Phase 2 → running 
+2026-05-02 21:28:08,310 [INFO] [Phase 2] LinkedIn → Doctolib
+2026-05-02 21:28:32,422 [WARNING] [Phase 2] LinkedIn erreur: cannot access local variable 'href' where it is not associated with a value
+2026-05-02 21:28:32,422 [INFO] [Job test-final5] Phase 2 → done 
+2026-05-02 21:28:32,423 [INFO] [Job test-final5] Phase 3 → running 
+2026-05-02 21:28:32,423 [INFO] [Phase 3] Finance → Doctolib | route=PAPPERS
+2026-05-04 21:50:30,944 [INFO] 
+2026-05-04 21:50:30,947 [INFO] ============================================================
+2026-05-04 21:50:30,948 [INFO] TRAITEMENT : https://www.ovhcloud.com
+2026-05-04 21:50:30,948 [INFO] ============================================================
+2026-05-04 21:50:30,949 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-05-04 21:50:30,950 [INFO] Scrapper 1 → https://www.ovhcloud.com
+2026-05-04 21:50:31,014 [INFO]   Crawl4AI : https://www.ovhcloud.com
+2026-05-04 21:51:08,065 [INFO]   Contenu valide (crawl4ai)
+2026-05-04 21:51:08,067 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\backend\app\pipeline\phases\web_scraper\web-scraperv2\output\md\www_ovhcloud_com.md
+2026-05-04 21:51:08,068 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\backend\app\pipeline\phases\web_scraper\web-scraperv2\output\md\www_ovhcloud_com.md  [méthode: crawl4ai]
+2026-05-04 21:51:08,069 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-05-04 21:51:22,423 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\backend\app\pipeline\phases\web_scraper\web-scraperv2\output\html\www_ovhcloud_com.html
+2026-05-04 21:51:22,725 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-05-04 21:51:22,771 [INFO]   LLM scorer — 197 liens à classifier (modèle: llama3.1:8b)
+2026-05-04 21:51:22,772 [INFO]   [skip] domaine différent : https://manager.eu.ovhcloud.com/dedicated/index.html
+2026-05-04 21:51:22,773 [INFO]   [skip] domaine différent : https://manager.eu.ovhcloud.com/dedicated
+2026-05-04 21:51:22,774 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-home
+2026-05-04 21:51:22,774 [INFO]   [regex] [technology] (score=1.08) https://www.ovhcloud.com/fr-tn/public-cloud
+2026-05-04 21:51:22,775 [INFO]   [regex] [technology] (score=1.08) https://www.ovhcloud.com/fr-tn/hosted-private-cloud
+2026-05-04 21:51:22,776 [INFO]   [regex] [technology] (score=1.08) https://www.ovhcloud.com/fr-tn/web-cloud
+2026-05-04 21:51:22,777 [INFO]   [regex] [about] (score=1.08) https://www.ovhcloud.com/fr-tn/about-us
+2026-05-04 21:51:22,778 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/compute
+2026-05-04 21:51:22,779 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/storage
+2026-05-04 21:51:22,779 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/network
+2026-05-04 21:51:22,780 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/databases
+2026-05-04 21:51:22,781 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/cloud-analytics
+2026-05-04 21:51:22,782 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/ai-machine-learning
+2026-05-04 21:51:22,783 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/quantum-computing
+2026-05-04 21:51:22,783 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/devops-automation
+2026-05-04 21:51:22,784 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/prices
+2026-05-04 21:51:22,785 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/regions-availability
+2026-05-04 21:51:22,785 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-public-cloud-cross-functional?id=kb_browse_cat&kb_id=574a8325551974502d4c6e78b7421938&kb_category=32a89dbc81ef5a581e11e4879ea7a52b
+2026-05-04 21:51:22,786 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/vmware
+2026-05-04 21:51:22,786 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/nutanix
+2026-05-04 21:51:22,787 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/sap-hana
+2026-05-04 21:51:22,787 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/enterprise/products/hosted-private-cloud/secnumcloud-qualified
+2026-05-04 21:51:22,787 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/solutions/uc-secnumcloud-environment
+2026-05-04 21:51:22,788 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/onprem-cloud-platform
+2026-05-04 21:51:22,788 [INFO]   [regex] [services] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/onprem-cloud-platform/opcp-core
+2026-05-04 21:51:22,789 [INFO]   [regex] [services] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/onprem-cloud-platform/cloud-store
+2026-05-04 21:51:22,789 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/onprem-cloud-platform/landing-zone-manager
+2026-05-04 21:51:22,790 [INFO]   [regex] [services] (score=1.08) https://www.ovhcloud.com/fr-tn/storage-solutions
+2026-05-04 21:51:22,790 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-hosted-private-cloud?id=kb_browse_cat&kb_id=62e4cfed55d574502d4c6e78b7421953
+2026-05-04 21:51:22,791 [INFO]   [regex] [partners] (score=1.08) https://www.ovhcloud.com/fr-tn/compliance
+2026-05-04 21:51:22,792 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-bare-metal-cloud-dedicated-servers?id=kb_browse_cat&kb_id=203c4f65551974502d4c6e78b7421996&kb_category=bd345555f49801102d4ca4d466a7fdc1
+2026-05-04 21:51:22,792 [INFO]   [regex] [contact] (score=1.03) https://www.ovhcloud.com/fr-tn/web-hosting/agencies
+2026-05-04 21:51:22,793 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/managed-wp
+2026-05-04 21:51:22,793 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/video-webhosting
+2026-05-04 21:51:22,794 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-web-cloud?id=kb_browse_cat&kb_id=e17b4f25551974502d4c6e78b7421955
+2026-05-04 21:51:22,794 [INFO]   [regex] [about] (score=1.03) https://www.ovhcloud.com/fr-tn/about-us/global-infrastructure
+2026-05-04 21:51:22,795 [INFO]   [regex] [clients] (score=1.08) https://www.ovhcloud.com/fr-tn/case-studies
+2026-05-04 21:51:22,795 [INFO]   [skip] domaine différent : https://corporate.ovhcloud.com/fr-tn/newsroom
+2026-05-04 21:51:22,796 [INFO]   [regex] [about] (score=1.03) https://www.ovhcloud.com/fr-tn/about-us/environmental-impact-tracker
+2026-05-04 21:51:22,796 [INFO]   [regex] [about] (score=1.03) https://www.ovhcloud.com/fr-tn/about-us/sustainable-cloud
+2026-05-04 21:51:22,797 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/virtual-instances
+2026-05-04 21:51:22,797 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/gpu
+2026-05-04 21:51:22,798 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/metal-instances
+2026-05-04 21:51:22,799 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/kubernetes
+2026-05-04 21:51:22,800 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/managed-private-registry
+2026-05-04 21:51:22,800 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/managed-rancher-service
+2026-05-04 21:51:22,801 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/savings-plan
+2026-05-04 21:51:22,801 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-public-cloud?id=kb_browse_cat&kb_id=574a8325551974502d4c6e78b7421938
+2026-05-04 21:51:22,802 [INFO]   [skip] domaine différent : https://partner.ovhcloud.com/fr-tn
+2026-05-04 21:51:22,802 [INFO]   [skip] domaine différent : https://startup.ovhcloud.com/fr-tn
+2026-05-04 21:51:22,803 [INFO]   [skip] domaine différent : https://community.ovhcloud.com/community/fr
+2026-05-04 21:51:22,804 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/block-storage
+2026-05-04 21:51:22,804 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/file-storage
+2026-05-04 21:51:22,805 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/object-storage
+2026-05-04 21:51:22,806 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/cold-archive
+2026-05-04 21:51:22,807 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/uc-backup-object-storage
+2026-05-04 21:51:22,807 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-public-cloud-storage?id=kb_browse_cat&kb_id=574a8325551974502d4c6e78b7421938&kb_category=d334d555f49801102d4ca4d466a7fd7c%2Afc8trq%2A_gcl_au%2AMTc5Mzg4ODYwMS4xNzU5MjE5NjA1
+2026-05-04 21:51:22,808 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/private-network
+2026-05-04 21:51:22,809 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/gateway
+2026-05-04 21:51:22,810 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/network/ovhcloud-connect
+2026-05-04 21:51:22,810 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/load-balancer
+2026-05-04 21:51:22,811 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/floating-ip
+2026-05-04 21:51:22,812 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/postgresql
+2026-05-04 21:51:22,813 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/mysql
+2026-05-04 21:51:22,814 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/mongodb
+2026-05-04 21:51:22,814 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/valkey
+2026-05-04 21:51:22,815 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/data-platform
+2026-05-04 21:51:22,816 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/apache-kafka
+2026-05-04 21:51:22,816 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/clickhouse
+2026-05-04 21:51:22,817 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/grafana
+2026-05-04 21:51:22,818 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/opensearch
+2026-05-04 21:51:22,819 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/ai-notebooks
+2026-05-04 21:51:22,819 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/ai-training
+2026-05-04 21:51:22,820 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/ai-deploy
+2026-05-04 21:51:22,821 [INFO]   [regex] [contact] (score=1.08) https://www.ovhcloud.com/fr-tn/contact
+2026-05-04 21:51:22,822 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/ai-endpoints
+2026-05-04 21:51:22,823 [INFO]   [regex] [services] (score=1.00) https://www.ovhcloud.com/fr/public-cloud/ai-endpoints/catalog
+2026-05-04 21:51:22,823 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/ai-endpoints-flavors/?_gl=1%2A18cejz%2A_gcl_au%2AMTc5Mzg4ODYwMS4xNzU5MjE5NjA1
+2026-05-04 21:51:22,824 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/ai-endpoints-flavors/?_gl=1%2A1sjooz6%2A_gcl_au%2AMTc5Mzg4ODYwMS4xNzU5MjE5NjA1
+2026-05-04 21:51:22,825 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/ai-endpoints-flavors/?_gl=1%2A94mhel%2A_gcl_au%2AMTc5Mzg4ODYwMS4xNzU5MjE5NjA1
+2026-05-04 21:51:22,826 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/public-cloud/gpu/h200
+2026-05-04 21:51:22,826 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/public-cloud/gpu/h100
+2026-05-04 21:51:22,827 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/public-cloud/gpu/l40s
+2026-05-04 21:51:22,828 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/public-cloud/gpu/l4
+2026-05-04 21:51:22,829 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/quantum-emulators
+2026-05-04 21:51:22,830 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/qpu
+2026-05-04 21:51:22,831 [INFO]   [regex] [team] (score=1.03) https://www.ovhcloud.com/fr-tn/identity-security-operations/identity-access-management
+2026-05-04 21:51:22,832 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/end-to-end-encryption
+2026-05-04 21:51:22,833 [INFO]   [regex] [team] (score=1.03) https://www.ovhcloud.com/fr-tn/identity-security-operations/key-management-service
+2026-05-04 21:51:22,834 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/managed-hsm
+2026-05-04 21:51:22,834 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/security/anti-ddos
+2026-05-04 21:51:22,835 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/identity-security-operations/service-logs
+2026-05-04 21:51:22,836 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/finops-focus
+2026-05-04 21:51:22,837 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/cli
+2026-05-04 21:51:22,838 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/cloud-shell
+2026-05-04 21:51:22,839 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/shai
+2026-05-04 21:51:22,840 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/mcp-server
+2026-05-04 21:51:22,840 [INFO]   [regex] [services] (score=1.08) https://www.ovhcloud.com/fr-tn/public-vcf-aas
+2026-05-04 21:51:22,841 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/vmware-3az
+2026-05-04 21:51:22,842 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/nutanix/packaged
+2026-05-04 21:51:22,843 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/nutanix/byol
+2026-05-04 21:51:22,844 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/storage-solutions/hycu
+2026-05-04 21:51:22,845 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/solutions/sap
+2026-05-04 21:51:22,846 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/vmware/prices
+2026-05-04 21:51:22,847 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-hosted-private-cloud?id=kb_browse_cat&kb_id=62e4cfed55d574502d4c6e78b7421953%2A2kths7%2A_gcl_au%2AMTc5Mzg4ODYwMS4xNzU5MjE5NjA1
+2026-05-04 21:51:22,847 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/vmware/veeam-managed-backup
+2026-05-04 21:51:22,848 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/public-vcf-aas/veeam
+2026-05-04 21:51:22,849 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/storage-solutions/veeam-enterprise
+2026-05-04 21:51:22,850 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/vmware/zerto
+2026-05-04 21:51:22,850 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-hosted-private-cloud?id=kb_browse_cat&kb_id=62e4cfed55d574502d4c6e78b7421953%2Ayq9fa2%2A_gcl_au%2AMTc5Mzg4ODYwMS4xNzU5MjE5NjA1
+2026-05-04 21:51:22,851 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/network/load-balancer
+2026-05-04 21:51:22,852 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/network/cdn
+2026-05-04 21:51:22,853 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/bgp-service/?_gl=1%2Axjbbtb%2A_gcl_au%2AMTc5Mzg4ODYwMS4xNzU5MjE5NjA1
+2026-05-04 21:51:22,854 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-hosted-private-cloud?id=kb_browse_cat&kb_id=62e4cfed55d574502d4c6e78b7421953%2A1p2ai3k%2A_gcl_au%2AMTc5Mzg4ODYwMS4xNzU5MjE5NjA1
+2026-05-04 21:51:22,855 [INFO]   [regex] [contact] (score=1.03) https://www.ovhcloud.com/fr-tn/vps/uc-vps-multisite
+2026-05-04 21:51:22,856 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-bare-metal-cloud-virtual-private-servers?id=kb_browse_cat&kb_id=203c4f65551974502d4c6e78b7421996&kb_category=f1345555f49801102d4ca4d466a7fdc2
+2026-05-04 21:51:22,857 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/storage-solutions/enterprise-file-storage
+2026-05-04 21:51:22,858 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/storage-solutions/backup-agent
+2026-05-04 21:51:22,859 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/storage-solutions/nas-ha
+2026-05-04 21:51:22,860 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/storage-solutions/cloud-disk-array
+2026-05-04 21:51:22,861 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-bare-metal-cloud?id=kb_browse_cat&kb_id=203c4f65551974502d4c6e78b7421996
+2026-05-04 21:51:22,861 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/bare-metal/ovhcloud-link-aggregation
+2026-05-04 21:51:22,862 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/bgp-service
+2026-05-04 21:51:22,863 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-network-load-balancer?id=kb_browse_cat&kb_id=74d98129a884a950f07829d7d5c7523d&kb_category=7ca025c8e5a5edd0f078850a25104d02
+2026-05-04 21:51:22,864 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/domains/domain-transfer
+2026-05-04 21:51:22,865 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/lp/webcloud-offers
+2026-05-04 21:51:22,865 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-web-cloud-domains?id=kb_browse_cat&kb_id=e17b4f25551974502d4c6e78b7421955&kb_category=54441955f49801102d4ca4d466a7fdb2
+2026-05-04 21:51:22,866 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/web-cloud/databases
+2026-05-04 21:51:22,867 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-web-cloud-hosting?id=kb_browse_cat&kb_id=e17b4f25551974502d4c6e78b7421955&kb_category=98441955f49801102d4ca4d466a7fdb2
+2026-05-04 21:51:22,868 [INFO]   [skip] domaine différent : https://order.eu.ovhcloud.com/tn/order/webcloud/?webCloud%2F=
+2026-05-04 21:51:22,869 [INFO]   [regex] [services] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/vmware/uc-disaster-recovery-plan
+2026-05-04 21:51:22,869 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/solutions/uc-datacenter-transformation
+2026-05-04 21:51:22,870 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/solutions/uc-hybrid-multi-cloud
+2026-05-04 21:51:22,871 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/solutions/industries
+2026-05-04 21:51:22,871 [INFO]   [regex] [services] (score=1.08) https://www.ovhcloud.com/fr-tn/managed-bare-metal
+2026-05-04 21:51:22,872 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/why-ovh-public-cloud
+2026-05-04 21:51:22,873 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/general-purpose
+2026-05-04 21:51:22,873 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-home?id=csm_index
+2026-05-04 21:51:22,874 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation?id=kb_home
+2026-05-04 21:51:22,875 [INFO]   [skip] domaine différent : https://community.ovhcloud.com/community/fr-tn
+2026-05-04 21:51:22,876 [INFO]   100 classifiés par regex, 57 envoyés à Ollama
+2026-05-04 21:52:42,650 [INFO]   [llm]   [contact] https://www.ovhcloud.com/fr-tn/mail
+2026-05-04 21:52:42,651 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal
+2026-05-04 21:52:42,652 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/identity-security-operations
+2026-05-04 21:52:42,652 [INFO]   [llm]   [about] https://www.ovhcloud.com/fr-tn/roadmap-changelog
+2026-05-04 21:52:42,653 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/network
+2026-05-04 21:52:42,654 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/prices
+2026-05-04 21:52:42,654 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/vps
+2026-05-04 21:52:42,655 [INFO]   [llm]   [clients] https://www.ovhcloud.com/fr-tn/web-hosting/business
+2026-05-04 21:52:42,655 [INFO]   [llm]   [clients] https://www.ovhcloud.com/fr-tn/web-hosting/eco
+2026-05-04 21:52:42,656 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/domains
+2026-05-04 21:52:42,657 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/emails
+2026-05-04 21:52:42,657 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/emails-exchange
+2026-05-04 21:52:42,658 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/network/byoip
+2026-05-04 21:52:42,659 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/identity-security-operations/secret-manager
+2026-05-04 21:52:42,659 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/identity-security-operations/logs-data-platform
+2026-05-04 21:52:42,660 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/uc-sap-hana
+2026-05-04 21:52:42,661 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/network/vrack
+2026-05-04 21:52:42,661 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/network/additional-ip
+2026-05-04 21:52:42,662 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/security/game-ddos-protection
+2026-05-04 21:52:42,663 [INFO]   [llm]   [clients] https://www.ovhcloud.com/fr-tn/domains/dnssec
+2026-05-04 21:52:42,663 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/security/ssl-gateway
+2026-05-04 21:52:42,664 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/advance
+2026-05-04 21:52:42,665 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/game
+2026-05-04 21:52:42,665 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/scale
+2026-05-04 21:52:42,666 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/high-grade
+2026-05-04 21:52:42,667 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/uc-3-az-resilience
+2026-05-04 21:52:42,668 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/uc-grid-computing
+2026-05-04 21:52:42,668 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/uc-virtualization-containerization-orchestration
+2026-05-04 21:52:42,669 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/uc-website-business-application
+2026-05-04 21:52:42,670 [INFO]   [llm]   [clients] https://www.ovhcloud.com/fr-tn/bare-metal/use-cases
+2026-05-04 21:52:42,670 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/bare-metal/os
+2026-05-04 21:52:42,671 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/vps/vps-n8n
+2026-05-04 21:52:42,672 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/vps/os/vps-plesk
+2026-05-04 21:52:42,673 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/vps/os/vps-cpanel
+2026-05-04 21:52:42,673 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/vps/os/vps-wordpress
+2026-05-04 21:52:42,674 [INFO]   [llm]   [team] https://www.ovhcloud.com/fr-tn/vps/vps-developers
+2026-05-04 21:52:42,675 [INFO]   [llm]   [team] https://www.ovhcloud.com/fr-tn/vps/vps-reseller
+2026-05-04 21:53:06,428 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/web-hosting
+2026-05-04 21:53:06,428 [INFO]   [llm]   [about] https://www.ovhcloud.com/fr-tn/domains/domain-renew
+2026-05-04 21:53:06,428 [INFO]   [llm]   [about] https://www.ovhcloud.com/fr-tn/domains/tld
+2026-05-04 21:53:06,429 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/web-hosting/options/ssl
+2026-05-04 21:53:06,430 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/web-hosting/options/cdn
+2026-05-04 21:53:06,430 [INFO]   [llm]   [about] https://www.ovhcloud.com/fr-tn/web-hosting/uc-website
+2026-05-04 21:53:06,430 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/web-hosting/wordpress-hosting
+2026-05-04 21:53:06,431 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/web-hosting/create-your-website
+2026-05-04 21:53:06,431 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/web-hosting/e-commerce-performance
+2026-05-04 21:53:06,432 [INFO]   [llm]   [about] https://www.ovhcloud.com/fr-tn/domains/tld/com
+2026-05-04 21:53:06,432 [INFO]   [llm]   [about] https://www.ovhcloud.com/fr-tn/domains/tld/tn
+2026-05-04 21:53:06,433 [INFO]   [llm]   [about] https://www.ovhcloud.com/fr-tn/domains/tld/io
+2026-05-04 21:53:06,433 [INFO]   [llm]   [about] https://www.ovhcloud.com/fr-tn/domains/tld/biz
+2026-05-04 21:53:06,433 [INFO]   [llm]   [partners] https://www.ovhcloud.com/fr-tn/intellectual-property/trademark
+2026-05-04 21:53:06,434 [INFO]   9 pages sélectionnées (contact=2, autres=7) : ['contact', 'contact', 'about', 'about', 'team', 'team', 'services', 'services', 'clients']
+2026-05-04 21:53:06,434 [INFO]   9 pages sélectionnées :
+2026-05-04 21:53:06,434 [INFO]     [contact] score=1.08  https://www.ovhcloud.com/fr-tn/contact
+2026-05-04 21:53:06,434 [INFO]     [about] score=1.08  https://www.ovhcloud.com/fr-tn/about-us
+2026-05-04 21:53:06,434 [INFO]     [clients] score=1.08  https://www.ovhcloud.com/fr-tn/case-studies
+2026-05-04 21:53:06,435 [INFO]     [team] score=1.03  https://www.ovhcloud.com/fr-tn/identity-security-operations/identity-access-management
+2026-05-04 21:53:06,435 [INFO]     [services] score=1.03  https://www.ovhcloud.com/fr-tn/solutions/uc-secnumcloud-environment
+2026-05-04 21:53:06,435 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-05-04 21:53:06,435 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-05-04 21:53:06,435 [INFO]   [contact] https://www.ovhcloud.com/fr-tn/contact
+2026-05-04 21:53:06,441 [INFO]     Crawl4AI contact (networkidle) : https://www.ovhcloud.com/fr-tn/contact
+2026-05-04 21:53:15,229 [INFO]     Contenu valide (valid)
+2026-05-04 21:53:15,229 [INFO]     Pause 2.9s
+2026-05-04 21:53:18,125 [INFO]   [about] https://www.ovhcloud.com/fr-tn/about-us
+2026-05-04 21:53:18,126 [INFO]     Crawl4AI : https://www.ovhcloud.com/fr-tn/about-us
+2026-05-04 21:53:32,374 [INFO]     Contenu valide (valid)
+2026-05-04 21:53:32,375 [INFO]     Pause 4.0s
+2026-05-04 21:53:36,400 [INFO]   [clients] https://www.ovhcloud.com/fr-tn/case-studies
+2026-05-04 21:53:36,414 [INFO]     Crawl4AI : https://www.ovhcloud.com/fr-tn/case-studies
+2026-05-04 21:53:51,062 [INFO]     Contenu valide (valid)
+2026-05-04 21:53:51,063 [INFO]     Pause 4.2s
+2026-05-04 21:53:55,306 [INFO]   [team] https://www.ovhcloud.com/fr-tn/identity-security-operations/identity-access-management
+2026-05-04 21:53:55,307 [INFO]     Crawl4AI : https://www.ovhcloud.com/fr-tn/identity-security-operations/identity-access-management
+2026-05-04 21:54:09,137 [INFO]     Contenu valide (valid)
+2026-05-04 21:54:09,138 [INFO]     Pause 3.7s
+2026-05-04 21:54:12,897 [INFO]   [services] https://www.ovhcloud.com/fr-tn/solutions/uc-secnumcloud-environment
+2026-05-04 21:54:12,913 [INFO]     Crawl4AI : https://www.ovhcloud.com/fr-tn/solutions/uc-secnumcloud-environment
+2026-05-04 21:54:28,313 [INFO]     Contenu valide (valid)
+2026-05-04 21:54:28,314 [INFO]     Pause 3.6s
+2026-05-04 21:54:31,944 [INFO]   5/5 pages scrapees
+2026-05-04 21:54:31,945 [INFO]   OK : 5/5 pages scrapées
+2026-05-04 21:54:31,948 [INFO]   Sauvegardé : www_ovhcloud_com_contact.md
+2026-05-04 21:54:31,952 [INFO]   Sauvegardé : www_ovhcloud_com_about.md
+2026-05-04 21:54:31,956 [INFO]   Sauvegardé : www_ovhcloud_com_clients.md
+2026-05-04 21:54:31,961 [INFO]   Sauvegardé : www_ovhcloud_com_team.md
+2026-05-04 21:54:31,964 [INFO]   Sauvegardé : www_ovhcloud_com_services.md
+2026-05-04 21:54:31,964 [INFO]   Scraping terminé : 6 fichier(s) markdown
+2026-05-04 21:54:31,968 [INFO] EXTRACTION — NLP + Regex + Ollama + Validation
+2026-05-04 21:54:31,968 [INFO]   [extract] Page [welcome] : www_ovhcloud_com.md
+2026-05-04 21:54:32,134 [INFO]     [regex] email=abuse@ovh.net | phone=+216 71 966 044
+2026-05-04 21:54:32,135 [INFO]     [Ollama] appel sur 40914 chars...
+2026-05-04 21:54:53,660 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-04 21:54:53,662 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-04 21:54:53,798 [WARNING]   [validate] HALLUCINATION — 'country' : 'Tunisia' absent → null
+2026-05-04 21:54:53,910 [INFO]     [extract] company_name=None | services=10 | clients=0
+2026-05-04 21:54:53,911 [INFO]   [extract] Page [contact] : www_ovhcloud_com_contact.md
+2026-05-04 21:54:54,082 [INFO]     [regex] email=abuse@ovh.net | phone=+216 71 966 044
+2026-05-04 21:54:54,083 [INFO]     [Ollama] appel sur 35943 chars...
+2026-05-04 21:55:10,373 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-04 21:55:10,375 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-04 21:55:10,503 [WARNING]   [validate] HALLUCINATION — 'country' : 'Tunisia' absent → null
+2026-05-04 21:55:10,504 [INFO]     [extract] company_name=None | services=10 | clients=0
+2026-05-04 21:55:10,505 [INFO]   [extract] Page [about] : www_ovhcloud_com_about.md
+2026-05-04 21:55:10,680 [INFO]     [regex] email=abuse@ovh.net | phone=+216 71 966 044
+2026-05-04 21:55:10,681 [INFO]     [Ollama] appel sur 40163 chars...
+2026-05-04 21:55:28,298 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-04 21:55:28,299 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-04 21:55:28,420 [WARNING]   [validate] HALLUCINATION — 'country' : 'Tunisia' absent → null
+2026-05-04 21:55:28,421 [INFO]     [extract] company_name=None | services=10 | clients=0
+2026-05-04 21:55:28,422 [INFO]   [extract] Page [clients] : www_ovhcloud_com_clients.md
+2026-05-04 21:55:28,674 [INFO]     [regex] email=abuse@ovh.net | phone=+216 71 966 044
+2026-05-04 21:55:28,674 [INFO]     [Ollama] appel sur 69213 chars...
+2026-05-04 21:55:45,014 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-04 21:55:45,015 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-04 21:55:45,217 [WARNING]   [validate] HALLUCINATION — 'country' : 'Tunisia' absent → null
+2026-05-04 21:55:45,218 [INFO]     [extract] company_name=None | services=10 | clients=0
+2026-05-04 21:55:45,219 [INFO]   [extract] Page [team] : www_ovhcloud_com_team.md
+2026-05-04 21:55:45,376 [INFO]     [regex] email=abuse@ovh.net | phone=+216 71 966 044
+2026-05-04 21:55:45,377 [INFO]     [Ollama] appel sur 43267 chars...
+2026-05-04 21:56:01,908 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-04 21:56:01,909 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-04 21:56:02,051 [WARNING]   [validate] HALLUCINATION — 'country' : 'Tunisia' absent → null
+2026-05-04 21:56:02,052 [INFO]     [extract] company_name=None | services=10 | clients=0
+2026-05-04 21:56:02,053 [INFO]   [extract] Page [services] : www_ovhcloud_com_services.md
+2026-05-04 21:56:02,213 [INFO]     [regex] email=abuse@ovh.net | phone=+216 71 966 044
+2026-05-04 21:56:02,214 [INFO]     [Ollama] appel sur 43652 chars...
+2026-05-04 21:56:18,855 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-04 21:56:18,856 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-04 21:56:18,986 [WARNING]   [validate] HALLUCINATION — 'country' : 'Tunisia' absent → null
+2026-05-04 21:56:18,987 [INFO]     [extract] company_name=None | services=10 | clients=0
+2026-05-04 21:56:18,987 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-05-04 21:56:18,988 [INFO]   [NLP] Enrichissement des champs null...
+2026-05-04 21:56:33,674 [INFO]   spaCy EN : en_core_web_lg
+2026-05-04 21:56:33,685 [INFO]   Phase NLP — Enrichissement spaCy + regex
+2026-05-04 21:56:34,005 [INFO]   Pages analysées : ['welcome', 'contact', 'about', 'clients', 'team', 'services']
+2026-05-04 21:56:46,610 [INFO]   NER → 806 personnes | 2791 orgs | 545 lieux
+2026-05-04 21:56:46,986 [INFO]   [technologies] 16 items
+2026-05-04 21:56:47,019 [INFO]   [country/region] code postal FR détecté → France
+2026-05-04 21:56:47,020 [INFO]   NLP terminé — 3 champs enrichis
+2026-05-04 21:56:47,023 [INFO]   [fallback] company_name depuis URL : OVHCLOUD
+2026-05-04 21:56:47,027 [INFO]   Extraction OK : company_name=OVHCLOUD
+2026-05-04 21:56:47,031 [WARNING]   [post-processing] champs vides : ['address']
+2026-05-04 21:56:47,063 [INFO] [Phase 1] ✅ company_name=OVHcloud country=France
+2026-05-04 22:00:39,309 [INFO] 
+2026-05-04 22:00:39,310 [INFO] ============================================================
+2026-05-04 22:00:39,310 [INFO] TRAITEMENT : https://www.ovhcloud.com
+2026-05-04 22:00:39,310 [INFO] ============================================================
+2026-05-04 22:00:39,310 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-05-04 22:00:39,310 [INFO] Scrapper 1 → https://www.ovhcloud.com
+2026-05-04 22:00:39,318 [INFO]   Crawl4AI : https://www.ovhcloud.com
+2026-05-04 22:00:55,488 [INFO]   Contenu valide (crawl4ai)
+2026-05-04 22:00:55,492 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\backend\app\pipeline\phases\web_scraper\web-scraperv2\output\md\www_ovhcloud_com.md
+2026-05-04 22:00:55,493 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\backend\app\pipeline\phases\web_scraper\web-scraperv2\output\md\www_ovhcloud_com.md  [méthode: crawl4ai]
+2026-05-04 22:00:55,493 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-05-04 22:01:10,428 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\backend\app\pipeline\phases\web_scraper\web-scraperv2\output\html\www_ovhcloud_com.html
+2026-05-04 22:01:10,702 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-05-04 22:01:10,780 [INFO]   LLM scorer — 197 liens à classifier (modèle: llama3.1:8b)
+2026-05-04 22:01:10,782 [INFO]   [skip] domaine différent : https://manager.eu.ovhcloud.com/dedicated/index.html
+2026-05-04 22:01:10,783 [INFO]   [skip] domaine différent : https://manager.eu.ovhcloud.com/dedicated
+2026-05-04 22:01:10,783 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-home
+2026-05-04 22:01:10,784 [INFO]   [regex] [technology] (score=1.08) https://www.ovhcloud.com/fr-tn/public-cloud
+2026-05-04 22:01:10,785 [INFO]   [regex] [technology] (score=1.08) https://www.ovhcloud.com/fr-tn/hosted-private-cloud
+2026-05-04 22:01:10,785 [INFO]   [regex] [technology] (score=1.08) https://www.ovhcloud.com/fr-tn/web-cloud
+2026-05-04 22:01:10,786 [INFO]   [regex] [about] (score=1.08) https://www.ovhcloud.com/fr-tn/about-us
+2026-05-04 22:01:10,786 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/compute
+2026-05-04 22:01:10,787 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/storage
+2026-05-04 22:01:10,787 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/network
+2026-05-04 22:01:10,788 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/databases
+2026-05-04 22:01:10,788 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/cloud-analytics
+2026-05-04 22:01:10,789 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/ai-machine-learning
+2026-05-04 22:01:10,790 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/quantum-computing
+2026-05-04 22:01:10,790 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/devops-automation
+2026-05-04 22:01:10,791 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/prices
+2026-05-04 22:01:10,791 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/regions-availability
+2026-05-04 22:01:10,792 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-public-cloud-cross-functional?id=kb_browse_cat&kb_id=574a8325551974502d4c6e78b7421938&kb_category=32a89dbc81ef5a581e11e4879ea7a52b
+2026-05-04 22:01:10,792 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/vmware
+2026-05-04 22:01:10,793 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/nutanix
+2026-05-04 22:01:10,793 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/sap-hana
+2026-05-04 22:01:10,794 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/enterprise/products/hosted-private-cloud/secnumcloud-qualified
+2026-05-04 22:01:10,794 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/solutions/uc-secnumcloud-environment
+2026-05-04 22:01:10,795 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/onprem-cloud-platform
+2026-05-04 22:01:10,795 [INFO]   [regex] [services] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/onprem-cloud-platform/opcp-core
+2026-05-04 22:01:10,796 [INFO]   [regex] [services] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/onprem-cloud-platform/cloud-store
+2026-05-04 22:01:10,796 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/onprem-cloud-platform/landing-zone-manager
+2026-05-04 22:01:10,797 [INFO]   [regex] [services] (score=1.08) https://www.ovhcloud.com/fr-tn/storage-solutions
+2026-05-04 22:01:10,798 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-hosted-private-cloud?id=kb_browse_cat&kb_id=62e4cfed55d574502d4c6e78b7421953
+2026-05-04 22:01:10,799 [INFO]   [regex] [partners] (score=1.08) https://www.ovhcloud.com/fr-tn/compliance
+2026-05-04 22:01:10,799 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-bare-metal-cloud-dedicated-servers?id=kb_browse_cat&kb_id=203c4f65551974502d4c6e78b7421996&kb_category=bd345555f49801102d4ca4d466a7fdc1
+2026-05-04 22:01:10,800 [INFO]   [regex] [contact] (score=1.03) https://www.ovhcloud.com/fr-tn/web-hosting/agencies
+2026-05-04 22:01:10,800 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/managed-wp
+2026-05-04 22:01:10,801 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/video-webhosting
+2026-05-04 22:01:10,801 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-web-cloud?id=kb_browse_cat&kb_id=e17b4f25551974502d4c6e78b7421955
+2026-05-04 22:01:10,802 [INFO]   [regex] [about] (score=1.03) https://www.ovhcloud.com/fr-tn/about-us/global-infrastructure
+2026-05-04 22:01:10,802 [INFO]   [regex] [clients] (score=1.08) https://www.ovhcloud.com/fr-tn/case-studies
+2026-05-04 22:01:10,803 [INFO]   [skip] domaine différent : https://corporate.ovhcloud.com/fr-tn/newsroom
+2026-05-04 22:01:10,803 [INFO]   [regex] [about] (score=1.03) https://www.ovhcloud.com/fr-tn/about-us/environmental-impact-tracker
+2026-05-04 22:01:10,804 [INFO]   [regex] [about] (score=1.03) https://www.ovhcloud.com/fr-tn/about-us/sustainable-cloud
+2026-05-04 22:01:10,805 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/virtual-instances
+2026-05-04 22:01:10,806 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/gpu
+2026-05-04 22:01:10,807 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/metal-instances
+2026-05-04 22:01:10,807 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/kubernetes
+2026-05-04 22:01:10,808 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/managed-private-registry
+2026-05-04 22:01:10,808 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/managed-rancher-service
+2026-05-04 22:01:10,809 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/savings-plan
+2026-05-04 22:01:10,810 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-public-cloud?id=kb_browse_cat&kb_id=574a8325551974502d4c6e78b7421938
+2026-05-04 22:01:10,810 [INFO]   [skip] domaine différent : https://partner.ovhcloud.com/fr-tn
+2026-05-04 22:01:10,811 [INFO]   [skip] domaine différent : https://startup.ovhcloud.com/fr-tn
+2026-05-04 22:01:10,811 [INFO]   [skip] domaine différent : https://community.ovhcloud.com/community/fr
+2026-05-04 22:01:10,812 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/block-storage
+2026-05-04 22:01:10,813 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/file-storage
+2026-05-04 22:01:10,813 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/object-storage
+2026-05-04 22:01:10,814 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/cold-archive
+2026-05-04 22:01:10,815 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/uc-backup-object-storage
+2026-05-04 22:01:10,815 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-public-cloud-storage?id=kb_browse_cat&kb_id=574a8325551974502d4c6e78b7421938&kb_category=d334d555f49801102d4ca4d466a7fd7c%2Afc8trq%2A_gcl_au%2AMTc5Mzg4ODYwMS4xNzU5MjE5NjA1
+2026-05-04 22:01:10,816 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/private-network
+2026-05-04 22:01:10,817 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/gateway
+2026-05-04 22:01:10,818 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/network/ovhcloud-connect
+2026-05-04 22:01:10,819 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/load-balancer
+2026-05-04 22:01:10,820 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/floating-ip
+2026-05-04 22:01:10,820 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/postgresql
+2026-05-04 22:01:10,821 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/mysql
+2026-05-04 22:01:10,821 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/mongodb
+2026-05-04 22:01:10,822 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/valkey
+2026-05-04 22:01:10,823 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/data-platform
+2026-05-04 22:01:10,824 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/apache-kafka
+2026-05-04 22:01:10,824 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/clickhouse
+2026-05-04 22:01:10,825 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/grafana
+2026-05-04 22:01:10,826 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/opensearch
+2026-05-04 22:01:10,827 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/ai-notebooks
+2026-05-04 22:01:10,828 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/ai-training
+2026-05-04 22:01:10,828 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/ai-deploy
+2026-05-04 22:01:10,829 [INFO]   [regex] [contact] (score=1.08) https://www.ovhcloud.com/fr-tn/contact
+2026-05-04 22:01:10,829 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/ai-endpoints
+2026-05-04 22:01:10,830 [INFO]   [regex] [services] (score=1.00) https://www.ovhcloud.com/fr/public-cloud/ai-endpoints/catalog
+2026-05-04 22:01:10,831 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/ai-endpoints-flavors/?_gl=1%2A18cejz%2A_gcl_au%2AMTc5Mzg4ODYwMS4xNzU5MjE5NjA1
+2026-05-04 22:01:10,832 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/ai-endpoints-flavors/?_gl=1%2A1sjooz6%2A_gcl_au%2AMTc5Mzg4ODYwMS4xNzU5MjE5NjA1
+2026-05-04 22:01:10,832 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/ai-endpoints-flavors/?_gl=1%2A94mhel%2A_gcl_au%2AMTc5Mzg4ODYwMS4xNzU5MjE5NjA1
+2026-05-04 22:01:10,833 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/public-cloud/gpu/h200
+2026-05-04 22:01:10,834 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/public-cloud/gpu/h100
+2026-05-04 22:01:10,834 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/public-cloud/gpu/l40s
+2026-05-04 22:01:10,837 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/public-cloud/gpu/l4
+2026-05-04 22:01:10,838 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/quantum-emulators
+2026-05-04 22:01:10,839 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/qpu
+2026-05-04 22:01:10,840 [INFO]   [regex] [team] (score=1.03) https://www.ovhcloud.com/fr-tn/identity-security-operations/identity-access-management
+2026-05-04 22:01:10,841 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/end-to-end-encryption
+2026-05-04 22:01:10,842 [INFO]   [regex] [team] (score=1.03) https://www.ovhcloud.com/fr-tn/identity-security-operations/key-management-service
+2026-05-04 22:01:10,843 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/managed-hsm
+2026-05-04 22:01:10,843 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/security/anti-ddos
+2026-05-04 22:01:10,844 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/identity-security-operations/service-logs
+2026-05-04 22:01:10,845 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/finops-focus
+2026-05-04 22:01:10,845 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/cli
+2026-05-04 22:01:10,846 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/cloud-shell
+2026-05-04 22:01:10,846 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/shai
+2026-05-04 22:01:10,847 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/mcp-server
+2026-05-04 22:01:10,847 [INFO]   [regex] [services] (score=1.08) https://www.ovhcloud.com/fr-tn/public-vcf-aas
+2026-05-04 22:01:10,848 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/vmware-3az
+2026-05-04 22:01:10,849 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/nutanix/packaged
+2026-05-04 22:01:10,850 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/nutanix/byol
+2026-05-04 22:01:10,851 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/storage-solutions/hycu
+2026-05-04 22:01:10,851 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/solutions/sap
+2026-05-04 22:01:10,852 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/vmware/prices
+2026-05-04 22:01:10,852 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-hosted-private-cloud?id=kb_browse_cat&kb_id=62e4cfed55d574502d4c6e78b7421953%2A2kths7%2A_gcl_au%2AMTc5Mzg4ODYwMS4xNzU5MjE5NjA1
+2026-05-04 22:01:10,853 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/vmware/veeam-managed-backup
+2026-05-04 22:01:10,854 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/public-vcf-aas/veeam
+2026-05-04 22:01:10,854 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/storage-solutions/veeam-enterprise
+2026-05-04 22:01:10,855 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/vmware/zerto
+2026-05-04 22:01:10,856 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-hosted-private-cloud?id=kb_browse_cat&kb_id=62e4cfed55d574502d4c6e78b7421953%2Ayq9fa2%2A_gcl_au%2AMTc5Mzg4ODYwMS4xNzU5MjE5NjA1
+2026-05-04 22:01:10,857 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/network/load-balancer
+2026-05-04 22:01:10,858 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/network/cdn
+2026-05-04 22:01:10,860 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/bgp-service/?_gl=1%2Axjbbtb%2A_gcl_au%2AMTc5Mzg4ODYwMS4xNzU5MjE5NjA1
+2026-05-04 22:01:10,861 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-hosted-private-cloud?id=kb_browse_cat&kb_id=62e4cfed55d574502d4c6e78b7421953%2A1p2ai3k%2A_gcl_au%2AMTc5Mzg4ODYwMS4xNzU5MjE5NjA1
+2026-05-04 22:01:10,863 [INFO]   [regex] [contact] (score=1.03) https://www.ovhcloud.com/fr-tn/vps/uc-vps-multisite
+2026-05-04 22:01:10,864 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-bare-metal-cloud-virtual-private-servers?id=kb_browse_cat&kb_id=203c4f65551974502d4c6e78b7421996&kb_category=f1345555f49801102d4ca4d466a7fdc2
+2026-05-04 22:01:10,865 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/storage-solutions/enterprise-file-storage
+2026-05-04 22:01:10,866 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/storage-solutions/backup-agent
+2026-05-04 22:01:10,866 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/storage-solutions/nas-ha
+2026-05-04 22:01:10,867 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/storage-solutions/cloud-disk-array
+2026-05-04 22:01:10,868 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-bare-metal-cloud?id=kb_browse_cat&kb_id=203c4f65551974502d4c6e78b7421996
+2026-05-04 22:01:10,869 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/bare-metal/ovhcloud-link-aggregation
+2026-05-04 22:01:10,870 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/bgp-service
+2026-05-04 22:01:10,871 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-network-load-balancer?id=kb_browse_cat&kb_id=74d98129a884a950f07829d7d5c7523d&kb_category=7ca025c8e5a5edd0f078850a25104d02
+2026-05-04 22:01:10,872 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/domains/domain-transfer
+2026-05-04 22:01:10,874 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/lp/webcloud-offers
+2026-05-04 22:01:10,874 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-web-cloud-domains?id=kb_browse_cat&kb_id=e17b4f25551974502d4c6e78b7421955&kb_category=54441955f49801102d4ca4d466a7fdb2
+2026-05-04 22:01:10,875 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/web-cloud/databases
+2026-05-04 22:01:10,876 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-web-cloud-hosting?id=kb_browse_cat&kb_id=e17b4f25551974502d4c6e78b7421955&kb_category=98441955f49801102d4ca4d466a7fdb2
+2026-05-04 22:01:10,876 [INFO]   [skip] domaine différent : https://order.eu.ovhcloud.com/tn/order/webcloud/?webCloud%2F=
+2026-05-04 22:01:10,877 [INFO]   [regex] [services] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/vmware/uc-disaster-recovery-plan
+2026-05-04 22:01:10,878 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/solutions/uc-datacenter-transformation
+2026-05-04 22:01:10,878 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/solutions/uc-hybrid-multi-cloud
+2026-05-04 22:01:10,879 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/solutions/industries
+2026-05-04 22:01:10,879 [INFO]   [regex] [services] (score=1.08) https://www.ovhcloud.com/fr-tn/managed-bare-metal
+2026-05-04 22:01:10,880 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/why-ovh-public-cloud
+2026-05-04 22:01:10,881 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/general-purpose
+2026-05-04 22:01:10,881 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-home?id=csm_index
+2026-05-04 22:01:10,882 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation?id=kb_home
+2026-05-04 22:01:10,883 [INFO]   [skip] domaine différent : https://community.ovhcloud.com/community/fr-tn
+2026-05-04 22:01:10,884 [INFO]   100 classifiés par regex, 57 envoyés à Ollama
+2026-05-04 22:02:19,870 [INFO]   [llm]   [contact] https://www.ovhcloud.com/fr-tn/mail
+2026-05-04 22:02:19,871 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal
+2026-05-04 22:02:19,871 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/identity-security-operations
+2026-05-04 22:02:19,872 [INFO]   [llm]   [about] https://www.ovhcloud.com/fr-tn/roadmap-changelog
+2026-05-04 22:02:19,873 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/network
+2026-05-04 22:02:19,874 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/prices
+2026-05-04 22:02:19,874 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/vps
+2026-05-04 22:02:19,875 [INFO]   [llm]   [clients] https://www.ovhcloud.com/fr-tn/web-hosting/business
+2026-05-04 22:02:19,876 [INFO]   [llm]   [clients] https://www.ovhcloud.com/fr-tn/web-hosting/eco
+2026-05-04 22:02:19,876 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/domains
+2026-05-04 22:02:19,877 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/emails
+2026-05-04 22:02:19,877 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/emails-exchange
+2026-05-04 22:02:19,878 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/network/byoip
+2026-05-04 22:02:19,879 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/identity-security-operations/secret-manager
+2026-05-04 22:02:19,880 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/identity-security-operations/logs-data-platform
+2026-05-04 22:02:19,881 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/uc-sap-hana
+2026-05-04 22:02:19,882 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/network/vrack
+2026-05-04 22:02:19,883 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/network/additional-ip
+2026-05-04 22:02:19,883 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/security/game-ddos-protection
+2026-05-04 22:02:19,884 [INFO]   [llm]   [clients] https://www.ovhcloud.com/fr-tn/domains/dnssec
+2026-05-04 22:02:19,885 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/security/ssl-gateway
+2026-05-04 22:02:19,885 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/advance
+2026-05-04 22:02:19,886 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/game
+2026-05-04 22:02:19,887 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/scale
+2026-05-04 22:02:19,887 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/high-grade
+2026-05-04 22:02:19,888 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/uc-3-az-resilience
+2026-05-04 22:02:19,889 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/uc-grid-computing
+2026-05-04 22:02:19,890 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/uc-virtualization-containerization-orchestration
+2026-05-04 22:02:19,890 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/uc-website-business-application
+2026-05-04 22:02:19,891 [INFO]   [llm]   [clients] https://www.ovhcloud.com/fr-tn/bare-metal/use-cases
+2026-05-04 22:02:19,892 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/bare-metal/os
+2026-05-04 22:02:19,893 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/vps/vps-n8n
+2026-05-04 22:02:19,893 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/vps/os/vps-plesk
+2026-05-04 22:02:19,894 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/vps/os/vps-cpanel
+2026-05-04 22:02:19,895 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/vps/os/vps-wordpress
+2026-05-04 22:02:19,896 [INFO]   [llm]   [team] https://www.ovhcloud.com/fr-tn/vps/vps-developers
+2026-05-04 22:02:19,896 [INFO]   [llm]   [team] https://www.ovhcloud.com/fr-tn/vps/vps-reseller
+2026-05-04 22:02:48,141 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/web-hosting
+2026-05-04 22:02:48,143 [INFO]   [llm]   [about] https://www.ovhcloud.com/fr-tn/domains/domain-renew
+2026-05-04 22:02:48,143 [INFO]   [llm]   [about] https://www.ovhcloud.com/fr-tn/domains/tld
+2026-05-04 22:02:48,145 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/web-hosting/options/ssl
+2026-05-04 22:02:48,146 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/web-hosting/options/cdn
+2026-05-04 22:02:48,151 [INFO]   [llm]   [about] https://www.ovhcloud.com/fr-tn/web-hosting/uc-website
+2026-05-04 22:02:48,152 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/web-hosting/wordpress-hosting
+2026-05-04 22:02:48,153 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/web-hosting/create-your-website
+2026-05-04 22:02:48,154 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/web-hosting/e-commerce-performance
+2026-05-04 22:02:48,155 [INFO]   [llm]   [about] https://www.ovhcloud.com/fr-tn/domains/tld/com
+2026-05-04 22:02:48,156 [INFO]   [llm]   [about] https://www.ovhcloud.com/fr-tn/domains/tld/tn
+2026-05-04 22:02:48,158 [INFO]   [llm]   [about] https://www.ovhcloud.com/fr-tn/domains/tld/io
+2026-05-04 22:02:48,159 [INFO]   [llm]   [about] https://www.ovhcloud.com/fr-tn/domains/tld/biz
+2026-05-04 22:02:48,160 [INFO]   [llm]   [partners] https://www.ovhcloud.com/fr-tn/intellectual-property/trademark
+2026-05-04 22:02:48,162 [INFO]   9 pages sélectionnées (contact=2, autres=7) : ['contact', 'contact', 'about', 'about', 'team', 'team', 'services', 'services', 'clients']
+2026-05-04 22:02:48,163 [INFO]   9 pages sélectionnées :
+2026-05-04 22:02:48,165 [INFO]     [contact] score=1.08  https://www.ovhcloud.com/fr-tn/contact
+2026-05-04 22:02:48,165 [INFO]     [about] score=1.08  https://www.ovhcloud.com/fr-tn/about-us
+2026-05-04 22:02:48,166 [INFO]     [clients] score=1.08  https://www.ovhcloud.com/fr-tn/case-studies
+2026-05-04 22:02:48,167 [INFO]     [team] score=1.03  https://www.ovhcloud.com/fr-tn/identity-security-operations/identity-access-management
+2026-05-04 22:02:48,168 [INFO]     [services] score=1.03  https://www.ovhcloud.com/fr-tn/solutions/uc-secnumcloud-environment
+2026-05-04 22:02:48,169 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-05-04 22:02:48,170 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-05-04 22:02:48,172 [INFO]   [contact] https://www.ovhcloud.com/fr-tn/contact
+2026-05-04 22:02:48,174 [INFO]     Crawl4AI contact (networkidle) : https://www.ovhcloud.com/fr-tn/contact
+2026-05-04 22:03:01,011 [INFO]     Contenu valide (valid)
+2026-05-04 22:03:01,012 [INFO]     Pause 2.5s
+2026-05-04 22:03:03,511 [INFO]   [about] https://www.ovhcloud.com/fr-tn/about-us
+2026-05-04 22:03:03,529 [INFO]     Crawl4AI : https://www.ovhcloud.com/fr-tn/about-us
+2026-05-04 22:03:19,788 [INFO]     Contenu valide (valid)
+2026-05-04 22:03:19,788 [INFO]     Pause 3.0s
+2026-05-04 22:03:22,763 [INFO]   [clients] https://www.ovhcloud.com/fr-tn/case-studies
+2026-05-04 22:03:22,765 [INFO]     Crawl4AI : https://www.ovhcloud.com/fr-tn/case-studies
+2026-05-04 22:03:39,337 [INFO]     Contenu valide (valid)
+2026-05-04 22:03:39,337 [INFO]     Pause 2.1s
+2026-05-04 22:03:41,433 [INFO]   [team] https://www.ovhcloud.com/fr-tn/identity-security-operations/identity-access-management
+2026-05-04 22:03:41,435 [INFO]     Crawl4AI : https://www.ovhcloud.com/fr-tn/identity-security-operations/identity-access-management
+2026-05-04 22:03:56,334 [INFO]     Contenu valide (valid)
+2026-05-04 22:03:56,335 [INFO]     Pause 4.9s
+2026-05-04 22:04:01,291 [INFO]   [services] https://www.ovhcloud.com/fr-tn/solutions/uc-secnumcloud-environment
+2026-05-04 22:04:01,294 [INFO]     Crawl4AI : https://www.ovhcloud.com/fr-tn/solutions/uc-secnumcloud-environment
+2026-05-04 22:04:17,095 [INFO]     Contenu valide (valid)
+2026-05-04 22:04:17,096 [INFO]     Pause 3.2s
+2026-05-04 22:04:20,351 [INFO]   5/5 pages scrapees
+2026-05-04 22:04:20,352 [INFO]   OK : 5/5 pages scrapées
+2026-05-04 22:04:20,355 [INFO]   Sauvegardé : www_ovhcloud_com_contact.md
+2026-05-04 22:04:20,358 [INFO]   Sauvegardé : www_ovhcloud_com_about.md
+2026-05-04 22:04:20,361 [INFO]   Sauvegardé : www_ovhcloud_com_clients.md
+2026-05-04 22:04:20,366 [INFO]   Sauvegardé : www_ovhcloud_com_team.md
+2026-05-04 22:04:20,370 [INFO]   Sauvegardé : www_ovhcloud_com_services.md
+2026-05-04 22:04:20,371 [INFO]   Scraping terminé : 6 fichier(s) markdown
+2026-05-04 22:04:20,374 [INFO] EXTRACTION — NLP + Regex + Ollama + Validation
+2026-05-04 22:04:20,375 [INFO]   [extract] Page [welcome] : www_ovhcloud_com.md
+2026-05-04 22:04:20,562 [INFO]     [regex] email=abuse@ovh.net | phone=+216 71 966 044
+2026-05-04 22:04:20,564 [INFO]     [Ollama] appel sur 40914 chars...
+2026-05-04 22:04:46,329 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-04 22:04:46,331 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-04 22:04:46,504 [WARNING]   [validate] HALLUCINATION — 'country' : 'Tunisia' absent → null
+2026-05-04 22:04:46,685 [INFO]     [extract] company_name=None | services=10 | clients=0
+2026-05-04 22:04:46,689 [INFO]   [extract] Page [contact] : www_ovhcloud_com_contact.md
+2026-05-04 22:04:46,854 [INFO]     [regex] email=abuse@ovh.net | phone=+216 71 966 044
+2026-05-04 22:04:46,856 [INFO]     [Ollama] appel sur 35943 chars...
+2026-05-04 22:05:06,541 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-04 22:05:06,542 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-04 22:05:06,686 [WARNING]   [validate] HALLUCINATION — 'country' : 'Tunisia' absent → null
+2026-05-04 22:05:06,687 [INFO]     [extract] company_name=None | services=10 | clients=0
+2026-05-04 22:05:06,688 [INFO]   [extract] Page [about] : www_ovhcloud_com_about.md
+2026-05-04 22:05:06,901 [INFO]     [regex] email=abuse@ovh.net | phone=+216 71 966 044
+2026-05-04 22:05:06,902 [INFO]     [Ollama] appel sur 40163 chars...
+2026-05-04 22:05:25,983 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-04 22:05:25,984 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-04 22:05:26,138 [WARNING]   [validate] HALLUCINATION — 'country' : 'Tunisia' absent → null
+2026-05-04 22:05:26,138 [INFO]     [extract] company_name=None | services=10 | clients=0
+2026-05-04 22:05:26,139 [INFO]   [extract] Page [clients] : www_ovhcloud_com_clients.md
+2026-05-04 22:05:26,423 [INFO]     [regex] email=abuse@ovh.net | phone=+216 71 966 044
+2026-05-04 22:05:26,424 [INFO]     [Ollama] appel sur 69213 chars...
+2026-05-04 22:05:45,073 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-04 22:05:45,074 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-04 22:05:45,380 [WARNING]   [validate] HALLUCINATION — 'country' : 'Tunisia' absent → null
+2026-05-04 22:05:45,384 [INFO]     [extract] company_name=None | services=10 | clients=0
+2026-05-04 22:05:45,386 [INFO]   [extract] Page [team] : www_ovhcloud_com_team.md
+2026-05-04 22:05:45,583 [INFO]     [regex] email=abuse@ovh.net | phone=+216 71 966 044
+2026-05-04 22:05:45,584 [INFO]     [Ollama] appel sur 43267 chars...
+2026-05-04 22:06:06,360 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-04 22:06:06,362 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-04 22:06:06,556 [WARNING]   [validate] HALLUCINATION — 'country' : 'Tunisia' absent → null
+2026-05-04 22:06:06,558 [INFO]     [extract] company_name=None | services=10 | clients=0
+2026-05-04 22:06:06,559 [INFO]   [extract] Page [services] : www_ovhcloud_com_services.md
+2026-05-04 22:06:06,741 [INFO]     [regex] email=abuse@ovh.net | phone=+216 71 966 044
+2026-05-04 22:06:06,742 [INFO]     [Ollama] appel sur 43652 chars...
+2026-05-04 22:06:25,118 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-04 22:06:25,119 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-04 22:06:25,174 [WARNING]   [validate] HALLUCINATION — 'country' : 'Tunisia' absent → null
+2026-05-04 22:06:25,175 [INFO]     [extract] company_name=None | services=10 | clients=0
+2026-05-04 22:06:25,176 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-05-04 22:06:25,176 [INFO]   [NLP] Enrichissement des champs null...
+2026-05-04 22:06:33,444 [INFO]   spaCy EN : en_core_web_lg
+2026-05-04 22:06:33,448 [INFO]   Phase NLP — Enrichissement spaCy + regex
+2026-05-04 22:06:33,603 [INFO]   Pages analysées : ['welcome', 'contact', 'about', 'clients', 'team', 'services']
+2026-05-04 22:06:38,636 [INFO]   NER → 806 personnes | 2791 orgs | 545 lieux
+2026-05-04 22:06:38,817 [INFO]   [technologies] 16 items
+2026-05-04 22:06:38,831 [INFO]   [country/region] code postal FR détecté → France
+2026-05-04 22:06:38,832 [INFO]   NLP terminé — 3 champs enrichis
+2026-05-04 22:06:38,833 [INFO]   [fallback] company_name depuis URL : OVHCLOUD
+2026-05-04 22:06:38,834 [INFO]   Extraction OK : company_name=OVHCLOUD
+2026-05-04 22:06:38,836 [WARNING]   [post-processing] champs vides : ['address']
+2026-05-04 22:06:38,837 [INFO] [Phase 1] ✅ company_name=OVHcloud country=France
+2026-05-04 22:06:38,837 [INFO] [Phase 2] LinkedIn → OVHcloud
+2026-05-04 22:06:38,904 [WARNING] [Phase 2] LinkedIn erreur: cannot import name 'OUTPUT_CSV' from 'config' (C:\Users\khaled\Contacts Script\backend\app\pipeline\phases\linkedin_scraper\config.py)
+2026-05-04 22:06:38,905 [INFO] [Phase 3] Finance → OVHcloud | route=PAPPERS
+2026-05-04 22:13:19,498 [INFO] 
+2026-05-04 22:13:19,498 [INFO] ============================================================
+2026-05-04 22:13:19,499 [INFO] TRAITEMENT : https://www.ovhcloud.com
+2026-05-04 22:13:19,499 [INFO] ============================================================
+2026-05-04 22:13:19,499 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-05-04 22:13:19,500 [INFO] Scrapper 1 → https://www.ovhcloud.com
+2026-05-04 22:13:19,505 [INFO]   Crawl4AI : https://www.ovhcloud.com
+2026-05-04 22:13:33,906 [INFO]   Contenu valide (crawl4ai)
+2026-05-04 22:13:33,908 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\backend\app\pipeline\phases\web_scraper\web-scraperv2\output\md\www_ovhcloud_com.md
+2026-05-04 22:13:33,908 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\backend\app\pipeline\phases\web_scraper\web-scraperv2\output\md\www_ovhcloud_com.md  [méthode: crawl4ai]
+2026-05-04 22:13:33,908 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-05-04 22:13:47,413 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\backend\app\pipeline\phases\web_scraper\web-scraperv2\output\html\www_ovhcloud_com.html
+2026-05-04 22:13:47,766 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-05-04 22:13:47,822 [INFO]   LLM scorer — 197 liens à classifier (modèle: llama3.1:8b)
+2026-05-04 22:13:47,822 [INFO]   [skip] domaine différent : https://manager.eu.ovhcloud.com/dedicated/index.html
+2026-05-04 22:13:47,823 [INFO]   [skip] domaine différent : https://manager.eu.ovhcloud.com/dedicated
+2026-05-04 22:13:47,823 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-home
+2026-05-04 22:13:47,823 [INFO]   [regex] [technology] (score=1.08) https://www.ovhcloud.com/fr-tn/public-cloud
+2026-05-04 22:13:47,824 [INFO]   [regex] [technology] (score=1.08) https://www.ovhcloud.com/fr-tn/hosted-private-cloud
+2026-05-04 22:13:47,824 [INFO]   [regex] [technology] (score=1.08) https://www.ovhcloud.com/fr-tn/web-cloud
+2026-05-04 22:13:47,824 [INFO]   [regex] [about] (score=1.08) https://www.ovhcloud.com/fr-tn/about-us
+2026-05-04 22:13:47,824 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/compute
+2026-05-04 22:13:47,824 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/storage
+2026-05-04 22:13:47,824 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/network
+2026-05-04 22:13:47,824 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/databases
+2026-05-04 22:13:47,824 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/cloud-analytics
+2026-05-04 22:13:47,825 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/ai-machine-learning
+2026-05-04 22:13:47,825 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/quantum-computing
+2026-05-04 22:13:47,825 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/devops-automation
+2026-05-04 22:13:47,826 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/prices
+2026-05-04 22:13:47,826 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/regions-availability
+2026-05-04 22:13:47,826 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-public-cloud-cross-functional?id=kb_browse_cat&kb_id=574a8325551974502d4c6e78b7421938&kb_category=32a89dbc81ef5a581e11e4879ea7a52b
+2026-05-04 22:13:47,826 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/vmware
+2026-05-04 22:13:47,827 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/nutanix
+2026-05-04 22:13:47,827 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/sap-hana
+2026-05-04 22:13:47,827 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/enterprise/products/hosted-private-cloud/secnumcloud-qualified
+2026-05-04 22:13:47,827 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/solutions/uc-secnumcloud-environment
+2026-05-04 22:13:47,828 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/onprem-cloud-platform
+2026-05-04 22:13:47,828 [INFO]   [regex] [services] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/onprem-cloud-platform/opcp-core
+2026-05-04 22:13:47,828 [INFO]   [regex] [services] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/onprem-cloud-platform/cloud-store
+2026-05-04 22:13:47,829 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/onprem-cloud-platform/landing-zone-manager
+2026-05-04 22:13:47,829 [INFO]   [regex] [services] (score=1.08) https://www.ovhcloud.com/fr-tn/storage-solutions
+2026-05-04 22:13:47,829 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-hosted-private-cloud?id=kb_browse_cat&kb_id=62e4cfed55d574502d4c6e78b7421953
+2026-05-04 22:13:47,829 [INFO]   [regex] [partners] (score=1.08) https://www.ovhcloud.com/fr-tn/compliance
+2026-05-04 22:13:47,829 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-bare-metal-cloud-dedicated-servers?id=kb_browse_cat&kb_id=203c4f65551974502d4c6e78b7421996&kb_category=bd345555f49801102d4ca4d466a7fdc1
+2026-05-04 22:13:47,829 [INFO]   [regex] [contact] (score=1.03) https://www.ovhcloud.com/fr-tn/web-hosting/agencies
+2026-05-04 22:13:47,829 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/managed-wp
+2026-05-04 22:13:47,830 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/video-webhosting
+2026-05-04 22:13:47,830 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-web-cloud?id=kb_browse_cat&kb_id=e17b4f25551974502d4c6e78b7421955
+2026-05-04 22:13:47,830 [INFO]   [regex] [about] (score=1.03) https://www.ovhcloud.com/fr-tn/about-us/global-infrastructure
+2026-05-04 22:13:47,830 [INFO]   [regex] [clients] (score=1.08) https://www.ovhcloud.com/fr-tn/case-studies
+2026-05-04 22:13:47,830 [INFO]   [skip] domaine différent : https://corporate.ovhcloud.com/fr-tn/newsroom
+2026-05-04 22:13:47,830 [INFO]   [regex] [about] (score=1.03) https://www.ovhcloud.com/fr-tn/about-us/environmental-impact-tracker
+2026-05-04 22:13:47,830 [INFO]   [regex] [about] (score=1.03) https://www.ovhcloud.com/fr-tn/about-us/sustainable-cloud
+2026-05-04 22:13:47,830 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/virtual-instances
+2026-05-04 22:13:47,830 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/gpu
+2026-05-04 22:13:47,831 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/metal-instances
+2026-05-04 22:13:47,831 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/kubernetes
+2026-05-04 22:13:47,831 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/managed-private-registry
+2026-05-04 22:13:47,831 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/managed-rancher-service
+2026-05-04 22:13:47,831 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/savings-plan
+2026-05-04 22:13:47,831 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-public-cloud?id=kb_browse_cat&kb_id=574a8325551974502d4c6e78b7421938
+2026-05-04 22:13:47,832 [INFO]   [skip] domaine différent : https://partner.ovhcloud.com/fr-tn
+2026-05-04 22:13:47,832 [INFO]   [skip] domaine différent : https://startup.ovhcloud.com/fr-tn
+2026-05-04 22:13:47,833 [INFO]   [skip] domaine différent : https://community.ovhcloud.com/community/fr
+2026-05-04 22:13:47,833 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/block-storage
+2026-05-04 22:13:47,833 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/file-storage
+2026-05-04 22:13:47,833 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/object-storage
+2026-05-04 22:13:47,833 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/cold-archive
+2026-05-04 22:13:47,833 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/uc-backup-object-storage
+2026-05-04 22:13:47,833 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-public-cloud-storage?id=kb_browse_cat&kb_id=574a8325551974502d4c6e78b7421938&kb_category=d334d555f49801102d4ca4d466a7fd7c%2Afc8trq%2A_gcl_au%2AMTc5Mzg4ODYwMS4xNzU5MjE5NjA1
+2026-05-04 22:13:47,834 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/private-network
+2026-05-04 22:13:47,834 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/gateway
+2026-05-04 22:13:47,834 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/network/ovhcloud-connect
+2026-05-04 22:13:47,834 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/load-balancer
+2026-05-04 22:13:47,834 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/floating-ip
+2026-05-04 22:13:47,835 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/postgresql
+2026-05-04 22:13:47,835 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/mysql
+2026-05-04 22:13:47,835 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/mongodb
+2026-05-04 22:13:47,836 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/valkey
+2026-05-04 22:13:47,836 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/data-platform
+2026-05-04 22:13:47,836 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/apache-kafka
+2026-05-04 22:13:47,837 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/clickhouse
+2026-05-04 22:13:47,837 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/grafana
+2026-05-04 22:13:47,838 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/opensearch
+2026-05-04 22:13:47,838 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/ai-notebooks
+2026-05-04 22:13:47,839 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/ai-training
+2026-05-04 22:13:47,839 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/ai-deploy
+2026-05-04 22:13:47,839 [INFO]   [regex] [contact] (score=1.08) https://www.ovhcloud.com/fr-tn/contact
+2026-05-04 22:13:47,839 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/ai-endpoints
+2026-05-04 22:13:47,840 [INFO]   [regex] [services] (score=1.00) https://www.ovhcloud.com/fr/public-cloud/ai-endpoints/catalog
+2026-05-04 22:13:47,840 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/ai-endpoints-flavors/?_gl=1%2A18cejz%2A_gcl_au%2AMTc5Mzg4ODYwMS4xNzU5MjE5NjA1
+2026-05-04 22:13:47,840 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/ai-endpoints-flavors/?_gl=1%2A1sjooz6%2A_gcl_au%2AMTc5Mzg4ODYwMS4xNzU5MjE5NjA1
+2026-05-04 22:13:47,840 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/ai-endpoints-flavors/?_gl=1%2A94mhel%2A_gcl_au%2AMTc5Mzg4ODYwMS4xNzU5MjE5NjA1
+2026-05-04 22:13:47,841 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/public-cloud/gpu/h200
+2026-05-04 22:13:47,841 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/public-cloud/gpu/h100
+2026-05-04 22:13:47,841 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/public-cloud/gpu/l40s
+2026-05-04 22:13:47,841 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/public-cloud/gpu/l4
+2026-05-04 22:13:47,841 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/quantum-emulators
+2026-05-04 22:13:47,841 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/qpu
+2026-05-04 22:13:47,841 [INFO]   [regex] [team] (score=1.03) https://www.ovhcloud.com/fr-tn/identity-security-operations/identity-access-management
+2026-05-04 22:13:47,842 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/end-to-end-encryption
+2026-05-04 22:13:47,842 [INFO]   [regex] [team] (score=1.03) https://www.ovhcloud.com/fr-tn/identity-security-operations/key-management-service
+2026-05-04 22:13:47,842 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/managed-hsm
+2026-05-04 22:13:47,842 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/security/anti-ddos
+2026-05-04 22:13:47,842 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/identity-security-operations/service-logs
+2026-05-04 22:13:47,842 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/finops-focus
+2026-05-04 22:13:47,842 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/cli
+2026-05-04 22:13:47,842 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/cloud-shell
+2026-05-04 22:13:47,843 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/shai
+2026-05-04 22:13:47,843 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/mcp-server
+2026-05-04 22:13:47,843 [INFO]   [regex] [services] (score=1.08) https://www.ovhcloud.com/fr-tn/public-vcf-aas
+2026-05-04 22:13:47,843 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/vmware-3az
+2026-05-04 22:13:47,843 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/nutanix/packaged
+2026-05-04 22:13:47,843 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/nutanix/byol
+2026-05-04 22:13:47,844 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/storage-solutions/hycu
+2026-05-04 22:13:47,844 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/solutions/sap
+2026-05-04 22:13:47,845 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/vmware/prices
+2026-05-04 22:13:47,845 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-hosted-private-cloud?id=kb_browse_cat&kb_id=62e4cfed55d574502d4c6e78b7421953%2A2kths7%2A_gcl_au%2AMTc5Mzg4ODYwMS4xNzU5MjE5NjA1
+2026-05-04 22:13:47,845 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/vmware/veeam-managed-backup
+2026-05-04 22:13:47,846 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/public-vcf-aas/veeam
+2026-05-04 22:13:47,846 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/storage-solutions/veeam-enterprise
+2026-05-04 22:13:47,846 [INFO]   [regex] [technology] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/vmware/zerto
+2026-05-04 22:13:47,846 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-hosted-private-cloud?id=kb_browse_cat&kb_id=62e4cfed55d574502d4c6e78b7421953%2Ayq9fa2%2A_gcl_au%2AMTc5Mzg4ODYwMS4xNzU5MjE5NjA1
+2026-05-04 22:13:47,847 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/network/load-balancer
+2026-05-04 22:13:47,847 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/network/cdn
+2026-05-04 22:13:47,847 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/bgp-service/?_gl=1%2Axjbbtb%2A_gcl_au%2AMTc5Mzg4ODYwMS4xNzU5MjE5NjA1
+2026-05-04 22:13:47,847 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-hosted-private-cloud?id=kb_browse_cat&kb_id=62e4cfed55d574502d4c6e78b7421953%2A1p2ai3k%2A_gcl_au%2AMTc5Mzg4ODYwMS4xNzU5MjE5NjA1
+2026-05-04 22:13:47,848 [INFO]   [regex] [contact] (score=1.03) https://www.ovhcloud.com/fr-tn/vps/uc-vps-multisite
+2026-05-04 22:13:47,848 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-bare-metal-cloud-virtual-private-servers?id=kb_browse_cat&kb_id=203c4f65551974502d4c6e78b7421996&kb_category=f1345555f49801102d4ca4d466a7fdc2
+2026-05-04 22:13:47,848 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/storage-solutions/enterprise-file-storage
+2026-05-04 22:13:47,848 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/storage-solutions/backup-agent
+2026-05-04 22:13:47,848 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/storage-solutions/nas-ha
+2026-05-04 22:13:47,848 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/storage-solutions/cloud-disk-array
+2026-05-04 22:13:47,849 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-bare-metal-cloud?id=kb_browse_cat&kb_id=203c4f65551974502d4c6e78b7421996
+2026-05-04 22:13:47,849 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/bare-metal/ovhcloud-link-aggregation
+2026-05-04 22:13:47,849 [INFO]   [skip] domaine différent : https://labs.ovhcloud.com/en/bgp-service
+2026-05-04 22:13:47,849 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-network-load-balancer?id=kb_browse_cat&kb_id=74d98129a884a950f07829d7d5c7523d&kb_category=7ca025c8e5a5edd0f078850a25104d02
+2026-05-04 22:13:47,849 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/domains/domain-transfer
+2026-05-04 22:13:47,849 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/lp/webcloud-offers
+2026-05-04 22:13:47,849 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-web-cloud-domains?id=kb_browse_cat&kb_id=e17b4f25551974502d4c6e78b7421955&kb_category=54441955f49801102d4ca4d466a7fdb2
+2026-05-04 22:13:47,849 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/web-cloud/databases
+2026-05-04 22:13:47,849 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation-web-cloud-hosting?id=kb_browse_cat&kb_id=e17b4f25551974502d4c6e78b7421955&kb_category=98441955f49801102d4ca4d466a7fdb2
+2026-05-04 22:13:47,850 [INFO]   [skip] domaine différent : https://order.eu.ovhcloud.com/tn/order/webcloud/?webCloud%2F=
+2026-05-04 22:13:47,850 [INFO]   [regex] [services] (score=1.00) https://www.ovhcloud.com/fr-tn/hosted-private-cloud/vmware/uc-disaster-recovery-plan
+2026-05-04 22:13:47,850 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/solutions/uc-datacenter-transformation
+2026-05-04 22:13:47,850 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/solutions/uc-hybrid-multi-cloud
+2026-05-04 22:13:47,850 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/solutions/industries
+2026-05-04 22:13:47,850 [INFO]   [regex] [services] (score=1.08) https://www.ovhcloud.com/fr-tn/managed-bare-metal
+2026-05-04 22:13:47,851 [INFO]   [regex] [technology] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/why-ovh-public-cloud
+2026-05-04 22:13:47,851 [INFO]   [regex] [services] (score=1.03) https://www.ovhcloud.com/fr-tn/public-cloud/general-purpose
+2026-05-04 22:13:47,851 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-home?id=csm_index
+2026-05-04 22:13:47,851 [INFO]   [skip] domaine différent : https://help.ovhcloud.com/csm/fr-tn-documentation?id=kb_home
+2026-05-04 22:13:47,852 [INFO]   [skip] domaine différent : https://community.ovhcloud.com/community/fr-tn
+2026-05-04 22:13:47,852 [INFO]   100 classifiés par regex, 57 envoyés à Ollama
+2026-05-04 22:15:00,002 [INFO]   [llm]   [contact] https://www.ovhcloud.com/fr-tn/mail
+2026-05-04 22:15:00,003 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal
+2026-05-04 22:15:00,003 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/identity-security-operations
+2026-05-04 22:15:00,003 [INFO]   [llm]   [about] https://www.ovhcloud.com/fr-tn/roadmap-changelog
+2026-05-04 22:15:00,003 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/network
+2026-05-04 22:15:00,004 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/prices
+2026-05-04 22:15:00,004 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/vps
+2026-05-04 22:15:00,005 [INFO]   [llm]   [clients] https://www.ovhcloud.com/fr-tn/web-hosting/business
+2026-05-04 22:15:00,006 [INFO]   [llm]   [clients] https://www.ovhcloud.com/fr-tn/web-hosting/eco
+2026-05-04 22:15:00,006 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/domains
+2026-05-04 22:15:00,006 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/emails
+2026-05-04 22:15:00,007 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/emails-exchange
+2026-05-04 22:15:00,007 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/network/byoip
+2026-05-04 22:15:00,007 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/identity-security-operations/secret-manager
+2026-05-04 22:15:00,007 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/identity-security-operations/logs-data-platform
+2026-05-04 22:15:00,007 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/uc-sap-hana
+2026-05-04 22:15:00,008 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/network/vrack
+2026-05-04 22:15:00,008 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/network/additional-ip
+2026-05-04 22:15:00,008 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/security/game-ddos-protection
+2026-05-04 22:15:00,009 [INFO]   [llm]   [clients] https://www.ovhcloud.com/fr-tn/domains/dnssec
+2026-05-04 22:15:00,009 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/security/ssl-gateway
+2026-05-04 22:15:00,009 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/advance
+2026-05-04 22:15:00,009 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/game
+2026-05-04 22:15:00,010 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/scale
+2026-05-04 22:15:00,011 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/high-grade
+2026-05-04 22:15:00,011 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/uc-3-az-resilience
+2026-05-04 22:15:00,012 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/uc-grid-computing
+2026-05-04 22:15:00,013 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/uc-virtualization-containerization-orchestration
+2026-05-04 22:15:00,014 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/bare-metal/uc-website-business-application
+2026-05-04 22:15:00,014 [INFO]   [llm]   [clients] https://www.ovhcloud.com/fr-tn/bare-metal/use-cases
+2026-05-04 22:15:00,015 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/bare-metal/os
+2026-05-04 22:15:00,016 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/vps/vps-n8n
+2026-05-04 22:15:00,016 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/vps/os/vps-plesk
+2026-05-04 22:15:00,017 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/vps/os/vps-cpanel
+2026-05-04 22:15:00,017 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/vps/os/vps-wordpress
+2026-05-04 22:15:00,017 [INFO]   [llm]   [team] https://www.ovhcloud.com/fr-tn/vps/vps-developers
+2026-05-04 22:15:00,018 [INFO]   [llm]   [team] https://www.ovhcloud.com/fr-tn/vps/vps-reseller
+2026-05-04 22:15:20,535 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/web-hosting
+2026-05-04 22:15:20,536 [INFO]   [llm]   [about] https://www.ovhcloud.com/fr-tn/domains/domain-renew
+2026-05-04 22:15:20,536 [INFO]   [llm]   [about] https://www.ovhcloud.com/fr-tn/domains/tld
+2026-05-04 22:15:20,537 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/web-hosting/options/ssl
+2026-05-04 22:15:20,537 [INFO]   [llm]   [technology] https://www.ovhcloud.com/fr-tn/web-hosting/options/cdn
+2026-05-04 22:15:20,538 [INFO]   [llm]   [about] https://www.ovhcloud.com/fr-tn/web-hosting/uc-website
+2026-05-04 22:15:20,538 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/web-hosting/wordpress-hosting
+2026-05-04 22:15:20,538 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/web-hosting/create-your-website
+2026-05-04 22:15:20,539 [INFO]   [llm]   [services] https://www.ovhcloud.com/fr-tn/web-hosting/e-commerce-performance
+2026-05-04 22:15:20,539 [INFO]   [llm]   [about] https://www.ovhcloud.com/fr-tn/domains/tld/com
+2026-05-04 22:15:20,539 [INFO]   [llm]   [about] https://www.ovhcloud.com/fr-tn/domains/tld/tn
+2026-05-04 22:15:20,539 [INFO]   [llm]   [about] https://www.ovhcloud.com/fr-tn/domains/tld/io
+2026-05-04 22:15:20,540 [INFO]   [llm]   [about] https://www.ovhcloud.com/fr-tn/domains/tld/biz
+2026-05-04 22:15:20,540 [INFO]   [llm]   [partners] https://www.ovhcloud.com/fr-tn/intellectual-property/trademark
+2026-05-04 22:15:20,541 [INFO]   9 pages sélectionnées (contact=2, autres=7) : ['contact', 'contact', 'about', 'about', 'team', 'team', 'services', 'services', 'clients']
+2026-05-04 22:15:20,541 [INFO]   9 pages sélectionnées :
+2026-05-04 22:15:20,542 [INFO]     [contact] score=1.08  https://www.ovhcloud.com/fr-tn/contact
+2026-05-04 22:15:20,542 [INFO]     [about] score=1.08  https://www.ovhcloud.com/fr-tn/about-us
+2026-05-04 22:15:20,543 [INFO]     [clients] score=1.08  https://www.ovhcloud.com/fr-tn/case-studies
+2026-05-04 22:15:20,543 [INFO]     [team] score=1.03  https://www.ovhcloud.com/fr-tn/identity-security-operations/identity-access-management
+2026-05-04 22:15:20,543 [INFO]     [services] score=1.03  https://www.ovhcloud.com/fr-tn/solutions/uc-secnumcloud-environment
+2026-05-04 22:15:20,543 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-05-04 22:15:20,544 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-05-04 22:15:20,544 [INFO]   [contact] https://www.ovhcloud.com/fr-tn/contact
+2026-05-04 22:15:20,545 [INFO]     Crawl4AI contact (networkidle) : https://www.ovhcloud.com/fr-tn/contact
+2026-05-04 22:15:29,285 [INFO]     Contenu valide (valid)
+2026-05-04 22:15:29,285 [INFO]     Pause 2.2s
+2026-05-04 22:15:31,538 [INFO]   [about] https://www.ovhcloud.com/fr-tn/about-us
+2026-05-04 22:15:31,539 [INFO]     Crawl4AI : https://www.ovhcloud.com/fr-tn/about-us
+2026-05-04 22:15:44,494 [INFO]     Contenu valide (valid)
+2026-05-04 22:15:44,495 [INFO]     Pause 4.1s
+2026-05-04 22:15:48,645 [INFO]   [clients] https://www.ovhcloud.com/fr-tn/case-studies
+2026-05-04 22:15:48,659 [INFO]     Crawl4AI : https://www.ovhcloud.com/fr-tn/case-studies
+2026-05-04 22:16:02,325 [INFO]     Contenu valide (valid)
+2026-05-04 22:16:02,326 [INFO]     Pause 3.2s
+2026-05-04 22:16:05,516 [INFO]   [team] https://www.ovhcloud.com/fr-tn/identity-security-operations/identity-access-management
+2026-05-04 22:16:05,525 [INFO]     Crawl4AI : https://www.ovhcloud.com/fr-tn/identity-security-operations/identity-access-management
+2026-05-04 22:16:18,999 [INFO]     Contenu valide (valid)
+2026-05-04 22:16:19,000 [INFO]     Pause 5.0s
+2026-05-04 22:16:23,981 [INFO]   [services] https://www.ovhcloud.com/fr-tn/solutions/uc-secnumcloud-environment
+2026-05-04 22:16:23,983 [INFO]     Crawl4AI : https://www.ovhcloud.com/fr-tn/solutions/uc-secnumcloud-environment
+2026-05-04 22:16:38,428 [INFO]     Contenu valide (valid)
+2026-05-04 22:16:38,429 [INFO]     Pause 4.0s
+2026-05-04 22:16:42,488 [INFO]   5/5 pages scrapees
+2026-05-04 22:16:42,489 [INFO]   OK : 5/5 pages scrapées
+2026-05-04 22:16:42,490 [INFO]   Sauvegardé : www_ovhcloud_com_contact.md
+2026-05-04 22:16:42,492 [INFO]   Sauvegardé : www_ovhcloud_com_about.md
+2026-05-04 22:16:42,494 [INFO]   Sauvegardé : www_ovhcloud_com_clients.md
+2026-05-04 22:16:42,496 [INFO]   Sauvegardé : www_ovhcloud_com_team.md
+2026-05-04 22:16:42,497 [INFO]   Sauvegardé : www_ovhcloud_com_services.md
+2026-05-04 22:16:42,497 [INFO]   Scraping terminé : 6 fichier(s) markdown
+2026-05-04 22:16:42,498 [INFO] EXTRACTION — NLP + Regex + Ollama + Validation
+2026-05-04 22:16:42,499 [INFO]   [extract] Page [welcome] : www_ovhcloud_com.md
+2026-05-04 22:16:42,611 [INFO]     [regex] email=abuse@ovh.net | phone=+216 71 966 044
+2026-05-04 22:16:42,611 [INFO]     [Ollama] appel sur 40914 chars...
+2026-05-04 22:17:02,492 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-04 22:17:02,493 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-04 22:17:02,539 [WARNING]   [validate] HALLUCINATION — 'country' : 'Tunisia' absent → null
+2026-05-04 22:17:02,563 [INFO]     [extract] company_name=None | services=10 | clients=0
+2026-05-04 22:17:02,563 [INFO]   [extract] Page [contact] : www_ovhcloud_com_contact.md
+2026-05-04 22:17:02,662 [INFO]     [regex] email=abuse@ovh.net | phone=+216 71 966 044
+2026-05-04 22:17:02,662 [INFO]     [Ollama] appel sur 35943 chars...
+2026-05-04 22:17:20,988 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-04 22:17:20,988 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-04 22:17:21,024 [WARNING]   [validate] HALLUCINATION — 'country' : 'Tunisia' absent → null
+2026-05-04 22:17:21,024 [INFO]     [extract] company_name=None | services=10 | clients=0
+2026-05-04 22:17:21,025 [INFO]   [extract] Page [about] : www_ovhcloud_com_about.md
+2026-05-04 22:17:21,088 [INFO]     [regex] email=abuse@ovh.net | phone=+216 71 966 044
+2026-05-04 22:17:21,088 [INFO]     [Ollama] appel sur 40163 chars...
+2026-05-04 22:17:36,873 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-04 22:17:36,874 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-04 22:17:36,915 [WARNING]   [validate] HALLUCINATION — 'country' : 'Tunisia' absent → null
+2026-05-04 22:17:36,916 [INFO]     [extract] company_name=None | services=10 | clients=0
+2026-05-04 22:17:36,916 [INFO]   [extract] Page [clients] : www_ovhcloud_com_clients.md
+2026-05-04 22:17:37,022 [INFO]     [regex] email=abuse@ovh.net | phone=+216 71 966 044
+2026-05-04 22:17:37,023 [INFO]     [Ollama] appel sur 69213 chars...
+2026-05-04 22:17:55,435 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-04 22:17:55,436 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-04 22:17:55,518 [WARNING]   [validate] HALLUCINATION — 'country' : 'Tunisia' absent → null
+2026-05-04 22:17:55,518 [INFO]     [extract] company_name=None | services=10 | clients=0
+2026-05-04 22:17:55,519 [INFO]   [extract] Page [team] : www_ovhcloud_com_team.md
+2026-05-04 22:17:55,628 [INFO]     [regex] email=abuse@ovh.net | phone=+216 71 966 044
+2026-05-04 22:17:55,629 [INFO]     [Ollama] appel sur 43267 chars...
+2026-05-04 22:18:10,503 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-04 22:18:10,504 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-04 22:18:10,551 [WARNING]   [validate] HALLUCINATION — 'country' : 'Tunisia' absent → null
+2026-05-04 22:18:10,552 [INFO]     [extract] company_name=None | services=10 | clients=0
+2026-05-04 22:18:10,552 [INFO]   [extract] Page [services] : www_ovhcloud_com_services.md
+2026-05-04 22:18:10,652 [INFO]     [regex] email=abuse@ovh.net | phone=+216 71 966 044
+2026-05-04 22:18:10,652 [INFO]     [Ollama] appel sur 43652 chars...
+2026-05-04 22:18:27,414 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-05-04 22:18:27,415 [INFO]     [validate] Vérification anti-hallucination...
+2026-05-04 22:18:27,471 [WARNING]   [validate] HALLUCINATION — 'country' : 'Tunisia' absent → null
+2026-05-04 22:18:27,471 [INFO]     [extract] company_name=None | services=10 | clients=0
+2026-05-04 22:18:27,472 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-05-04 22:18:27,472 [INFO]   [NLP] Enrichissement des champs null...
+2026-05-04 22:18:33,962 [INFO]   spaCy EN : en_core_web_lg
+2026-05-04 22:18:33,966 [INFO]   Phase NLP — Enrichissement spaCy + regex
+2026-05-04 22:18:34,098 [INFO]   Pages analysées : ['welcome', 'contact', 'about', 'clients', 'team', 'services']
+2026-05-04 22:18:38,801 [INFO]   NER → 806 personnes | 2791 orgs | 545 lieux
+2026-05-04 22:18:38,918 [INFO]   [technologies] 16 items
+2026-05-04 22:18:38,939 [INFO]   [country/region] code postal FR détecté → France
+2026-05-04 22:18:38,939 [INFO]   NLP terminé — 3 champs enrichis
+2026-05-04 22:18:38,941 [INFO]   [fallback] company_name depuis URL : OVHCLOUD
+2026-05-04 22:18:38,943 [INFO]   Extraction OK : company_name=OVHCLOUD
+2026-05-04 22:18:38,945 [WARNING]   [post-processing] champs vides : ['address']
+2026-05-04 22:18:38,947 [INFO] [Phase 1] ✅ company_name=OVHcloud country=France
+2026-05-04 22:18:38,948 [INFO] [Phase 2] LinkedIn → OVHcloud
+2026-05-04 22:19:21,820 [WARNING] [Phase 2] LinkedIn erreur: Page.fill: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#username")
+    - waiting for navigation to finish...
+    - navigated to "https://www.linkedin.com/checkpoint/challenge/AgGLXcDNlIZ07AAAAZ3028zzGPuKhwMzfeIU-05BWua-FZo2fWNCRiGdtnQCceZ2mChrb79lT4MtiI0DMhVg9RMiwCPTZg?ut=0ineCk1ceu9Ig1"
+
+2026-05-04 22:19:21,821 [INFO] [Phase 3] Finance → OVHcloud | route=PAPPERS

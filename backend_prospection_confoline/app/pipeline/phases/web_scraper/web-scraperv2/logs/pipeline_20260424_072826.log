@@ -1,0 +1,163 @@
+2026-04-24 07:28:26,556 [INFO] Initialisation du scorer LLM (Ollama)...
+2026-04-24 07:28:26,556 [INFO] Scorer LLM prêt — modèle : llama3.1:8b
+2026-04-24 07:28:26,556 [INFO] Pipeline démarré (Stratégie B) — 1 URL(s)
+2026-04-24 07:28:26,556 [INFO]   HTML welcome → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html
+2026-04-24 07:28:26,557 [INFO]   Markdown     → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md
+2026-04-24 07:28:26,558 [INFO]   JSON final   → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\final
+2026-04-24 07:28:26,558 [INFO] [1/1] https://www.vermeg.com
+2026-04-24 07:28:26,558 [INFO] 
+2026-04-24 07:28:26,558 [INFO] ============================================================
+2026-04-24 07:28:26,558 [INFO] TRAITEMENT : https://www.vermeg.com
+2026-04-24 07:28:26,559 [INFO] ============================================================
+2026-04-24 07:28:26,559 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 07:28:26,559 [INFO] Scrapper 1 → https://www.vermeg.com
+2026-04-24 07:28:26,563 [INFO]   Crawl4AI : https://www.vermeg.com
+2026-04-24 07:28:42,738 [INFO]   Contenu valide (crawl4ai)
+2026-04-24 07:28:42,740 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_vermeg_com.md
+2026-04-24 07:28:42,740 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_vermeg_com.md  [méthode: crawl4ai]
+2026-04-24 07:28:42,740 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-24 07:28:57,134 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_vermeg_com.html
+2026-04-24 07:28:57,456 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-24 07:28:57,503 [INFO]   LLM scorer — 48 liens à classifier (modèle: llama3.1:8b)
+2026-04-24 07:28:57,505 [INFO]   [regex] [technology] (score=1.08) https://www.vermeg.com/market-infrastructure
+2026-04-24 07:28:57,505 [INFO]   [regex] [services] (score=1.08) https://www.vermeg.com/banks-asset-servicers
+2026-04-24 07:28:57,506 [INFO]   [regex] [services] (score=1.03) https://www.vermeg.com/solutions/colline
+2026-04-24 07:28:57,506 [INFO]   [regex] [services] (score=1.03) https://www.vermeg.com/solutions/megara
+2026-04-24 07:28:57,507 [INFO]   [regex] [services] (score=1.03) https://www.vermeg.com/solutions/optimizer
+2026-04-24 07:28:57,507 [INFO]   [regex] [services] (score=1.03) https://www.vermeg.com/solutions/soliam
+2026-04-24 07:28:57,507 [INFO]   [regex] [services] (score=1.03) https://www.vermeg.com/solutions/solife
+2026-04-24 07:28:57,508 [INFO]   [regex] [services] (score=1.03) https://www.vermeg.com/solutions/digital-commercial-agreement
+2026-04-24 07:28:57,508 [INFO]   [regex] [services] (score=1.03) https://www.vermeg.com/solutions/group-insurance-member-enrolment
+2026-04-24 07:28:57,508 [INFO]   [regex] [services] (score=1.03) https://www.vermeg.com/solutions/individual-life-and-health-insurance
+2026-04-24 07:28:57,508 [INFO]   [regex] [services] (score=1.03) https://www.vermeg.com/solutions/money-for-life
+2026-04-24 07:28:57,509 [INFO]   [regex] [contact] (score=1.08) https://www.vermeg.com/contact-us
+2026-04-24 07:28:57,509 [INFO]   [regex] [services] (score=1.03) https://www.vermeg.com/solutions/xchanger
+2026-04-24 07:28:57,509 [INFO]   [regex] [services] (score=1.03) https://www.vermeg.com/solutions/client-data-collector
+2026-04-24 07:28:57,510 [INFO]   [regex] [services] (score=1.08) https://www.vermeg.com/solutions
+2026-04-24 07:28:57,510 [INFO]   [regex] [about] (score=1.08) https://www.vermeg.com/about-us
+2026-04-24 07:28:57,510 [INFO]   [regex] [about] (score=1.03) https://www.vermeg.com/about-us/leadership
+2026-04-24 07:28:57,510 [INFO]   [regex] [about] (score=1.03) https://www.vermeg.com/about-us/awards-and-certifications
+2026-04-24 07:28:57,512 [INFO]   [regex] [about] (score=1.03) https://www.vermeg.com/about-us/our-locations
+2026-04-24 07:28:57,513 [INFO]   [skip] article/news : https://www.vermeg.com/our-resources/news
+2026-04-24 07:28:57,513 [INFO]   [regex] [team] (score=1.08) https://www.vermeg.com/careers
+2026-04-24 07:28:57,513 [INFO]   [regex] [services] (score=1.03) https://www.vermeg.com/solutions/collateral-email-channel-automation
+2026-04-24 07:28:57,514 [INFO]   [regex] [services] (score=1.03) https://www.vermeg.com/solutions/easy-agreement
+2026-04-24 07:28:57,514 [INFO]   [regex] [team] (score=1.03) https://www.vermeg.com/solutions/default-management
+2026-04-24 07:28:57,514 [INFO]   [regex] [services] (score=1.03) https://www.vermeg.com/solutions/easy-collateral-for-cb-and-ccp
+2026-04-24 07:28:57,515 [INFO]   [regex] [services] (score=1.03) https://www.vermeg.com/solutions/easy-collateral-platform
+2026-04-24 07:28:57,515 [INFO]   [regex] [services] (score=1.03) https://www.vermeg.com/solutions/fast-track
+2026-04-24 07:28:57,515 [INFO]   [regex] [services] (score=1.03) https://www.vermeg.com/solution/xchanger-for-payments
+2026-04-24 07:28:57,515 [INFO]   [skip] article/news : https://www.vermeg.com/news/la-mif-choisit-solife-la-solution-innovante-de-vermeg-pour-moderniser-la-gestion-de-ses-contrats-depargne-de-retraite-et-de-prevoyance
+2026-04-24 07:28:57,515 [INFO]   [skip] article/news : https://www.vermeg.com/news/new-ecms-strengthens-eurozones-financial-backbone
+2026-04-24 07:28:57,516 [INFO]   [skip] article/news : https://www.vermeg.com/news/eurex-joins-clearstream-vermeg-partnership
+2026-04-24 07:28:57,516 [INFO]   [skip] article/news : https://www.vermeg.com/event/isda-driving-digital-transformation
+2026-04-24 07:28:57,516 [INFO]   [skip] article/news : https://www.vermeg.com/event/gff-summit-luxembourg-2026
+2026-04-24 07:28:57,516 [INFO]   [regex] [partners] (score=1.03) https://www.vermeg.com/case-study/major-g7-bank-partnered-with-vermeg-to-implement-megara
+2026-04-24 07:28:57,517 [INFO]   [regex] [services] (score=1.03) https://www.vermeg.com/case-study/major-central-bank-payment-operations
+2026-04-24 07:28:57,517 [INFO]   [skip] article/news : https://www.vermeg.com/news
+2026-04-24 07:28:57,517 [INFO]   29 classifiés par regex, 12 envoyés à Ollama
+2026-04-24 07:29:25,089 [INFO]   [llm]   [services] https://www.vermeg.com/capital-markets
+2026-04-24 07:29:25,089 [INFO]   [llm]   [services] https://www.vermeg.com/buy-side-institutions
+2026-04-24 07:29:25,090 [INFO]   [llm]   [about] https://www.vermeg.com/megara
+2026-04-24 07:29:25,092 [INFO]   [llm]   [services] https://www.vermeg.com/insurance
+2026-04-24 07:29:25,092 [INFO]   [llm]   [contact] https://www.vermeg.com/petit-dejeuner-private-equity-dette-privee-et-actifs-reels
+2026-04-24 07:29:25,092 [INFO]   [llm]   [about] https://www.vermeg.com/csr
+2026-04-24 07:29:25,093 [INFO]   [llm]   [clients] https://www.vermeg.com/our-resources/case-studies
+2026-04-24 07:29:25,093 [INFO]   [llm]   [clients] https://www.vermeg.com/our-resources/events
+2026-04-24 07:29:25,093 [INFO]   [llm]   [clients] https://www.vermeg.com/our-resources/insights
+2026-04-24 07:29:25,093 [INFO]   [llm]   [about] https://www.vermeg.com/our-resources/newsletters
+2026-04-24 07:29:25,094 [INFO]   9 pages sélectionnées (contact=2, autres=7) : ['contact', 'contact', 'about', 'about', 'team', 'team', 'services', 'services', 'clients']
+2026-04-24 07:29:25,094 [INFO]   9 pages sélectionnées :
+2026-04-24 07:29:25,094 [INFO]     [contact] score=1.08  https://www.vermeg.com/contact-us
+2026-04-24 07:29:25,095 [INFO]     [about] score=1.08  https://www.vermeg.com/about-us
+2026-04-24 07:29:25,095 [INFO]     [team] score=1.08  https://www.vermeg.com/careers
+2026-04-24 07:29:25,095 [INFO]     [services] score=1.08  https://www.vermeg.com/banks-asset-servicers
+2026-04-24 07:29:25,095 [INFO]     [clients] score=0.92  https://www.vermeg.com/our-resources/case-studies
+2026-04-24 07:29:25,096 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-04-24 07:29:25,096 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-04-24 07:29:25,096 [INFO]   [contact] https://www.vermeg.com/contact-us
+2026-04-24 07:29:25,115 [INFO]     Crawl4AI contact (networkidle) : https://www.vermeg.com/contact-us
+2026-04-24 07:29:38,430 [INFO]     Contenu valide (valid)
+2026-04-24 07:29:38,430 [INFO]     Pause 3.6s
+2026-04-24 07:29:42,081 [INFO]   [about] https://www.vermeg.com/about-us
+2026-04-24 07:29:42,084 [INFO]     Crawl4AI : https://www.vermeg.com/about-us
+2026-04-24 07:29:57,029 [INFO]     Contenu valide (valid)
+2026-04-24 07:29:57,030 [INFO]     Pause 2.3s
+2026-04-24 07:29:59,333 [INFO]   [team] https://www.vermeg.com/careers
+2026-04-24 07:29:59,336 [INFO]     Crawl4AI : https://www.vermeg.com/careers
+2026-04-24 07:30:14,693 [INFO]     Contenu valide (valid)
+2026-04-24 07:30:14,693 [INFO]     Pause 3.3s
+2026-04-24 07:30:18,033 [INFO]   [services] https://www.vermeg.com/banks-asset-servicers
+2026-04-24 07:30:18,037 [INFO]     Crawl4AI : https://www.vermeg.com/banks-asset-servicers
+2026-04-24 07:30:34,568 [INFO]     Contenu valide (valid)
+2026-04-24 07:30:34,569 [INFO]     Pause 4.7s
+2026-04-24 07:30:39,235 [INFO]   [clients] https://www.vermeg.com/our-resources/case-studies
+2026-04-24 07:30:39,237 [INFO]     Crawl4AI : https://www.vermeg.com/our-resources/case-studies
+2026-04-24 07:30:53,390 [INFO]     Contenu valide (valid)
+2026-04-24 07:30:53,390 [INFO]     Pause 2.8s
+2026-04-24 07:30:56,223 [INFO]   5/5 pages scrapees
+2026-04-24 07:30:56,223 [INFO]   OK : 5/5 pages scrapées
+2026-04-24 07:30:56,225 [INFO]   Sauvegardé : www_vermeg_com_contact.md
+2026-04-24 07:30:56,227 [INFO]   Sauvegardé : www_vermeg_com_about.md
+2026-04-24 07:30:56,228 [INFO]   Sauvegardé : www_vermeg_com_team.md
+2026-04-24 07:30:56,229 [INFO]   Sauvegardé : www_vermeg_com_services.md
+2026-04-24 07:30:56,230 [INFO]   Sauvegardé : www_vermeg_com_clients.md
+2026-04-24 07:30:56,231 [INFO]   Scraping terminé : 6 fichier(s) markdown
+2026-04-24 07:30:56,232 [INFO] EXTRACTION — Phase unique (regex + Ollama + validation)
+2026-04-24 07:30:56,232 [INFO]   [extract] Page [welcome] : www_vermeg_com.md
+2026-04-24 07:30:56,485 [INFO]     [regex] email=communication@vermeg.com | phone=None
+2026-04-24 07:30:56,485 [INFO]     [Ollama] appel sur 26207 chars...
+2026-04-24 07:31:35,458 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:31:35,460 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:31:35,473 [WARNING]   [validate] HALLUCINATION détectée — 'clients_logos' item 'Banque privé' absent → supprimé
+2026-04-24 07:31:35,476 [WARNING]   [validate] HALLUCINATION détectée — 'clients_logos' item 'bank of england' absent → supprimé
+2026-04-24 07:31:35,481 [WARNING]   [validate] HALLUCINATION détectée — 'clients_logos' item 'natixis wealth management' absent → supprimé
+2026-04-24 07:31:35,483 [WARNING]   [validate] HALLUCINATION détectée — 'clients_logos' item 'Deutsche Bank' absent → supprimé
+2026-04-24 07:31:35,485 [WARNING]   [validate] HALLUCINATION détectée — 'clients_logos' item 'raiffeisen bank international' absent → supprimé
+2026-04-24 07:31:35,487 [WARNING]   [validate] HALLUCINATION détectée — 'clients_logos' item 'Banque privé' absent → supprimé
+2026-04-24 07:31:35,491 [WARNING]   [validate] HALLUCINATION détectée — 'clients_logos' item 'bank of england' absent → supprimé
+2026-04-24 07:31:35,495 [INFO]     [extract] company_name=None | services=10 | clients=0
+2026-04-24 07:31:35,495 [INFO]   [extract] Page [contact] : www_vermeg_com_contact.md
+2026-04-24 07:31:35,580 [INFO]     [regex] email=communication@vermeg.com | phone=+216 71 160 600
+2026-04-24 07:31:35,581 [INFO]     [Ollama] appel sur 19347 chars...
+2026-04-24 07:32:09,297 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:32:09,299 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:32:09,305 [INFO]     [extract] company_name=None | services=11 | clients=0
+2026-04-24 07:32:09,306 [INFO]   [extract] Page [about] : www_vermeg_com_about.md
+2026-04-24 07:32:09,630 [INFO]     [regex] email=communication@vermeg.com | phone=None
+2026-04-24 07:32:09,631 [INFO]     [Ollama] appel sur 31467 chars...
+2026-04-24 07:32:42,923 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:32:42,924 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:32:42,933 [INFO]     [extract] company_name=None | services=10 | clients=0
+2026-04-24 07:32:42,935 [INFO]   [extract] Page [team] : www_vermeg_com_team.md
+2026-04-24 07:32:43,189 [INFO]     [regex] email=communication@vermeg.com | phone=None
+2026-04-24 07:32:43,191 [INFO]     [Ollama] appel sur 23306 chars...
+2026-04-24 07:33:17,593 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:33:17,595 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:33:17,604 [INFO]     [extract] company_name=None | services=9 | clients=0
+2026-04-24 07:33:17,605 [INFO]   [extract] Page [services] : www_vermeg_com_services.md
+2026-04-24 07:33:17,898 [INFO]     [regex] email=communication@vermeg.com | phone=None
+2026-04-24 07:33:17,899 [INFO]     [Ollama] appel sur 34088 chars...
+2026-04-24 07:33:57,996 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:33:57,997 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:33:58,012 [INFO]     [extract] company_name=None | services=11 | clients=0
+2026-04-24 07:33:58,012 [INFO]   [extract] Page [clients] : www_vermeg_com_clients.md
+2026-04-24 07:33:58,243 [INFO]     [regex] email=communication@vermeg.com | phone=None
+2026-04-24 07:33:58,245 [INFO]     [Ollama] appel sur 18688 chars...
+2026-04-24 07:34:30,563 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:34:30,564 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:34:30,569 [INFO]     [extract] company_name=None | services=9 | clients=0
+2026-04-24 07:34:30,569 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-04-24 07:34:30,570 [INFO]   [fallback] company_name depuis URL : VERMEG
+2026-04-24 07:34:30,574 [INFO]   Extraction OK : company_name=VERMEG
+2026-04-24 07:34:30,578 [INFO]   [post-processing] tous les champs requis présents ✓
+2026-04-24 07:34:30,579 [INFO]   ✅ SUCCÈS : https://www.vermeg.com
+2026-04-24 07:34:30,583 [INFO] Dataset final : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\final\sales_intelligence_20260424_073430.json
+2026-04-24 07:34:30,584 [INFO] 
+2026-04-24 07:34:30,584 [INFO] ============================================================
+2026-04-24 07:34:30,584 [INFO] PIPELINE TERMINÉ — Stratégie B
+2026-04-24 07:34:30,584 [INFO] Succès  : 1/1
+2026-04-24 07:34:30,585 [INFO] Échecs  : 0
+2026-04-24 07:34:30,585 [INFO] Skipped : 0
+2026-04-24 07:34:30,585 [INFO] HTML sauvegardés dans : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html
+2026-04-24 07:34:30,585 [INFO] ============================================================

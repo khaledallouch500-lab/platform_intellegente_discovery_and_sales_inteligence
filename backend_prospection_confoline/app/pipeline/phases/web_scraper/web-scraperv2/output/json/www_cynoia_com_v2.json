@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cynoia_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cynoia_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cynoia_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cynoia_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cynoia_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cynoia_com_clients.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://cynoia.com/contact",
+        "about": "https://cynoia.com/about-us",
+        "team": "https://cynoia.com/solutions/marketing-teams",
+        "services": "https://cynoia.com/solutions/ngos",
+        "clients": "https://cynoia.com/platform/calendar"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://cynoia.com/contact",
+            "text": "",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://cynoia.com/about-us",
+            "text": "Entreprise",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://cynoia.com/solutions/marketing-teams",
+            "text": "Équipes Marketing",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://cynoia.com/solutions/ngos",
+            "text": "ONG",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://cynoia.com/platform/calendar",
+            "text": "Apprendre encore plus",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_cynoia_com.html"
+}

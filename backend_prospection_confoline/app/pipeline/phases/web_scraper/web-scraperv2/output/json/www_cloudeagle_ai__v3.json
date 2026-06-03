@@ -1,0 +1,98 @@
+{
+    "company_name": "CloudEagle.ai",
+    "services": [
+        "SaaS Management",
+        "SaaS Procurement",
+        "SaaS Security & Compliance",
+        "Identity Governance",
+        "AI Governance",
+        "Optimize your SaaS stack to ensure you are paying only for what you use.",
+        "License Management",
+        "Contract management",
+        "Application Rationalization",
+        "Price Benchmarking & Buying Guides",
+        "Procurement Workflows & Orchestration",
+        "Renewal Calendar",
+        "Outsourced Procurement",
+        "Vendor research",
+        "Identity and Access"
+    ],
+    "clients": [
+        "RingCentral",
+        "Automation Anywhere",
+        "Shiji",
+        "Rec Room",
+        "JoVe",
+        "WatchGuard",
+        "Dezerv",
+        "Horizon Media",
+        "DataStax",
+        "Treasure Data",
+        "Bloom & Wild",
+        "Nowports",
+        "Aira",
+        "Wefunder",
+        "Heath Ceramic"
+    ],
+    "technologies": [
+        "GenAI",
+        "Claude",
+        "Cursor",
+        "Gemini",
+        "Okta",
+        "Flexera",
+        "Workday",
+        "Netskope"
+    ],
+    "founded_year": 2021,
+    "company_size": 20,
+    "linkedin_url": "https://www.linkedin.com/company/cloudeagle",
+    "_source_page": "welcome",
+    "email": "sales@cloudeagle.aipartners",
+    "phone": null,
+    "logo_url": null,
+    "address": null,
+    "country": null,
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cloudeagle_ai_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cloudeagle_ai__contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cloudeagle_ai__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cloudeagle_ai__clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cloudeagle_ai__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cloudeagle_ai__services.md"
+    ],
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.cloudeagle.ai/contact",
+            "text": "Contact Us Connect with us to streamline your SaaS stack.",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.cloudeagle.ai/about-us",
+            "text": "About Us See how it all started and what drives us every day.",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.cloudeagle.ai/customers",
+            "text": "Customers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.cloudeagle.ai/product/saas-management",
+            "text": "SaaS Management Optimize your SaaS stack to ensure you are paying only for what you use. Learn More",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.cloudeagle.ai/renew/outsource-procurement",
+            "text": "Outsourced Procurement",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.cloudeagle.ai"
+}

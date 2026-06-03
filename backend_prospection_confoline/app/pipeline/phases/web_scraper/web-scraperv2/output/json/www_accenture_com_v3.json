@@ -1,0 +1,129 @@
+{
+    "company_name": "Accenture",
+    "services": [
+        "Cloud",
+        "Kundenservice",
+        "Cybersicherheit",
+        "Daten und Künstliche Intelligenz",
+        "Digital Engineering and Manufacturing",
+        "Ökosystem-Partner",
+        "Zukunftstechnologie",
+        "Finanzen und Risikomanagement",
+        "Infrastruktur- und Kapitalprojekte",
+        "Lernen",
+        "Managed Services",
+        "Marketing and Experience",
+        "Metaverse",
+        "Vertrieb und Handel",
+        "Strategie"
+    ],
+    "clients": [
+        "SAP",
+        "Microsoft",
+        "Oracle",
+        "Salesforce",
+        "Workday",
+        "Adobe",
+        "aws",
+        "Google",
+        "Servicenow"
+    ],
+    "technologies": [
+        "KI",
+        "Cloud",
+        "Künstliche Intelligenz",
+        "Digital Engineering and Manufacturing",
+        "Metaverse",
+        "Datenlösungen"
+    ],
+    "founded_year": null,
+    "company_size": null,
+    "linkedin_url": "https://www.linkedin.com/company/accenture",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "logo_url": null,
+    "address": null,
+    "country": "Canada",
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_accenture_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_accenture_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_accenture_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_accenture_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_accenture_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_accenture_com_clients.md"
+    ],
+    "team_members": [
+        {
+            "name": "Prendergast EMEA",
+            "title": "Lead – CFO und Enterprise Value"
+        },
+        {
+            "name": "Anbieter",
+            "title": "CFO"
+        },
+        {
+            "name": "Unser Führungsteam Jason Dess",
+            "title": "CFO"
+        },
+        {
+            "name": "LinkedIn Craig Richey Americas Lead",
+            "title": "CFO"
+        },
+        {
+            "name": "LinkedIn Karrieremöglichkeiten",
+            "title": "CFO"
+        },
+        {
+            "name": "Risikomanagement Erfolg",
+            "title": "CFO"
+        },
+        {
+            "name": "Vier Jahre",
+            "title": "CEO"
+        },
+        {
+            "name": "Julie Sweet",
+            "title": "CEO"
+        },
+        {
+            "name": "LinkedIn Christina Raab Market Unit",
+            "title": "CEO"
+        }
+    ],
+    "region": "North America",
+    "scored_navigation": {
+        "services": {
+            "url": "https://www.accenture.com/de-de/services",
+            "text": "Unsere Kompetenzen",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.accenture.com/de-de/about/company-index",
+            "text": "Über Accenture",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.accenture.com/de-de/services/finance-risk",
+            "text": "Finanzen und Risikomanagement",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://www.accenture.com/de-de/search",
+            "text": "Search",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.accenture.com/de-de/industries/banking",
+            "text": "Banken",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.accenture.com"
+}

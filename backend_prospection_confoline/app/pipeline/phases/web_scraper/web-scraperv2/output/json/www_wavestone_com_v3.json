@@ -1,0 +1,101 @@
+{
+    "company_name": "Wavestone",
+    "services": [
+        "Personalised advertising and content",
+        "Precise geolocation data",
+        "high-impact consulting",
+        "industry 5.0 & IoT",
+        "IT strategy & CTO advisory",
+        "SAP consulting",
+        "transformation capabilities"
+    ],
+    "clients": [
+        "Accor"
+    ],
+    "technologies": [
+        "Artificial Intelligence & Data",
+        "Cybersecurity",
+        "Industry 5.0 & IoT",
+        "IT Strategy & CTO Advisory",
+        "SAP Consulting",
+        "Software & Application Development & Integration"
+    ],
+    "founded_year": 2000,
+    "company_size": 0,
+    "email": null,
+    "phone": null,
+    "linkedin_url": "https://www.linkedin.com/company/wavestone",
+    "_source_page": "welcome",
+    "logo_url": null,
+    "address": null,
+    "country": "Switzerland",
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_wavestone_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_wavestone_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_wavestone_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_wavestone_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_wavestone_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_wavestone_com_clients.md"
+    ],
+    "team_members": [
+        {
+            "name": "Christine Kusztrich",
+            "title": "Director"
+        },
+        {
+            "name": "Uta Niendorf Partner",
+            "title": "Director"
+        },
+        {
+            "name": "Florence Noizet",
+            "title": "Director"
+        },
+        {
+            "name": "Fanny Rouhet",
+            "title": "Director"
+        },
+        {
+            "name": "Laurent Stoupy",
+            "title": "Director"
+        },
+        {
+            "name": "Hasan Tekin Partner",
+            "title": "Director"
+        }
+    ],
+    "region": "Europe",
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.wavestone.com/en/locations",
+            "text": "Connect with us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.wavestone.com/en/clients-story/resetting-the-roadmap-for-insurance-claims-transformation",
+            "text": "Read More",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.wavestone.com/en/who-we-are/leadership",
+            "text": "Leadership",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.wavestone.com/en/what-we-do/cybersecurity-services",
+            "text": "Cybersecurity",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.wavestone.com/en/what-we-do/customer-experience-consulting",
+            "text": "Customer Experience, Marketing & Innovation",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.wavestone.com"
+}

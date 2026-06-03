@@ -1,0 +1,214 @@
+[
+    {
+        "company_id": null,
+        "company_name": "Devoteam",
+        "website_url": "https://www.devoteam.com",
+        "logo_url": "https://www.devoteam.com/wp-content/themes/lsac-devoteam/assets/images/logo-white.svg",
+        "linkedin_url": null,
+        "email": "id.dt.sales@devoteam.com",
+        "phone": "+33 1 41 49 48 48",
+        "address": "73 rue Anatole France, 92300 Levallois Perret France +33 1 41 49 48 48 ?Map it <ht",
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "AI-Driven Tech Consulting",
+            "Cloud Native Architecture",
+            "Cloud Managed Services",
+            "Cybersecurity",
+            "Data",
+            "Sustainable IT",
+            "AI-driven transformation",
+            "Tech for People",
+            "#TechforPeople Programme",
+            "Pro Bono Work projects"
+        ],
+        "partners": null,
+        "clients": [
+            "Collibra",
+            "Bouygues Telecom",
+            "Coca-Cola HBC",
+            "SEDE Veolia",
+            "Randstad Group Belgium",
+            "Société Générale",
+            "Strawberry",
+            "Husqvarna",
+            "Longchamp",
+            "Dymo"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": 0,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "AWS",
+            "Google Cloud",
+            "Microsoft",
+            "ServiceNow",
+            "Gen AI",
+            "IOT",
+            "BigQuery",
+            "Artificial Intelligence (AI)",
+            "smart ops",
+            "NVIDIA",
+            "Agentic AI Accelerators",
+            "Agent Labs",
+            "MLOps Foundations",
+            "Document Intelligence Platforms",
+            "Gemini"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "SCALIAN",
+        "website_url": "https://www.scalian.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/scaliangroup",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": null,
+        "services": [
+            "Business Security Tool",
+            "SWING",
+            "Simulation",
+            "Supervision",
+            "Supply Chain & Manufacturing",
+            "Sustainability",
+            "Mission Critical Software",
+            "Logiciels embarqués sur mesure",
+            "Bootloaders",
+            "drivers"
+        ],
+        "partners": null,
+        "clients": [
+            "Thales",
+            "Naval Group",
+            "Safran",
+            "Airbus",
+            "MBDA",
+            "NATO OTAN",
+            "Ministère des Armées",
+            "Ministère de l'Intérieur",
+            "Nexter",
+            "FN Herstal"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": 6000,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "IA explicable (XAI)",
+            "numérisation des systèmes",
+            "cybersécurité des systèmes embarqués",
+            "Axeptio",
+            "Plateforme de Gestion du Consentement",
+            "Scalian Consulting",
+            "Business Security Tool"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "Aubay",
+        "website_url": "https://www.aubay.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/aubay",
+        "email": "aubayuk@aubay.com",
+        "phone": "+33 01 46 10 67 67",
+        "address": "13, rue Louis Pasteur",
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Consulting",
+            "Digital Experience",
+            "Automatisation intelligente",
+            "Agile",
+            "Services applicatifs",
+            "Data & AI",
+            "Cybersécurité",
+            "Infrastuctures",
+            "Cloud",
+            "Test et automatisation"
+        ],
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": 2016,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Intelligence Artificielle",
+            "Numérique Responsable",
+            "Automatisation Intelligente",
+            "Nouvelles Pratiques de Développement"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "CLARANET",
+        "website_url": "https://www.claranet.com",
+        "logo_url": null,
+        "linkedin_url": null,
+        "email": null,
+        "phone": null,
+        "address": "11 Rue du Faubourg Poissonnière 75009 Paris Italy Claranet Italia.",
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Cloud",
+            "Cybersecurity",
+            "Connectivity",
+            "Workplace productivity",
+            "Applications",
+            "Data & AI",
+            "data",
+            "networks",
+            "workplace solutions"
+        ],
+        "partners": null,
+        "clients": [
+            "Salvation Army Trading Company Ltd (SATCoL)",
+            "Super Bock Group (SBG)",
+            "Kier Group",
+            "Airbus",
+            "Veolia Environnement SA",
+            "pastille nutanix",
+            "pastille fortinet",
+            "pastille veeam",
+            "pastille ibm"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": 0,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "AWS",
+            "Microsoft",
+            "Kubernetes"
+        ]
+    }
+]

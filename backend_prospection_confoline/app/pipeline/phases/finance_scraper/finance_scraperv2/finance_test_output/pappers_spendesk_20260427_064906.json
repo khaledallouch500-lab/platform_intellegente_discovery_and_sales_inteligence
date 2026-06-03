@@ -1,0 +1,134 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\spendesk_821893286_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-04-27T05:49:06.339234+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/spendesk-821893286",
+      "scraped_at": "2026-04-27T05:49:06.117864+00:00",
+      "match_score": 60,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "SPENDESK",
+      "siren": "821893286",
+      "siret": "82189328600061",
+      "vat_number": "FR10821893286",
+      "naf_code": "9500W",
+      "legal_form": "SAS, société par actions simplifiée",
+      "capital_raw": "326 847,04 €"
+    },
+    "localisation": {
+      "adresse_raw": "7 RUE DE MADRID, 75008 PARIS",
+      "code_postal": "75008",
+      "ville": "PARIS",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Conseil en systèmes et logiciels informatiques",
+      "naf_code": "9500W",
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "Entre 250 et 499 salariés",
+      "min": 499,
+      "max": 499,
+      "label": "ETI"
+    },
+    "dirigeants": [
+      {
+        "nom": "POINT79 MANAGEMENT LIMITED",
+        "titre": "Président du conseil d'administration, Administrateur",
+        "age": null,
+        "naissance": "02/2025",
+        "is_pdg": true,
+        "is_dg": false
+      },
+      {
+        "nom": "Demazy Axel",
+        "titre": "Directeur général",
+        "age": 37,
+        "naissance": "10/2024",
+        "is_pdg": false,
+        "is_dg": true
+      },
+      {
+        "nom": "Ardant Rodolphe",
+        "titre": "Président",
+        "age": 44,
+        "naissance": "08/2016",
+        "is_pdg": false,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "html_table",
+      "annees_disponibles": [
+        "2020",
+        "2019"
+      ],
+      "historique": {
+        "2020": {
+          "ca": {
+            "value": 8210000.0,
+            "unit": "EUR",
+            "raw": "8,21M"
+          },
+          "ebitda": {
+            "value": -18100000,
+            "unit": "EUR",
+            "raw": "-18,1M"
+          },
+          "dettes_financieres": {
+            "value": 8050000.0,
+            "unit": "EUR",
+            "raw": "8,05M"
+          },
+          "capitaux_propres": {
+            "value": 25500000,
+            "unit": "EUR",
+            "raw": "25,5M"
+          },
+          "effectif": {
+            "value": 166,
+            "unit": "EUR",
+            "raw": "166"
+          }
+        },
+        "2019": {
+          "ebitda": {
+            "value": 0,
+            "unit": "EUR",
+            "raw": "0"
+          },
+          "ca": {
+            "value": 0,
+            "unit": "EUR",
+            "raw": "0"
+          },
+          "dettes_financieres": {
+            "value": 0,
+            "unit": "EUR",
+            "raw": "0"
+          },
+          "capitaux_propres": {
+            "value": 0,
+            "unit": "EUR",
+            "raw": "0"
+          },
+          "effectif": {
+            "value": 0,
+            "unit": "EUR",
+            "raw": "0"
+          }
+        }
+      },
+      "derniere_annee": "2020",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 14.7
+}

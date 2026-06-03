@@ -1,0 +1,90 @@
+{
+    "company_name": "Talan",
+    "services": [
+        "Expertises",
+        "Conseil",
+        "Data et IA",
+        "Technologies",
+        "Réinventer la stratégie pour accélérer",
+        "Transformer votre gouvernance et votre prise de décision",
+        "Intégrer la technologie dans votre stratégie",
+        "Réinventer votre business model",
+        "Renforcer votre résilience et excellence opérationnelle",
+        "Supply Chain & Logistique",
+        "Booster l'expérience collaborateur",
+        "Réinventer l'expérience client",
+        "Engager votre transition bas carbone",
+        "Se conformer et s'adapter aux réglementations",
+        "Data x IA"
+    ],
+    "clients": [
+        "axa",
+        "airbus",
+        "ratp",
+        "engie",
+        "sncf",
+        "santander"
+    ],
+    "technologies": [
+        "IA Générative",
+        "Smart Automation & RPA",
+        "Cybersécurité",
+        "Ecosystème Cloud",
+        "Stratégie et mise en place de plateforme CRM",
+        "Microsoft x Talan",
+        "SAP x Talan",
+        "Oracle x Talan",
+        "Salesforce x Talan",
+        "Data x IA",
+        "Stratégie Data et architecture associée",
+        "Démocratiser vos Datas",
+        "Go green (with Data)",
+        "Capter la richesse de vos données",
+        "Partenaires éditeurs et plateformes logicielles"
+    ],
+    "founded_year": null,
+    "company_size": "6000\nCollaborateurs",
+    "linkedin_url": "https://www.linkedin.com/company/talan",
+    "logo_url": "https://www.talan.com/images/talan-logo.svg",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "linkedin": null,
+    "address": null,
+    "country": "France",
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.talan.com/global/fr/contactez-nous-groupe",
+            "text": "Contactez-nous",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.talan.com/global/fr/expertises/conseil/transformation-de-la-gouvernance-et-de-la-prise-de-decision",
+            "text": "Transformer votre gouvernance et votre prise de décision",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.talan.com/global/fr/nous-rejoindre/nos-offres-demploi",
+            "text": "Offres d'emploi",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.talan.com/global/fr/expertises/conseil/integrer-la-technologie-dans-votre-strategie",
+            "text": "Intégrer la technologie dans votre stratégie",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.talan.com/global/fr/tous-nos-cas-clients",
+            "text": "Voir tous les cas clients",
+            "score": 1.0,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.talan.com",
+    "region": "Europe"
+}

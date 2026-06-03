@@ -1,0 +1,823 @@
+[
+    {
+        "company_id": "522df732-98f0-41d9-8c5b-666b6d65c664",
+        "company_name": "Devoteam",
+        "website_url": "https://www.devoteam.com",
+        "logo_url": "https://www.devoteam.com/wp-content/themes/lsac-devoteam/assets/images/logo-white.svg",
+        "linkedin_url": null,
+        "email": "id.dt.sales@devoteam.com",
+        "phone": "+33 1 41 49 48 48",
+        "address": "73 rue Anatole France, 92300 Levallois Perret, France",
+        "region": "EMEA",
+        "country": "France",
+        "services": [
+            "Artificial Intelligence (AI)",
+            "Cloud Managed Services",
+            "Cloud Native Architecture",
+            "Cloud Native App Development",
+            "Cybersecurity",
+            "Data",
+            "Digital Transformation Consulting",
+            "Digital Workplace",
+            "Sustainable IT"
+        ],
+        "partners": [
+            "AWS",
+            "Google Cloud",
+            "Microsoft",
+            "ServiceNow",
+            "Atlassian",
+            "Databricks",
+            "MuleSoft",
+            "Outsystems",
+            "Snowflake"
+        ],
+        "clients": [
+            "Husqvarna Group"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": "25",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "AWS",
+            "Google Cloud",
+            "Microsoft"
+        ]
+    },
+    {
+        "company_id": "9b1a4e68-5b39-492d-9321-6fb68ce27ea8",
+        "company_name": "Ingenius IT",
+        "website_url": "https://ingeniusit.com",
+        "logo_url": null,
+        "linkedin_url": null,
+        "email": "contact@ingeniusit.com",
+        "phone": "+216 92 682 923",
+        "address": "Tunisie : IM L'ALCAZAR AP D5-2, ENNASR II ariana 2037",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Infogérance Informatique",
+            "Cybersécurité",
+            "Offres Sécurité",
+            "DevSecOps Tunisie",
+            "Forensic Offensif",
+            "Audit et Conseil",
+            "Test d’intrusion",
+            "Expertises Sécurité",
+            "Sécurité des containeurs",
+            "Sécurité Kubernetes",
+            "CI/CD",
+            "AWS",
+            "Azure",
+            "Sensibilisations Sécurité",
+            "Cyber-Entraînement",
+            "Maintenance informatique",
+            "Marketing digital",
+            "Audit",
+            "Solution ERP",
+            "Solution Microsoft 365",
+            "Solution IT",
+            "WIFI pour entreprise",
+            "Installation Firewall Tunisie : Fortinet Fortigate",
+            "Installation serveur Informatique en Tunisie – Virtualisation",
+            "Solution de sécurité informatique",
+            "Solution de restauration de données en Tunisie",
+            "Data Backup",
+            "Hébergement d’espace Emailing",
+            "Développement web",
+            "Hébergement",
+            "Virtualisation",
+            "Téléphonie",
+            "Solutions Spécialisées",
+            "Site Survey",
+            "Certification de Câbles"
+        ],
+        "partners": null,
+        "clients": [
+            "Ingenius IT"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Ekahau Sidekick"
+        ]
+    },
+    {
+        "company_id": "b8347703-be41-477f-b9c3-8fbb2c547b99",
+        "company_name": "DevXperts",
+        "website_url": "https://devxperts.tn",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/devexperts-tunisie",
+        "email": "contact@devxperts.tn",
+        "phone": "+21650346313",
+        "address": "5600, rue Hochelaga, Suite 200, Montréal (Québec) H1N 3L7, [gps systems](https://www.gps.ie/)",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Placement TI",
+            "Transformation Digitale",
+            "Logistique et transport",
+            "BTP et industrie",
+            "Éducation et formation",
+            "Technologies et IT",
+            "E-commerce et retail",
+            "Écoute active",
+            "Expertise de haut niveau",
+            "Respect des délais & gestion proactive",
+            "Méthode agile",
+            "Support continu et réactivité",
+            "Satisfaction garantie",
+            "Tests & Optimisation",
+            "Application web",
+            "Application mobile",
+            "UX / UI design",
+            "Site vitrine",
+            "Une application qui évolue avec vous",
+            "Des solutions puissantes pour vos besoins métier",
+            "Un site web qui attire et convertit"
+        ],
+        "partners": null,
+        "clients": [
+            "DevXperts",
+            "Groupe industriel",
+            "Marque de prêt-à-porter",
+            "Entreprise de logistique",
+            "Marie"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": "5",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Power BI",
+            "CMS"
+        ]
+    },
+    {
+        "company_id": "949f6a80-c847-4db9-ae75-c3524a646a2a",
+        "company_name": "Groupe 3S",
+        "website_url": "https://www.3s.com.tn",
+        "logo_url": "https://www.3s.com.tn/wp-content/uploads/2016/12/logo.png",
+        "linkedin_url": null,
+        "email": "commercial@3s.com.tn",
+        "phone": "+216 71 111 100",
+        "address": "Immeuble 3S, Rue Abou Hamed El Ghazeli 1073 Montplaisir – Tunis – Tunisie",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Network Infrastructure",
+            "LAN et SD-ACCESS",
+            "SD-WAN",
+            "BYOD & MDM",
+            "IPTV",
+            "Telecom infrastructure",
+            "Orchestration et automatisation",
+            "MPLS",
+            "Hotspot",
+            "Data Center",
+            "Stockage et Backup",
+            "Software Defined Networking",
+            "Hyper Converged Infrastructure",
+            "Cloud Computing",
+            "Cyber Security",
+            "Web Application Firewall",
+            "Anti-DDos",
+            "SIEM",
+            "IAM",
+            "PAM",
+            "SOC & NOC",
+            "Data Loss Prevention",
+            "Multifactor Authentification",
+            "Single Sign ON",
+            "Next Generation Firewall",
+            "Digital Workplace",
+            "Affichage Dynamique",
+            "Unified Communication et Collaboration",
+            "Vidéo Surveillance Intelligente"
+        ],
+        "partners": null,
+        "clients": [
+            "Groupe 3S"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "CloudNet"
+        ]
+    },
+    {
+        "company_id": "2d29762d-ad8d-415f-b073-4840f8faf4e1",
+        "company_name": "confoline",
+        "website_url": "https://confoline.com",
+        "logo_url": "https://confoline.com/images/confoline-logo.png",
+        "linkedin_url": "https://www.linkedin.com/company/confoline",
+        "email": "contact@confoline.com",
+        "phone": "+33 1 40 69 30 00",
+        "address": "6 RUE DES BATELIERS, 92110 CLICHY, France",
+        "region": "Europe | MENA | ...",
+        "country": "France",
+        "services": [
+            "Professional Services",
+            "Managed Services",
+            "AI-Driven Managed Services",
+            "Business Value Assessment"
+        ],
+        "partners": [
+            "openobserve",
+            "sciencelogic",
+            "broadcom",
+            "manageengine",
+            "netbraintech",
+            "thousandeyes",
+            "centreon",
+            "uipath",
+            "cisco",
+            "ibm",
+            "opentext",
+            "keysight",
+            "splunk",
+            "gitLab",
+            "zabbix",
+            "tricentis",
+            "elastic",
+            "newrelic"
+        ],
+        "clients": [
+            "Ooredoo Group",
+            "MTN Group",
+            "Carrefour",
+            "Vodafone Group",
+            "Zitouna Bank",
+            "Micron",
+            "Djezzy",
+            "Baobab Group"
+        ],
+        "team_members": null,
+        "founded_year": 2019,
+        "company_size": "50+",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Observability",
+            "IT Service Management",
+            "Application Delivery Management",
+            "Cybersecurity",
+            "AIOps"
+        ]
+    },
+    {
+        "company_id": "4a342261-d16c-440e-a802-605a654fc950",
+        "company_name": "Qonto",
+        "website_url": "https://qonto.com",
+        "logo_url": "https://qonto-assets.s3.eu-central-1.amazonaws.com/logos/logo_qonto_2022.jpg",
+        "linkedin_url": "https://www.linkedin.com/company/qonto",
+        "email": "contact@qonto.com",
+        "phone": "+33 1 42 61 21 46",
+        "address": "18 rue de Navarin, 75009 Paris.",
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Jusqu'à 100 000 €",
+            "3, 9, ou 12 mensualités",
+            "0,62%",
+            "[ Defacto  ](https://qonto.com/fr/financing/defacto)",
+            "[ Karmen  ](https://qonto.com/fr/financing/karmen)",
+            "[ Edebex  ](https://qonto.com/fr/partners/edebex)",
+            "Fleet",
+            "Mondaycar",
+            "Qui peut utiliser le paiement fractionné sur Qonto ?",
+            "Quelles sont les sources de financement d’une entreprise ?",
+            "Comment financer un projet de création d’entreprise ?",
+            "Comment utiliser le paiement fractionné avec Qonto ?",
+            "4.7",
+            "4.8"
+        ],
+        "partners": null,
+        "clients": [
+            "Qonto"
+        ],
+        "team_members": null,
+        "founded_year": 2016,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Intégrations Qonto",
+            "Tap to Pay",
+            "Terminaux de paiement",
+            "Liens de paiement",
+            "Virements et prélèvements",
+            "Virements SWIFT"
+        ]
+    },
+    {
+        "company_id": "0b28aa68-154d-4968-a8d8-269c6f0799f9",
+        "company_name": "OneTech",
+        "website_url": "https://onetech-group.com",
+        "logo_url": "https://onetech-group.com/wp-content/uploads/2025/02/logo-onetech-org.png",
+        "linkedin_url": "https://www.linkedin.com/company/onetech-group/?viewAsMember=true",
+        "email": "Contact.onetech@onetech-group.com",
+        "phone": "+216 39 140 000",
+        "address": "16, rue des Entrepreneurs Z.I. Charguia II - 2035 Tunis - Tunisia",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Manufacturing technologies",
+            "Design & Development",
+            "Smart, Scalable & High-Quality Electronic Production",
+            "Integrated Module Manufacturing",
+            "Our Services",
+            "From Design to Mass Production",
+            "Advanced Capabilities"
+        ],
+        "partners": null,
+        "clients": [
+            "Automotive industry"
+        ],
+        "team_members": null,
+        "founded_year": 1976,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Plastic Injection & Moulding",
+            "Cables manufacturing",
+            "Electronics Manufacturing Services",
+            "Wire harnesses",
+            "Assembly Services",
+            "Printed Circuit Boards"
+        ]
+    },
+    {
+        "company_id": "d8aac9b5-6134-422a-a901-e1c87db8ac84",
+        "company_name": "Vermeg",
+        "website_url": "https://www.vermeg.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/vermeg",
+        "email": "communication@vermeg.com",
+        "phone": "+216 71 160 600",
+        "address": "10 Avenue de l'Arche Courbevoie, 92400 Paris",
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Collateral Management",
+            "Post Trade Cash & Securities Settlement & asset Servicing"
+        ],
+        "partners": null,
+        "clients": [
+            "Processing",
+            "KYC requirements to contract issuance"
+        ],
+        "team_members": null,
+        "founded_year": 2025,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Megara",
+            "Colline",
+            "Optimizer",
+            "Soliam",
+            "Solife",
+            "Digital Commercial Agreement",
+            "Group Insurance Member Enrolment",
+            "Individual Health & Protection Insurance",
+            "Money For Life",
+            "Xchanger",
+            "Client Data Collector"
+        ]
+    },
+    {
+        "company_id": "00fe6124-b03f-4769-8aa5-d0aba7654965",
+        "company_name": "Capgemini",
+        "website_url": "https://www.capgemini.com",
+        "logo_url": "https://www.capgemini.com/wp-content/themes/capgemini2025/assets/images/Frog_logo_white.svg",
+        "linkedin_url": "https://www.linkedin.com/company/capgemini",
+        "email": "contact@capgemini.com",
+        "phone": "+33 1 47 54 50 00",
+        "address": "11 rue de Tilsitt, 75017 Paris, France, T. +33 1 47 54 50 00",
+        "region": "Europe | MENA | ...",
+        "country": "Global",
+        "services": [
+            "Explore our services"
+        ],
+        "partners": null,
+        "clients": [
+            "Your location",
+            "Currently in light mode \nSearch\nClose X"
+        ],
+        "team_members": null,
+        "founded_year": 1970,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Artificial Intelligence"
+        ]
+    },
+    {
+        "company_id": "42176fbe-7eac-431f-acb0-13726f587bdf",
+        "company_name": "Accenture",
+        "website_url": "https://www.accenture.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/accenture",
+        "email": "contact@accenture.com",
+        "phone": "+49 89 545 42000",
+        "address": "Werfstrasse 4, 8057 Zürich, Switzerland",
+        "region": "Europe",
+        "country": "Germany",
+        "services": [
+            "Cloud",
+            "Kundenservice",
+            "Cybersicherheit",
+            "Daten und Künstliche Intelligenz",
+            "Digital Engineering and Manufacturing",
+            "Ökosystem-Partner",
+            "Zukunftstechnologie",
+            "Finanzen und Risikomanagement",
+            "Infrastruktur- und Kapitalprojekte",
+            "Lernen",
+            "Managed Services",
+            "Marketing and Experience",
+            "Metaverse",
+            "Vertrieb und Handel",
+            "Strategie",
+            "Supply Chain",
+            "Nachhaltigkeit",
+            "Talente und Organisation",
+            "Technologietransformation"
+        ],
+        "partners": null,
+        "clients": [
+            "Accenture"
+        ],
+        "team_members": null,
+        "founded_year": 1989,
+        "company_size": "500000",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Cloud",
+            "Künstliche Intelligenz"
+        ]
+    },
+    {
+        "company_id": "e050b8ae-4a32-4bee-a39e-2525b0d05f7f",
+        "company_name": "CGI",
+        "website_url": "https://www.cgi.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/cgi",
+        "email": "contact@cgi.com",
+        "phone": "+1 514 841 3100",
+        "address": "1981, rue Laurier, Suite 200, Montréal (Québec) H3A 2H3",
+        "region": "Europe | MENA | ...",
+        "country": "France",
+        "services": [
+            "Keeping you informed"
+        ],
+        "partners": null,
+        "clients": [
+            "CGI"
+        ],
+        "team_members": null,
+        "founded_year": 1976,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Artificial intelligence (AI)",
+            "Cloud & hybrid IT",
+            "Cybersecurity",
+            "Data analytics",
+            "Quantum computing"
+        ]
+    },
+    {
+        "company_id": "9b1165c3-11f9-42dd-8290-738bbe50bee4",
+        "company_name": "Talan",
+        "website_url": "https://www.talan.com",
+        "logo_url": "https://www.talan.com/images/talan-logo.svg",
+        "linkedin_url": "https://www.linkedin.com/company/talan",
+        "email": "contact@talan.com",
+        "phone": "+33 (0)1 40 78 12 34",
+        "address": "TALAN, 16 rue de la Villette, 75010 Paris",
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Équipes multidisciplinaires",
+            "Projets réussis",
+            "Approche personnalisée",
+            "Réputation solide",
+            "Innovation continue"
+        ],
+        "partners": null,
+        "clients": [
+            "Talan",
+            "Livre Blanc - Tout -"
+        ],
+        "team_members": null,
+        "founded_year": 2001,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "IA Générative",
+            "Smart Automation & RPA",
+            "Cybersécurité",
+            "Ecosystème Cloud"
+        ]
+    },
+    {
+        "company_id": "3cc9381e-e829-493a-ba5d-ae1273e40641",
+        "company_name": "Wavestone",
+        "website_url": "https://www.wavestone.com",
+        "logo_url": "https://wavestone.com/wp-content/uploads/2024/05/5034003484e-wavestonecondensedlogo-bluergb.png",
+        "linkedin_url": "https://www.linkedin.com/company/wavestone",
+        "email": "jane.smith@xxx.com",
+        "phone": "0000000000",
+        "address": "Tour Wavestone, 2 rue Kellermann - 95861 ROISSY-EN-FRANCE Cedex",
+        "region": "Europe",
+        "country": null,
+        "services": [
+            "Consulting",
+            "CISO – Chief Information Security Officer",
+            "Operational Resilience Manager",
+            "Risk Manager",
+            "Data Privacy Officer (DPO)",
+            "Data & Application Security",
+            "Cloud & Infrastructure Protection",
+            "Defense & Response",
+            "OT & Product Security"
+        ],
+        "partners": [
+            "20 partenaires non nommés"
+        ],
+        "clients": [
+            "Accor"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Artificial Intelligence & Data",
+            "Cybersecurity",
+            "Industry 5.0 & IoT",
+            "IT Strategy & CTO Advisory",
+            "SAP Consulting"
+        ]
+    },
+    {
+        "company_id": "c5fc9f82-6c66-46b7-b73b-67887c76094d",
+        "company_name": "ALTEN Group",
+        "website_url": "https://www.alten.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/alten",
+        "email": "contact@alten.com",
+        "phone": "+33 (0)1 47 57 70 00",
+        "address": "Alten Group, 16 rue de la Villette, 93290 Tremblay en France",
+        "region": "Europe",
+        "country": "GB",
+        "services": [
+            "Engineering Services",
+            "Mechanic and Materials",
+            "Embedded software",
+            "Application software",
+            "Cybersecurity",
+            "Artificial Intelligence",
+            "Data Management",
+            "Systems Engineering & PDM",
+            "Project Management Office",
+            "QA (Quality Assurance)",
+            "Manufacturing",
+            "Construction & Infrastructure",
+            "Environment, Health and Safety",
+            "Electronics",
+            "IT Services"
+        ],
+        "partners": null,
+        "clients": [
+            "ALTEN Group"
+        ],
+        "team_members": null,
+        "founded_year": 1993,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Mechanic and Materials",
+            "Embedded software",
+            "Application software",
+            "Cybersecurity",
+            "Artificial Intelligence",
+            "Data Management"
+        ]
+    },
+    {
+        "company_id": "a35a3bd2-7f91-42da-8418-ac65d1857781",
+        "company_name": "SQLI",
+        "website_url": "https://www.sqli.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/sqli",
+        "email": "contact@sqlimastering.fr",
+        "phone": "+33 XXX XXX XXX",
+        "address": "12 rue de la République, 75011 Paris",
+        "region": "Europe | MENA | ...",
+        "country": "France",
+        "services": [
+            "Le design UX/UI : la clé de la performance digitale",
+            "Avez-vous un projet ?"
+        ],
+        "partners": [
+            "SGS",
+            "Nestle",
+            "Miele",
+            "L'Oréal",
+            "LVMH",
+            "Carrefour",
+            "Diesel",
+            "ArcelorMittal"
+        ],
+        "clients": [
+            "Puratos",
+            "Dutch Flower Group",
+            "Alstom",
+            "iMSA",
+            "RTE"
+        ],
+        "team_members": null,
+        "founded_year": 1995,
+        "company_size": "2200",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Design UX/UI",
+            "Design Thinking",
+            "Accessibilité numérique",
+            "Interfaces intuitives",
+            "Parcours utilisateurs fluides",
+            "Contenus engageants",
+            "Stratégie digitale",
+            "Recherche utilisateur"
+        ]
+    },
+    {
+        "company_id": "92d76e5e-398b-4012-9bfa-867fd8995d5f",
+        "company_name": "Smile",
+        "website_url": "https://www.smile.eu",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/smile",
+        "email": "nom@domaine.fr",
+        "phone": "06 84 88 55 00",
+        "address": "France",
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "E-commerce",
+            "PIM",
+            "Data & IA",
+            "Digital eXperience"
+        ],
+        "partners": null,
+        "clients": [
+            "Snowleader",
+            "Groupe Somfy",
+            "Lactalis",
+            "Eco-Compteur"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Cloud consulting",
+            "Objets connectés"
+        ]
+    },
+    {
+        "company_id": "599a8b70-2d4b-492b-9fce-d82eb2267360",
+        "company_name": "OCTO TECHNOLOGY",
+        "website_url": "https://www.octo.com",
+        "logo_url": "https://www.octo.com/assets/logo.svg",
+        "linkedin_url": "https://www.linkedin.com/company/octo-technology",
+        "email": "nom@exemple.fr",
+        "phone": "+33 6 66 66 66 66",
+        "address": "34 avenue de l’Opéra, 75002, Paris.Représenté par Olivier Roux, Président d’OCTO Technolo",
+        "region": "Europe | MENA | ...",
+        "country": "France",
+        "services": [
+            "CONSEIL",
+            "STRATÉGIE",
+            "DELIVERY"
+        ],
+        "partners": null,
+        "clients": [
+            "OCTO TECHNOLOGY"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Hubspot",
+            "Orejime"
+        ]
+    }
+]

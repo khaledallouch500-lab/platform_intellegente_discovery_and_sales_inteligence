@@ -1,0 +1,78 @@
+{
+    "company_name": "Proxym",
+    "services": [
+        "Retail Banking",
+        "Corporate Banking",
+        "Microfinance",
+        "Non-Life Insurance",
+        "Life Insurance",
+        "Digital Engagement Platform",
+        "Omnichannel Experience",
+        "Digital Engage",
+        "Digital Branch",
+        "Digital Onboarding",
+        "Digital Lending",
+        "Implementation Services",
+        "Managed Agile Services",
+        "Support Services"
+    ],
+    "clients": [
+        "B4B",
+        "Arab Bank",
+        "Allianz",
+        "BSIC",
+        "ADIB",
+        "AGB",
+        "Star Assurance",
+        "Societe Generale",
+        "QIIB",
+        "OPEC",
+        "GIM"
+    ],
+    "founded_year": 2006,
+    "technologies": null,
+    "company_size": null,
+    "linkedin_url": "https://www.linkedin.com/company/proxym",
+    "logo_url": "https://www.proxym-group.com/wp-content/uploads/2022/04/MicrosoftTeams-image-36-300x71.png",
+    "country": "Tunisia",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": "+216 36 01 50 50",
+    "linkedin": null,
+    "address": null,
+    "scored_navigation": {
+        "about": {
+            "url": "https://www.proxym-group.com/about-us",
+            "text": "Our Story We support our customers to transform their digital ambitions into reality",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.proxym-group.com/contact-us",
+            "text": "How we can help ? Multidisciplinary teams covering all your end-to-end needs",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.proxym-group.com/corporate-banking",
+            "text": "Corporate Banking Deliver banking solution for you business users from SME to corporations",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.proxym-group.com/retail-banking",
+            "text": "Retail Banking Deliver excellence for your banking app for your valued customers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://www.proxym-group.com/request-demo",
+            "text": "Request a demo",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.proxym-group.com",
+    "region": "MENA"
+}

@@ -1,0 +1,106 @@
+{
+    "company_name": "Stripe",
+    "services": [
+        "Accept and optimize payments globally—online and in person",
+        "Flexible solutions for every business model",
+        "Financial infrastructure to grow your revenue",
+        "Get started",
+        "Powering businesses of all sizes",
+        "Reliable, extensible infrastructure for every stack",
+        "Transform your enterprise with agile financial infrastructure",
+        "Payments",
+        "Online payments",
+        "Managed Payments",
+        "Merchant of record solution",
+        "Payment links",
+        "No-code payments",
+        "Checkout",
+        "Prebuilt payment UIs"
+    ],
+    "clients": [
+        "Hertz",
+        "URBN",
+        "Instacart",
+        "Le Monde",
+        "Lovable",
+        "Runway",
+        "Supabase",
+        "Linear",
+        "ElevenLabs",
+        "Browserbase",
+        "Decagon",
+        "Amazon"
+    ],
+    "technologies": [
+        "Payments",
+        "Terminal",
+        "Connect",
+        "Radar",
+        "Stripe Sigma",
+        "Link",
+        "Card issuing program",
+        "Stablecoins and crypto",
+        "Usage meter",
+        "Tokens used in the last 30 days",
+        "Stripe",
+        "API reference",
+        "Libraries and SDKs",
+        "Stripe Apps"
+    ],
+    "founded_year": 2023,
+    "company_size": null,
+    "email": "jane.diaz@stripe.com",
+    "phone": "+1 888 926 2289",
+    "_source_page": "welcome",
+    "linkedin_url": null,
+    "logo_url": null,
+    "address": null,
+    "country": "France",
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_stripe_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_stripe_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_stripe_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_stripe_com_clients.md"
+    ],
+    "team_members": [
+        {
+            "name": "Ned Ryan",
+            "title": "Vice President"
+        }
+    ],
+    "region": "Europe",
+    "scored_navigation": {
+        "services": {
+            "url": "https://stripe.com/professional-services",
+            "text": "View services",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://stripe.com/contact/sales",
+            "text": "Contact sales",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://stripe.com/customers/hertz",
+            "text": "Read the story",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://stripe.com/guides/introduction-to-risk-management",
+            "text": "Read the guide",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://stripe.com/customers/amazon",
+            "text": "",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.stripe.com"
+}

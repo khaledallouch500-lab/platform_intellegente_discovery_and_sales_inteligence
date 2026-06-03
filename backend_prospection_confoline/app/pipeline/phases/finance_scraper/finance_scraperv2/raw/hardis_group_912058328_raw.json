@@ -1,0 +1,273 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/hardis-group-912058328",
+    "scraped_at": "2026-03-31T16:33:29.678586+00:00",
+    "match_score": 60,
+    "match_detail": "nom exact +40",
+    "match_level": "⚠️ Moyen"
+  },
+  "identite": {
+    "company_name_raw": "HARDIS GROUP",
+    "main_bloc_pairs": {
+      "Adresse ": "65 RUE DE LA CROIX, 92000 NANTERRE",
+      "Activité ": "Conseil en systèmes et logiciels informatiques",
+      "Effectif ": "0 salarié",
+      "Création ": "30/03/2022",
+      "Dirigeant ": "Sadou Mustapha"
+    },
+    "siren_raw": "912 058 328",
+    "siret_raw": "912 058 328 00010",
+    "vat_raw": "FR63912058328",
+    "capital_raw": "100,00 €",
+    "legal_form_raw": "SASU, société par actions simplifiée unipersonnelle",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "65 RUE DE LA CROIX, 92000 NANTERRE",
+    "activite_raw": "Conseil en systèmes et logiciels informatiques"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Sadou Mustapha",
+        "Président",
+        "51 ans - 10/1974",
+        "Depuis le 02/04/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/mustapha_sadou_1974-10\"> Sadou Mustapha </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span> 51 ans - 10/1974 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 02/04/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div c"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "HARDIS GROUP"
+      },
+      {
+        "year": "2000",
+        "context": "Activité :"
+      },
+      {
+        "year": "2026",
+        "context": "Création :"
+      },
+      {
+        "year": "2022",
+        "context": "Dirigeant :"
+      },
+      {
+        "year": "2058",
+        "context": "Inscription au RCS :"
+      },
+      {
+        "year": "2022",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2022",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2000",
+        "context": "Voir sur la carte"
+      },
+      {
+        "year": "2022",
+        "context": "Domiciliation :"
+      },
+      {
+        "year": "2022",
+        "context": "Suivre"
+      },
+      {
+        "year": "2022",
+        "context": "Rechercher dans les documents"
+      },
+      {
+        "year": "2000",
+        "context": "Services recommandés pour les SASU"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "65 RUE DE LA CROIX, 92000 NANTERRE"
+        ],
+        [
+          "Activité :",
+          "Conseil en systèmes et logiciels informatiques"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2026)"
+        ],
+        [
+          "Création :",
+          "30/03/2022"
+        ],
+        [
+          "Dirigeant :",
+          "Sadou Mustapha"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "912 058 328"
+        ],
+        [
+          "SIRET (siège) :",
+          "912 058 328 00010"
+        ],
+        [
+          "Forme juridique :",
+          "SASU, société par actions simplifiée unipersonnelle"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR63912058328"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de NANTERRE , le 02/04/2022 )"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 02/04/2022)"
+        ],
+        [
+          "Numéro RCS :",
+          "912 058 328 R.C.S. Nanterre"
+        ],
+        [
+          "Capital social :",
+          "100,00 €"
+        ]
+      ],
+      "row_count": 8
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Conseil en systèmes et logiciels informatiques."
+        ],
+        [
+          "Code NAF ou APE :",
+          "62.02A(Conseil en systèmes et logiciels informatiques)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Programmation, conseil et autres activités informatiques"
+        ],
+        [
+          "Formes d'exercice :",
+          "Commerciale, Libérale non réglementée"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que HARDIS GROUP applique soit différente.:",
+          "Bureaux d'études techniques et sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "65 RUE DE LA CROIX92000 NANTERRE"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Formalités juridiques",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Commissaire aux comptes",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de HARDIS GROUP\nAucune information financière disponible."
+  },
+  "full_text_length": 7377,
+  "full_text_preview": "Société HARDIS GROUP : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nHARDIS GROUP\n912 058 328\n·\nActive\nAdresse :\n65 RUE DE LA CROIX, 92000 NANTERRE\nActivité :\nConseil en systèmes et logiciels informatiques\nEffectif :\n0 salarié\n(donnée 2026)\nCréation :\n30/03/2022\nDirigeant :\nSadou Mustapha\nSuivre cette entreprise\nVoir les statuts\nSolvabilité\nInformations juridiques de HARDIS GROUP\nSIREN :\n912 058 328\nSIRET (siège) :\n912 058 328 00010\nForme juridique :\nSASU, société par actions simplifiée unipersonnelle\nNuméro de TVA :\nFR63912058328\nInscription au RCS :\nINSCRIT\n(au greffe de NANTERRE , le 02/04/2022 )\nInscription au RNE :\nINSCRIT\n(le 02/04/2022)\nNuméro RCS :\n912 058 328 R.C.S. Nanterre\nCap"
+}

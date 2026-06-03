@@ -1,0 +1,91 @@
+{
+    "company_name": "FEEDZAI",
+    "services": [
+        "AML",
+        "Transaction Fraud",
+        "New Account Fraud",
+        "Scam Prevention",
+        "Secure Onboarding",
+        "Watchlist Screening",
+        "RiskOps Platform",
+        "AI for Fraud Prevention and AML",
+        "Feedzai IQ",
+        "Feedzai Orchestration",
+        "fraud prevention and AML",
+        "AML compliance"
+    ],
+    "clients": [
+        "Corecard",
+        "STET",
+        "Wio Bank",
+        "Novobanco Digital Trust",
+        "Unzer",
+        "TBC Bank",
+        "BPI",
+        "Ibercaja",
+        "BTG Pactual",
+        "Banco BV",
+        "Trust Payments",
+        "Credibanco",
+        "PayU",
+        "BigPay",
+        "ANZ Bank"
+    ],
+    "technologies": [
+        "AI",
+        "Feedzai IQ",
+        "Feedzai Orchestration",
+        "RiskOps Platform"
+    ],
+    "founded_year": null,
+    "company_size": null,
+    "linkedin_url": "https://www.linkedin.com/company",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "logo_url": null,
+    "address": null,
+    "country": null,
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_feedzai_com_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_feedzai_com__contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_feedzai_com__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_feedzai_com__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_feedzai_com__clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_feedzai_com__services.md"
+    ],
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.feedzai.com/contact-us",
+            "text": "Contact Us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.feedzai.com/about-us",
+            "text": "Our Story",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.feedzai.com/leadership",
+            "text": "Leadership",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.feedzai.com/customer-stories",
+            "text": "Customer Stories",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.feedzai.com/solutions/ai",
+            "text": "AI",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.feedzai.com"
+}

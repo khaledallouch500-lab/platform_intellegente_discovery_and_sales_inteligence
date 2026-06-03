@@ -1,0 +1,81 @@
+{
+    "company_name": "BRIGHTINSIGHT",
+    "services": [
+        "Disease Management Solution",
+        "Software as a Medical Device (SaMD)",
+        "Data & Insights",
+        "Digital Health Services"
+    ],
+    "clients": [
+        "Sanofi",
+        "CSL Behring",
+        "Slalom",
+        "Bio Merieux",
+        "Customers CSL",
+        "Customers Novo",
+        "Claritas rx",
+        "Rhapsody",
+        "Xealth",
+        "Woebot",
+        "Cooley",
+        "Eclipse",
+        "Flex",
+        "FPT",
+        "General Catalyst"
+    ],
+    "technologies": [
+        "BrightInsight Platform",
+        "Software as a Medical Device (SaMD)"
+    ],
+    "founded_year": null,
+    "company_size": null,
+    "linkedin_url": "https://www.linkedin.com/company/brightinsight-inc",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "logo_url": null,
+    "address": null,
+    "country": null,
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_brightinsight_com_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_brightinsight_com__contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_brightinsight_com__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_brightinsight_com__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_brightinsight_com__services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_brightinsight_com__clients.md"
+    ],
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.brightinsight.com/contact-us",
+            "text": "Contact us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.brightinsight.com/our-story",
+            "text": "Company",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.brightinsight.com/disease-management-solution",
+            "text": "Disease Management Solution",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.brightinsight.com/brightinsight-platform",
+            "text": "Solutions",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.brightinsight.com/customers",
+            "text": "Customers",
+            "score": 1.08,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.brightinsight.com"
+}

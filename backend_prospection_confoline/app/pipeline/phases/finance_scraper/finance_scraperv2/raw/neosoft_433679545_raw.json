@@ -1,0 +1,333 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/neosoft-433679545",
+    "scraped_at": "2026-03-31T16:36:40.434616+00:00",
+    "match_score": 40,
+    "match_detail": "code postal exact (75002) +40",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "NEOSOFT",
+    "main_bloc_pairs": {
+      "Adresse ": "33 RUE VIVIENNE, 75002 PARIS 2",
+      "Activité ": "Conseil en systèmes et logiciels informatiques",
+      "Effectif ": "0 salarié",
+      "Création ": "02/11/2000",
+      "Dirigeant ": "Richard Jean-Claude"
+    },
+    "siren_raw": "433 679 545",
+    "siret_raw": "433 679 545 00031",
+    "vat_raw": "FR54433679545",
+    "capital_raw": "62.02",
+    "legal_form_raw": "SARL, société à responsabilité limitée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "33 RUE VIVIENNE, 75002 PARIS 2",
+    "activite_raw": "Conseil en systèmes et logiciels informatiques"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Richard Jean-Claude",
+        "Liquidateur",
+        "61 ans - 11/1964",
+        "Depuis le 11/12/2000",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jean-claude_richard_1964-11\"> Richard Jean-Claude </a></div><span class=\"qualite\"> Liquidateur </span><div class=\"age-siren\"><span> 61 ans - 11/1964 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 11/12/2000 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</spa"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "NEOSOFT"
+      },
+      {
+        "year": "2014",
+        "context": "Adresse :"
+      },
+      {
+        "year": "2013",
+        "context": "Création :"
+      },
+      {
+        "year": "2000",
+        "context": "Dirigeant :"
+      },
+      {
+        "year": "2014",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2013",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2011",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2013",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2002",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2011",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2000",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2002",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2000",
+        "context": "Suivre"
+      },
+      {
+        "year": "2014",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2011",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2011",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2007",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2002",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2002",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2001",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2000",
+        "context": "Ouvrez et tenez vos registres dématérialisés sur Pappers Services"
+      },
+      {
+        "year": "2014",
+        "context": "RCS de Paris"
+      },
+      {
+        "year": "2011",
+        "context": "Adresse :"
+      },
+      {
+        "year": "2014",
+        "context": "RADIATION"
+      },
+      {
+        "year": "2014",
+        "context": "RCS de Paris"
+      },
+      {
+        "year": "2014",
+        "context": "MODIFICATION"
+      },
+      {
+        "year": "2014",
+        "context": "RCS de Paris"
+      },
+      {
+        "year": "2014",
+        "context": "DÉPÔT DES COMPTES"
+      },
+      {
+        "year": "2014",
+        "context": "RCS de Paris"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "33 RUE VIVIENNE, 75002 PARIS 2"
+        ],
+        [
+          "Activité :",
+          "Conseil en systèmes et logiciels informatiques"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2013)"
+        ],
+        [
+          "Création :",
+          "02/11/2000"
+        ],
+        [
+          "Dirigeant :",
+          "Richard Jean-Claude"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "433 679 545"
+        ],
+        [
+          "SIRET (siège) :",
+          "433 679 545 00031"
+        ],
+        [
+          "Forme juridique :",
+          "SARL, société à responsabilité limitée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR54433679545"
+        ],
+        [
+          "Inscription au RCS :",
+          "RADIÉ(du greffe de PARIS, le 21/02/2014)"
+        ],
+        [
+          "Inscription au RNE :",
+          "RADIÉ(le 31/10/2013)"
+        ],
+        [
+          "Numéro RCS :",
+          "433 679 545 R.C.S. Paris"
+        ],
+        [
+          "Capital social :",
+          "Inconnu"
+        ]
+      ],
+      "row_count": 8
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Code NAF ou APE :",
+          "62.02A(Conseil en systèmes et logiciels informatiques)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Programmation, conseil et autres activités informatiques"
+        ],
+        [
+          "Forme d'exercice :",
+          "Libérale non réglementée"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que NEOSOFT applique soit différente.:",
+          "Bureaux d'études techniques et sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31 Décembre"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "33 RUE VIVIENNE75002 PARIS 2"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de NEOSOFT\nAucune information financière disponible."
+  },
+  "full_text_length": 9130,
+  "full_text_preview": "Société NEOSOFT (433679545) : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nNEOSOFT\n433 679 545\n·\nRadiée depuis le 21/02/2014\nAdresse :\n33 RUE VIVIENNE, 75002 PARIS 2\nActivité :\nConseil en systèmes et logiciels informatiques\nEffectif :\n0 salarié\n(donnée 2013)\nCréation :\n02/11/2000\nDirigeant :\nRichard Jean-Claude\nSuivre cette entreprise\nInformations juridiques de NEOSOFT\nSIREN :\n433 679 545\nSIRET (siège) :\n433 679 545 00031\nForme juridique :\nSARL, société à responsabilité limitée\nNuméro de TVA :\nFR54433679545\nInscription au RCS :\nRADIÉ\n(du greffe de PARIS, le 21/02/2014)\nInscription au RNE :\nRADIÉ\n(le 31/10/2013)\nNuméro RCS :\n433 679 545 R.C.S. Paris\nCapital social :\nInconnu\nAvis situatio"
+}

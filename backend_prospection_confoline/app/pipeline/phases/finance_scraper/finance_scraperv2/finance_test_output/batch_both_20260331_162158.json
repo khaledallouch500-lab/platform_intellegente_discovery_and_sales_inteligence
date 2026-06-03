@@ -1,0 +1,302 @@
+[
+  {
+    "name": "Capgemini",
+    "country": "France",
+    "cas": "Grande ETI française cotée — nom exact simple",
+    "pappers": {
+      "error": "no_results_pappers",
+      "raw_path": null,
+      "match_score": null
+    },
+    "yahoo": {
+      "error": "ImportError: No module named 'yahoo_api'",
+      "symbol": null,
+      "match_score": null
+    }
+  },
+  {
+    "name": "LVMH",
+    "country": "France",
+    "cas": "Groupe luxe — sigle connu, siège Paris",
+    "pappers": {
+      "error": null,
+      "raw_path": "raw\\lvmh_miscellanees_380097881_raw.json",
+      "match_score": 65
+    },
+    "yahoo": {
+      "error": "ImportError: No module named 'yahoo_api'",
+      "symbol": null,
+      "match_score": null
+    }
+  },
+  {
+    "name": "Confoline",
+    "country": "France",
+    "cas": "PME peu connue — nom rare, pas de résultats évidents",
+    "pappers": {
+      "error": null,
+      "raw_path": "raw\\confoline_927688176_raw.json",
+      "match_score": 100
+    },
+    "yahoo": {
+      "error": "ImportError: No module named 'yahoo_api'",
+      "symbol": null,
+      "match_score": null
+    }
+  },
+  {
+    "name": "BNP Paribas",
+    "country": "France",
+    "cas": "Grande banque — nom composé avec espace",
+    "pappers": {
+      "error": null,
+      "raw_path": "raw\\bnp_paribas_developpement_348540592_raw.json",
+      "match_score": 65
+    },
+    "yahoo": {
+      "error": "ImportError: No module named 'yahoo_api'",
+      "symbol": null,
+      "match_score": null
+    }
+  },
+  {
+    "name": "Société Générale",
+    "country": "France",
+    "cas": "Banque — nom avec accent et caractère spécial",
+    "pappers": {
+      "error": null,
+      "raw_path": "raw\\sg_societe_generale_552120222_raw.json",
+      "match_score": 20
+    },
+    "yahoo": {
+      "error": "ImportError: No module named 'yahoo_api'",
+      "symbol": null,
+      "match_score": null
+    }
+  },
+  {
+    "name": "Airbus",
+    "country": "France",
+    "cas": "Industriel — siège en province, pas Paris",
+    "pappers": {
+      "error": null,
+      "raw_path": "raw\\airbus_383474814_raw.json",
+      "match_score": 60
+    },
+    "yahoo": {
+      "error": "ImportError: No module named 'yahoo_api'",
+      "symbol": null,
+      "match_score": null
+    }
+  },
+  {
+    "name": "L'Oréal",
+    "country": "France",
+    "cas": "Nom avec apostrophe et accent — cas orthographe spéciale",
+    "pappers": {
+      "error": null,
+      "raw_path": "raw\\loreal_france_511490856_raw.json",
+      "match_score": 40
+    },
+    "yahoo": {
+      "error": "ImportError: No module named 'yahoo_api'",
+      "symbol": null,
+      "match_score": null
+    }
+  },
+  {
+    "name": "Decathlon",
+    "country": "France",
+    "cas": "Retail — adresse ville complexe avec apostrophe",
+    "pappers": {
+      "error": null,
+      "raw_path": "raw\\decathlon_306138900_raw.json",
+      "match_score": 100
+    },
+    "yahoo": {
+      "error": "ImportError: No module named 'yahoo_api'",
+      "symbol": null,
+      "match_score": null
+    }
+  },
+  {
+    "name": "Veolia Environnement",
+    "country": "France",
+    "cas": "Nom composé — entreprise renommée (ex-Vivendi)",
+    "pappers": {
+      "error": null,
+      "raw_path": "raw\\veolia_environnement_403210032_raw.json",
+      "match_score": 60
+    },
+    "yahoo": {
+      "error": "ImportError: No module named 'yahoo_api'",
+      "symbol": null,
+      "match_score": null
+    }
+  },
+  {
+    "name": "TotalEnergies",
+    "country": "France",
+    "cas": "Nom fusionné récent (ex-Total) — test si Pappers suit les rebranding",
+    "pappers": {
+      "error": null,
+      "raw_path": "raw\\totalenergies_investments_853835239_raw.json",
+      "match_score": 65
+    },
+    "yahoo": {
+      "error": "ImportError: No module named 'yahoo_api'",
+      "symbol": null,
+      "match_score": null
+    }
+  },
+  {
+    "name": "Lactalis",
+    "country": "France",
+    "cas": "ETI non cotée — données financières potentiellement limitées",
+    "pappers": {
+      "error": "no_results_pappers",
+      "raw_path": null,
+      "match_score": null
+    },
+    "yahoo": {
+      "error": "ImportError: No module named 'yahoo_api'",
+      "symbol": null,
+      "match_score": null
+    }
+  },
+  {
+    "name": "Doctolib",
+    "country": "France",
+    "cas": "Startup récente — peu d'historique financier",
+    "pappers": {
+      "error": null,
+      "raw_path": "raw\\doctolib_794598813_raw.json",
+      "match_score": 60
+    },
+    "yahoo": {
+      "error": "ImportError: No module named 'yahoo_api'",
+      "symbol": null,
+      "match_score": null
+    }
+  },
+  {
+    "name": "SAS Institute",
+    "country": "France",
+    "cas": "Filiale française d'un groupe US — matching ambigu",
+    "pappers": {
+      "error": null,
+      "raw_path": "raw\\sas_institute_327957106_raw.json",
+      "match_score": 60
+    },
+    "yahoo": {
+      "error": "ImportError: No module named 'yahoo_api'",
+      "symbol": null,
+      "match_score": null
+    }
+  },
+  {
+    "name": "Orange",
+    "country": "France",
+    "cas": "Nom générique très court — risque de faux positifs",
+    "pappers": {
+      "error": null,
+      "raw_path": "raw\\orange_380129866_raw.json",
+      "match_score": 25
+    },
+    "yahoo": {
+      "error": "ImportError: No module named 'yahoo_api'",
+      "symbol": null,
+      "match_score": null
+    }
+  },
+  {
+    "name": "Bolloré Logistics",
+    "country": "France",
+    "cas": "Filiale d'un groupe — nom composé avec activité",
+    "pappers": {
+      "error": null,
+      "raw_path": "raw\\sdv_dat_bollore_logistics_services_389877523_raw.json",
+      "match_score": 43
+    },
+    "yahoo": {
+      "error": "ImportError: No module named 'yahoo_api'",
+      "symbol": null,
+      "match_score": null
+    }
+  },
+  {
+    "name": "Danone",
+    "country": "France",
+    "cas": "Agroalimentaire coté — données financières riches attendues",
+    "pappers": {
+      "error": null,
+      "raw_path": "raw\\danone_552032534_raw.json",
+      "match_score": 100
+    },
+    "yahoo": {
+      "error": "ImportError: No module named 'yahoo_api'",
+      "symbol": null,
+      "match_score": null
+    }
+  },
+  {
+    "name": "XYZ Conseil",
+    "country": "France",
+    "cas": "Nom fictif générique — test zéro résultat attendu",
+    "pappers": {
+      "error": null,
+      "raw_path": "raw\\xyz_conseil_789991791_raw.json",
+      "match_score": 60
+    },
+    "yahoo": {
+      "error": "ImportError: No module named 'yahoo_api'",
+      "symbol": null,
+      "match_score": null
+    }
+  },
+  {
+    "name": "Schneider Electric",
+    "country": "France",
+    "cas": "Industriel — nom composé, adresse banlieue",
+    "pappers": {
+      "error": null,
+      "raw_path": "raw\\schneider_electric_holding_europe_444578256_raw.json",
+      "match_score": 65
+    },
+    "yahoo": {
+      "error": "ImportError: No module named 'yahoo_api'",
+      "symbol": null,
+      "match_score": null
+    }
+  },
+  {
+    "name": "Groupe Rocher",
+    "country": "France",
+    "cas": "Entreprise familiale non cotée — ville très petite",
+    "pappers": {
+      "error": null,
+      "raw_path": "raw\\groupe_rocher_operations_808528731_raw.json",
+      "match_score": 65
+    },
+    "yahoo": {
+      "error": "ImportError: No module named 'yahoo_api'",
+      "symbol": null,
+      "match_score": null
+    }
+  },
+  {
+    "name": "Michelin",
+    "country": "France",
+    "cas": "Industriel — ville province, nom simple mais homonyme possible",
+    "pappers": {
+      "error": null,
+      "raw_path": "raw\\michelin_842232035_raw.json",
+      "match_score": 60
+    },
+    "yahoo": {
+      "error": "ImportError: No module named 'yahoo_api'",
+      "symbol": null,
+      "match_score": null
+    }
+  }
+]

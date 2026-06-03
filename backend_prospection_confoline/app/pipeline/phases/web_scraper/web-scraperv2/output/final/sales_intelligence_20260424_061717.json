@@ -1,0 +1,28 @@
+[
+    {
+        "company_id": null,
+        "company_name": "NOVATEK",
+        "website_url": "https://www.novatek.com.tn",
+        "logo_url": null,
+        "linkedin_url": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": "Tunisie",
+        "services": null,
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": null
+    }
+]

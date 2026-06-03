@@ -1,0 +1,120 @@
+2026-04-24 05:58:01,750 [INFO] Initialisation du scorer LLM (Ollama)...
+2026-04-24 05:58:01,750 [INFO] Scorer LLM prêt — modèle : llama3.1:8b
+2026-04-24 05:58:01,751 [INFO] Pipeline démarré (Stratégie B) — 1 URL(s)
+2026-04-24 05:58:01,751 [INFO]   HTML welcome → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html
+2026-04-24 05:58:01,751 [INFO]   Markdown     → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md
+2026-04-24 05:58:01,751 [INFO]   JSON final   → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\final
+2026-04-24 05:58:01,752 [INFO] [1/1] https://www.satoripop.com
+2026-04-24 05:58:01,752 [INFO] 
+2026-04-24 05:58:01,752 [INFO] ============================================================
+2026-04-24 05:58:01,752 [INFO] TRAITEMENT : https://www.satoripop.com
+2026-04-24 05:58:01,752 [INFO] ============================================================
+2026-04-24 05:58:01,753 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 05:58:01,753 [INFO] Scrapper 1 → https://www.satoripop.com
+2026-04-24 05:58:01,906 [INFO]   Crawl4AI : https://www.satoripop.com
+2026-04-24 05:58:16,601 [INFO]   Contenu valide (crawl4ai)
+2026-04-24 05:58:16,604 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_satoripop_com.md
+2026-04-24 05:58:16,604 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_satoripop_com.md  [méthode: crawl4ai]
+2026-04-24 05:58:16,604 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-24 05:58:29,342 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_satoripop_com.html
+2026-04-24 05:58:29,512 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-24 05:58:29,535 [INFO]   LLM scorer — 12 liens à classifier (modèle: llama3.1:8b)
+2026-04-24 05:58:29,535 [INFO]   [regex] [services] (score=1.03) https://www.satoripop.com/services/windows-server-sql-server-exchange-and-more
+2026-04-24 05:58:29,535 [INFO]   [regex] [team] (score=1.03) https://www.satoripop.com/services/security-compliance-and-endpoint-management-ems-defender
+2026-04-24 05:58:29,535 [INFO]   [regex] [services] (score=1.03) https://www.satoripop.com/industries/bank
+2026-04-24 05:58:29,535 [INFO]   [regex] [services] (score=1.03) https://www.satoripop.com/industries/insurance
+2026-04-24 05:58:29,535 [INFO]   [regex] [team] (score=1.03) https://www.satoripop.com/industries/startups
+2026-04-24 05:58:29,535 [INFO]   [regex] [about] (score=1.08) https://www.satoripop.com/empowering-your-business-through-ai-augmented-innovation
+2026-04-24 05:58:29,535 [INFO]   [regex] [contact] (score=1.08) https://www.satoripop.com/contact
+2026-04-24 05:58:29,536 [INFO]   [regex] [about] (score=1.08) https://www.satoripop.com/about-us
+2026-04-24 05:58:29,536 [INFO]   [regex] [team] (score=1.08) https://www.satoripop.com/join-our-team
+2026-04-24 05:58:29,536 [INFO]   9 classifiés par regex, 3 envoyés à Ollama
+2026-04-24 05:58:48,254 [INFO]   [llm]   [services] https://www.satoripop.com/industries/retail
+2026-04-24 05:58:48,254 [INFO]   [llm]   [services] https://www.satoripop.com/industries/hospitality
+2026-04-24 05:58:48,254 [INFO]   7 pages sélectionnées (contact=1, autres=6) : ['contact', 'about', 'about', 'team', 'team', 'services', 'services']
+2026-04-24 05:58:48,254 [INFO]   7 pages sélectionnées :
+2026-04-24 05:58:48,254 [INFO]     [contact] score=1.08  https://www.satoripop.com/contact
+2026-04-24 05:58:48,254 [INFO]     [about] score=1.08  https://www.satoripop.com/empowering-your-business-through-ai-augmented-innovation
+2026-04-24 05:58:48,254 [INFO]     [team] score=1.03  https://www.satoripop.com/services/security-compliance-and-endpoint-management-ems-defender
+2026-04-24 05:58:48,254 [INFO]     [services] score=1.03  https://www.satoripop.com/services/windows-server-sql-server-exchange-and-more
+2026-04-24 05:58:48,254 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-04-24 05:58:48,254 [INFO]   ? — 4 pages internes — methode: crawl4ai
+2026-04-24 05:58:48,254 [INFO]   [contact] https://www.satoripop.com/contact
+2026-04-24 05:58:48,258 [INFO]     Crawl4AI contact (networkidle) : https://www.satoripop.com/contact
+2026-04-24 05:58:59,860 [INFO]     Contenu valide (valid)
+2026-04-24 05:58:59,860 [INFO]     Pause 4.6s
+2026-04-24 05:59:04,464 [INFO]   [about] https://www.satoripop.com/empowering-your-business-through-ai-augmented-innovation
+2026-04-24 05:59:04,465 [INFO]     Crawl4AI : https://www.satoripop.com/empowering-your-business-through-ai-augmented-innovation
+2026-04-24 05:59:19,164 [INFO]     Contenu valide (valid)
+2026-04-24 05:59:19,164 [INFO]     Pause 3.9s
+2026-04-24 05:59:23,101 [INFO]   [team] https://www.satoripop.com/services/security-compliance-and-endpoint-management-ems-defender
+2026-04-24 05:59:23,102 [INFO]     Crawl4AI : https://www.satoripop.com/services/security-compliance-and-endpoint-management-ems-defender
+2026-04-24 05:59:39,506 [INFO]     Contenu valide (valid)
+2026-04-24 05:59:39,506 [INFO]     Pause 2.8s
+2026-04-24 05:59:42,300 [INFO]   [services] https://www.satoripop.com/services/windows-server-sql-server-exchange-and-more
+2026-04-24 05:59:42,302 [INFO]     Crawl4AI : https://www.satoripop.com/services/windows-server-sql-server-exchange-and-more
+2026-04-24 05:59:55,457 [INFO]     Contenu valide (valid)
+2026-04-24 05:59:55,457 [INFO]     Pause 4.0s
+2026-04-24 05:59:59,468 [INFO]   4/4 pages scrapees
+2026-04-24 05:59:59,469 [INFO]   [debug] secondary_pages keys: ['contact', 'about', 'team', 'services']
+2026-04-24 05:59:59,469 [INFO]   [debug] internal_urls keys: ['contact', 'about', 'team', 'services']
+2026-04-24 05:59:59,469 [INFO]   OK : 4/4 pages scrapées
+2026-04-24 05:59:59,472 [INFO]   Sauvegardé : www_satoripop_com_contact.md
+2026-04-24 05:59:59,475 [INFO]   Sauvegardé : www_satoripop_com_about.md
+2026-04-24 05:59:59,478 [INFO]   Sauvegardé : www_satoripop_com_team.md
+2026-04-24 05:59:59,479 [INFO]   Sauvegardé : www_satoripop_com_services.md
+2026-04-24 05:59:59,479 [INFO]   Scraping terminé : 5 fichier(s) markdown
+2026-04-24 05:59:59,482 [INFO] EXTRACTION — Phase unique (regex + Ollama + validation)
+2026-04-24 05:59:59,482 [INFO]   [extract] Page [welcome] : www_satoripop_com.md
+2026-04-24 05:59:59,644 [INFO]     [regex] email=None | phone=None
+2026-04-24 05:59:59,644 [INFO]     [Ollama] appel sur 43996 chars...
+2026-04-24 06:00:36,612 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'founded_year', 'technologies', 'company_size']
+2026-04-24 06:00:36,613 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:00:36,617 [INFO]     [extract] company_name=None | services=10 | clients=0
+2026-04-24 06:00:36,617 [INFO]   [extract] Page [contact] : www_satoripop_com_contact.md
+2026-04-24 06:00:36,695 [INFO]     [regex] email=None | phone=None
+2026-04-24 06:00:36,695 [INFO]     [Ollama] appel sur 25973 chars...
+2026-04-24 06:01:32,335 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'founded_year', 'technologies', 'company_size']
+2026-04-24 06:01:32,335 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:01:32,339 [WARNING]   [validate] HALLUCINATION détectée — 'technologies' item 'AWS' absent → supprimé
+2026-04-24 06:01:32,339 [WARNING]   [validate] HALLUCINATION détectée — 'technologies' item 'Java' absent → supprimé
+2026-04-24 06:01:32,340 [WARNING]   [validate] HALLUCINATION détectée — 'technologies' item 'Kubernetes' absent → supprimé
+2026-04-24 06:01:32,340 [WARNING]   [validate] HALLUCINATION détectée — 'technologies' item 'Python' absent → supprimé
+2026-04-24 06:01:32,340 [WARNING]   [validate] HALLUCINATION détectée — 'technologies' item 'SAP' absent → supprimé
+2026-04-24 06:01:32,340 [WARNING]   [validate] HALLUCINATION détectée — 'technologies' item 'Salesforce' absent → supprimé
+2026-04-24 06:01:32,340 [WARNING]   [validate] HALLUCINATION détectée — 'technologies' item 'Megara' absent → supprimé
+2026-04-24 06:01:32,340 [INFO]     [extract] company_name=None | services=21 | clients=0
+2026-04-24 06:01:32,340 [INFO]   [extract] Page [about] : www_satoripop_com_about.md
+2026-04-24 06:01:32,495 [INFO]     [regex] email=None | phone=None
+2026-04-24 06:01:32,495 [INFO]     [Ollama] appel sur 34978 chars...
+2026-04-24 06:01:53,639 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'founded_year', 'technologies', 'company_size']
+2026-04-24 06:01:53,640 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:01:53,641 [INFO]     [extract] company_name=None | services=7 | clients=0
+2026-04-24 06:01:53,641 [INFO]   [extract] Page [team] : www_satoripop_com_team.md
+2026-04-24 06:01:53,768 [INFO]     [regex] email=None | phone=None
+2026-04-24 06:01:53,768 [INFO]     [Ollama] appel sur 37694 chars...
+2026-04-24 06:02:23,203 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:02:23,203 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:02:23,207 [INFO]     [extract] company_name=None | services=7 | clients=0
+2026-04-24 06:02:23,207 [INFO]   [extract] Page [services] : www_satoripop_com_services.md
+2026-04-24 06:02:23,324 [INFO]     [regex] email=None | phone=None
+2026-04-24 06:02:23,324 [INFO]     [Ollama] appel sur 35555 chars...
+2026-04-24 06:02:51,988 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:02:51,989 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:02:51,992 [WARNING]   [validate] HALLUCINATION détectée — 'technologies' item 'AI Machine Learning Solutions' absent → supprimé
+2026-04-24 06:02:51,993 [INFO]     [extract] company_name=None | services=7 | clients=0
+2026-04-24 06:02:51,993 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-04-24 06:02:51,993 [INFO]   [fallback] company_name depuis URL : SATORIPOP
+2026-04-24 06:02:51,997 [INFO]   [country] détecté via TLD/texte → Tunisie
+2026-04-24 06:02:51,998 [INFO]   Extraction OK : company_name=SATORIPOP
+2026-04-24 06:02:51,999 [WARNING]   [post-processing] champs vides : ['email', 'phone', 'address']
+2026-04-24 06:02:51,999 [INFO]   ✅ SUCCÈS : https://www.satoripop.com
+2026-04-24 06:02:52,001 [INFO] Dataset final : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\final\sales_intelligence_20260424_060252.json
+2026-04-24 06:02:52,001 [INFO] 
+2026-04-24 06:02:52,001 [INFO] ============================================================
+2026-04-24 06:02:52,001 [INFO] PIPELINE TERMINÉ — Stratégie B
+2026-04-24 06:02:52,002 [INFO] Succès  : 1/1
+2026-04-24 06:02:52,002 [INFO] Échecs  : 0
+2026-04-24 06:02:52,002 [INFO] Skipped : 0
+2026-04-24 06:02:52,002 [INFO] HTML sauvegardés dans : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html
+2026-04-24 06:02:52,002 [INFO] ============================================================

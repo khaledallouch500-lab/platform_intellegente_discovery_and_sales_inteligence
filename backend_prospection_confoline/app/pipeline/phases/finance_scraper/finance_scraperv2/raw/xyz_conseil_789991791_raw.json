@@ -1,0 +1,245 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/xyz-conseil-789991791",
+    "scraped_at": "2026-03-31T17:25:47.852589+00:00",
+    "match_score": 60,
+    "match_detail": "nom exact +40",
+    "match_level": "⚠️ Moyen"
+  },
+  "identite": {
+    "company_name_raw": "XYZ CONSEIL",
+    "main_bloc_pairs": {
+      "Adresse ": "15 RUE DE CHATEAUDUN, 75009 PARIS 9",
+      "Activité ": "Ingénierie, études techniques",
+      "Effectif ": "0 salarié",
+      "Création ": "02/01/2013"
+    },
+    "siren_raw": "789 991 791",
+    "siret_raw": "789 991 791 00011",
+    "vat_raw": "FR90789991791",
+    "capital_raw": "71.12",
+    "legal_form_raw": "SARL, société à responsabilité limitée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "15 RUE DE CHATEAUDUN, 75009 PARIS 9",
+    "activite_raw": "Ingénierie, études techniques"
+  },
+  "dirigeants": [],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "XYZ CONSEIL"
+      },
+      {
+        "year": "2014",
+        "context": "Adresse :"
+      },
+      {
+        "year": "2014",
+        "context": "Création :"
+      },
+      {
+        "year": "2013",
+        "context": "Suivre cette entreprise"
+      },
+      {
+        "year": "2014",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2014",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2013",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2014",
+        "context": "Nom commercial :"
+      },
+      {
+        "year": "2014",
+        "context": "Ouvrez et tenez vos registres dématérialisés sur Pappers Services"
+      },
+      {
+        "year": "2014",
+        "context": "RCS de Paris"
+      },
+      {
+        "year": "2014",
+        "context": "Cartographie de XYZ CONSEIL"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "15 RUE DE CHATEAUDUN, 75009 PARIS 9"
+        ],
+        [
+          "Activité :",
+          "Ingénierie, études techniques"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2014)"
+        ],
+        [
+          "Création :",
+          "02/01/2013"
+        ]
+      ],
+      "row_count": 4
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "789 991 791"
+        ],
+        [
+          "SIRET (siège) :",
+          "789 991 791 00011"
+        ],
+        [
+          "Forme juridique :",
+          "SARL, société à responsabilité limitée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR90789991791"
+        ],
+        [
+          "Inscription au RCS :",
+          "RADIÉ(du greffe de PARIS, le 30/09/2014)"
+        ],
+        [
+          "Inscription au RNE :",
+          "RADIÉ(le 12/09/2014)"
+        ],
+        [
+          "Numéro RCS :",
+          "789 991 791 R.C.S. Paris"
+        ],
+        [
+          "Capital social :",
+          "Inconnu"
+        ]
+      ],
+      "row_count": 8
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Code NAF ou APE :",
+          "71.12B(Ingénierie, études techniques)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités d'architecture et d'ingénierie ; activités de contrôle et analyses techniques"
+        ],
+        [
+          "Forme d'exercice :",
+          "Libérale non réglementée"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que XYZ CONSEIL applique soit différente.:",
+          "Bureaux d'études techniques et sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31 Décembre"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "15 RUE DE CHATEAUDUN75009 PARIS 9"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de XYZ CONSEIL\nAucune information financière disponible."
+  },
+  "full_text_length": 6759,
+  "full_text_preview": "Société XYZ CONSEIL : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nXYZ CONSEIL\n789 991 791\n·\nRadiée depuis le 30/09/2014\nAdresse :\n15 RUE DE CHATEAUDUN, 75009 PARIS 9\nActivité :\nIngénierie, études techniques\nEffectif :\n0 salarié\n(donnée 2014)\nCréation :\n02/01/2013\nSuivre cette entreprise\nInformations juridiques de XYZ CONSEIL\nSIREN :\n789 991 791\nSIRET (siège) :\n789 991 791 00011\nForme juridique :\nSARL, société à responsabilité limitée\nNuméro de TVA :\nFR90789991791\nInscription au RCS :\nRADIÉ\n(du greffe de PARIS, le 30/09/2014)\nInscription au RNE :\nRADIÉ\n(le 12/09/2014)\nNuméro RCS :\n789 991 791 R.C.S. Paris\nCapital social :\nInconnu\nAvis situation SIRENE\nExtrait INPI\nActivité de XYZ CONSEI"
+}

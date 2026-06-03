@@ -1,0 +1,163 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\pennylane_880265921_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-04-27T05:32:59.610456+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/pennylane-880265921",
+      "scraped_at": "2026-04-27T05:32:59.318443+00:00",
+      "match_score": 60,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "PENNYLANE",
+      "siren": "880265921",
+      "siret": "88026592100044",
+      "vat_number": "FR32880265921",
+      "naf_code": "9500W",
+      "legal_form": "SAS, société par actions simplifiée",
+      "capital_raw": "241 111,90 €"
+    },
+    "localisation": {
+      "adresse_raw": "2 RUE JULES LEFEBVRE, 75009 PARIS",
+      "code_postal": "75009",
+      "ville": "PARIS",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Programmation informatique",
+      "naf_code": "9500W",
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "Entre 250 et 499 salariés",
+      "min": 499,
+      "max": 499,
+      "label": "ETI"
+    },
+    "dirigeants": [
+      {
+        "nom": "Waller Arthur",
+        "titre": "Président",
+        "age": 36,
+        "naissance": "01/2020",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "Besnard Tancrede",
+        "titre": "Directeur général",
+        "age": 38,
+        "naissance": "01/2020",
+        "is_pdg": false,
+        "is_dg": true
+      },
+      {
+        "nom": "Blossier Felix",
+        "titre": "Directeur général",
+        "age": 36,
+        "naissance": "01/2020",
+        "is_pdg": false,
+        "is_dg": true
+      },
+      {
+        "nom": "De Metz Quentin",
+        "titre": "Directeur général",
+        "age": 36,
+        "naissance": "01/2020",
+        "is_pdg": false,
+        "is_dg": true
+      },
+      {
+        "nom": "BILLY",
+        "titre": "Président",
+        "age": null,
+        "naissance": "9131",
+        "is_pdg": false,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "html_table",
+      "annees_disponibles": [
+        "2022",
+        "2021",
+        "2020"
+      ],
+      "historique": {
+        "2022": {
+          "ca": {
+            "value": 3920000,
+            "unit": "EUR",
+            "raw": "3,92M"
+          },
+          "ebitda": {
+            "value": -19200000,
+            "unit": "EUR",
+            "raw": "-19,2M"
+          },
+          "dettes_financieres": {
+            "value": 200000,
+            "unit": "EUR",
+            "raw": "200K"
+          },
+          "capitaux_propres": {
+            "value": 57700000,
+            "unit": "EUR",
+            "raw": "57,7M"
+          }
+        },
+        "2021": {
+          "ca": {
+            "value": 1530000,
+            "unit": "EUR",
+            "raw": "1,53M"
+          },
+          "ebitda": {
+            "value": -5930000,
+            "unit": "EUR",
+            "raw": "-5,93M"
+          },
+          "dettes_financieres": {
+            "value": 200000,
+            "unit": "EUR",
+            "raw": "200K"
+          },
+          "capitaux_propres": {
+            "value": 26700000,
+            "unit": "EUR",
+            "raw": "26,7M"
+          }
+        },
+        "2020": {
+          "ca": {
+            "value": 133000,
+            "unit": "EUR",
+            "raw": "133K"
+          },
+          "ebitda": {
+            "value": -191000,
+            "unit": "EUR",
+            "raw": "-191K"
+          },
+          "dettes_financieres": {
+            "value": 200000,
+            "unit": "EUR",
+            "raw": "200K"
+          },
+          "capitaux_propres": {
+            "value": 18100000,
+            "unit": "EUR",
+            "raw": "18,1M"
+          }
+        }
+      },
+      "derniere_annee": "2022",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 15.1
+}

@@ -1,0 +1,588 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/kami-by-coexya-817506652",
+    "scraped_at": "2026-03-31T16:28:56.052291+00:00",
+    "match_score": 0,
+    "match_detail": "",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "KAMI BY COEXYA(SWORD KAMI)",
+    "main_bloc_pairs": {
+      "Adresse ": "9 AV CHARLES DE GAULLE, 69370 SAINT DIDIER AU MONT D'OR",
+      "Activité ": "Programmation informatique",
+      "Effectif ": "0 salarié",
+      "Création ": "01/01/2016",
+      "Dirigeant ": "Coexya Group"
+    },
+    "siren_raw": "817 506 652",
+    "siret_raw": "817 506 652 00012",
+    "vat_raw": "FR01817506652",
+    "capital_raw": "50 000,00 €",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "9 AV CHARLES DE GAULLE, 69370 SAINT DIDIER AU MONT D'OR",
+    "activite_raw": "Programmation informatique"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Coexya Group",
+        "Président",
+        "SIREN :",
+        "881592265",
+        "Depuis le 29/09/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"coexya-group-881592265\"> Coexya Group </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span>SIREN : <a href=\"coexya-group-881592265\">881592265</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 29/09/2020 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>S"
+    },
+    {
+      "parts_raw": [
+        "DELOITTE & ASSOCIES",
+        "Ancien commissaire aux comptes titulaire",
+        "SIREN :",
+        "572028041",
+        "Du 31/03/2017 au 01/04/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"deloitte-associes-572028041\"> DELOITTE &amp; ASSOCIES </a></div><span class=\"qualite\"> Ancien commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"deloitte-associes-572028041\">572028041</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 31/03/2017 au 01/04/2022 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"fa"
+    },
+    {
+      "parts_raw": [
+        "BEAS",
+        "Ancien commissaire aux comptes suppléant",
+        "SIREN :",
+        "315172445",
+        "Du 31/03/2017 au 01/04/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"beas-315172445\"> BEAS </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"beas-315172445\">315172445</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 31/03/2017 au 01/04/2022 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-t"
+    },
+    {
+      "parts_raw": [
+        "LE CALVE Philippe",
+        "Ancien président",
+        "61 ans - 12/1964",
+        "Du 12/12/2018 au 21/11/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/philippe_le calve_1964-12\"> LE CALVE Philippe </a></div><span class=\"qualite\"> Ancien président </span><div class=\"age-siren\"><span> 61 ans - 12/1964 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 12/12/2018 au 21/11/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><s"
+    },
+    {
+      "parts_raw": [
+        "BEZZAI Farid",
+        "Ancien président",
+        "51 ans - 10/1974",
+        "Du 31/03/2017 au 12/12/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/farid_bezzai_1974-10\"> BEZZAI Farid </a></div><span class=\"qualite\"> Ancien président </span><div class=\"age-siren\"><span> 51 ans - 10/1974 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 31/03/2017 au 12/12/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n102K",
+      "CA)\n116",
+      "CA)\n182",
+      "CA)\n-65,9",
+      "CA (j)\n0",
+      "CA (%)\n56,7",
+      "CA (%)\n68,4",
+      "CA (%)\n0"
+    ],
+    "resultat_lines": [
+      "Résultat net\nPerformance",
+      "Résultat net (€)\n23,8K",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n69,5K",
+      "EBITDA (%)\n68,4",
+      "EBITDA)\n-0,1"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n73,8K",
+      "fonds propres (%)\n32,3"
+    ],
+    "dettes_lines": [
+      "endettement (Gearing)\n-0,1"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "KAMI BY COEXYA"
+      },
+      {
+        "year": "2022",
+        "context": "Adresse :"
+      },
+      {
+        "year": "2022",
+        "context": "Création :"
+      },
+      {
+        "year": "2016",
+        "context": "Dirigeant :"
+      },
+      {
+        "year": "2022",
+        "context": "Voir 2 observations du greffe"
+      },
+      {
+        "year": "2022",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2016",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2022",
+        "context": "Nom commercial :"
+      },
+      {
+        "year": "2019",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2022",
+        "context": "Nom commercial :"
+      },
+      {
+        "year": "2016",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2019",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2016",
+        "context": "Chiffre d'affaires (€)"
+      },
+      {
+        "year": "2016",
+        "context": "Taux de marge brute (%)"
+      },
+      {
+        "year": "2016",
+        "context": "BFR (€)"
+      },
+      {
+        "year": "2016",
+        "context": "Capacité d'autofinancement (€)"
+      },
+      {
+        "year": "2016",
+        "context": "État des dettes à 1 an au plus (€)"
+      },
+      {
+        "year": "2016",
+        "context": "Marge nette (%)"
+      },
+      {
+        "year": "2016",
+        "context": "Salaires / CA (%)"
+      },
+      {
+        "year": "2020",
+        "context": "Suivre"
+      },
+      {
+        "year": "2028",
+        "context": "Du 31/03/2017 au 01/04/2022"
+      },
+      {
+        "year": "2017",
+        "context": "Suivre"
+      },
+      {
+        "year": "2018",
+        "context": "Suivre"
+      },
+      {
+        "year": "2017",
+        "context": "Suivre"
+      },
+      {
+        "year": "2022",
+        "context": "Extrait de décision(s) de l'actionnaire unique"
+      },
+      {
+        "year": "2022",
+        "context": "Décision(s) de l'associé unique"
+      },
+      {
+        "year": "2021",
+        "context": "Décision(s) de l'associé unique"
+      },
+      {
+        "year": "2020",
+        "context": "Procès-verbal d'assemblée générale extraordinaire"
+      },
+      {
+        "year": "2018",
+        "context": "Procès-verbal d'assemblée générale mixte"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "9 AV CHARLES DE GAULLE, 69370 SAINT DIDIER AU MONT D'OR"
+        ],
+        [
+          "Activité :",
+          "Programmation informatique"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2022)"
+        ],
+        [
+          "Création :",
+          "01/01/2016"
+        ],
+        [
+          "Dirigeant :",
+          "Coexya Group"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "817 506 652"
+        ],
+        [
+          "SIRET (siège) :",
+          "817 506 652 00012"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR01817506652"
+        ],
+        [
+          "Inscription au RCS :",
+          "RADIÉ(du greffe de LYON, le 15/07/2022)"
+        ],
+        [
+          "",
+          "Voir 2 observations du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "RADIÉ(le 15/07/2022)"
+        ],
+        [
+          "Numéro RCS :",
+          "817 506 652 R.C.S. Lyon"
+        ],
+        [
+          "Capital social :",
+          "50 000,00 €"
+        ]
+      ],
+      "row_count": 9
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "La conception, la fabrication, la distribution et la commercialisation de produits informatiques, l'intégration, le conseil et la formation relatifs auxdits produits"
+        ],
+        [
+          "Code NAF ou APE :",
+          "62.01Z(Programmation informatique)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Programmation, conseil et autres activités informatiques"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que KAMI BY COEXYA applique soit différente.:",
+          "Bureaux d'études techniques et sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31 Décembre"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2016"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "102K"
+        ],
+        [
+          "Marge brute (€)",
+          "102K"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "69,5K"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "35,7K"
+        ],
+        [
+          "Résultat net (€)",
+          "23,8K"
+        ],
+        [
+          "Croissance",
+          "2016"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "100"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "68,4"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "35,1"
+        ],
+        [
+          "Gestion BFR",
+          "2016"
+        ],
+        [
+          "BFR (€)",
+          "32,3K"
+        ],
+        [
+          "BFR exploitation (€)",
+          "50,6K"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-18,4K"
+        ],
+        [
+          "BFR (j de CA)",
+          "116"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "182"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-65,9"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "272"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "286"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "0"
+        ],
+        [
+          "Autonomie financière",
+          "2016"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "57,6K"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "56,7"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "38,2K"
+        ],
+        [
+          "Couverture du BFR",
+          "1,2"
+        ],
+        [
+          "Trésorerie (€)",
+          "5,97K"
+        ],
+        [
+          "Capacité de remboursement",
+          "-0,1"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "-0,1"
+        ],
+        [
+          "Autonomie financière (%)",
+          "59,8"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "-0,1"
+        ],
+        [
+          "Solvabilité",
+          "2016"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "49,7K"
+        ],
+        [
+          "Liquidité générale",
+          "1,8"
+        ],
+        [
+          "Couverture des dettes",
+          "-6"
+        ],
+        [
+          "Fonds propres (€)",
+          "73,8K"
+        ],
+        [
+          "Rentabilité",
+          "2016"
+        ],
+        [
+          "Marge nette (%)",
+          "23,4"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "32,3"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "19,3"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "69,5K"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "68,4"
+        ],
+        [
+          "Structure d'activité",
+          "2016"
+        ],
+        [
+          "Salaires / CA (%)",
+          "0"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "0"
+        ]
+      ],
+      "row_count": 44
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "9 AV CHARLES DE GAULLE69370 SAINT DIDIER AU MONT D'OR"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nPerformance\n2016\nChiffre d'affaires (€)\n102K\nMarge brute (€)\n102K\nEBITDA - EBE (€)\n69,5K\nRésultat d'exploitation (€)\n35,7K\nRésultat net (€)\n23,8K\nCroissance\n2016\nTaux de marge brute (%)\n100\nTaux de marge d'EBITDA (%)\n68,4\nTaux de marge opérationnelle (%)\n35,1\nGestion BFR\n2016\nBFR (€)\n32,3K\nBFR exploitation (€)\n50,6K\nBFR hors exploitation (€)\n-18,4K\nBFR (j de CA)\n116\nBFR exploitation (j de CA)\n182\nBFR hors exploitation (j de CA)\n-65,9\nDélai de paiement clients (j)\n272\nDélai de paiement fournisseurs (j)\n286\nRatio des stocks / CA (j)\n0\nAutonomie financière\n2016\nCapacité d'autofinancement (€)\n57,6K\nCapacité d'autofinancement / CA (%)\n56,7\nFonds de roulement net global (€)\n38,2K\nCouverture du BFR\n1,2\nTrésorerie (€)\n5,97K\nCapacité de remboursement\n-0,1\nRatio d'endettement (Gearing)\n-0,1\nAutonomie financière (%)\n59,8\nTaux de levier (DFN/EBITDA)\n-0,1\nSolvabilité\n2016\nÉtat des dettes à 1 an au plus (€)\n49,7K\nLiquidité générale\n1,8\nCouverture des dettes\n-6\nFonds propres (€)\n73,8K\nRentabilité\n2016\nMarge nette (%)\n23,4\nRentabilité sur fonds propres (%)\n32,3\nRentabilité économique (%)\n19,3\nValeur ajoutée (€)\n69,5K\nValeur ajoutée / CA (%)\n68,4\nStructure d'activité\n2016\nSalaires / CA (%)\n0\nChiffre d'affaires à l'export (€)\n0"
+    ],
+    "id_finances": "Finances de KAMI BY COEXYA\nChiffre d'affaires\nRésultat net\nPerformance\n2016\nChiffre d'affaires (€)\n102K\nMarge brute (€)\n102K\nEBITDA - EBE (€)\n69,5K\nRésultat d'exploitation (€)\n35,7K\nRésultat net (€)\n23,8K\nCroissance\n2016\nTaux de marge brute (%)\n100\nTaux de marge d'EBITDA (%)\n68,4\nTaux de marge opérationnelle (%)\n35,1\nGestion BFR\n2016\nBFR (€)\n32,3K\nBFR exploitation (€)\n50,6K\nBFR hors exploitation (€)\n-18,4K\nBFR (j de CA)\n116\nBFR exploitation (j de CA)\n182\nBFR hors exploitation (j de CA)\n-65,9\nDélai de paiement clients (j)\n272\nDélai de paiement fournisseurs (j)\n286\nRatio des stocks / CA (j)\n0\nAutonomie financière\n2016\nCapacité d'autofinancement (€)\n57,6K\nCapacité d'autofinancement / CA (%)\n56,7\nFonds de roulement net global (€)\n38,2K\nCouverture du BFR\n1,2\nTrésorerie (€)\n5,97K\nCapacité de remboursement\n-0,1\nRatio d'endettement (Gearing)\n-0,1\nAutonomie financière (%)\n59,8\nTaux de levier (DFN/EBITDA)\n-0,1\nSolvabilité\n2016\nÉtat des dettes à 1 an au plus (€)\n49,7K\nLiquidité générale\n1,8\nCouverture des dettes\n-6\nFonds propres (€)\n73,8K\nRentabilité\n2016\nMarge nette (%)\n23,4\nRentabilité sur fonds propres (%)\n32,3\nRentabilité économique (%)\n19,3\nValeur ajoutée (€)\n69,5K\nValeur ajoutée / CA (%)\n68,4\nStructure d'activité\n2016\nSalaires / CA (%)\n0\nChiffre d'affaires à l'export (€)\n0"
+  },
+  "full_text_length": 18989,
+  "full_text_preview": "Société KAMI BY COEXYA : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos différentes solutions selon vos besoins\nDécouvrez les autres services Pappers\nFormalités d’entreprise\nAnnonces légales, création d'entreprise, registres dématérialisés\nPappers Services\nL'actualité institutionnelle\nTextes de lois, amendements, questions et députés\nPappers Politique\nVotre\nveille juridique\nConsultez la jurisprudence et activez une veille personnalisée\nPappers Justice\nToute la donnée immobilière\nProspectez et détecter des opportunités immobilières\nPappers Immobilier\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nKAMI BY COEXYA\n(SWORD KAMI)\n817 506 652\n·\nRadiée depuis le 15/07/2022\nAdresse :\n9 AV CHARLES DE GAULLE, 69370 SAINT DIDIER AU MONT D'OR\nA"
+}

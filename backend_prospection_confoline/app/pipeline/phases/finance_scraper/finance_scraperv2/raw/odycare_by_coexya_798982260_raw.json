@@ -1,0 +1,535 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/odycare-by-coexya-798982260",
+    "scraped_at": "2026-03-31T16:35:54.218851+00:00",
+    "match_score": 25,
+    "match_detail": "nom partiel +25",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "ODYCARE BY COEXYA",
+    "main_bloc_pairs": {
+      "Adresse ": "9 AV CHARLES DE GAULLE, 69370 SAINT-DIDIER-AU-MONT-D OR",
+      "Activité ": "Programmation informatique",
+      "Effectif ": "Entre 20 et 49 salariés",
+      "Création ": "29/11/2013",
+      "Dirigeants ": "Le Calve Philippe"
+    },
+    "siren_raw": "798 982 260",
+    "siret_raw": "798 982 260 00019",
+    "vat_raw": "FR65798982260",
+    "capital_raw": "50 000,00 €",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Entre 20 et 49 salariés",
+    "adresse_raw": "9 AV CHARLES DE GAULLE, 69370 SAINT-DIDIER-AU-MONT-D OR",
+    "activite_raw": "Programmation informatique"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Le Calve Philippe",
+        "Directeur général",
+        "61 ans - 12/1964",
+        "Depuis le 15/12/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/philippe_le calve_1964-12\"> Le Calve Philippe </a></div><span class=\"qualite\"> Directeur général </span><div class=\"age-siren\"><span> 61 ans - 12/1964 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 15/12/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</s"
+    },
+    {
+      "parts_raw": [
+        "Coexya Group",
+        "Président",
+        "Depuis le 29/09/2020"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"#\"> Coexya Group </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 29/09/2020 </span></span></li>"
+    },
+    {
+      "parts_raw": [
+        "DELOITTE & ASSOCIES",
+        "Commissaire aux comptes titulaire",
+        "Depuis le 22/03/2017"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"#\"> DELOITTE &amp; ASSOCIES </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 22/03/2017 </span></span></li>"
+    },
+    {
+      "parts_raw": [
+        "Coexya Group",
+        "Ancien président",
+        "SIREN :",
+        "881592265",
+        "Du 29/09/2020 au 13/01/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"coexya-group-881592265\"> Coexya Group </a></div><span class=\"qualite\"> Ancien président </span><div class=\"age-siren\"><span>SIREN : <a href=\"coexya-group-881592265\">881592265</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 29/09/2020 au 13/01/2024 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-t"
+    },
+    {
+      "parts_raw": [
+        "DELOITTE & ASSOCIES",
+        "Ancien commissaire aux comptes titulaire",
+        "SIREN :",
+        "572028041",
+        "Du 22/03/2017 au 15/04/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"deloitte-associes-572028041\"> DELOITTE &amp; ASSOCIES </a></div><span class=\"qualite\"> Ancien commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"deloitte-associes-572028041\">572028041</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/03/2017 au 15/04/2020 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"fa"
+    },
+    {
+      "parts_raw": [
+        "BEAS",
+        "Ancien commissaire aux comptes suppléant",
+        "SIREN :",
+        "315172445",
+        "Du 22/03/2017 au 15/04/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"beas-315172445\"> BEAS </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"beas-315172445\">315172445</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/03/2017 au 15/04/2020 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-t"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "Résultat net\nEffectif",
+      "Résultat net (€)\n258K",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n313K"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n0",
+      "endettement (Gearing)\n-0,1"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "ODYCARE BY COEXYA"
+      },
+      {
+        "year": "2024",
+        "context": "Adresse :"
+      },
+      {
+        "year": "2022",
+        "context": "Création :"
+      },
+      {
+        "year": "2013",
+        "context": "Dirigeants :"
+      },
+      {
+        "year": "2024",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2024",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2013",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2024",
+        "context": "Finances de ODYCARE BY COEXYA"
+      },
+      {
+        "year": "2023",
+        "context": "2022"
+      },
+      {
+        "year": "2021",
+        "context": "2020"
+      },
+      {
+        "year": "2023",
+        "context": "2022"
+      },
+      {
+        "year": "2021",
+        "context": "2020"
+      },
+      {
+        "year": "2023",
+        "context": "2022"
+      },
+      {
+        "year": "2021",
+        "context": "2020"
+      },
+      {
+        "year": "2023",
+        "context": "2022"
+      },
+      {
+        "year": "2021",
+        "context": "2020"
+      },
+      {
+        "year": "2020",
+        "context": "Suivre"
+      },
+      {
+        "year": "2020",
+        "context": "DELOITTE & ASSOCIES"
+      },
+      {
+        "year": "2017",
+        "context": "Anciens dirigeants"
+      },
+      {
+        "year": "2020",
+        "context": "Suivre"
+      },
+      {
+        "year": "2028",
+        "context": "Du 22/03/2017 au 15/04/2020"
+      },
+      {
+        "year": "2017",
+        "context": "Suivre"
+      },
+      {
+        "year": "2021",
+        "context": "Décision(s) de l'associé unique"
+      },
+      {
+        "year": "2021",
+        "context": "Décision(s) de l'associé unique"
+      },
+      {
+        "year": "2020",
+        "context": "Extrait de décision(s) de l'actionnaire unique"
+      },
+      {
+        "year": "2020",
+        "context": "Procès-verbal d'assemblée générale mixte"
+      },
+      {
+        "year": "2017",
+        "context": "Décision(s) de l'associé unique"
+      },
+      {
+        "year": "2014",
+        "context": "Attestation de dépôt des fonds et liste des souscripteurs"
+      },
+      {
+        "year": "2013",
+        "context": "Rechercher dans les documents"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "9 AV CHARLES DE GAULLE, 69370 SAINT-DIDIER-AU-MONT-D OR"
+        ],
+        [
+          "Activité :",
+          "Programmation informatique"
+        ],
+        [
+          "Effectif :",
+          "Entre 20 et 49 salariés(donnée 2022)"
+        ],
+        [
+          "Création :",
+          "29/11/2013"
+        ],
+        [
+          "Dirigeants :",
+          "Le Calve Philippe,Coexya Group"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "798 982 260"
+        ],
+        [
+          "SIRET (siège) :",
+          "798 982 260 00019"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR65798982260"
+        ],
+        [
+          "Inscription au RCS :",
+          "RADIÉ(du greffe de LYON, le 16/04/2024)"
+        ],
+        [
+          "Inscription au RNE :",
+          "RADIÉ(le 31/03/2024)"
+        ],
+        [
+          "Numéro RCS :",
+          "798 982 260 R.C.S. Lyon"
+        ],
+        [
+          "Capital social :",
+          "50 000,00 €"
+        ]
+      ],
+      "row_count": 8
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Conception édition et commercialisation de produits informatiques dans le domaine de la santé, intégration, conseil et formation relatifs auxdits produits"
+        ],
+        [
+          "Code NAF ou APE :",
+          "62.01Z(Programmation informatique)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Programmation, conseil et autres activités informatiques"
+        ],
+        [
+          "Formes d'exercice :",
+          "Libérale non réglementée, Commerciale"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que ODYCARE BY COEXYA applique soit différente.:",
+          "Bureaux d'études techniques et sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31 Décembre"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "Résultat net (€)",
+          "258K",
+          "303K",
+          "176K",
+          "197K"
+        ],
+        [
+          "Gestion BFR",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "BFR (€)",
+          "243K",
+          "302K",
+          "-244K",
+          "-133K"
+        ],
+        [
+          "BFR exploitation (€)",
+          "505K",
+          "242K",
+          "50,3K",
+          "138K"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-261K",
+          "59,2K",
+          "-294K",
+          "-271K"
+        ],
+        [
+          "Autonomie financière",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "275K",
+          "360K",
+          "236K",
+          "263K"
+        ],
+        [
+          "Couverture du BFR",
+          "1,1",
+          "1,2",
+          "-1",
+          "-2"
+        ],
+        [
+          "Trésorerie (€)",
+          "31,9K",
+          "58,1K",
+          "480K",
+          "395K"
+        ],
+        [
+          "Dettes financières (€)",
+          "",
+          "0",
+          "66K",
+          "5"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "-0,1",
+          "-0,1",
+          "-1,1",
+          "-1"
+        ],
+        [
+          "Autonomie financière (%)",
+          "39,9",
+          "47,8",
+          "37,4",
+          "48,3"
+        ],
+        [
+          "Solvabilité",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "",
+          "551K",
+          "607K",
+          "391K"
+        ],
+        [
+          "Liquidité générale",
+          "",
+          "1,7",
+          "1,3",
+          "1,7"
+        ],
+        [
+          "Couverture des dettes",
+          "-1,2",
+          "-2,5",
+          "-0,5",
+          "-0,3"
+        ],
+        [
+          "Fonds propres (€)",
+          "313K",
+          "505K",
+          "377K",
+          "391K"
+        ],
+        [
+          "Effectif",
+          "",
+          "14",
+          "9",
+          "5"
+        ]
+      ],
+      "row_count": 19
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "9 AV CHARLES DE GAULLE69370 SAINT-DIDIER-AU-MONT-D OR"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2023\n2022\n2021\n2020\nRésultat net (€)\n258K\n303K\n176K\n197K\nGestion BFR\n2023\n2022\n2021\n2020\nBFR (€)\n243K\n302K\n-244K\n-133K\nBFR exploitation (€)\n505K\n242K\n50,3K\n138K\nBFR hors exploitation (€)\n-261K\n59,2K\n-294K\n-271K\nAutonomie financière\n2023\n2022\n2021\n2020\nFonds de roulement net global (€)\n275K\n360K\n236K\n263K\nCouverture du BFR\n1,1\n1,2\n-1\n-2\nTrésorerie (€)\n31,9K\n58,1K\n480K\n395K\nDettes financières (€)\n0\n66K\n5\nRatio d'endettement (Gearing)\n-0,1\n-0,1\n-1,1\n-1\nAutonomie financière (%)\n39,9\n47,8\n37,4\n48,3\nSolvabilité\n2023\n2022\n2021\n2020\nÉtat des dettes à 1 an au plus (€)\n551K\n607K\n391K\nLiquidité générale\n1,7\n1,3\n1,7\nCouverture des dettes\n-1,2\n-2,5\n-0,5\n-0,3\nFonds propres (€)\n313K\n505K\n377K\n391K\nEffectif\n14\n9\n5"
+    ],
+    "id_finances": "Finances de ODYCARE BY COEXYA\nChiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2023\n2022\n2021\n2020\nRésultat net (€)\n258K\n303K\n176K\n197K\nGestion BFR\n2023\n2022\n2021\n2020\nBFR (€)\n243K\n302K\n-244K\n-133K\nBFR exploitation (€)\n505K\n242K\n50,3K\n138K\nBFR hors exploitation (€)\n-261K\n59,2K\n-294K\n-271K\nAutonomie financière\n2023\n2022\n2021\n2020\nFonds de roulement net global (€)\n275K\n360K\n236K\n263K\nCouverture du BFR\n1,1\n1,2\n-1\n-2\nTrésorerie (€)\n31,9K\n58,1K\n480K\n395K\nDettes financières (€)\n0\n66K\n5\nRatio d'endettement (Gearing)\n-0,1\n-0,1\n-1,1\n-1\nAutonomie financière (%)\n39,9\n47,8\n37,4\n48,3\nSolvabilité\n2023\n2022\n2021\n2020\nÉtat des dettes à 1 an au plus (€)\n551K\n607K\n391K\nLiquidité générale\n1,7\n1,3\n1,7\nCouverture des dettes\n-1,2\n-2,5\n-0,5\n-0,3\nFonds propres (€)\n313K\n505K\n377K\n391K\nEffectif\n14\n9\n5"
+  },
+  "full_text_length": 18875,
+  "full_text_preview": "Société ODYCARE BY COEXYA : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nODYCARE BY COEXYA\n798 982 260\n·\nRadiée depuis le 16/04/2024\nAdresse :\n9 AV CHARLES DE GAULLE, 69370 SAINT-DIDIER-AU-MONT-D OR\nActivité :\nProgrammation informatique\nEffectif :\nEntre 20 et 49 salariés\n(donnée 2022)\nCréation :\n29/11/2013\nDirigeants :\nLe Calve Philippe\n,\nCoexya Group\nSuivre cette entreprise\nVoir les statuts\nVoir les comptes\nInformations juridiques de ODYCARE BY COEXYA\nSIREN :\n798 982 260\nSIRET (siège) :\n798 982 260 00019\nForme juridique :\nSAS, société par actions simplifiée\nNuméro de TVA :\nFR65798982260\nInscription au RCS :\nRADIÉ\n(du greffe de LYON, le 16/04/2024)\nInscription au RNE :\nRADIÉ\n(le 31/03/2"
+}

@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_brightinsight_com_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_brightinsight_com__contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_brightinsight_com__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_brightinsight_com__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_brightinsight_com__services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_brightinsight_com__clients.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://www.brightinsight.com/contact-us",
+        "about": "https://www.brightinsight.com/our-story",
+        "team": "https://www.brightinsight.com/disease-management-solution",
+        "services": "https://www.brightinsight.com/brightinsight-platform",
+        "clients": "https://www.brightinsight.com/customers"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.brightinsight.com/contact-us",
+            "text": "Contact us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.brightinsight.com/our-story",
+            "text": "Company",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.brightinsight.com/disease-management-solution",
+            "text": "Disease Management Solution",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.brightinsight.com/brightinsight-platform",
+            "text": "Solutions",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.brightinsight.com/customers",
+            "text": "Customers",
+            "score": 1.08,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_brightinsight_com_.html"
+}

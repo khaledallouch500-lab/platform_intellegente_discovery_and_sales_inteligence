@@ -1,0 +1,49 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cargobeacon_com_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cargobeacon_com__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cargobeacon_com__services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cargobeacon_com__clients.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "about": "https://www.cargobeacon.com/en/about",
+        "services": "https://www.cargobeacon.com/en/services",
+        "team": "https://www.cargobeacon.com/_next/image?url=%2Fimages%2Fhero%2FEverTag_Cold_Web.png&w=3840&q=75",
+        "technology": "https://www.cargobeacon.com/_next/image?url=%2Fimages%2Fteam%2FFuture-proof-infrastructure.png&w=3840&q=75",
+        "clients": "https://www.cargobeacon.com/en/use-cases"
+    },
+    "scored_navigation": {
+        "about": {
+            "url": "https://www.cargobeacon.com/en/about",
+            "text": "About",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.cargobeacon.com/en/services",
+            "text": "Services",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.cargobeacon.com/_next/image?url=%2Fimages%2Fhero%2FEverTag_Cold_Web.png&w=3840&q=75",
+            "text": "![Cold Chain Management",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://www.cargobeacon.com/_next/image?url=%2Fimages%2Fteam%2FFuture-proof-infrastructure.png&w=3840&q=75",
+            "text": "![Future-Proof Infrastructure",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.cargobeacon.com/en/use-cases",
+            "text": "Use Cases",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_cargobeacon_com_.html"
+}

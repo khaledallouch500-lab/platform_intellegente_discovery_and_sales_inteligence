@@ -1,0 +1,790 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/devoteam-revolve-488374299",
+    "scraped_at": "2026-03-31T16:31:00.618136+00:00",
+    "match_score": 65,
+    "match_detail": "nom partiel +25 | code postal exact (92300) +40",
+    "match_level": "⚠️ Moyen"
+  },
+  "identite": {
+    "company_name_raw": "DEVOTEAM REVOLVE(D 2 S I)",
+    "main_bloc_pairs": {
+      "Adresse ": "73 RUE ANATOLE FRANCE, 92300 LEVALLOIS-PERRET",
+      "Activité ": "Conseil en systèmes et logiciels informatiques",
+      "Effectif ": "Entre 250 et 499 salariés",
+      "Création ": "19/01/2006",
+      "Dirigeants ": "Devoteam"
+    },
+    "siren_raw": "488 374 299",
+    "siret_raw": "488 374 299 00102",
+    "vat_raw": "FR86488374299",
+    "naf_raw": "9500P",
+    "capital_raw": "34 500,00 €",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Entre 250 et 499 salariés",
+    "adresse_raw": "73 RUE ANATOLE FRANCE, 92300 LEVALLOIS-PERRET",
+    "activite_raw": "Conseil en systèmes et logiciels informatiques"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Devoteam",
+        "Président",
+        "SIREN :",
+        "402968655",
+        "Depuis le 07/08/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"devoteam-402968655\"> Devoteam </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span>SIREN : <a href=\"devoteam-402968655\">402968655</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 07/08/2025 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span>"
+    },
+    {
+      "parts_raw": [
+        "Lehmann Emmanuel",
+        "Directeur général",
+        "50 ans - 11/1975",
+        "Depuis le 04/04/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/emmanuel_lehmann_1975-11\"> Lehmann Emmanuel </a></div><span class=\"qualite\"> Directeur général </span><div class=\"age-siren\"><span> 50 ans - 11/1975 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 04/04/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</spa"
+    },
+    {
+      "parts_raw": [
+        "GRANT THORNTON",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "632013843",
+        "Depuis le 20/04/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"grant-thornton-632013843\"> GRANT THORNTON </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"grant-thornton-632013843\">632013843</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 20/04/2022 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px;"
+    },
+    {
+      "parts_raw": [
+        "Di Cicco Domenico",
+        "Ancien président",
+        "50 ans - 09/1975",
+        "Du 12/11/2018 au 11/03/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/domenico_di cicco_1975-09\"> Di Cicco Domenico </a></div><span class=\"qualite\"> Ancien président </span><div class=\"age-siren\"><span> 50 ans - 09/1975 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 12/11/2018 au 11/03/2025 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><s"
+    },
+    {
+      "parts_raw": [
+        "SACOPAL",
+        "Ancien commissaire aux comptes suppléant",
+        "SIREN :",
+        "334039500",
+        "Du 22/08/2016 au 28/06/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"sacopal-334039500\"> SACOPAL </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"sacopal-334039500\">334039500</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/08/2016 au 28/06/2024 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px;"
+    },
+    {
+      "parts_raw": [
+        "STREGO AUDIT",
+        "Ancien commissaire aux comptes titulaire",
+        "Du 22/08/2016 au 28/06/2024"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"#\"> STREGO AUDIT </a></div><span class=\"qualite\"> Ancien commissaire aux comptes titulaire </span><div class=\"age-siren\"></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/08/2016 au 28/06/2024 </span></span></li>"
+    },
+    {
+      "parts_raw": [
+        "D2SI GROUP",
+        "Ancien président",
+        "SIREN :",
+        "530329283",
+        "Du 22/08/2016 au 12/11/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"d2si-group-530329283\"> D2SI GROUP </a></div><span class=\"qualite\"> Ancien président </span><div class=\"age-siren\"><span>SIREN : <a href=\"d2si-group-530329283\">530329283</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/08/2016 au 12/11/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1p"
+    },
+    {
+      "parts_raw": [
+        "Roudier Marc",
+        "Ancien directeur général",
+        "53 ans - 04/1972",
+        "Du 22/08/2016 au 12/11/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/marc_roudier_1972-04\"> Roudier Marc </a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"><span> 53 ans - 04/1972 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/08/2016 au 12/11/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><spa"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n32,5M",
+      "CA (%)\n1,3",
+      "CA)\n47,9",
+      "CA)\n41,7",
+      "CA)\n6,2",
+      "CA (j)\n0",
+      "CA (%)\n6,1",
+      "CA (%)\n74,7"
+    ],
+    "resultat_lines": [
+      "Résultat net\nEffectif",
+      "Résultat net (€)\n1,92M",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n1,93M",
+      "EBITDA (%)\n5,9",
+      "EBITDA)\n0"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n4,33M",
+      "fonds propres (%)\n44,4"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n199",
+      "endettement (Gearing)\n0"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "DEVOTEAM REVOLVE"
+      },
+      {
+        "year": "2022",
+        "context": "Création :"
+      },
+      {
+        "year": "2006",
+        "context": "Dirigeants :"
+      },
+      {
+        "year": "2006",
+        "context": "Voir 3 observations du greffe"
+      },
+      {
+        "year": "2006",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2024",
+        "context": "1 label(s) enregistré(s)"
+      },
+      {
+        "year": "2024",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2023",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2018",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2021",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2024",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2019",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2023",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2026",
+        "context": "Voir sur la carte"
+      },
+      {
+        "year": "2019",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2025",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2011",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2022",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2007",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2011",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2006",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2007",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2006",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2006",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "73 RUE ANATOLE FRANCE, 92300 LEVALLOIS-PERRET"
+        ],
+        [
+          "Activité :",
+          "Conseil en systèmes et logiciels informatiques"
+        ],
+        [
+          "Effectif :",
+          "Entre 250 et 499 salariés(donnée 2022)"
+        ],
+        [
+          "Création :",
+          "19/01/2006"
+        ],
+        [
+          "Dirigeants :",
+          "Devoteam,Lehmann Emmanuel"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "488 374 299"
+        ],
+        [
+          "SIRET (siège) :",
+          "488 374 299 00102"
+        ],
+        [
+          "Numéro LEI :",
+          "969500P3REIWO1MVNN47"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR86488374299"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de NANTERRE , le 02/02/2006 )"
+        ],
+        [
+          "",
+          "Voir 3 observations du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 02/02/2006)"
+        ],
+        [
+          "Numéro RCS :",
+          "488 374 299 R.C.S. Nanterre"
+        ],
+        [
+          "Capital social :",
+          "34 500,00 €"
+        ]
+      ],
+      "row_count": 10
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "La réalisation de conseil en système d'information en France et à l'étranger"
+        ],
+        [
+          "Code NAF ou APE :",
+          "62.02A(Conseil en systèmes et logiciels informatiques)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Programmation, conseil et autres activités informatiques"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collective :",
+          "Bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "32,5M",
+          "32,1M",
+          "31M",
+          ""
+        ],
+        [
+          "Marge brute (€)",
+          "32,9M",
+          "32,5M",
+          "31,3M",
+          "0"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "1,93M",
+          "2,83M",
+          "3,37M",
+          "0"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "2,31M",
+          "3,02M",
+          "3,29M",
+          "0"
+        ],
+        [
+          "Résultat net (€)",
+          "1,92M",
+          "2,09M",
+          "1,55M",
+          "0"
+        ],
+        [
+          "Croissance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "1,3",
+          "3,5",
+          "",
+          ""
+        ],
+        [
+          "Taux de marge brute (%)",
+          "101",
+          "102",
+          "101",
+          ""
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "5,9",
+          "8,8",
+          "10,9",
+          ""
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "7,1",
+          "9,4",
+          "10,6",
+          ""
+        ],
+        [
+          "Gestion BFR",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "BFR (€)",
+          "4,26M",
+          "4,37M",
+          "3,98M",
+          "0"
+        ],
+        [
+          "BFR exploitation (€)",
+          "3,71M",
+          "6,58M",
+          "7,63M",
+          "0"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "553K",
+          "-2,21M",
+          "-3,65M",
+          "0"
+        ],
+        [
+          "BFR (j de CA)",
+          "47,9",
+          "49,8",
+          "46,9",
+          ""
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "41,7",
+          "75",
+          "89,9",
+          ""
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "6,2",
+          "-25,2",
+          "-43",
+          ""
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "52,2",
+          "81,5",
+          "113",
+          ""
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "41,5",
+          "34,6",
+          "138",
+          ""
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "0",
+          "0",
+          "0",
+          ""
+        ],
+        [
+          "Autonomie financière",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "2M",
+          "2,34M",
+          "1,69M",
+          "0"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "6,1",
+          "7,3",
+          "5,5",
+          ""
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "4,32M",
+          "4,48M",
+          "4,05M",
+          "0"
+        ],
+        [
+          "Couverture du BFR",
+          "1",
+          "1",
+          "1",
+          ""
+        ],
+        [
+          "Trésorerie (€)",
+          "58,5K",
+          "105K",
+          "61K",
+          "0"
+        ],
+        [
+          "Dettes financières (€)",
+          "199",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Capacité de remboursement",
+          "0",
+          "0",
+          "0",
+          ""
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "0",
+          "0",
+          "0",
+          ""
+        ],
+        [
+          "Autonomie financière (%)",
+          "35,9",
+          "35,4",
+          "27,9",
+          ""
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "0",
+          "0",
+          "0",
+          ""
+        ],
+        [
+          "Solvabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "7,65M",
+          "8,08M",
+          "10,7M",
+          ""
+        ],
+        [
+          "Liquidité générale",
+          "1,6",
+          "1,6",
+          "1,4",
+          ""
+        ],
+        [
+          "Couverture des dettes",
+          "-1,8",
+          "-1,4",
+          "-3,3",
+          ""
+        ],
+        [
+          "Fonds propres (€)",
+          "4,33M",
+          "4,5M",
+          "4,16M",
+          "0"
+        ],
+        [
+          "Rentabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Marge nette (%)",
+          "5,9",
+          "6,5",
+          "5",
+          ""
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "44,4",
+          "46,4",
+          "37,2",
+          ""
+        ],
+        [
+          "Rentabilité économique (%)",
+          "15,9",
+          "16,4",
+          "10,4",
+          ""
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "24,3M",
+          "25,9M",
+          "25,8M",
+          "0"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "74,7",
+          "80,9",
+          "83,2",
+          ""
+        ],
+        [
+          "Structure d'activité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Effectif",
+          "",
+          "246",
+          "252",
+          "0"
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "21,7M",
+          "22,4M",
+          "21,9M",
+          "0"
+        ],
+        [
+          "Salaires / CA (%)",
+          "66,9",
+          "70",
+          "70,8",
+          ""
+        ],
+        [
+          "Impôts et taxes (€)",
+          "489K",
+          "565K",
+          "613K",
+          "0"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "1,49M",
+          "2,07M",
+          "1,05M",
+          ""
+        ]
+      ],
+      "row_count": 49
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "73 RUE ANATOLE FRANCE92300 LEVALLOIS-PERRET"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n32,5M\n32,1M\n31M\nMarge brute (€)\n32,9M\n32,5M\n31,3M\n0\nEBITDA - EBE (€)\n1,93M\n2,83M\n3,37M\n0\nRésultat d'exploitation (€)\n2,31M\n3,02M\n3,29M\n0\nRésultat net (€)\n1,92M\n2,09M\n1,55M\n0\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n1,3\n3,5\nTaux de marge brute (%)\n101\n102\n101\nTaux de marge d'EBITDA (%)\n5,9\n8,8\n10,9\nTaux de marge opérationnelle (%)\n7,1\n9,4\n10,6\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n4,26M\n4,37M\n3,98M\n0\nBFR exploitation (€)\n3,71M\n6,58M\n7,63M\n0\nBFR hors exploitation (€)\n553K\n-2,21M\n-3,65M\n0\nBFR (j de CA)\n47,9\n49,8\n46,9\nBFR exploitation (j de CA)\n41,7\n75\n89,9\nBFR hors exploitation (j de CA)\n6,2\n-25,2\n-43\nDélai de paiement clients (j)\n52,2\n81,5\n113\nDélai de paiement fournisseurs (j)\n41,5\n34,6\n138\nRatio des stocks / CA (j)\n0\n0\n0\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n2M\n2,34M\n1,69M\n0\nCapacité d'autofinancement / CA (%)\n6,1\n7,3\n5,5\nFonds de roulement net global (€)\n4,32M\n4,48M\n4,05M\n0\nCouverture du BFR\n1\n1\n1\nTrésorerie (€)\n58,5K\n105K\n61K\n0\nDettes financières (€)\n199\nCapacité de remboursement\n0\n0\n0\nRatio d'endettement (Gearing)\n0\n0\n0\nAutonomie financière (%)\n35,9\n35,4\n27,9\nTaux de levier (DFN/EBITDA)\n0\n0\n0\nSolvabilité\n2024\n2023\n2022\n2021\nÉtat des dettes à 1 an au plus (€)\n7,65M\n8,08M\n10,7M\nLiquidité générale\n1,6\n1,6\n1,4\nCouverture des dettes\n-1,8\n-1,4\n-3,3\nFonds propres (€)\n4,33M\n4,5M\n4,16M\n0\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n5,9\n6,5\n5\nRentabilité sur fonds propres (%)\n44,4\n46,4\n37,2\nRentabilité économique (%)\n15,9\n16,4\n10,4\nValeur ajoutée (€)\n24,3M\n25,9M\n25,8M\n0\nValeur ajoutée / CA (%)\n74,7\n80,9\n83,2\nStructure d'activité\n2024\n2023\n2022\n2021\nEffectif\n246\n252\n0\nSalaires et charges sociales (€)\n21,7M\n22,4M\n21,9M\n0\nSalaires / CA (%)\n66,9\n70\n70,8\nImpôts et taxes (€)\n489K\n565K\n613K\n0\nChiffre d'affaires à l'export (€)\n1,49M\n2,07M\n1,05M"
+    ],
+    "id_finances": "Finances de DEVOTEAM REVOLVE\nChiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n32,5M\n32,1M\n31M\nMarge brute (€)\n32,9M\n32,5M\n31,3M\n0\nEBITDA - EBE (€)\n1,93M\n2,83M\n3,37M\n0\nRésultat d'exploitation (€)\n2,31M\n3,02M\n3,29M\n0\nRésultat net (€)\n1,92M\n2,09M\n1,55M\n0\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n1,3\n3,5\nTaux de marge brute (%)\n101\n102\n101\nTaux de marge d'EBITDA (%)\n5,9\n8,8\n10,9\nTaux de marge opérationnelle (%)\n7,1\n9,4\n10,6\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n4,26M\n4,37M\n3,98M\n0\nBFR exploitation (€)\n3,71M\n6,58M\n7,63M\n0\nBFR hors exploitation (€)\n553K\n-2,21M\n-3,65M\n0\nBFR (j de CA)\n47,9\n49,8\n46,9\nBFR exploitation (j de CA)\n41,7\n75\n89,9\nBFR hors exploitation (j de CA)\n6,2\n-25,2\n-43\nDélai de paiement clients (j)\n52,2\n81,5\n113\nDélai de paiement fournisseurs (j)\n41,5\n34,6\n138\nRatio des stocks / CA (j)\n0\n0\n0\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n2M\n2,34M\n1,69M\n0\nCapacité d'autofinancement / CA (%)\n6,1\n7,3\n5,5\nFonds de roulement net global (€)\n4,32M\n4,48M\n4,05M\n0\nCouverture du BFR\n1\n1\n1\nTrésorerie (€)\n58,5K\n105K\n61K\n0\nDettes financières (€)\n199\nCapacité de remboursement\n0\n0\n0\nRatio d'endettement (Gearing)\n0\n0\n0\nAutonomie financière (%)\n35,9\n35,4\n27,9\nTaux de levier (DFN/EBITDA)\n0\n0\n0\nSolvabilité\n2024\n2023\n2022\n2021\nÉtat des dettes à 1 an au plus (€)\n7,65M\n8,08M\n10,7M\nLiquidité générale\n1,6\n1,6\n1,4\nCouverture des dettes\n-1,8\n-1,4\n-3,3\nFonds propres (€)\n4,33M\n4,5M\n4,16M\n0\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n5,9\n6,5\n5\nRentabilité sur fonds propres (%)\n44,4\n46,4\n37,2\nRentabilité économique (%)\n15,9\n16,4\n10,4\nValeur ajoutée (€)\n24,3M\n25,9M\n25,8M\n0\nValeur ajoutée / CA (%)\n74,7\n80,9\n83,2\nStructure d'activité\n2024\n2023\n2022\n2021\nEffectif\n246\n252\n0\nSalaires et charges sociales (€)\n21,7M\n22,4M\n21,9M\n0\nSalaires / CA (%)\n66,9\n70\n70,8\nImpôts et taxes (€)\n489K\n565K\n613K\n0\nChiffre d'affaires à l'export (€)\n1,49M\n2,07M\n1,05M"
+  },
+  "full_text_length": 25066,
+  "full_text_preview": "Société DEVOTEAM REVOLVE : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nDEVOTEAM REVOLVE\n(D 2 S I)\n488 374 299\n·\nActive\nAdresse :\n73 RUE ANATOLE FRANCE, 92300 LEVALLOIS-PERRET\nActivité :\nConseil en systèmes et logiciels informatiques\nEffectif :\nEntre 250 et 499 salariés\n(donnée 2022)\nCréation :\n19/01/2006\nDirigeants :\nDevoteam\n,\nLehmann Emmanuel\nSuivre cette entreprise\nVoir les statuts\nVoir les comptes\nSolvabilité\nInformations juridiques de DEVOTEAM REVOLVE\nSIREN :\n488 374 299\nSIRET (siège) :\n488 374 299 00102\nNuméro LEI :\n969500P3REIWO1MVNN47\nForme juridique :\nSAS, société par actions simplifiée\nNuméro de TVA :\nFR86488374299\nInscription au RCS :\nINSCRIT\n(au greffe de NANTERRE , le 02/0"
+}

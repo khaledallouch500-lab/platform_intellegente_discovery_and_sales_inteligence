@@ -1,0 +1,30 @@
+{
+  "source": "yahoo",
+  "data": {
+    "exchange": "PNK",
+    "shortname": "Prosper Funds SICAV - Prosper S",
+    "quoteType": "MUTUALFUND",
+    "symbol": "0P0000X8PB",
+    "index": "quotes",
+    "score": 20001.0,
+    "typeDisp": "mutualfund",
+    "longname": "Prosper Stars & Stripes Fund I USD",
+    "exchDisp": "OTC Markets",
+    "isYahooFinance": true,
+    "longName": "Prosper Stars & Stripes Fund I USD",
+    "shortName": "Prosper Funds SICAV - Prosper S",
+    "currency": "USD",
+    "regularMarketPrice": 251.21,
+    "dividendYield": 0.0,
+    "fiftyTwoWeekHigh": 263.93,
+    "fiftyTwoWeekLow": 209.01,
+    "_match_score": 0.6,
+    "_match_method": "domain",
+    "_match_level": "bon",
+    "_domain": "stripe.com",
+    "_website_url": "https://www.stripe.com",
+    "_cached_at": 1777520243.0140593
+  },
+  "error": null,
+  "_elapsed_s": 4.8
+}

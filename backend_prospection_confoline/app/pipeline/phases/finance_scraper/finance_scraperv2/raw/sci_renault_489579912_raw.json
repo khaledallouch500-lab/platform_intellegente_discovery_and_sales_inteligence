@@ -1,0 +1,298 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/sci-renault-489579912",
+    "scraped_at": "2026-03-31T17:46:33.511221+00:00",
+    "match_score": 25,
+    "match_detail": "nom partiel +25",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "SCI RENAULT",
+    "main_bloc_pairs": {
+      "Adresse ": "ZONE ARTISANALE LES VALLEES, ZA LES VALLEES, 22640 PLENEE-JUGON",
+      "Activité ": "Location de terrains et d'autres biens immobiliers",
+      "Effectif ": "0 salarié",
+      "Création ": "01/04/2006",
+      "Dirigeants ": "AVLS RENAULT"
+    },
+    "siren_raw": "489 579 912",
+    "siret_raw": "489 579 912 00010",
+    "vat_raw": "FR86489579912",
+    "capital_raw": "1 000,00 €",
+    "legal_form_raw": "SCI, société civile immobilière",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "ZONE ARTISANALE LES VALLEES, ZA LES VALLEES, 22640 PLENEE-JUGON",
+    "activite_raw": "Location de terrains et d'autres biens immobiliers"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "AVLS RENAULT",
+        "Associé indéfiniment responsable",
+        "SIREN :",
+        "947987848",
+        "Depuis le 29/08/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"avls-renault-947987848\"> AVLS RENAULT </a></div><span class=\"qualite\"> Associé indéfiniment responsable </span><div class=\"age-siren\"><span>SIREN : <a href=\"avls-renault-947987848\">947987848</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 29/08/2023 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin"
+    },
+    {
+      "parts_raw": [
+        "Renault Joel",
+        "Gérant",
+        "62 ans - 06/1963",
+        "Depuis le 16/09/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/joel_renault_1963-06\"> Renault Joel </a></div><span class=\"qualite\"> Gérant </span><div class=\"age-siren\"><span> 62 ans - 06/1963 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 16/09/2016 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div class=\"e"
+    },
+    {
+      "parts_raw": [
+        "Renault Didier",
+        "Gérant et associé indéfiniment responsable",
+        "65 ans - 10/1960",
+        "Depuis le 16/09/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/didier_renault_1960-10\"> Renault Didier </a></div><span class=\"qualite\"> Gérant et associé indéfiniment responsable </span><div class=\"age-siren\"><span> 65 ans - 10/1960 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 16/09/2016 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\">"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "SCI RENAULT"
+      },
+      {
+        "year": "2026",
+        "context": "Création :"
+      },
+      {
+        "year": "2006",
+        "context": "Dirigeants :"
+      },
+      {
+        "year": "2006",
+        "context": "Voir 1 observation du greffe"
+      },
+      {
+        "year": "2006",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2006",
+        "context": "Etablissements de l'entreprise SCI RENAULT"
+      },
+      {
+        "year": "2023",
+        "context": "Suivre"
+      },
+      {
+        "year": "2016",
+        "context": "Suivre"
+      },
+      {
+        "year": "2016",
+        "context": "Suivre"
+      },
+      {
+        "year": "2023",
+        "context": "Statuts mis à jour"
+      },
+      {
+        "year": "2006",
+        "context": "Rechercher dans les documents"
+      },
+      {
+        "year": "2023",
+        "context": "RCS de Saint-Malo"
+      },
+      {
+        "year": "2023",
+        "context": "Rédiger et publier une annonce légale sur Pappers Services"
+      },
+      {
+        "year": "2023",
+        "context": "Nature"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "ZONE ARTISANALE LES VALLEES, ZA LES VALLEES, 22640 PLENEE-JUGON"
+        ],
+        [
+          "Activité :",
+          "Location de terrains et d'autres biens immobiliers"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2026)"
+        ],
+        [
+          "Création :",
+          "01/04/2006"
+        ],
+        [
+          "Dirigeants :",
+          "AVLS RENAULT,Renault Joel,Renault Didier"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "489 579 912"
+        ],
+        [
+          "SIRET (siège) :",
+          "489 579 912 00010"
+        ],
+        [
+          "Forme juridique :",
+          "SCI, société civile immobilière"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR86489579912"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de SAINTMALO , le 03/05/2006 )"
+        ],
+        [
+          "",
+          "Voir 1 observation du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 03/05/2006)"
+        ],
+        [
+          "Numéro RCS :",
+          "489 579 912 R.C.S. Saintmalo"
+        ],
+        [
+          "Capital social :",
+          "1 000,00 €"
+        ]
+      ],
+      "row_count": 9
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "ACQUISITION CONSTRUCTION PROPRIETE ADMINISTRATION ET EXPLOITATION PAR BAIL DE BIENS IMMOBILIERS"
+        ],
+        [
+          "Code NAF ou APE :",
+          "68.20B(Location de terrains et d'autres biens immobiliers)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités immobilières"
+        ],
+        [
+          "Formes d'exercice :",
+          "Gestion de biens, Commerciale"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que SCI RENAULT applique soit différente.:",
+          "Immobilier - IDCC 1527"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "ZONE ARTISANALE LES VALLEESZA LES VALLEES22640 PLENEE-JUGON"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Expert-comptable immobilier",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Gestion locative",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Assurance",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de SCI RENAULT\nAucune information financière disponible."
+  },
+  "full_text_length": 8117,
+  "full_text_preview": "Société SCI RENAULT : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nSCI RENAULT\n489 579 912\n·\nActive\nAdresse :\nZONE ARTISANALE LES VALLEES, ZA LES VALLEES, 22640 PLENEE-JUGON\nActivité :\nLocation de terrains et d'autres biens immobiliers\nEffectif :\n0 salarié\n(donnée 2026)\nCréation :\n01/04/2006\nDirigeants :\nAVLS RENAULT\n,\nRenault Joel\n,\nRenault Didier\nSuivre cette entreprise\nVoir les statuts\nInformations juridiques de SCI RENAULT\nSIREN :\n489 579 912\nSIRET (siège) :\n489 579 912 00010\nForme juridique :\nSCI, société civile immobilière\nNuméro de TVA :\nFR86489579912\nInscription au RCS :\nINSCRIT\n(au greffe de SAINTMALO , le 03/05/2006 )\nVoir 1 observation du greffe\nInscription au RNE :\nINSCRIT\n("
+}

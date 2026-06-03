@@ -1,0 +1,135 @@
+{
+    "company_name": "SALESFORCE",
+    "services": [
+        "IA conversationnelle",
+        "CRM",
+        "Customer 360",
+        "Data 360",
+        "Agentforce IT Service",
+        "données unifiées",
+        "fonctions d'IA",
+        "Agentforce",
+        "Sales Cloud",
+        "Service Cloud",
+        "Marketing Cloud",
+        "Commerce Cloud",
+        "créer des agents IA",
+        "assistance alimentée par l'IA",
+        "traitement des données non structurées et multimodales"
+    ],
+    "clients": [
+        "PepsiCo",
+        "Volkswagen Group",
+        "Heathrow",
+        "OpenTable",
+        "FedEX",
+        "Bouygues Telecom",
+        "ENGIE",
+        "SharkNinja",
+        "L'Oréal",
+        "Adecco",
+        "Courir",
+        "DLPK",
+        "Pathé Cinémas",
+        "box",
+        "Crowdstrike"
+    ],
+    "technologies": [
+        "Salesforce",
+        "Slack",
+        "IA",
+        "low-code",
+        "no-code",
+        "pro-code",
+        "Tableau",
+        "MuleSoft",
+        "Net Zero Cloud",
+        "Heroku",
+        "Agentforce 360 Platform",
+        "Agentforce Builder",
+        "Agent Script",
+        "Agentforce Voice",
+        "Intelligent Context"
+    ],
+    "founded_year": null,
+    "company_size": null,
+    "phone": null,
+    "_source_page": "welcome",
+    "email": "https://wp.sfdcdigital.com/en-us/wp-content/uploads/sites/4/2024/12/Precina@3x.png",
+    "linkedin_url": null,
+    "logo_url": null,
+    "address": null,
+    "country": "France",
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_salesforce_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_salesforce_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_salesforce_com_technology.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_salesforce_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_salesforce_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_salesforce_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_salesforce_com_clients.md"
+    ],
+    "team_members": [
+        {
+            "name": "Pierre Fabre Vincent Rigoudy Directeur",
+            "title": "CEO"
+        },
+        {
+            "name": "Francois-Xavier Leblanc Responsable CRM Salesforce",
+            "title": "Directeur Général"
+        },
+        {
+            "name": "Jaime Tarrazón",
+            "title": "Directeur"
+        },
+        {
+            "name": "Pathé Cinémas",
+            "title": "Directeur"
+        },
+        {
+            "name": "Décryptez les enjeux de l’Entreprise Agentique avec Parker Harris",
+            "title": "CTO"
+        }
+    ],
+    "region": "Europe",
+    "scored_navigation": {
+        "services": {
+            "url": "https://www.salesforce.com/fr/products",
+            "text": "Découvrir tous les produits",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://www.salesforce.com/fr/agentforce",
+            "text": "Observez Agentforce en action",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.salesforce.com/fr/events/paris",
+            "text": "Jeudi 21 mai 2026 | Paris Plongez au cœur de l'Entreprise Agentique",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.salesforce.com/fr/service/it-service-management",
+            "text": "Transformez les tickets IT en résolutions conversationnelles 24/7 avec Agentforce IT Service",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://www.salesforce.com/fr/small-business/pricing",
+            "text": "Voir les tarifs",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.salesforce.com/fr/small-business/resources/ai-guide-for-smbs",
+            "text": "Découvrez comment les PME les plus performantes utilisent l'IA",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.salesforce.com"
+}

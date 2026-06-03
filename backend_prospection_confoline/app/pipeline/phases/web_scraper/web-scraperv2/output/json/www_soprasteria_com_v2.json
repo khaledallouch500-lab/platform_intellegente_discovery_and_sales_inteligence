@@ -1,0 +1,58 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_soprasteria_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_soprasteria_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_soprasteria_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_soprasteria_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_soprasteria_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_soprasteria_com_technology.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "team": "https://www.soprasteria.com/careers",
+        "contact": "https://www.soprasteria.com/footer/contact-us",
+        "about": "https://www.soprasteria.com/about-us/corporate-responsibility/financing-sopra-steria-accelerates-impact-innovation-for-sustainable-transition",
+        "services": "https://www.soprasteria.com/services/information-battle/the-global-economic-impact-of-disinformation",
+        "clients": "https://www.soprasteria.com/newsroom/publications/details/cs-group-sopra-steria-selected-by-cnes-to-structure-the-future-european-space-surveillance-offering",
+        "technology": "https://www.soprasteria.com/insights/details/space-reliability-begins-on-the-ground"
+    },
+    "scored_navigation": {
+        "team": {
+            "url": "https://www.soprasteria.com/careers",
+            "text": "Careers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://www.soprasteria.com/footer/contact-us",
+            "text": "Contact us",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.soprasteria.com/about-us/corporate-responsibility/financing-sopra-steria-accelerates-impact-innovation-for-sustainable-transition",
+            "text": "Financing: Sopra Steria accelerates impact innovation for sustainable transition  Go to page",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.soprasteria.com/services/information-battle/the-global-economic-impact-of-disinformation",
+            "text": "The global economic impact of disinformation – a first-of-its-kind quantification",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.soprasteria.com/newsroom/publications/details/cs-group-sopra-steria-selected-by-cnes-to-structure-the-future-european-space-surveillance-offering",
+            "text": "Read more",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://www.soprasteria.com/insights/details/space-reliability-begins-on-the-ground",
+            "text": "Space reliability begins on the ground",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_soprasteria_com.html"
+}

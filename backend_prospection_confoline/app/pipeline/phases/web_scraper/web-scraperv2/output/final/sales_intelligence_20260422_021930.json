@@ -1,0 +1,100 @@
+[
+    {
+        "company_id": "2da513e4-0c2e-42bf-b845-7088e5cb49ff",
+        "company_name": null,
+        "website_url": "https://www.novatek.com.tn",
+        "logo_url": "https://www.novatek.com.tn/__ovh/common/img/logo-white.png",
+        "linkedin_url": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": "Tunisie",
+        "services": null,
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": null
+    },
+    {
+        "company_id": "74d96691-d72d-4cf6-8a7d-2cbdf202c21e",
+        "company_name": null,
+        "website_url": "https://www.sotetel.com.tn",
+        "logo_url": "https://www.sotetel.com.tn/images/logo.png",
+        "linkedin_url": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": null,
+        "services": null,
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": null
+    },
+    {
+        "company_id": "fef0f60c-54ba-46bb-b7d6-b1cc2b73e958",
+        "company_name": "HexaByte",
+        "website_url": "https://www.hexabyte.tn",
+        "logo_url": "https://hexabyte.tn/wp-content/uploads/2023/06/logo-hexabyte.png",
+        "linkedin_url": "https://www.linkedin.com/company/hexabyte",
+        "email": "info@hexabyte.tn",
+        "phone": "+21671232000",
+        "address": "4 Rue Ibn Bassem, Menzah 4-Tunis, ], Téléphone :",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "ADSL & VDSL",
+            "Fibre optique",
+            "[ Service commercial ](tel:+21671232000)",
+            "[ Assistance technique ](tel:+21671188400)",
+            "Offres",
+            "Paiement en ligne",
+            "Migration en ligne",
+            "Nos points de vente",
+            "Espace client",
+            "Webmail",
+            "Espace partenaire",
+            "HexaPro",
+            "Assistance"
+        ],
+        "partners": [
+            "HexaByte",
+            "HexaPro"
+        ],
+        "clients": null,
+        "team_members": null,
+        "founded_year": 2001,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "ADSL & VDSL",
+            "Fibre optique"
+        ]
+    }
+]

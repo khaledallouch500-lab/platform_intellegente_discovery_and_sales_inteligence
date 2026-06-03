@@ -1,0 +1,347 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/aubay-ingenierie-and-maintenance-437977440",
+    "scraped_at": "2026-03-31T16:32:19.588277+00:00",
+    "match_score": 25,
+    "match_detail": "nom partiel +25",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "AUBAY INGENIERIE & MAINTENANCE(WHY NOT)",
+    "main_bloc_pairs": {
+      "Adresse ": "13 RUE LOUIS PASTEUR, 92100 BOULOGNE-BILLANCOURT",
+      "Activité ": "Ingénierie, études techniques",
+      "Effectif ": "0 salarié",
+      "Création ": "05/06/2001",
+      "Dirigeants ": "LELARGE Bernard"
+    },
+    "siren_raw": "437 977 440",
+    "siret_raw": "437 977 440 00035",
+    "vat_raw": "FR14437977440",
+    "capital_raw": "71.12",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "13 RUE LOUIS PASTEUR, 92100 BOULOGNE-BILLANCOURT",
+    "activite_raw": "Ingénierie, études techniques"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "LELARGE Bernard",
+        "Autre",
+        "79 ans - 01/1947",
+        "Depuis le 03/02/2008",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/bernard_lelarge_1947-01\"> LELARGE Bernard </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span> 79 ans - 01/1947 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 03/02/2008 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div cla"
+    },
+    {
+      "parts_raw": [
+        "AUBAY",
+        "Autre",
+        "SIREN :",
+        "391504693",
+        "Depuis le 03/02/2008",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"aubay-391504693\"> AUBAY </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"aubay-391504693\">391504693</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 03/02/2008 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div clas"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBER 75016 PARIS 16\nDate de création :"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "AUBAY INGENIERIE & MAINTENANCE"
+      },
+      {
+        "year": "2008",
+        "context": "Adresse :"
+      },
+      {
+        "year": "2008",
+        "context": "Création :"
+      },
+      {
+        "year": "2001",
+        "context": "Dirigeants :"
+      },
+      {
+        "year": "2008",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2008",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2007",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2008",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2005",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2007",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2001",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2005",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2008",
+        "context": "Suivre"
+      },
+      {
+        "year": "2008",
+        "context": "Suivre"
+      },
+      {
+        "year": "2007",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2006",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2006",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2006",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2006",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2005",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2005",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2005",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2001",
+        "context": "Comptes annuels de AUBAY INGENIERIE & MAINTENANCE"
+      },
+      {
+        "year": "2008",
+        "context": "RCS de Nanterre"
+      },
+      {
+        "year": "2007",
+        "context": "Adresse :"
+      },
+      {
+        "year": "2008",
+        "context": "RADIATION"
+      },
+      {
+        "year": "2008",
+        "context": "RCS de Nanterre"
+      },
+      {
+        "year": "2008",
+        "context": "MODIFICATION"
+      },
+      {
+        "year": "2008",
+        "context": "RCS de Nanterre"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "13 RUE LOUIS PASTEUR, 92100 BOULOGNE-BILLANCOURT"
+        ],
+        [
+          "Activité :",
+          "Ingénierie, études techniques"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2008)"
+        ],
+        [
+          "Création :",
+          "05/06/2001"
+        ],
+        [
+          "Dirigeants :",
+          "LELARGE Bernard,AUBAY"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "437 977 440"
+        ],
+        [
+          "SIRET (siège) :",
+          "437 977 440 00035"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR14437977440"
+        ],
+        [
+          "Inscription au RCS :",
+          "RADIÉ(du greffe de NANTERRE, le 19/02/2008)"
+        ],
+        [
+          "Inscription au RNE :",
+          "RADIÉ(le 01/02/2008)"
+        ],
+        [
+          "Numéro RCS :",
+          "437 977 440 R.C.S. Nanterre"
+        ],
+        [
+          "Capital social :",
+          "Inconnu"
+        ]
+      ],
+      "row_count": 8
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Code NAF ou APE :",
+          "71.12B(Ingénierie, études techniques)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités d'architecture et d'ingénierie ; activités de contrôle et analyses techniques"
+        ],
+        [
+          "Forme d'exercice :",
+          "Libérale non réglementée"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que AUBAY INGENIERIE & MAINTENANCE applique soit différente.:",
+          "Bureaux d'études techniques et sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31 Décembre"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "13 RUE LOUIS PASTEUR92100 BOULOGNE-BILLANCOURT"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de AUBAY INGENIERIE & MAINTENANCE\nAucune information financière disponible."
+  },
+  "full_text_length": 9734,
+  "full_text_preview": "Société AUBAY INGENIERIE & MAINTENANCE : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nAUBAY INGENIERIE & MAINTENANCE\n(WHY NOT)\n437 977 440\n·\nRadiée depuis le 19/02/2008\nAdresse :\n13 RUE LOUIS PASTEUR, 92100 BOULOGNE-BILLANCOURT\nActivité :\nIngénierie, études techniques\nEffectif :\n0 salarié\n(donnée 2008)\nCréation :\n05/06/2001\nDirigeants :\nLELARGE Bernard\n,\nAUBAY\nSuivre cette entreprise\nInformations juridiques de AUBAY INGENIERIE & MAINTENANCE\nSIREN :\n437 977 440\nSIRET (siège) :\n437 977 440 00035\nForme juridique :\nSAS, société par actions simplifiée\nNuméro de TVA :\nFR14437977440\nInscription au RCS :\nRADIÉ\n(du greffe de NANTERRE, le 19/02/2008)\nInscription au RNE :\nRADIÉ\n(le 01/02/2008)\nNum"
+}

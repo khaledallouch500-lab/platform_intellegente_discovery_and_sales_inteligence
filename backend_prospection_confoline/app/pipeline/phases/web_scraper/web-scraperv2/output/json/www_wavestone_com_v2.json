@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_wavestone_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_wavestone_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_wavestone_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_wavestone_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_wavestone_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_wavestone_com_clients.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://www.wavestone.com/en/locations",
+        "about": "https://www.wavestone.com/en/clients-story/resetting-the-roadmap-for-insurance-claims-transformation",
+        "team": "https://www.wavestone.com/en/who-we-are/leadership",
+        "services": "https://www.wavestone.com/en/what-we-do/cybersecurity-services",
+        "clients": "https://www.wavestone.com/en/what-we-do/customer-experience-consulting"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.wavestone.com/en/locations",
+            "text": "Connect with us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.wavestone.com/en/clients-story/resetting-the-roadmap-for-insurance-claims-transformation",
+            "text": "Read More",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.wavestone.com/en/who-we-are/leadership",
+            "text": "Leadership",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.wavestone.com/en/what-we-do/cybersecurity-services",
+            "text": "Cybersecurity",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.wavestone.com/en/what-we-do/customer-experience-consulting",
+            "text": "Customer Experience, Marketing & Innovation",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_wavestone_com.html"
+}

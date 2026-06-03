@@ -1,0 +1,159 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\danone_552032534_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T17:25:20.509172+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/danone-552032534",
+      "scraped_at": "2026-03-31T17:25:18.987574+00:00",
+      "match_score": 100,
+      "match_level": "✅ Excellent"
+    },
+    "identite": {
+      "company_name": "DANONE",
+      "siren": "552032534",
+      "siret": "55203253400703",
+      "vat_number": "FR27552032534",
+      "naf_code": "9500K",
+      "legal_form": "SA à conseil d'administration (s.a.i.)",
+      "capital_raw": "170 348 620,75 €"
+    },
+    "localisation": {
+      "adresse_raw": "59 RUE LA FAYETTE, 75009 PARIS",
+      "code_postal": "75009",
+      "ville": "PARIS",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Activités des sièges sociaux",
+      "naf_code": "9500K",
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "Entre 1 000 et 1 999 salariés",
+      "min": 999,
+      "max": 999,
+      "label": "ETI"
+    },
+    "dirigeants": [
+      {
+        "nom": "Schnepp Gilles",
+        "titre": "Président du conseil d'administration, Administrateur",
+        "age": 67,
+        "naissance": "03/1955",
+        "is_pdg": true,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "html_table",
+      "annees_disponibles": [
+        "2024",
+        "2023",
+        "2022",
+        "2021"
+      ],
+      "historique": {
+        "2024": {
+          "ca": {
+            "value": 1.03,
+            "unit": "EUR",
+            "raw": "1,03Mds"
+          },
+          "ebitda": {
+            "value": -119000000,
+            "unit": "EUR",
+            "raw": "-119M"
+          },
+          "dettes_financieres": {
+            "value": 11.6,
+            "unit": "EUR",
+            "raw": "11,6Mds"
+          },
+          "capitaux_propres": {
+            "value": 15.7,
+            "unit": "EUR",
+            "raw": "15,7Mds"
+          }
+        },
+        "2023": {
+          "ca": {
+            "value": 699000000,
+            "unit": "EUR",
+            "raw": "699M"
+          },
+          "ebitda": {
+            "value": -187000000,
+            "unit": "EUR",
+            "raw": "-187M"
+          },
+          "dettes_financieres": {
+            "value": 0,
+            "unit": "EUR",
+            "raw": "0"
+          },
+          "capitaux_propres": {
+            "value": 15.4,
+            "unit": "EUR",
+            "raw": "15,4Mds"
+          }
+        },
+        "2022": {
+          "ca": {
+            "value": 635,
+            "unit": "EUR",
+            "raw": "635"
+          },
+          "ebitda": {
+            "value": -137000000,
+            "unit": "EUR",
+            "raw": "-137M"
+          },
+          "dettes_financieres": {
+            "value": 14.8,
+            "unit": "EUR",
+            "raw": "14,8Mds"
+          },
+          "capitaux_propres": {
+            "value": 16,
+            "unit": "EUR",
+            "raw": "16Mds"
+          },
+          "effectif": {
+            "value": 1010,
+            "unit": "EUR",
+            "raw": "1,01K"
+          }
+        },
+        "2021": {
+          "ca": {
+            "value": 635000000,
+            "unit": "EUR",
+            "raw": "635M"
+          },
+          "ebitda": {
+            "value": -137000000,
+            "unit": "EUR",
+            "raw": "-137M"
+          },
+          "dettes_financieres": {
+            "value": 14.8,
+            "unit": "EUR",
+            "raw": "14,8Mds"
+          },
+          "capitaux_propres": {
+            "value": 16,
+            "unit": "EUR",
+            "raw": "16Mds"
+          }
+        }
+      },
+      "derniere_annee": "2024",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 88.7
+}

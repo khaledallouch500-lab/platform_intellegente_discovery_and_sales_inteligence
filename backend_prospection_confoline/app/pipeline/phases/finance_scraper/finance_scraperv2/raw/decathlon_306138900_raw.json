@@ -1,0 +1,1509 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/decathlon-306138900",
+    "scraped_at": "2026-03-31T17:15:14.258339+00:00",
+    "match_score": 100,
+    "match_detail": "nom exact +40 | code postal exact (59650) +40",
+    "match_level": "✅ Excellent"
+  },
+  "identite": {
+    "company_name_raw": "DECATHLON",
+    "main_bloc_pairs": {
+      "Adresse ": "4 BOULEVARD DE MONS, 59650 VILLENEUVE-D'ASCQ",
+      "Activité ": "Location de terrains et d'autres biens immobiliers",
+      "Effectif ": "Entre 5 000 et 9 999 salariés",
+      "Création ": "01/01/1977",
+      "Dirigeants ": "Zimmermann Philippe"
+    },
+    "siren_raw": "306 138 900",
+    "siret_raw": "306 138 900 01294",
+    "vat_raw": "FR51306138900",
+    "naf_raw": "5007J",
+    "capital_raw": "10 800 000,00 €",
+    "legal_form_raw": "Société européenne",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Entre 5 000 et 9 999 salariés",
+    "adresse_raw": "4 BOULEVARD DE MONS, 59650 VILLENEUVE-D'ASCQ",
+    "activite_raw": "Location de terrains et d'autres biens immobiliers"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Zimmermann Philippe",
+        "Administrateur",
+        "54 ans - 05/1971",
+        "Depuis le 27/03/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/philippe_zimmermann_1971-05\"> Zimmermann Philippe </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 54 ans - 05/1971 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 27/03/2025 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</"
+    },
+    {
+      "parts_raw": [
+        "NEOLYMPIADES",
+        "Administrateur",
+        "SIREN :",
+        "844505925",
+        "Depuis le 27/03/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"neolympiades-844505925\"> NEOLYMPIADES </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span>SIREN : <a href=\"neolympiades-844505925\">844505925</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 27/03/2025 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><s"
+    },
+    {
+      "parts_raw": [
+        "SURHOLYMPIADES",
+        "Administrateur",
+        "SIREN :",
+        "519088231",
+        "Depuis le 24/06/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"surholympiades-519088231\"> SURHOLYMPIADES </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span>SIREN : <a href=\"surholympiades-519088231\">519088231</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 24/06/2024 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\">"
+    },
+    {
+      "parts_raw": [
+        "Lopez Javier",
+        "Directeur général",
+        "50 ans - 07/1975",
+        "Depuis le 06/12/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/javier_lopez_1975-07\"> Lopez Javier </a></div><span class=\"qualite\"> Directeur général </span><div class=\"age-siren\"><span> 50 ans - 07/1975 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 06/12/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><d"
+    },
+    {
+      "parts_raw": [
+        "Brosse Fabien",
+        "Directeur général délégué",
+        "49 ans - 08/1976",
+        "Depuis le 06/12/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/fabien_brosse_1976-08\"> Brosse Fabien </a></div><span class=\"qualite\"> Directeur général délégué </span><div class=\"age-siren\"><span> 49 ans - 08/1976 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 06/12/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</s"
+    },
+    {
+      "parts_raw": [
+        "Lisardi Fabrice",
+        "Administrateur",
+        "57 ans - 03/1969",
+        "Depuis le 06/12/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/fabrice_lisardi_1969-03\"> Lisardi Fabrice </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 57 ans - 03/1969 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 06/12/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a"
+    },
+    {
+      "parts_raw": [
+        "Dykes Steven",
+        "Directeur général délégué",
+        "53 ans - 11/1972",
+        "Depuis le 21/03/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/steven_dykes_1972-11\"> Dykes Steven </a></div><span class=\"qualite\"> Directeur général délégué </span><div class=\"age-siren\"><span> 53 ans - 11/1972 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 21/03/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</spa"
+    },
+    {
+      "parts_raw": [
+        "Delahousse Pascal",
+        "Administrateur",
+        "63 ans - 11/1962",
+        "Depuis le 22/09/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/pascal_delahousse_1962-11\"> Delahousse Pascal </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 63 ans - 11/1962 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 22/09/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span"
+    },
+    {
+      "parts_raw": [
+        "Leclercq Julien",
+        "Président du conseil d'administration",
+        "41 ans - 04/1984",
+        "Depuis le 31/05/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/julien_leclercq_1984-04\"> Leclercq Julien </a></div><span class=\"qualite\"> Président du conseil d'administration </span><div class=\"age-siren\"><span> 41 ans - 04/1984 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 31/05/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i"
+    },
+    {
+      "parts_raw": [
+        "Mulliez Caroline",
+        "Administrateur",
+        "38 ans - 04/1987",
+        "Depuis le 04/12/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/caroline_mulliez_1987-04\"> Mulliez Caroline </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 38 ans - 04/1987 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 04/12/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span><"
+    },
+    {
+      "parts_raw": [
+        "Lemiere Jean-Marc",
+        "Directeur général délégué",
+        "55 ans - 04/1970",
+        "Depuis le 28/06/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jean-marc_lemiere_1970-04\"> Lemiere Jean-Marc </a></div><span class=\"qualite\"> Directeur général délégué </span><div class=\"age-siren\"><span> 55 ans - 04/1970 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 28/06/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>S"
+    },
+    {
+      "parts_raw": [
+        "Vigo Franck",
+        "Directeur général délégué",
+        "59 ans - 06/1966",
+        "Depuis le 23/05/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/franck_vigo_1966-06\"> Vigo Franck </a></div><span class=\"qualite\"> Directeur général délégué </span><div class=\"age-siren\"><span> 59 ans - 06/1966 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 23/05/2017 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span>"
+    },
+    {
+      "parts_raw": [
+        "Georghiou Jean-Christophe",
+        "Commissaire aux comptes suppléant",
+        "60 ans - 05/1965",
+        "Depuis le 09/06/2015",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jean-christophe_georghiou_1965-05\"> Georghiou Jean-Christophe </a></div><span class=\"qualite\"> Commissaire aux comptes suppléant </span><div class=\"age-siren\"><span> 60 ans - 05/1965 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 09/06/2015 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margi"
+    },
+    {
+      "parts_raw": [
+        "AFIR HOLDING & MANAGEMENT COMPANY",
+        "Administrateur",
+        "Depuis le 20/06/2014"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"#\"> AFIR HOLDING &amp; MANAGEMENT COMPANY </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 20/06/2014 </span></span></li>"
+    },
+    {
+      "parts_raw": [
+        "Dijk Jean",
+        "Commissaire aux comptes suppléant",
+        "57 ans - 05/1968",
+        "Depuis le 20/06/2014",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jean_dijk_1968-05\"> Dijk Jean </a></div><span class=\"qualite\"> Commissaire aux comptes suppléant </span><div class=\"age-siren\"><span> 57 ans - 05/1968 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 20/06/2014 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</s"
+    },
+    {
+      "parts_raw": [
+        "PRICEWATERHOUSECOOPERS AUDIT",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "672006483",
+        "Depuis le 16/11/1984",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"pricewaterhousecoopers-audit-672006483\"> PRICEWATERHOUSECOOPERS AUDIT </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"pricewaterhousecoopers-audit-672006483\">672006483</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 16/11/1984 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i cla"
+    },
+    {
+      "parts_raw": [
+        "MAZARS ACEA",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "326637204",
+        "Depuis le 16/11/1984",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"mazars-acea-326637204\"> MAZARS ACEA </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"mazars-acea-326637204\">326637204</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 16/11/1984 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-t"
+    },
+    {
+      "parts_raw": [
+        "Martin Coppola Barbara",
+        "Ancien directeur général",
+        "49 ans - 11/1976",
+        "Du 20/04/2022 au 26/03/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/barbara_martin coppola_1976-11\"> Martin Coppola Barbara </a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"><span> 49 ans - 11/1976 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 20/04/2022 au 26/03/2025 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin"
+    },
+    {
+      "parts_raw": [
+        "Derville Fabien",
+        "Ancien administrateur",
+        "63 ans - 09/1962",
+        "Du 31/05/2019 au 26/03/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/fabien_derville_1962-09\"> Derville Fabien </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 63 ans - 09/1962 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 31/05/2019 au 26/03/2025 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><"
+    },
+    {
+      "parts_raw": [
+        "HOLYMPIADES",
+        "Ancien administrateur",
+        "SIREN :",
+        "510575384",
+        "Du 09/03/2017 au 09/10/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"holympiades-510575384\"> HOLYMPIADES </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span>SIREN : <a href=\"holympiades-510575384\">510575384</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 09/03/2017 au 09/10/2024 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin"
+    },
+    {
+      "parts_raw": [
+        "BESCHU Fabrice",
+        "Ancien directeur général délégué",
+        "56 ans - 01/1970",
+        "Du 07/11/2019 au 30/01/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/fabrice_beschu_1970-01\"> BESCHU Fabrice </a></div><span class=\"qualite\"> Ancien directeur général délégué </span><div class=\"age-siren\"><span> 56 ans - 01/1970 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 07/11/2019 au 30/01/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1p"
+    },
+    {
+      "parts_raw": [
+        "TABARY Isabelle",
+        "(VARGUES)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien administrateur",
+        "57 ans - 03/1969",
+        "Du 29/11/2018 au 30/01/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/isabelle_vargues_1969-03\"> TABARY Isabelle <span class=\"personne-nom-usage\"> (VARGUES) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 57 ans - 03/1969 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 29/11/2018 au 30/01/2023 </span><div class=\"notification\"><a "
+    },
+    {
+      "parts_raw": [
+        "LECLERCQ Olivier",
+        "Ancien président du conseil de surveillance, Membre du conseil de surveillance",
+        "Du 03/10/2022 au 05/10/2022"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/recherche-dirigeants?q=Olivier+LECLERCQ\"> LECLERCQ Olivier </a></div><span class=\"qualite\"> Ancien président du conseil de surveillance, Membre du conseil de surveillance </span><div class=\"age-siren\"></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 03/10/2022 au 05/10/2022 </span><!-- --></span></li>"
+    },
+    {
+      "parts_raw": [
+        "TABARY Isabelle",
+        "(WARGUES)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien administrateur",
+        "Du 15/11/2018 au 05/10/2022"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/recherche-dirigeants?q=Isabelle+WARGUES\"> TABARY Isabelle <span class=\"personne-nom-usage\"> (WARGUES) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 15/11/2018 au 05/10/2022 </span><!-- --></span></li>"
+    },
+    {
+      "parts_raw": [
+        "TABARY Isabelle",
+        "(WARGNES)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien administrateur",
+        "Du 05/11/2018 au 05/10/2022"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/recherche-dirigeants?q=Isabelle+WARGNES\"> TABARY Isabelle <span class=\"personne-nom-usage\"> (WARGNES) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 05/11/2018 au 05/10/2022 </span><!-- --></span></li>"
+    },
+    {
+      "parts_raw": [
+        "TABARY Isabelle",
+        "Ancien administrateur",
+        "57 ans - 03/1969",
+        "Du 17/10/2018 au 05/10/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/isabelle_tabary_1969-03\"> TABARY Isabelle </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 57 ans - 03/1969 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 17/10/2018 au 05/10/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><"
+    },
+    {
+      "parts_raw": [
+        "GUYADER Isabelle",
+        "(REGNIER)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien directeur général délégué",
+        "51 ans - 03/1975",
+        "Du 07/11/2019 au 05/09/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/isabelle_regnier_1975-03\"> GUYADER Isabelle <span class=\"personne-nom-usage\"> (REGNIER) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien directeur général délégué </span><div class=\"age-siren\"><span> 51 ans - 03/1975 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 07/11/2019 au 05/09/2022 </span><div class=\"notif"
+    },
+    {
+      "parts_raw": [
+        "GAUQUELIN Arnaud",
+        "Ancien directeur général délégué",
+        "56 ans - 08/1969",
+        "Du 07/11/2019 au 05/09/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/arnaud_gauquelin_1969-08\"> GAUQUELIN Arnaud </a></div><span class=\"qualite\"> Ancien directeur général délégué </span><div class=\"age-siren\"><span> 56 ans - 08/1969 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 07/11/2019 au 05/09/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top"
+    },
+    {
+      "parts_raw": [
+        "ABALLEA Michel",
+        "Ancien directeur général",
+        "58 ans - 06/1967",
+        "Du 09/03/2017 au 20/04/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/michel_aballea_1967-06\"> ABALLEA Michel </a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"><span> 58 ans - 06/1967 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 09/03/2017 au 20/04/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i>"
+    },
+    {
+      "parts_raw": [
+        "SARTORIUS Grégory",
+        "Ancien administrateur",
+        "64 ans - 08/1961",
+        "Du 17/10/2018 au 08/12/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/gregory_sartorius_1961-08\"> SARTORIUS Grégory </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 64 ans - 08/1961 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 17/10/2018 au 08/12/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"><"
+    },
+    {
+      "parts_raw": [
+        "LECLERCQ Mathieu",
+        "Ancien président du conseil d'administration, Administrateur",
+        "56 ans - 06/1969",
+        "Du 09/03/2017 au 31/05/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/mathieu_leclercq_1969-06\"> LECLERCQ Mathieu </a></div><span class=\"qualite\"> Ancien président du conseil d'administration, Administrateur </span><div class=\"age-siren\"><span> 56 ans - 06/1969 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 09/03/2017 au 31/05/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"m"
+    },
+    {
+      "parts_raw": [
+        "ROSE Bruno",
+        "Ancien administrateur",
+        "04/1956 - 08/2022",
+        "Une personne avec le même nom et la même date de naissance est présente dans le fichier des personnes décédées",
+        "Du 09/03/2017 au 17/10/2018"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/bruno_rose_1956-04\"> ROSE Bruno </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 04/1956 - 08/2022 <span class=\"tooltip\"><i class=\"fa fa-info-circle\" style=\"margin-left: 3px; vertical-align: 1px;\"></i><span class=\"tooltiptext ttt-right ttt-bottom\" style=\"width: 195px;\">Une personne avec le même nom et la même date de naissance est présente dans le fichier des "
+    },
+    {
+      "parts_raw": [
+        "SOPARTHLON B",
+        "Ancien administrateur",
+        "SIREN :",
+        "351819248",
+        "Du 09/03/2017 au 17/10/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"soparthlon-b-351819248\"> SOPARTHLON B </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span>SIREN : <a href=\"soparthlon-b-351819248\">351819248</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 09/03/2017 au 17/10/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; mar"
+    },
+    {
+      "parts_raw": [
+        "MULLIEZ Romain",
+        "Ancien administrateur",
+        "52 ans - 09/1973",
+        "Du 09/03/2017 au 17/10/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/romain_mulliez_1973-09\"> MULLIEZ Romain </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 52 ans - 09/1973 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 09/03/2017 au 17/10/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><sp"
+    },
+    {
+      "parts_raw": [
+        "MULLIEZ Thierry",
+        "Ancien administrateur",
+        "71 ans - 08/1954",
+        "Du 09/03/2017 au 17/10/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/thierry_mulliez_1954-08\"> MULLIEZ Thierry </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 71 ans - 08/1954 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 09/03/2017 au 17/10/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><"
+    },
+    {
+      "parts_raw": [
+        "DE WITTE François",
+        "Ancien directeur général délégué",
+        "58 ans - 01/1968",
+        "Du 09/03/2017 au 03/09/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/francois_de witte_1968-01\"> DE WITTE François </a></div><span class=\"qualite\"> Ancien directeur général délégué </span><div class=\"age-siren\"><span> 58 ans - 01/1968 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 09/03/2017 au 03/09/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-t"
+    },
+    {
+      "parts_raw": [
+        "DIAZ Angel",
+        "Ancien directeur général délégué",
+        "55 ans - 05/1970",
+        "Du 09/03/2017 au 14/06/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/angel_diaz_1970-05\"> DIAZ Angel </a></div><span class=\"qualite\"> Ancien directeur général délégué </span><div class=\"age-siren\"><span> 55 ans - 05/1970 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 09/03/2017 au 14/06/2017 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i>"
+    },
+    {
+      "parts_raw": [
+        "DELPIRE Hugues",
+        "Ancien membre du directoire"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/recherche-dirigeants?q=Hugues+DELPIRE\"> DELPIRE Hugues </a></div><span class=\"qualite\"> Ancien membre du directoire </span><div class=\"age-siren\"></div></span><span class=\"dirigeant-right\"><!-- --></span></li>"
+    },
+    {
+      "parts_raw": [
+        "GIE ATLANTIS LE POLE",
+        "Membre",
+        "SIREN :",
+        "342199841",
+        "Depuis le 18/09/1987",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-atlantis-le-pole-342199841\" rel=\"nofollow\" title=\"GIE ATLANTIS LE POLE\"> GIE ATLANTIS LE POLE </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-atlantis-le-pole-342199841\">342199841</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 18/09/1987 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far f"
+    },
+    {
+      "parts_raw": [
+        "PROJETCLUB",
+        "Administrateur",
+        "SIREN :",
+        "405005778",
+        "Depuis le 13/02/2007",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"projetclub-405005778\" rel=\"nofollow\" title=\"PROJETCLUB\"> PROJETCLUB </a></div><span class=\"qualite\">Administrateur</span><div class=\"age-siren\"><span>SIREN : <a href=\"projetclub-405005778\">405005778</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 13/02/2007 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px"
+    },
+    {
+      "parts_raw": [
+        "ANIMFIT",
+        "Associé indéfiniment et solidairement responsable",
+        "SIREN :",
+        "438261216",
+        "Depuis le 16/03/2007",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"animfit-438261216\" rel=\"nofollow\" title=\"ANIMFIT\"> ANIMFIT </a></div><span class=\"qualite\">Associé indéfiniment et solidairement responsable</span><div class=\"age-siren\"><span>SIREN : <a href=\"animfit-438261216\">438261216</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 16/03/2007 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" s"
+    },
+    {
+      "parts_raw": [
+        "MAKIAK",
+        "Associé indéfiniment responsable",
+        "SIREN :",
+        "509568085",
+        "Depuis le 31/03/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"makiak-509568085\" rel=\"nofollow\" title=\"MAKIAK\"> MAKIAK </a></div><span class=\"qualite\">Associé indéfiniment responsable</span><div class=\"age-siren\"><span>SIREN : <a href=\"makiak-509568085\">509568085</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 31/03/2022 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7"
+    },
+    {
+      "parts_raw": [
+        "SCI ATLANTIS",
+        "Associé indéfiniment responsable",
+        "SIREN :",
+        "822539383",
+        "Depuis le 12/09/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"sci-atlantis-822539383\" rel=\"nofollow\" title=\"SCI ATLANTIS\"> SCI ATLANTIS </a></div><span class=\"qualite\">Associé indéfiniment responsable</span><div class=\"age-siren\"><span>SIREN : <a href=\"sci-atlantis-822539383\">822539383</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 12/09/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell"
+    },
+    {
+      "parts_raw": [
+        "PROMILES",
+        "Associé",
+        "SIREN :",
+        "334836434",
+        "Depuis le 10/04/1986",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"promiles-334836434\" rel=\"nofollow\" title=\"PROMILES\"> PROMILES </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"promiles-334836434\">334836434</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 10/04/1986 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1"
+    },
+    {
+      "parts_raw": [
+        "DAGSIT PRODUCTIONS",
+        "Associé indéfiniment et solidairement responsable",
+        "SIREN :",
+        "402526370",
+        "Depuis le 13/02/2007",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"dagsit-productions-402526370\" rel=\"nofollow\" title=\"DAGSIT PRODUCTIONS\"> DAGSIT PRODUCTIONS </a></div><span class=\"qualite\">Associé indéfiniment et solidairement responsable</span><div class=\"age-siren\"><span>SIREN : <a href=\"dagsit-productions-402526370\">402526370</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 13/02/2007 </span><div class=\"notification\"><a class=\"short-label button-w"
+    },
+    {
+      "parts_raw": [
+        "VISION CONSULT",
+        "Président",
+        "SIREN :",
+        "404741530",
+        "Depuis le 28/12/2009",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"vision-consult-404741530\" rel=\"nofollow\" title=\"VISION CONSULT\"> VISION CONSULT </a></div><span class=\"qualite\">Président</span><div class=\"age-siren\"><span>SIREN : <a href=\"vision-consult-404741530\">404741530</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 28/12/2009 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin"
+    },
+    {
+      "parts_raw": [
+        "VALENCE 2",
+        "Membre",
+        "SIREN :",
+        "436890024",
+        "Du 06/02/2019 au 31/10/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"valence-2-436890024\" rel=\"nofollow\" title=\"VALENCE 2\"> VALENCE 2 </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"valence-2-436890024\">436890024</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/02/2019 au 31/10/2025 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7"
+    },
+    {
+      "parts_raw": [
+        "OPPORTUNITE PLACEMENT CILOGER 2",
+        "Administrateur",
+        "SIREN :",
+        "518052659",
+        "Du 23/05/2016 au 08/03/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"opportunite-placement-ciloger-2-518052659\" rel=\"nofollow\" title=\"OPPORTUNITE PLACEMENT CILOGER 2\"> OPPORTUNITE PLACEMENT CILOGER 2 </a></div><span class=\"qualite\">Administrateur</span><div class=\"age-siren\"><span>SIREN : <a href=\"opportunite-placement-ciloger-2-518052659\">518052659</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 23/05/2016 au 08/03/2023 </span><div class=\"notification\""
+    },
+    {
+      "parts_raw": [
+        "FRANCE SPORT EXPERTISE",
+        "Membre",
+        "SIREN :",
+        "884349754",
+        "Du 17/06/2020 au 13/06/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"france-sport-expertise-884349754\" rel=\"nofollow\" title=\"FRANCE SPORT EXPERTISE\"> FRANCE SPORT EXPERTISE </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"france-sport-expertise-884349754\">884349754</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 17/06/2020 au 13/06/2024 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" hr"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n1,51Mds",
+      "CA (%)\n-19",
+      "CA)\n561",
+      "CA)\n146",
+      "CA)\n415",
+      "CA (j)\n3,6",
+      "CA (%)\n41,4",
+      "CA (%)\n47,8"
+    ],
+    "resultat_lines": [
+      "Résultat net\nEffectif",
+      "Résultat net (€)\n580M",
+      "Résultat net (€)\n1,14Mds",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n504M",
+      "EBITDA (%)\n33,4",
+      "EBITDA)\n3,2",
+      "EBITDA - EBE (€)\n2,04Mds",
+      "EBITDA (%)\n12,6",
+      "EBITDA)\n1,7"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n2,81Mds",
+      "fonds propres (%)\n20,7",
+      "Fonds propres (€)\n5,09Mds",
+      "fonds propres (%)\n22,5"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n2,83Mds",
+      "endettement (Gearing)\n0,6",
+      "Dettes financières (€)\n3,49Mds",
+      "endettement (Gearing)\n0,7"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "DECATHLON"
+      },
+      {
+        "year": "2023",
+        "context": "Création :"
+      },
+      {
+        "year": "2026",
+        "context": "Découvrir Pappers Immobilier, toutes les données immobilières centralisées sur une plateforme unique"
+      },
+      {
+        "year": "2008",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2026",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2025",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2025",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2024",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2024",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2023",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2022",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2021",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2020",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2019",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2019",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2018",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2017",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2017",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2016",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2015",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2014",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2011",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2011",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2010",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2010",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2009",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2008",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2008",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2007",
+        "context": "Activité distincte :"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "4 BOULEVARD DE MONS, 59650 VILLENEUVE-D'ASCQ"
+        ],
+        [
+          "Activité :",
+          "Location de terrains et d'autres biens immobiliers"
+        ],
+        [
+          "Effectif :",
+          "Entre 5 000 et 9 999 salariés(donnée 2023)"
+        ],
+        [
+          "Création :",
+          "01/01/1977"
+        ],
+        [
+          "Dirigeants :",
+          "Zimmermann Philippe,NEOLYMPIADES,SURHOLYMPIADES,Lopez Javier,Brosse Fabien,Lisardi Fabrice,Dykes Steven,Delahousse Pascal,Leclercq Julien, et4 autres."
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "306 138 900"
+        ],
+        [
+          "SIRET (siège) :",
+          "306 138 900 01294"
+        ],
+        [
+          "Numéro LEI :",
+          "9695007JOO3V2B0GMP47"
+        ],
+        [
+          "Forme juridique :",
+          "Société européenne"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR51306138900"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de LILLEMETROPOLE , le 16/11/1984 )"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 22/12/1977)"
+        ],
+        [
+          "Numéro RCS :",
+          "306 138 900 R.C.S. Lillemetropole"
+        ],
+        [
+          "Capital social :",
+          "10 800 000,00 €"
+        ]
+      ],
+      "row_count": 9
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Vente au détail d'articles de sport et équipement de la personne vente au détail d'armes de chasse tir sportifs et munitions."
+        ],
+        [
+          "Code NAF ou APE :",
+          "68.20B(Location de terrains et d'autres biens immobiliers)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités immobilières"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collective :",
+          "Commerce des articles de sports et d'équipements de loisirs (fusion entre la 1557 et la 1618) - IDCC 1557"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2021",
+          "2020",
+          "2019",
+          "2018"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "1,51Mds",
+          "1,86Mds",
+          "2,05M",
+          "6,37Mds"
+        ],
+        [
+          "Marge brute (€)",
+          "1,48Mds",
+          "1,06M",
+          "1,11Mds",
+          "1,03Mds"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "504M",
+          "317K",
+          "296M",
+          "260M"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "438M",
+          "257K",
+          "262M",
+          "264M"
+        ],
+        [
+          "Résultat net (€)",
+          "580M",
+          "426M",
+          "458K",
+          "438M"
+        ],
+        [
+          "Croissance",
+          "2021",
+          "2020",
+          "2019",
+          "2018"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "-19",
+          "-9",
+          "-67,8",
+          "5"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "97,7",
+          "57",
+          "54,2",
+          "16,1"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "33,4",
+          "17",
+          "14,4",
+          "4,1"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "29",
+          "13,8",
+          "12,8",
+          "4,1"
+        ],
+        [
+          "Gestion BFR",
+          "2021",
+          "2020",
+          "2019",
+          "2018"
+        ],
+        [
+          "BFR (€)",
+          "2,32Mds",
+          "1,92M",
+          "1,98Mds",
+          "2,08Mds"
+        ],
+        [
+          "BFR exploitation (€)",
+          "604M",
+          "465K",
+          "536M",
+          "563M"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "1,72Mds",
+          "1,45M",
+          "1,44Mds",
+          "1,51Mds"
+        ],
+        [
+          "BFR (j de CA)",
+          "561",
+          "376",
+          "352",
+          "119"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "146",
+          "91,1",
+          "95,5",
+          "32,3"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "415",
+          "285",
+          "257",
+          "86,8"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "187",
+          "126",
+          "134",
+          "44,5"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "90,8",
+          "65,4",
+          "70,1",
+          "20"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "3,6",
+          "11,6",
+          "15,4",
+          "4"
+        ],
+        [
+          "Autonomie financière",
+          "2021",
+          "2020",
+          "2019",
+          "2018"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "625M",
+          "660K",
+          "594M",
+          "538M"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "41,4",
+          "35,4",
+          "29",
+          "8,4"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "3,52Mds",
+          "2,98M",
+          "2,38Mds",
+          "2,3Mds"
+        ],
+        [
+          "Couverture du BFR",
+          "1,5",
+          "1,6",
+          "1,2",
+          "1,1"
+        ],
+        [
+          "Trésorerie (€)",
+          "1,2Mds",
+          "1,06M",
+          "405M",
+          "203M"
+        ],
+        [
+          "Dettes financières (€)",
+          "2,83Mds",
+          "2,61M",
+          "2,21Mds",
+          "2,26Mds"
+        ],
+        [
+          "Capacité de remboursement",
+          "2,6",
+          "2,3",
+          "3",
+          "3,8"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "0,6",
+          "0,6",
+          "0,7",
+          "0,9"
+        ],
+        [
+          "Autonomie financière (%)",
+          "46,3",
+          "46,2",
+          "47,9",
+          "44,8"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "3,2",
+          "4,9",
+          "6,1",
+          "7,9"
+        ],
+        [
+          "Solvabilité",
+          "2021",
+          "2020",
+          "2019",
+          "2018"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "3,18Mds",
+          "2,98M",
+          "2,65Mds",
+          "2,68Mds"
+        ],
+        [
+          "Liquidité générale",
+          "1,2",
+          "1,1",
+          "1,1",
+          "1"
+        ],
+        [
+          "Couverture des dettes",
+          "1,4",
+          "1,5",
+          "1,4",
+          "1,1"
+        ],
+        [
+          "Fonds propres (€)",
+          "2,81Mds",
+          "2,61M",
+          "2,48Mds",
+          "2,22Mds"
+        ],
+        [
+          "Rentabilité",
+          "2021",
+          "2020",
+          "2019",
+          "2018"
+        ],
+        [
+          "Marge nette (%)",
+          "38,4",
+          "22,8",
+          "22,4",
+          "6,9"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "20,7",
+          "16,3",
+          "18,5",
+          "19,7"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "9,6",
+          "7,6",
+          "8,8",
+          "8,8"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "722M",
+          "509K",
+          "484M",
+          "435M"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "47,8",
+          "27,3",
+          "23,6",
+          "6,8"
+        ],
+        [
+          "Structure d'activité",
+          "2021",
+          "2020",
+          "2019",
+          "2018"
+        ],
+        [
+          "Effectif",
+          "5,61K",
+          "4,87K",
+          "4,99K",
+          "4,6K"
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "449M",
+          "364K",
+          "360M",
+          "306M"
+        ],
+        [
+          "Salaires / CA (%)",
+          "29,7",
+          "19,5",
+          "17,6",
+          "4,8"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "39,9M",
+          "39,6K",
+          "48,7M",
+          "37,2M"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "827M",
+          "524K",
+          "530M",
+          "3,06Mds"
+        ]
+      ],
+      "row_count": 49
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Performance",
+          "2024",
+          "2023",
+          "2022",
+          "2019"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "16,2Mds",
+          "15,6Mds",
+          "15,4Mds",
+          "12,3Mds"
+        ],
+        [
+          "Marge brute (€)",
+          "7,44Mds",
+          "7,59Mds",
+          "7,1Mds",
+          "6,29Mds"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "2,04Mds",
+          "2,09Mds",
+          "2,18Mds",
+          "1,12Mds"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "1,13Mds",
+          "1,19Mds",
+          "1,28Mds",
+          "759M"
+        ],
+        [
+          "Résultat net (€)",
+          "1,14Mds",
+          "798M",
+          "896M",
+          "548M"
+        ],
+        [
+          "Croissance",
+          "2024",
+          "2023",
+          "2022",
+          "2019"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "3,8",
+          "1,2",
+          "11,6",
+          "9,3"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "45,9",
+          "48,6",
+          "46",
+          "50,9"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "12,6",
+          "13,4",
+          "14,1",
+          "9,1"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "6,9",
+          "7,6",
+          "8,3",
+          "6,1"
+        ],
+        [
+          "Gestion BFR",
+          "2024",
+          "2023",
+          "2022",
+          "2019"
+        ],
+        [
+          "BFR (€)",
+          "1,42Mds",
+          "-2,54Mds",
+          "97M",
+          "-1,7Mds"
+        ],
+        [
+          "BFR exploitation (€)",
+          "3,33Mds",
+          "1,42Mds",
+          "4,06Mds",
+          "-1,39Mds"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-1,91Mds",
+          "-3,96Mds",
+          "-3,97Mds",
+          "-306M"
+        ],
+        [
+          "BFR (j de CA)",
+          "32",
+          "-59,3",
+          "2,3",
+          "-50,2"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "75",
+          "33,2",
+          "96,1",
+          "-41,2"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-43",
+          "-92,5",
+          "-93,8",
+          "-9"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "6,5",
+          "5,9",
+          "6,7",
+          "5,1"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "0",
+          "63,6",
+          "0",
+          "65,3"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "68,5",
+          "69,4",
+          "89,4",
+          "0"
+        ],
+        [
+          "Autonomie financière",
+          "2024",
+          "2023",
+          "2022",
+          "2019"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "2,06Mds",
+          "1,69Mds",
+          "1,79Mds",
+          "1,04Mds"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "12,7",
+          "10,8",
+          "11,6",
+          "8,4"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "1,42Mds",
+          "-369M",
+          "97M",
+          "1,8Mds"
+        ],
+        [
+          "Couverture du BFR",
+          "1",
+          "0,1",
+          "1",
+          "-1,1"
+        ],
+        [
+          "Trésorerie (€)",
+          "",
+          "2,18Mds",
+          "",
+          ""
+        ],
+        [
+          "Dettes financières (€)",
+          "3,49Mds",
+          "407M",
+          "956M",
+          "1,2Mds"
+        ],
+        [
+          "Capacité de remboursement",
+          "1,7",
+          "-1,1",
+          "0,5",
+          "1,2"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "0,7",
+          "-0,3",
+          "0,2",
+          "0,3"
+        ],
+        [
+          "Autonomie financière (%)",
+          "38,3",
+          "41,5",
+          "42,3",
+          "53,5"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "1,7",
+          "-0,9",
+          "0,4",
+          "1,1"
+        ],
+        [
+          "Solvabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2019"
+        ],
+        [
+          "Couverture des dettes",
+          "2,9",
+          "-5,6",
+          "10,8",
+          "3,3"
+        ],
+        [
+          "Fonds propres (€)",
+          "5,09Mds",
+          "5,4Mds",
+          "5,44Mds",
+          "4,41Mds"
+        ],
+        [
+          "Rentabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2019"
+        ],
+        [
+          "Marge nette (%)",
+          "7,1",
+          "5,1",
+          "5,8",
+          "4,4"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "22,5",
+          "14,8",
+          "16,5",
+          "12,4"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "18,7",
+          "13,3",
+          "14",
+          ""
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "5,47Mds",
+          "5,28Mds",
+          "5,43Mds",
+          "3,59Mds"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "33,7",
+          "33,8",
+          "35,2",
+          "29,1"
+        ],
+        [
+          "Structure d'activité",
+          "2024",
+          "2023",
+          "2022",
+          "2019"
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "3,26Mds",
+          "3,1Mds",
+          "3,09Mds",
+          "2,38Mds"
+        ],
+        [
+          "Salaires / CA (%)",
+          "20,1",
+          "19,9",
+          "20",
+          "19,2"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "108M",
+          "102M",
+          "96,7M",
+          "153M"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "row_count": 46
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "4 BOULEVARD DE MONS59650 VILLENEUVE-D'ASCQ"
+        ]
+      ],
+      "row_count": 5
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2021\n2020\n2019\n2018\nChiffre d'affaires (€)\n1,51Mds\n1,86Mds\n2,05M\n6,37Mds\nMarge brute (€)\n1,48Mds\n1,06M\n1,11Mds\n1,03Mds\nEBITDA - EBE (€)\n504M\n317K\n296M\n260M\nRésultat d'exploitation (€)\n438M\n257K\n262M\n264M\nRésultat net (€)\n580M\n426M\n458K\n438M\nCroissance\n2021\n2020\n2019\n2018\nTaux de croissance du CA (%)\n-19\n-9\n-67,8\n5\nTaux de marge brute (%)\n97,7\n57\n54,2\n16,1\nTaux de marge d'EBITDA (%)\n33,4\n17\n14,4\n4,1\nTaux de marge opérationnelle (%)\n29\n13,8\n12,8\n4,1\nGestion BFR\n2021\n2020\n2019\n2018\nBFR (€)\n2,32Mds\n1,92M\n1,98Mds\n2,08Mds\nBFR exploitation (€)\n604M\n465K\n536M\n563M\nBFR hors exploitation (€)\n1,72Mds\n1,45M\n1,44Mds\n1,51Mds\nBFR (j de CA)\n561\n376\n352\n119\nBFR exploitation (j de CA)\n146\n91,1\n95,5\n32,3\nBFR hors exploitation (j de CA)\n415\n285\n257\n86,8\nDélai de paiement clients (j)\n187\n126\n134\n44,5\nDélai de paiement fournisseurs (j)\n90,8\n65,4\n70,1\n20\nRatio des stocks / CA (j)\n3,6\n11,6\n15,4\n4\nAutonomie financière\n2021\n2020\n2019\n2018\nCapacité d'autofinancement (€)\n625M\n660K\n594M\n538M\nCapacité d'autofinancement / CA (%)\n41,4\n35,4\n29\n8,4\nFonds de roulement net global (€)\n3,52Mds\n2,98M\n2,38Mds\n2,3Mds\nCouverture du BFR\n1,5\n1,6\n1,2\n1,1\nTrésorerie (€)\n1,2Mds\n1,06M\n405M\n203M\nDettes financières (€)\n2,83Mds\n2,61M\n2,21Mds\n2,26Mds\nCapacité de remboursement\n2,6\n2,3\n3\n3,8\nRatio d'endettement (Gearing)\n0,6\n0,6\n0,7\n0,9\nAutonomie financière (%)\n46,3\n46,2\n47,9\n44,8\nTaux de levier (DFN/EBITDA)\n3,2\n4,9\n6,1\n7,9\nSolvabilité\n2021\n2020\n2019\n2018\nÉtat des dettes à 1 an au plus (€)\n3,18Mds\n2,98M\n2,65Mds\n2,68Mds\nLiquidité générale\n1,2\n1,1\n1,1\n1\nCouverture des dettes\n1,4\n1,5\n1,4\n1,1\nFonds propres (€)\n2,81Mds\n2,61M\n2,48Mds\n2,22Mds\nRentabilité\n2021\n2020\n2019\n2018\nMarge nette (%)\n38,4\n22,8\n22,4\n6,9\nRentabilité sur fonds propres (%)\n20,7\n16,3\n18,5\n19,7\nRentabilité économique (%)\n9,6\n7,6\n8,8\n8,8\nValeur ajoutée (€)\n722M\n509K\n484M\n435M\nValeur ajoutée / CA (%)\n47,8\n27,3\n23,6\n6,8\nStructure d'activité\n2021\n2020\n2019\n2018\nEffectif\n5,61K\n4,87K\n4,99K\n4,6K\nSalaires et charges sociales (€)\n449M\n364K\n360M\n306M\nSalaires / CA (%)\n29,7\n19,5\n17,6\n4,8\nImpôts et taxes (€)\n39,9M\n39,6K\n48,7M\n37,2M\nChiffre d'affaires à l'export (€)\n827M\n524K\n530M\n3,06Mds\nPerformance\n2024\n2023\n2022\n2019\nChiffre d'affaires (€)\n16,2Mds\n15,6Mds\n15,4Mds\n12,3Mds\nMarge brute (€)\n7,44Mds\n7,59Mds\n7,1Mds\n6,29Mds\nEBITDA - EBE (€)\n2,04Mds\n2,09Mds\n2,18Mds\n1,12Mds\nRésultat d'exploitation (€)\n1,13Mds\n1,19Mds\n1,28Mds\n759M\nRésultat net (€)\n1,14Mds\n798M\n896M\n548M\nCroissance\n2024\n2023\n2022\n2019\nTaux de croissance du CA (%)\n3,8\n1,2\n11,6\n9,3\nTaux de marge brute (%)\n45,9\n48,6\n46\n50,9\nTaux de marge d'EBITDA (%)\n12,6\n13,4\n14,1\n9,1\nTaux de marge opérationnelle (%)\n6,9\n7,6\n8,3\n6,1\nGestion BFR\n2024\n2023\n2022\n2019\nBFR (€)\n1,42Mds\n-2,54Mds\n97M\n-1,7Mds\nBFR exploitation (€)\n3,33Mds\n1,42Mds\n4,06Mds\n-1,39Mds\nBFR hors exploitation (€)\n-1,91Mds\n-3,96Mds\n-3,97Mds\n-306M\nBFR (j de CA)\n32\n-59,3\n2,3\n-50,2\nBFR exploitation (j de CA)\n75\n33,2\n96,1\n-41,2\nBFR hors exploitation (j de CA)\n-43\n-92,5\n-93,8\n-9\nDélai de paiement clients (j)\n6,5\n5,9\n6,7\n5,1\nDélai de paiement fournisseurs (j)\n0\n63,6\n0\n65,3\nRatio des stocks / CA (j)\n68,5\n69,4\n89,4\n0\nAutonomie financière\n2024\n2023\n2022\n2019\nCapacité d'autofinancement (€)\n2,06Mds\n1,69Mds\n1,79Mds\n1,04Mds\nCapacité d'autofinancement / CA (%)\n12,7\n10,8\n11,6\n8,4\nFonds de roulement net global (€)\n1,42Mds\n-369M\n97M\n1,8Mds\nCouverture du BFR\n1\n0,1\n1\n-1,1\nTrésorerie (€)\n2,18Mds\nDettes financières (€)\n3,49Mds\n407M\n956M\n1,2Mds\nCapacité de remboursement\n1,7\n-1,1\n0,5\n1,2\nRatio d'endettement (Gearing)\n0,7\n-0,3\n0,2\n0,3\nAutonomie financière (%)\n38,3\n41,5\n42,3\n53,5\nTaux de levier (DFN/EBITDA)\n1,7\n-0,9\n0,4\n1,1\nSolvabilité\n2024\n2023\n2022\n2019\nCouverture des dettes\n2,9\n-5,6\n10,8\n3,3\nFonds propres (€)\n5,09Mds\n5,4Mds\n5,44Mds\n4,41Mds\nRentabilité\n2024\n2023\n2022\n2019\nMarge nette (%)\n7,1\n5,1\n5,8\n4,4\nRentabilité sur fonds propres (%)\n22,5\n14,8\n16,5\n12,4\nRentabilité économique (%)\n18,7\n13,3\n14\nValeur ajoutée (€)\n5,47Mds\n5,28Mds\n5,43Mds\n3,59Mds\nValeur ajoutée / CA (%)\n33,7\n33,8\n35,2\n29,1\nStructure d'activité\n2024\n2023\n2022\n2019\nSalaires et charges sociales (€)\n3,26Mds\n3,1Mds\n3,09Mds\n2,38Mds\nSalaires / CA (%)\n20,1\n19,9\n20\n19,2\nImpôts et taxes (€)\n108M\n102M\n96,7M\n153M\nChiffre d'affaires à l'export (€)\n0\n0\n0\n0\nComptes sociaux\nComptes consolidés"
+    ],
+    "id_finances": "Finances de DECATHLON\nChiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2021\n2020\n2019\n2018\nChiffre d'affaires (€)\n1,51Mds\n1,86Mds\n2,05M\n6,37Mds\nMarge brute (€)\n1,48Mds\n1,06M\n1,11Mds\n1,03Mds\nEBITDA - EBE (€)\n504M\n317K\n296M\n260M\nRésultat d'exploitation (€)\n438M\n257K\n262M\n264M\nRésultat net (€)\n580M\n426M\n458K\n438M\nCroissance\n2021\n2020\n2019\n2018\nTaux de croissance du CA (%)\n-19\n-9\n-67,8\n5\nTaux de marge brute (%)\n97,7\n57\n54,2\n16,1\nTaux de marge d'EBITDA (%)\n33,4\n17\n14,4\n4,1\nTaux de marge opérationnelle (%)\n29\n13,8\n12,8\n4,1\nGestion BFR\n2021\n2020\n2019\n2018\nBFR (€)\n2,32Mds\n1,92M\n1,98Mds\n2,08Mds\nBFR exploitation (€)\n604M\n465K\n536M\n563M\nBFR hors exploitation (€)\n1,72Mds\n1,45M\n1,44Mds\n1,51Mds\nBFR (j de CA)\n561\n376\n352\n119\nBFR exploitation (j de CA)\n146\n91,1\n95,5\n32,3\nBFR hors exploitation (j de CA)\n415\n285\n257\n86,8\nDélai de paiement clients (j)\n187\n126\n134\n44,5\nDélai de paiement fournisseurs (j)\n90,8\n65,4\n70,1\n20\nRatio des stocks / CA (j)\n3,6\n11,6\n15,4\n4\nAutonomie financière\n2021\n2020\n2019\n2018\nCapacité d'autofinancement (€)\n625M\n660K\n594M\n538M\nCapacité d'autofinancement / CA (%)\n41,4\n35,4\n29\n8,4\nFonds de roulement net global (€)\n3,52Mds\n2,98M\n2,38Mds\n2,3Mds\nCouverture du BFR\n1,5\n1,6\n1,2\n1,1\nTrésorerie (€)\n1,2Mds\n1,06M\n405M\n203M\nDettes financières (€)\n2,83Mds\n2,61M\n2,21Mds\n2,26Mds\nCapacité de remboursement\n2,6\n2,3\n3\n3,8\nRatio d'endettement (Gearing)\n0,6\n0,6\n0,7\n0,9\nAutonomie financière (%)\n46,3\n46,2\n47,9\n44,8\nTaux de levier (DFN/EBITDA)\n3,2\n4,9\n6,1\n7,9\nSolvabilité\n2021\n2020\n2019\n2018\nÉtat des dettes à 1 an au plus (€)\n3,18Mds\n2,98M\n2,65Mds\n2,68Mds\nLiquidité générale\n1,2\n1,1\n1,1\n1\nCouverture des dettes\n1,4\n1,5\n1,4\n1,1\nFonds propres (€)\n2,81Mds\n2,61M\n2,48Mds\n2,22Mds\nRentabilité\n2021\n2020\n2019\n2018\nMarge nette (%)\n38,4\n22,8\n22,4\n6,9\nRentabilité sur fonds propres (%)\n20,7\n16,3\n18,5\n19,7\nRentabilité économique (%)\n9,6\n7,6\n8,8\n8,8\nValeur ajoutée (€)\n722M\n509K\n484M\n435M\nValeur ajoutée / CA (%)\n47,8\n27,3\n23,6\n6,8\nStructure d'activité\n2021\n2020\n2019\n2018\nEffectif\n5,61K\n4,87K\n4,99K\n4,6K\nSalaires et charges sociales (€)\n449M\n364K\n360M\n306M\nSalaires / CA (%)\n29,7\n19,5\n17,6\n4,8\nImpôts et taxes (€)\n39,9M\n39,6K\n48,7M\n37,2M\nChiffre d'affaires à l'export (€)\n827M\n524K\n530M\n3,06Mds\nPerformance\n2024\n2023\n2022\n2019\nChiffre d'affaires (€)\n16,2Mds\n15,6Mds\n15,4Mds\n12,3Mds\nMarge brute (€)\n7,44Mds\n7,59Mds\n7,1Mds\n6,29Mds\nEBITDA - EBE (€)\n2,04Mds\n2,09Mds\n2,18Mds\n1,12Mds\nRésultat d'exploitation (€)\n1,13Mds\n1,19Mds\n1,28Mds\n759M\nRésultat net (€)\n1,14Mds\n798M\n896M\n548M\nCroissance\n2024\n2023\n2022\n2019\nTaux de croissance du CA (%)\n3,8\n1,2\n11,6\n9,3\nTaux de marge brute (%)\n45,9\n48,6\n46\n50,9\nTaux de marge d'EBITDA (%)\n12,6\n13,4\n14,1\n9,1\nTaux de marge opérationnelle (%)\n6,9\n7,6\n8,3\n6,1\nGestion BFR\n2024\n2023\n2022\n2019\nBFR (€)\n1,42Mds\n-2,54Mds\n97M\n-1,7Mds\nBFR exploitation (€)\n3,33Mds\n1,42Mds\n4,06Mds\n-1,39Mds\nBFR hors exploitation (€)\n-1,91Mds\n-3,96Mds\n-3,97Mds\n-306M\nBFR (j de CA)\n32\n-59,3\n2,3\n-50,2\nBFR exploitation (j de CA)\n75\n33,2\n96,1\n-41,2\nBFR hors exploitation (j de CA)\n-43\n-92,5\n-93,8\n-9\nDélai de paiement clients (j)\n6,5\n5,9\n6,7\n5,1\nDélai de paiement fournisseurs (j)\n0\n63,6\n0\n65,3\nRatio des stocks / CA (j)\n68,5\n69,4\n89,4\n0\nAutonomie financière\n2024\n2023\n2022\n2019\nCapacité d'autofinancement (€)\n2,06Mds\n1,69Mds\n1,79Mds\n1,04Mds\nCapacité d'autofinancement / CA (%)\n12,7\n10,8\n11,6\n8,4\nFonds de roulement net global (€)\n1,42Mds\n-369M\n97M\n1,8Mds\nCouverture du BFR\n1\n0,1\n1\n-1,1\nTrésorerie (€)\n2,18Mds\nDettes financières (€)\n3,49Mds\n407M\n956M\n1,2Mds\nCapacité de remboursement\n1,7\n-1,1\n0,5\n1,2\nRatio d'endettement (Gearing)\n0,7\n-0,3\n0,2\n0,3\nAutonomie financière (%)\n38,3\n41,5\n42,3\n53,5\nTaux de levier (DFN/EBITDA)\n1,7\n-0,9\n0,4\n1,1\nSolvabilité\n2024\n2023\n2022\n2019\nCouverture des dettes\n2,9\n-5,6\n10,8\n3,3\nFonds propres (€)\n5,09Mds\n5,4Mds\n5,44Mds\n4,41Mds\nRentabilité\n2024\n2023\n2022\n2019\nMarge nette (%)\n7,1\n5,1\n5,8\n4,4\nRentabilité sur fonds propres (%)\n22,5\n14,8\n16,5\n12,4\nRentabilité économique (%)\n18,7\n13,3\n14\nValeur ajoutée (€)\n5,47Mds\n5,28Mds\n5,43Mds\n3,59Mds\nValeur ajoutée / CA (%)\n33,7\n33,8\n35,2\n29,1\nStructure d'activité\n2024\n2023\n2022\n2019\nSalaires et charges sociales (€)\n3,26Mds\n3,1Mds\n3,09Mds\n2,38Mds\nSalaires / CA (%)\n20,1\n19,9\n20\n19,2\nImpôts et taxes (€)\n108M\n102M\n96,7M\n153M\nChiffre d'affaires à l'export (€)\n0\n0\n0\n0\nComptes sociaux\nComptes consolidés"
+  },
+  "full_text_length": 186111,
+  "full_text_preview": "Société DECATHLON : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nDECATHLON\n306 138 900\n·\nActive\nAdresse :\n4 BOULEVARD DE MONS, 59650 VILLENEUVE-D'ASCQ\nActivité :\nLocation de terrains et d'autres biens immobiliers\nEffectif :\nEntre 5 000 et 9 999 salariés\n(donnée 2023)\nCréation :\n01/01/1977\nDirigeants :\nZimmermann Philippe\n,\nNEOLYMPIADES\n,\nSURHOLYMPIADES\n,\nLopez Javier\n,\nBrosse Fabien\n,\nLisardi Fabrice\n,\nDykes Steven\n,\nDelahousse Pascal\n,\nLeclercq Julien\n, et\n4 autres\n.\nSuivre cette entreprise\nVoir les statuts\nVoir les comptes\nSolvabilité\nInformations juridiques de DECATHLON\nSIREN :\n306 138 900\nSIRET (siège) :\n306 138 900 01294\nNuméro LEI :\n9695007JOO3V2B0GMP47\nForme juridique :\nSociété e"
+}

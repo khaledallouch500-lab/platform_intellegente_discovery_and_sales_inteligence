@@ -1,0 +1,50 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_iterate_ai_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_iterate_ai__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_iterate_ai__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_iterate_ai__services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_iterate_ai__clients.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://iterate.ai/contact",
+        "about": "https://iterate.ai/company/about-us",
+        "team": "https://iterate.ai/applications/frontline",
+        "services": "https://iterate.ai/services/ai-code-editing",
+        "clients": "https://iterate.ai/use-cases?filter=agentone"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://iterate.ai/contact",
+            "text": "Contact Us Drop us a note!",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://iterate.ai/company/about-us",
+            "text": "About us A quick overview of Iterate.ai",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://iterate.ai/applications/frontline",
+            "text": "Frontline Agentic AI that streamlines frontline operations with smart tasks, real-time insights, and seamless team communication.",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://iterate.ai/services/ai-code-editing",
+            "text": "AI Code Editing Improve Code. Reduce Errors. Boost Velocity.",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://iterate.ai/use-cases?filter=agentone",
+            "text": "AgentOne Use Cases",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_iterate_ai_.html"
+}

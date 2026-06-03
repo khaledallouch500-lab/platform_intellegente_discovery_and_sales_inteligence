@@ -1,0 +1,50 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cobalt_io_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cobalt_io__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cobalt_io__clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cobalt_io__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cobalt_io__services.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://www.cobalt.io/contact-us",
+        "about": "https://www.cobalt.io/about",
+        "clients": "https://www.cobalt.io/customers-overview",
+        "team": "https://www.cobalt.io/services/attack-surface-monitoring",
+        "services": "https://www.cobalt.io/solutions/ptaas"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.cobalt.io/contact-us",
+            "text": "Contact Us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.cobalt.io/about",
+            "text": "About Us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.cobalt.io/customers-overview",
+            "text": "Case Studies",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.cobalt.io/services/attack-surface-monitoring",
+            "text": "Attack Surface Management",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.cobalt.io/solutions/ptaas",
+            "text": "PTaaS",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_cobalt_io_.html"
+}

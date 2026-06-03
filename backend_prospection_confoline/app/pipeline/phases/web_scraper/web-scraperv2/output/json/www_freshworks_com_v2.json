@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_freshworks_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_freshworks_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_freshworks_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_freshworks_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_freshworks_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_freshworks_com_about.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://www.freshworks.com/contact",
+        "services": "https://www.freshworks.com/freshservice",
+        "clients": "https://www.freshworks.com/customers",
+        "team": "https://www.freshworks.com/freshservice/business-teams",
+        "about": "https://www.freshworks.com/customers/stories/taylormade"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.freshworks.com/contact",
+            "text": "Contact Sales",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.freshworks.com/freshservice",
+            "text": "Learn more",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.freshworks.com/customers",
+            "text": "View all customer stories",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.freshworks.com/freshservice/business-teams",
+            "text": "Freshservice for Business Teams",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.freshworks.com/customers/stories/taylormade",
+            "text": "Read the story",
+            "score": 1.0,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_freshworks_com.html"
+}

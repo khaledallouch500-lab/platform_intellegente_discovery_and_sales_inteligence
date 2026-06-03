@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"C:\\\\Users\\\\khaled\\\\Contacts Script\\\\scarper\\\\scraping\\\\web-scraperv2\\\\output\\\\json\\\\\" /b 2>&1 | findstr /i \"v3\")",
+      "Bash(cmd /c \"dir /b \\\\\"C:\\\\Users\\\\khaled\\\\Contacts Script\\\\scarper\\\\scraping\\\\web-scraperv2\\\\output\\\\json\\\\\"\")",
+      "Bash(python -c \"import os; files = os.listdir\\(r'C:\\\\Users\\\\khaled\\\\Contacts Script\\\\scarper\\\\scraping\\\\web-scraperv2\\\\output\\\\json'\\); [print\\(f\\) for f in sorted\\(files\\) if 'v3' in f]\")",
+      "Bash(python -c \"import os; files = os.listdir\\('output/json'\\); [print\\(f\\) for f in sorted\\(files\\) if 'v3' in f]\")",
+      "Bash(scraper_env\\\\Scripts\\\\python.exe -c \"import os; files = os.listdir\\('output/json'\\); [print\\(f\\) for f in sorted\\(files\\) if 'v3' in f]\")",
+      "Bash(powershell -Command \"Get-ChildItem 'C:\\\\Users\\\\khaled\\\\Contacts Script\\\\scarper\\\\scraping\\\\web-scraperv2\\\\output\\\\json' -Filter '*v3*' | Select-Object -ExpandProperty Name\")",
+      "Bash(powershell -Command \"Get-ChildItem -Path 'C:\\\\Users\\\\khaled\\\\Contacts Script\\\\scarper\\\\scraping\\\\web-scraperv2\\\\navigation' -Filter '*.py' | Select-Object Name\")",
+      "Bash(py -c ':*)",
+      "Bash(py Pipeline.py --url https://www.devoteam.com)",
+      "Bash(py Pipeline.py --help)",
+      "Bash(where crawl4ai:*)",
+      "Bash(py -m pip show crawl4ai)",
+      "Bash(py -m pip list)",
+      "Bash(findstr /i \"crawl scrape selenium playwright\")",
+      "Bash(python -c \"import sys; [print\\(l\\) for l in sys.stdin if any\\(w in l.lower\\(\\) for w in ['crawl','scrape','selenium','playwright','bs4','httpx','aiohttp']\\)]\")",
+      "Bash(py -c \"import sys; [print\\(l\\) for l in sys.stdin if any\\(w in l.lower\\(\\) for w in ['crawl','scrape','selenium','playwright','bs4','httpx','aiohttp']\\)]\")",
+      "Bash(dir \"C:\\\\Users\\\\khaled\\\\Contacts Script\\\\scarper\\\\scraping\\\\web-scraperv2\")",
+      "Bash(py -c \"import sys; print\\(sys.stdin.read\\(\\)\\)\")",
+      "Bash(dir \"C:\\\\Users\\\\khaled\\\\Contacts Script\\\\scarper\\\\scraping\\\\web-scraperv2\\\\.venv\")",
+      "Bash(dir \"C:\\\\Users\\\\khaled\\\\Contacts Script\\\\scarper\\\\scraping\")",
+      "Bash(dir \"C:\\\\Users\\\\khaled\\\\Contacts Script\\\\scarper\")",
+      "Bash(dir \"C:\\\\Users\\\\khaled\\\\Contacts Script\")",
+      "Bash(py -c \"import sys; print\\(sys.executable\\)\")",
+      "Bash(py -c \"import crawl4ai\")",
+      "Bash(dir \"C:\\\\Users\\\\khaled\\\\AppData\\\\Local\\\\Programs\\\\Python\")",
+      "Bash(dir C:\\\\Python*)",
+      "Bash(dir C:\\\\Users\\\\khaled\\\\miniconda3)",
+      "Bash(dir C:\\\\Users\\\\khaled\\\\anaconda3)",
+      "Bash(dir \"C:\\\\Users\\\\khaled\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python314\\\\Scripts\")",
+      "Bash(py -c \"import sys; [print\\(l\\) for l in sys.stdin if 'crawl' in l.lower\\(\\) or 'uvicorn' in l.lower\\(\\)]\")",
+      "Bash(dir \"C:\\\\Users\\\\khaled\\\\Contacts Script\\\\scarper\\\\scraping\\\\web-scraperv2\\\\output\\\\json\")",
+      "Bash(py -c \"import sys; [print\\(l.strip\\(\\)\\) for l in sys.stdin if 'confoline' in l.lower\\(\\) or 'Confoline' in l.lower\\(\\)]\")"
+    ]
+  }
+}

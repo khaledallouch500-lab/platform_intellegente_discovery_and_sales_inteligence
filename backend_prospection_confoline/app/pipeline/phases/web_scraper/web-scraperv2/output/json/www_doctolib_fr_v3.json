@@ -1,0 +1,89 @@
+{
+    "company_name": "DOCTOLIB",
+    "services": [
+        "réservez des consultations vidéo ou en présentiel",
+        "recevez des rappels pour ne jamais les manquer",
+        "bénéficiez de soins personnalisés",
+        "échangez avec vos soignants par message",
+        "obtenez des conseils préventifs",
+        "cookies",
+        "technologies analogues pour assurer le bon fonctionnement et la sécurité de notre site et application",
+        "mesurer et analyser l’audience et la performance des campagnes publicitaires et de prévention",
+        "personnaliser les contenus",
+        "à des fins d’analyse"
+    ],
+    "clients": [
+        "Pour en savoir",
+        "Politique de",
+        "Aller au contenu",
+        "Utiliser Doctolib sur ordinateur",
+        "Doctolib Ouvrir le Centre",
+        "Se connecter Gérer mes",
+        "Autour de moi",
+        "Rassemblez",
+        "Doctolib Informations sur le",
+        "Doctolib",
+        "Découvrir nos",
+        "Profitez d'une",
+        "Doctolib recrute Ensemble",
+        "Consultez notre Centre d'aide",
+        "Notre",
+        "Doctolib Deutschland",
+        "Doctolib Italia",
+        "Logiciel de gestion",
+        "Pédiatre Ophtalmologue Dermatologue",
+        "Pédicure"
+    ],
+    "technologies": [
+        "cookies",
+        "technologies analogues"
+    ],
+    "founded_year": null,
+    "company_size": null,
+    "linkedin_url": "https://www.linkedin.com/company/doctolib",
+    "address": "92300 Levallois",
+    "country": "France",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "logo_url": null,
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_doctolib_fr.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_doctolib_fr_clients.md"
+    ],
+    "scored_navigation": {
+        "services": {
+            "url": "https://www.doctolib.fr/skills",
+            "text": "Toutes les expertises",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://www.doctolib.fr/directory/y",
+            "text": "y",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.doctolib.fr/psychologue",
+            "text": "Psychologue",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.doctolib.fr/infirmier",
+            "text": "Infirmier",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.doctolib.fr/sante",
+            "text": "Tout sur votre santé",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.doctolib.fr",
+    "region": "Europe"
+}

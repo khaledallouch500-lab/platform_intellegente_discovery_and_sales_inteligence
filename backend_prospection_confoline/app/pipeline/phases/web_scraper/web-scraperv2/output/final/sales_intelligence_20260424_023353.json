@@ -1,0 +1,39 @@
+[
+    {
+        "company_id": null,
+        "company_name": "VERMEG",
+        "website_url": "https://www.vermeg.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/vermeg",
+        "email": "communication@vermeg.com",
+        "phone": "+216 71 160 600",
+        "address": "Rue du Lac Biwa, Tunis 1053",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Collateral management",
+            "Post Trade Cash & Securities Settlement & asset Servicing",
+            "Optimization",
+            "Capital Markets Overview",
+            "Insurance Overview",
+            "Digital Commercial Agreement",
+            "Group Insurance Member Enrolment",
+            "Individual Health & Protection Insurance",
+            "Individual Life Insurance",
+            "Collective Health & Protection Insurance"
+        ],
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": null
+    }
+]

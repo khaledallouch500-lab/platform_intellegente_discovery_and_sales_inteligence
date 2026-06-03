@@ -1,0 +1,317 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/ekino-527912034",
+    "scraped_at": "2026-03-31T16:25:54.386151+00:00",
+    "match_score": 60,
+    "match_detail": "nom exact +40",
+    "match_level": "⚠️ Moyen"
+  },
+  "identite": {
+    "company_name_raw": "EKINO",
+    "main_bloc_pairs": {
+      "Adresse ": "157 RUE ANATOLE FRANCE, 92300 LEVALLOIS-PERRET",
+      "Activité ": "Conseil en systèmes et logiciels informatiques",
+      "Effectif ": "0 salarié",
+      "Création ": "01/10/2010",
+      "Dirigeants ": "KPMG AUDIT ID"
+    },
+    "siren_raw": "527 912 034",
+    "siret_raw": "527 912 034 00016",
+    "vat_raw": "FR42527912034",
+    "capital_raw": "62.02",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "157 RUE ANATOLE FRANCE, 92300 LEVALLOIS-PERRET",
+    "activite_raw": "Conseil en systèmes et logiciels informatiques"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "KPMG AUDIT ID",
+        "Autre",
+        "SIREN :",
+        "512802489",
+        "Depuis le 08/03/2011",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"kpmg-audit-id-512802489\"> KPMG AUDIT ID </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"kpmg-audit-id-512802489\">512802489</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 08/03/2011 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Su"
+    },
+    {
+      "parts_raw": [
+        "EKINO",
+        "Autre",
+        "SIREN :",
+        "509512760",
+        "Depuis le 08/03/2011",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"ekino-509512760\"> EKINO </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"ekino-509512760\">509512760</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 08/03/2011 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div clas"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2034",
+        "context": "Pappers partenaire de la DGE pour une IA juridique 100% française et sécurisée"
+      },
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "EKINO"
+      },
+      {
+        "year": "2011",
+        "context": "Adresse :"
+      },
+      {
+        "year": "2011",
+        "context": "Création :"
+      },
+      {
+        "year": "2010",
+        "context": "Dirigeants :"
+      },
+      {
+        "year": "2034",
+        "context": "Inscription au RCS :"
+      },
+      {
+        "year": "2011",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2011",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2010",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2011",
+        "context": "Finances de EKINO"
+      },
+      {
+        "year": "2011",
+        "context": "Suivre"
+      },
+      {
+        "year": "2011",
+        "context": "Suivre"
+      },
+      {
+        "year": "2011",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2010",
+        "context": "Comptes annuels de EKINO"
+      },
+      {
+        "year": "2011",
+        "context": "RCS de Nanterre"
+      },
+      {
+        "year": "2011",
+        "context": "MODIFICATION"
+      },
+      {
+        "year": "2011",
+        "context": "RCS de Nanterre"
+      },
+      {
+        "year": "2010",
+        "context": "Bodacc B n°20110047, annonce n°2512"
+      },
+      {
+        "year": "2010",
+        "context": "RCS de Nanterre"
+      },
+      {
+        "year": "2010",
+        "context": "Rédiger et publier une annonce légale sur Pappers Services"
+      },
+      {
+        "year": "2010",
+        "context": "Nature"
+      },
+      {
+        "year": "2010",
+        "context": "Nature"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "157 RUE ANATOLE FRANCE, 92300 LEVALLOIS-PERRET"
+        ],
+        [
+          "Activité :",
+          "Conseil en systèmes et logiciels informatiques"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2011)"
+        ],
+        [
+          "Création :",
+          "01/10/2010"
+        ],
+        [
+          "Dirigeants :",
+          "KPMG AUDIT ID,EKINO"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "527 912 034"
+        ],
+        [
+          "SIRET (siège) :",
+          "527 912 034 00016"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR42527912034"
+        ],
+        [
+          "Inscription au RCS :",
+          "RADIÉ(du greffe de NANTERRE, le 28/02/2011)"
+        ],
+        [
+          "Inscription au RNE :",
+          "RADIÉ(le 14/01/2011)"
+        ],
+        [
+          "Numéro RCS :",
+          "527 912 034 R.C.S. Nanterre"
+        ],
+        [
+          "Capital social :",
+          "Inconnu"
+        ]
+      ],
+      "row_count": 8
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Code NAF ou APE :",
+          "62.02A(Conseil en systèmes et logiciels informatiques)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Programmation, conseil et autres activités informatiques"
+        ],
+        [
+          "Forme d'exercice :",
+          "Libérale non réglementée"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que EKINO applique soit différente.:",
+          "Bureaux d'études techniques et sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "30 Septembre"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "157 RUE ANATOLE FRANCE92300 LEVALLOIS-PERRET"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de EKINO\nAucune information financière disponible."
+  },
+  "full_text_length": 8832,
+  "full_text_preview": "Société EKINO (527912034) : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nEKINO\n527 912 034\n·\nRadiée depuis le 28/02/2011\nAdresse :\n157 RUE ANATOLE FRANCE, 92300 LEVALLOIS-PERRET\nActivité :\nConseil en systèmes et logiciels informatiques\nEffectif :\n0 salarié\n(donnée 2011)\nCréation :\n01/10/2010\nDirigeants :\nKPMG AUDIT ID\n,\nEKINO\nSuivre cette entreprise\nInformations juridiques de EKINO\nSIREN :\n527 912 034\nSIRET (siège) :\n527 912 034 00016\nForme juridique :\nSAS, société par actions simplifiée\nNuméro de TVA :\nFR42527912034\nInscription au RCS :\nRADIÉ\n(du greffe de NANTERRE, le 28/02/2011)\nInscription au RNE :\nRADIÉ\n(le 14/01/2011)\nNuméro RCS :\n527 912 034 R.C.S. Nanterre\nCapital social :\nIncon"
+}

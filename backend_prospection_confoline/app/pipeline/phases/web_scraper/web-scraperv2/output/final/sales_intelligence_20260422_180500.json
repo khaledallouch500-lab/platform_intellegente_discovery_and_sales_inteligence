@@ -1,0 +1,45 @@
+[
+    {
+        "company_id": "dff66cb5-30e1-40eb-bdce-91cd10701ddd",
+        "company_name": "Satoripop",
+        "website_url": "https://www.satoripop.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/satoripop",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "Europe | MENA | ...",
+        "country": "France",
+        "services": [
+            "AI & Advanced Technologies",
+            "Data Management & ETL",
+            "Custom Software Development",
+            "App Management & Support",
+            "Consulting & Strategy",
+            "Retail",
+            "Insurance",
+            "Hospitality",
+            "Microsoft Cloud Licensing (CSP)",
+            "Microsoft Infrastructure Products"
+        ],
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Agentic AI & Autonomous Workflows",
+            "Generative AI & Virtual Assistants",
+            "Machine Learning",
+            "Generative AI",
+            "Virtual Assistants"
+        ]
+    }
+]

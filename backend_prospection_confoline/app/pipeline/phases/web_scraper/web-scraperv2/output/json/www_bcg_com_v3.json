@@ -1,0 +1,108 @@
+{
+    "company_name": "BCG",
+    "services": [
+        "Aerospace and Defense",
+        "Automotive Industry",
+        "Consumer Products Industry",
+        "Education",
+        "Energy",
+        "Financial Institutions",
+        "Health Care Industry",
+        "Industrial Goods",
+        "Insurance Industry",
+        "Principal Investors and Private Equity",
+        "Public Sector",
+        "Retail Industry",
+        "Technology, Media, and Telecommunications",
+        "Transportation and Logistics",
+        "Travel and Tourism"
+    ],
+    "clients": [
+        "Page Business Resilience",
+        "Business Resilience Business Resilience",
+        "Sustainability Climate Change and",
+        "Center for Customer Insight",
+        "Emerging Markets Customer Data",
+        "Data",
+        "Digital, Technology",
+        "Data Digital, Technology",
+        "International Business International Business",
+        "Page Our Company",
+        "Peter Czerepak",
+        "Sustainability Corporate Finance",
+        "EXPLORE Health Care Industry",
+        "EXPLORE Transportation and Logistics",
+        "Centre for Public Impact",
+        "Our Partners Partnership",
+        "Global Leader",
+        "Low-Carbon Platforms Across",
+        "Thrive",
+        "Aerospace and Defense"
+    ],
+    "technologies": [
+        "Artificial Intelligence",
+        "Generative AI",
+        "Responsible AI"
+    ],
+    "founded_year": null,
+    "company_size": 0,
+    "linkedin_url": "https://www.linkedin.com/company/boston-consulting-group",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "logo_url": null,
+    "address": null,
+    "country": "the United States",
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bcg_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bcg_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bcg_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bcg_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bcg_com_clients.md"
+    ],
+    "team_members": [
+        {
+            "name": "Mayank Jha",
+            "title": "Managing Director"
+        },
+        {
+            "name": "Renaud Fages",
+            "title": "Director"
+        }
+    ],
+    "region": "North America",
+    "scored_navigation": {
+        "about": {
+            "url": "https://www.bcg.com/about/overview",
+            "text": "About",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.bcg.com/industries/financial-institutions/asset-management",
+            "text": "Asset Management",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.bcg.com/industries/energy/renewables-low-carbon-solutions",
+            "text": "Renewables and Low-Carbon Solutions",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.bcg.com/industries/principal-investors-private-equity/portfolio-acceleration",
+            "text": "Portfolio Acceleration",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://www.bcg.com/offices/default",
+            "text": "Offices",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.bcg.com"
+}

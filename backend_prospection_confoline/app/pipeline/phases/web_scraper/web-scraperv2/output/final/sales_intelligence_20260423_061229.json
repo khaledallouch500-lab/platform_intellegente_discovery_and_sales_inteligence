@@ -1,0 +1,533 @@
+[
+    {
+        "company_id": "5883f586-ebe4-4470-a942-16dc20526c8b",
+        "company_name": "Cdiscount",
+        "website_url": "https://www.cdiscount.com",
+        "logo_url": null,
+        "linkedin_url": null,
+        "email": "contact@cdiscount.com",
+        "phone": null,
+        "address": "Cdiscount, 1 rue du Commerce, 75001 Paris",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Livraison express gratuite",
+            "Remises",
+            "Cagnotte",
+            "Paiement en 4 fois",
+            "Livraison gratuite en point retrait",
+            "Reprise gratuite de votre ancien produit",
+            "Conception à oreille ouverte",
+            "Technologie DualPitch"
+        ],
+        "partners": null,
+        "clients": [
+            "Cdiscount"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Bluetooth 5.3",
+            "USB-C"
+        ]
+    },
+    {
+        "company_id": "febc847c-6481-476f-8c0b-15ee7e2fc081",
+        "company_name": "Fnac",
+        "website_url": "https://www.fnac.com",
+        "logo_url": null,
+        "linkedin_url": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "Europe | MENA | ...",
+        "country": "France",
+        "services": [
+            "Meilleures ventes **Coffrets Cadeaux**",
+            "Nouveautés **Coffrets Cadeaux**",
+            "E-cartes Cadeaux Fnac Darty par **occasion**",
+            "Boutiques Coffrets cadeaux",
+            "Vos préférences sur les cookies",
+            "Livres",
+            "Musique",
+            "Vidéo",
+            "E-Cartes Cadeaux",
+            "Coffrets cadeaux"
+        ],
+        "partners": null,
+        "clients": [
+            "Course Pliable FT62 Tapis Marche Moteur 4",
+            "URBANGLIDE",
+            "Nexovia",
+            "ASALESHOP",
+            "RideNow"
+        ],
+        "team_members": null,
+        "founded_year": 1954,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Google assistant"
+        ]
+    },
+    {
+        "company_id": "db31e22c-1a1a-480a-aacb-65cd729fd9e0",
+        "company_name": "Leboncoin",
+        "website_url": "https://www.leboncoin.fr",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/leboncoin",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Vente de produits électroniques",
+            "Services de déménagement",
+            "Déménagement avec chauffeur et déménageurs",
+            "Location coffre de toit",
+            "Location remorque double essieux",
+            "Location sur Benne",
+            "Location diable électrique monte escalier",
+            "Brillant déménagement toutes distance",
+            "D.brillant déménagement transport",
+            "Déménagement toutes distances"
+        ],
+        "partners": null,
+        "clients": [
+            "leboncoin",
+            "AVendreALouer",
+            "leboncoin Immobilier Neuf",
+            "Agriaffaires",
+            "MachineryZone",
+            "Truckscorner"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Camion",
+            "Utilitaire",
+            "Fourgon",
+            "Benne",
+            "Diable électrique monte escalier"
+        ]
+    },
+    {
+        "company_id": "7cf97be7-9256-4354-943f-01cf792306dd",
+        "company_name": "Veepee",
+        "website_url": "https://www.veepee.fr",
+        "logo_url": "https://static.vente-privee.com/vp5/_web/site/vp/_common/logos/veepee-white.svg",
+        "linkedin_url": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Trouver votre voyage",
+            "Laissez vos envies choisir votre prochain voyage !",
+            "Les offres d'été débarquent",
+            "Billetterie pour les plus grand événements",
+            "Envolez vous vers les plus belles destinations",
+            "Des offres de voyages à découvrir toute l'année",
+            "ventes événementielles en ligne",
+            "Offres All Inclusive",
+            "Ventes privées billetterie"
+        ],
+        "partners": [
+            "Accertify",
+            "A.Mob",
+            "Meta Platforms Ireland Limited",
+            "VeepeeTech"
+        ],
+        "clients": null,
+        "team_members": null,
+        "founded_year": 2009,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "ChatGPT",
+            "Vol + Hôtel",
+            "Hôtel",
+            "Club",
+            "Location",
+            "Circuit",
+            "Séjour à L'Ile Maurice",
+            "Séjour aux USA",
+            "Séjour au Japon",
+            "Vacances en France",
+            "Vacances en Espagne",
+            "Vacances en Italie",
+            "Voyage en Grèce",
+            "Séjours en Tunisie",
+            "Séjours au Maroc",
+            "Voyage à New York",
+            "Week-end à Londres"
+        ]
+    },
+    {
+        "company_id": "b8bb4a95-1c16-4536-b42f-510c1c000907",
+        "company_name": "Showroomprive",
+        "website_url": "https://www.showroomprive.com",
+        "logo_url": "https://static.cedex.it.showroomprive.com/v4/0/_img/logo-srp.svg",
+        "linkedin_url": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "Europe | MENA | ...",
+        "country": "France",
+        "services": [
+            "Ventes privées high-tech"
+        ],
+        "partners": null,
+        "clients": [
+            "Adidas"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Informatique",
+            "Multimédia",
+            "Audio",
+            "Objets connectés",
+            "Photo et caméra",
+            "Bureautique",
+            "Télévisions et écrans"
+        ]
+    },
+    {
+        "company_id": "a7d3e42d-1e8f-45aa-87b9-80a4cbdd5374",
+        "company_name": "Capgemini",
+        "website_url": "https://www.capgemini.com",
+        "logo_url": "https://www.capgemini.com/wp-content/themes/capgemini2025/assets/images/Frog_logo_white.svg",
+        "linkedin_url": "https://www.linkedin.com/company/capgemini",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "Europe, Middle East & Africa | Americas | Asia Pacific",
+        "country": "Global | EN",
+        "services": [
+            "Customer first",
+            "Cybersecurity",
+            "Data and artificial intelligence",
+            "Enterprise management",
+            "Intelligent industry",
+            "Sustainable business",
+            "Cloud"
+        ],
+        "partners": null,
+        "clients": [
+            "Nortura",
+            "Scottish Water",
+            "Wind Tre",
+            "Subway",
+            "Fluidra",
+            "FILA",
+            "Estes Express Lines"
+        ],
+        "team_members": null,
+        "founded_year": 1967,
+        "company_size": "420",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Technology",
+            "Artificial Intelligence (AI)",
+            "Cloud Management",
+            "Cybersecurity",
+            "Data and Artificial Intelligence",
+            "Generative AI"
+        ]
+    },
+    {
+        "company_id": "91ab5e86-4444-46af-b6b0-b951b2a83700",
+        "company_name": "Soprasteria",
+        "website_url": "https://www.soprasteria.com",
+        "logo_url": "https://www.soprasteria.com/ResourcePackages/Bootstrap4/assets/dist/logos/logo-soprasteria.svg",
+        "linkedin_url": "https://www.linkedin.com/company/soprasteria",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Consulting",
+            "Digital Services",
+            "Solutions",
+            "Presentation of the report",
+            "Scientific report",
+            "Cyril Rollinde - Econometrician, Citizing Consulting",
+            "Consulting - Sopra Steria Next",
+            "Artificial Intelligence",
+            "Technology Services",
+            "Systems Integration"
+        ],
+        "partners": [
+            "Thales Alenia Space",
+            "Airbus Defence and Space",
+            "European Space Agency"
+        ],
+        "clients": [
+            "CS Group",
+            "CNES"
+        ],
+        "team_members": null,
+        "founded_year": 2022,
+        "company_size": "51000",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Sustainability-Linked Loan",
+            "Artificial Intelligence",
+            "Generative AI",
+            "Machine learning",
+            "Statistics",
+            "Explainability",
+            "Algorithmic fairness",
+            "Privacy protection",
+            "OREKIT (Orbit Extrapolation Kit)"
+        ]
+    },
+    {
+        "company_id": "6ba2ff49-5f83-46c8-972b-5d68fe026278",
+        "company_name": "Atos",
+        "website_url": "https://www.atos.net",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/atos",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Services IA – Atos Sovereign Agentic Studios",
+            "Applications digitales",
+            "Cloud et Infrastructure",
+            "Conseil et accompagnement",
+            "Amériques",
+            "Afrique",
+            "Asie Pacifique",
+            "Europe",
+            "Moyen-Orient",
+            "Une prise de décision automatisée"
+        ],
+        "partners": null,
+        "clients": [
+            "UEFA",
+            "IOC (International Olympic Committee)",
+            "UGAP",
+            "State of California TDF",
+            "Le Conseil départemental des Yvelines",
+            "Pierre Fabre",
+            "Atos IMPACT",
+            "Atos Smart SI",
+            "Rêver pour guérir",
+            "TDF",
+            "Bordeaux Métropole",
+            "UEFA EURO 2024",
+            "Paris 2024"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Cybersécurité",
+            "Data et IA",
+            "Services technologiques",
+            "Blockchain",
+            "Plateformes de données",
+            "Matomo cloud",
+            "Google Analytics",
+            "LinkedIn",
+            "IA agentique",
+            "Orchestration",
+            "Exécution autonome",
+            "Gouvernance",
+            "Pilotage financier (FinOps)"
+        ]
+    },
+    {
+        "company_id": "441d4996-af82-4a83-a610-5fa8c88d25d3",
+        "company_name": "Devoteam",
+        "website_url": "https://www.devoteam.com",
+        "logo_url": "https://www.devoteam.com/wp-content/themes/lsac-devoteam/assets/images/logo-white.svg",
+        "linkedin_url": null,
+        "email": "id.dt.sales@devoteam.com",
+        "phone": "+33 1 41 49 48 48",
+        "address": "73 rue Anatole France, 92300 Levallois Perret, France",
+        "region": "Europe | MENA | ...",
+        "country": "Europe",
+        "services": [
+            "AI-Driven Tech Consulting",
+            "Data & TechRadar by Devoteam",
+            "AI-driven transformation",
+            "Cloud-managed services",
+            "AI Consulting",
+            "AI Strategy",
+            "AI Readiness and Maturity Assessments",
+            "AI Strategy & Transformation Roadmaps",
+            "AI Use Case Qualification",
+            "Capability Building"
+        ],
+        "partners": [
+            "AWS",
+            "Google Cloud",
+            "Microsoft",
+            "ServiceNow"
+        ],
+        "clients": [
+            "Husqvarna Group",
+            "Devoteam",
+            "ServiceNow",
+            "Husqvarna"
+        ],
+        "team_members": null,
+        "founded_year": 1993,
+        "company_size": "11000",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Artificial intelligence",
+            "Cloud Native Architecture",
+            "Cloud Native App Development",
+            "Cloud Managed Services",
+            "Cybersecurity",
+            "Data",
+            "Digital Workplace Training Strategy",
+            "Sustainable IT",
+            "AWS",
+            "Google Cloud",
+            "Microsoft",
+            "ServiceNow",
+            "Machine Learning (ML)",
+            "Agentic AI",
+            "Autonomous Systems",
+            "Cloud Services",
+            "Data Platforms",
+            "Cyber Security and Trust",
+            "Integration and APIs",
+            "Devops",
+            "Generative AI",
+            "MLOps",
+            "Google Gemini"
+        ]
+    },
+    {
+        "company_id": "56d99d97-d820-422f-9c11-715e42b14d19",
+        "company_name": "Alten",
+        "website_url": "https://www.alten.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/alten",
+        "email": "contact@alten.com",
+        "phone": "+33 1 47 57 70 00",
+        "address": "ALTEN Group, 12 rue de la Grande Chaumière, 75006 Paris, France",
+        "region": "Europe | MENA | ...",
+        "country": "France",
+        "services": [
+            "Full coverage of Technologies",
+            "Business expertise",
+            "Our challenges and objectives",
+            "Engineering Services",
+            "Mechanic and Materials",
+            "Embedded software",
+            "Application software",
+            "Cybersecurity",
+            "Artificial Intelligence",
+            "Data Management"
+        ],
+        "partners": null,
+        "clients": [
+            "Aruba Ducati",
+            "French Cycling Federation",
+            "Paris Basketball",
+            "Alpine Endurance Team"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Research & Innovation",
+            "Artificial Intelligence",
+            "Cybersecurity",
+            "Data Management",
+            "Green IT",
+            "Embedded software",
+            "Application software",
+            "Cloud & Infrastructure",
+            "Systems Engineering & PDM",
+            "Project Management Office",
+            "QA (Quality Assurance)",
+            "APIs",
+            "Google Tag Manager",
+            "Facebook Pixel",
+            "Google Ads",
+            "Linkedin Insight",
+            "Google Analytics (GA4)"
+        ]
+    }
+]

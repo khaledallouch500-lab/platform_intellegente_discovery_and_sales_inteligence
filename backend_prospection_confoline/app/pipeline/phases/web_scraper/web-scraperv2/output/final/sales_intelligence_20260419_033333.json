@@ -1,0 +1,387 @@
+[
+    {
+        "company_id": "899430da-0f08-4c0d-8118-b9f65bdf87b4",
+        "company_name": "Devoteam",
+        "website_url": "https://www.devoteam.com",
+        "logo_url": "https://www.devoteam.com/wp-content/themes/lsac-devoteam/assets/images/logo-white.svg",
+        "linkedin_url": null,
+        "email": "id.dt.sales@devoteam.com",
+        "phone": "+33 1 41 49 48 48",
+        "address": "73 rue Anatole France, 92300 Levallois Perret, France",
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Artificial Intelligence (AI)",
+            "Cloud Managed Services",
+            "Cloud Native Architecture",
+            "Cloud Native App Development",
+            "Cybersecurity",
+            "Data",
+            "Digital Transformation Consulting",
+            "Digital Workplace",
+            "Sustainable IT"
+        ],
+        "partners": [
+            "AWS",
+            "Google Cloud",
+            "Microsoft",
+            "ServiceNow",
+            "Atlassian",
+            "Databricks",
+            "MuleSoft",
+            "Outsystems",
+            "Snowflake"
+        ],
+        "clients": [
+            "Devoteam",
+            "Husqvarna Group"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": "25",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "AWS",
+            "Google Cloud",
+            "Microsoft"
+        ]
+    },
+    {
+        "company_id": "23eac9ba-6488-4afb-99f5-b074f18b64e3",
+        "company_name": "Ingenius IT",
+        "website_url": "https://ingeniusit.com",
+        "logo_url": null,
+        "linkedin_url": null,
+        "email": "contact@ingeniusit.com",
+        "phone": "+216 92 682 923",
+        "address": "Tunisie : IM L'ALCAZAR AP D5-2, ENNASR II ariana 2037",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Infogérance Informatique",
+            "Cybersécurité",
+            "Offres Sécurité",
+            "DevSecOps Tunisie",
+            "Forensic Offensif",
+            "Audit et Conseil",
+            "Test d’intrusion",
+            "Expertises Sécurité",
+            "Sécurité des containeurs",
+            "Sécurité Kubernetes",
+            "CI/CD",
+            "AWS",
+            "Azure",
+            "Sensibilisations Sécurité",
+            "Cyber-Entraînement",
+            "Maintenance informatique",
+            "Marketing digital",
+            "Audit",
+            "Solution ERP",
+            "Solution Microsoft 365",
+            "Solution IT",
+            "WIFI pour entreprise",
+            "Installation Firewall Tunisie : Fortinet Fortigate",
+            "Installation serveur Informatique en Tunisie – Virtualisation",
+            "Solution de sécurité informatique",
+            "Solution de restauration de données en Tunisie",
+            "Data Backup",
+            "Hébergement d’espace Emailing",
+            "Développement web",
+            "Hébergement",
+            "Virtualisation",
+            "Téléphonie",
+            "Solutions Spécialisées",
+            "Site Survey",
+            "Certification de Câbles"
+        ],
+        "partners": null,
+        "clients": [
+            "Ingenius IT"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Ekahau Sidekick"
+        ]
+    },
+    {
+        "company_id": "05161555-54bc-4199-b0a2-2cf28d856131",
+        "company_name": "DevXperts",
+        "website_url": "https://devxperts.tn",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/devexperts-tunisie",
+        "email": "contact@devxperts.tn",
+        "phone": "+21650346313",
+        "address": "5600, rue Hochelaga, Suite 200, Montréal (Québec) H1N 3L7, [gps systems](https://www.gps.ie/)",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Placement TI",
+            "Transformation Digitale",
+            "Logistique et transport",
+            "BTP et industrie",
+            "Éducation et formation",
+            "Technologies et IT",
+            "E-commerce et retail",
+            "Écoute active",
+            "Expertise de haut niveau",
+            "Respect des délais & gestion proactive",
+            "Méthode agile",
+            "Support continu et réactivité",
+            "Satisfaction garantie",
+            "Tests & Optimisation",
+            "Application web",
+            "Application mobile",
+            "UX / UI design",
+            "Site vitrine",
+            "Une application qui évolue avec vous",
+            "Des solutions puissantes pour vos besoins métier",
+            "Un site web qui attire et convertit"
+        ],
+        "partners": null,
+        "clients": [
+            "DevXperts",
+            "Groupe industriel",
+            "Marque de prêt-à-porter",
+            "Entreprise de logistique",
+            "Marie"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": "5",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Power BI",
+            "CMS"
+        ]
+    },
+    {
+        "company_id": "8bb575fe-3e3b-42e3-b936-1a2395bab10b",
+        "company_name": "Groupe 3S",
+        "website_url": "https://www.3s.com.tn",
+        "logo_url": "https://www.3s.com.tn/wp-content/uploads/2016/12/logo.png",
+        "linkedin_url": null,
+        "email": "commercial@3s.com.tn",
+        "phone": "+216 71 111 100",
+        "address": "Immeuble 3S, Rue Abou Hamed El Ghazeli 1073 Montplaisir – Tunis – Tunisie",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Network Infrastructure",
+            "LAN et SD-ACCESS",
+            "SD-WAN",
+            "BYOD & MDM",
+            "IPTV",
+            "Telecom infrastructure",
+            "Orchestration et automatisation",
+            "MPLS",
+            "Hotspot",
+            "Data Center",
+            "Stockage et Backup",
+            "Software Defined Networking",
+            "Hyper Converged Infrastructure",
+            "Cloud Computing",
+            "Cyber Security",
+            "Web Application Firewall",
+            "Anti-DDos",
+            "SIEM",
+            "IAM",
+            "PAM",
+            "SOC & NOC",
+            "Data Loss Prevention",
+            "Multifactor Authentification",
+            "Single Sign ON",
+            "Next Generation Firewall",
+            "Digital Workplace",
+            "Affichage Dynamique",
+            "Unified Communication et Collaboration",
+            "Vidéo Surveillance Intelligente"
+        ],
+        "partners": null,
+        "clients": [
+            "Groupe 3S"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "CloudNet"
+        ]
+    },
+    {
+        "company_id": "fc41bde9-a56d-41c0-a51f-83408fa8c729",
+        "company_name": "confoline",
+        "website_url": "https://confoline.com",
+        "logo_url": "https://confoline.com/images/confoline-logo.png",
+        "linkedin_url": "https://www.linkedin.com/company/confoline",
+        "email": "contact@confoline.com",
+        "phone": "+33 1 40 69 30 00",
+        "address": "6 RUE DES BATELIERS, 92110 CLICHY, France",
+        "region": "Europe | MENA | ...",
+        "country": "France",
+        "services": [
+            "Professional Services",
+            "Managed Services",
+            "AI-Driven Managed Services",
+            "Business Value Assessment"
+        ],
+        "partners": [
+            "openobserve",
+            "sciencelogic",
+            "broadcom",
+            "manageengine",
+            "netbraintech",
+            "thousandeyes",
+            "centreon",
+            "uipath",
+            "cisco",
+            "ibm",
+            "opentext",
+            "keysight",
+            "splunk",
+            "gitLab",
+            "zabbix",
+            "tricentis",
+            "elastic",
+            "newrelic"
+        ],
+        "clients": [
+            "Ooredoo Group",
+            "MTN Group",
+            "Carrefour",
+            "Vodafone Group",
+            "Zitouna Bank",
+            "Micron",
+            "Djezzy",
+            "Baobab Group"
+        ],
+        "team_members": null,
+        "founded_year": 2019,
+        "company_size": "50+",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Cutting-edge technology"
+        ]
+    },
+    {
+        "company_id": "6caf17c0-7555-48ee-b872-516c31ac6085",
+        "company_name": "Qonto",
+        "website_url": "https://qonto.com",
+        "logo_url": "https://qonto-assets.s3.eu-central-1.amazonaws.com/logos/logo_qonto_2022.jpg",
+        "linkedin_url": "https://www.linkedin.com/company/qonto",
+        "email": "contact@qonto.com",
+        "phone": "+33 1 42 61 21 46",
+        "address": "18 rue de Navarin, 75009 Paris.",
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Jusqu'à 100 000 €",
+            "3, 9, ou 12 mensualités",
+            "0,62%",
+            "[ Defacto  ](https://qonto.com/fr/financing/defacto)",
+            "[ Karmen  ](https://qonto.com/fr/financing/karmen)",
+            "[ Edebex  ](https://qonto.com/fr/partners/edebex)",
+            "Fleet",
+            "Mondaycar",
+            "Qui peut utiliser le paiement fractionné sur Qonto ?",
+            "Quelles sont les sources de financement d’une entreprise ?",
+            "Comment financer un projet de création d’entreprise ?",
+            "Comment utiliser le paiement fractionné avec Qonto ?",
+            "4.7",
+            "4.8"
+        ],
+        "partners": null,
+        "clients": [
+            "Qonto"
+        ],
+        "team_members": null,
+        "founded_year": 2016,
+        "company_size": "1",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Plateforme agréée Qonto pour envoyer et recevoir des factures"
+        ]
+    },
+    {
+        "company_id": "97eab397-7d68-4736-b793-c0a34e85e62d",
+        "company_name": "OneTech",
+        "website_url": "https://onetech-group.com",
+        "logo_url": "https://onetech-group.com/wp-content/uploads/2025/02/logo-onetech-org.png",
+        "linkedin_url": "https://www.linkedin.com/company/onetech-group/?viewAsMember=true",
+        "email": "Contact.onetech@onetech-group.com",
+        "phone": "+216 39 140 000",
+        "address": "16, rue des Entrepreneurs Z.I. Charguia II - 2035 Tunis - Tunisia",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Manufacturing technologies",
+            "Design & Development",
+            "Smart, Scalable & High-Quality Electronic Production",
+            "Integrated Module Manufacturing",
+            "Our Services",
+            "From Design to Mass Production",
+            "Advanced Capabilities"
+        ],
+        "partners": null,
+        "clients": [
+            "Automotive industry"
+        ],
+        "team_members": null,
+        "founded_year": 1976,
+        "company_size": "0",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Plastic Injection & Moulding",
+            "Cables manufacturing",
+            "Electronics Manufacturing Services",
+            "Wire harnesses",
+            "Assembly Services",
+            "Printed Circuit Boards"
+        ]
+    }
+]

@@ -1,0 +1,99 @@
+{
+    "company_name": "ChurnZero",
+    "services": [
+        "AI & AI Agents",
+        "Customer health scoring",
+        "Customer journeys",
+        "Plays and automation",
+        "In-app communications",
+        "Renewal forecasting",
+        "Surveys",
+        "Reporting",
+        "Customer Success Software",
+        "Professional Services",
+        "Integrations"
+    ],
+    "clients": [
+        "myshop manager",
+        "icontact",
+        "Cision",
+        "critical mention",
+        "red canary",
+        "cofense",
+        "Cin7",
+        "Brazen",
+        "consumer affairs",
+        "Once For All",
+        "VitalSource",
+        "woven",
+        "DDI",
+        "ComplianceQuest",
+        "HackerRank"
+    ],
+    "technologies": [
+        "Cookies",
+        "Generative AI",
+        "Agentic AI",
+        "In-app engagement suite"
+    ],
+    "founded_year": 2015,
+    "company_size": null,
+    "linkedin_url": "https://www.linkedin.com/company/churnzero",
+    "logo_url": "https://churnzero.com/wp-content/uploads/2021/06/churn-zero-logo-dark-on-light-large@2x.png",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "address": null,
+    "country": null,
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_churnzero_com_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_churnzero_com__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_churnzero_com__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_churnzero_com__clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_churnzero_com__services.md"
+    ],
+    "team_members": [
+        {
+            "name": "Report CERTIFICATION PROGRAMS",
+            "title": "ChurnZero Certifications"
+        },
+        {
+            "name": "Contrella JMI",
+            "title": "Equity"
+        }
+    ],
+    "scored_navigation": {
+        "about": {
+            "url": "https://churnzero.com/about",
+            "text": "About the Company",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://churnzero.com/careers",
+            "text": "Careers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://churnzero.com/customer-success-software",
+            "text": "Software",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://churnzero.com",
+            "text": "Solutions",
+            "score": 1.05,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://churnzero.com/live-demo-of-churnzero",
+            "text": "BOOK A DEMO",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.churnzero.com"
+}

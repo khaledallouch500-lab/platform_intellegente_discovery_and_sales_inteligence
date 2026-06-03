@@ -1,0 +1,323 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/sci-atlantica-credit-agricole-381475342",
+    "scraped_at": "2026-03-31T17:49:17.978489+00:00",
+    "match_score": 3,
+    "match_detail": "mots communs +3",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "SCI ATLANTICA CREDIT AGRICOLE",
+    "main_bloc_pairs": {
+      "Adresse ": "5 RUE NICEPHORE NIEPCE, 35136 SAINT-JACQUES-DE-LA-LANDE",
+      "Activité ": "Location de terrains et d'autres biens immobiliers",
+      "Effectif ": "0 salarié",
+      "Création ": "07/02/1991",
+      "Dirigeants ": "CREDIT AGRICOLE DU MORBIHAN"
+    },
+    "siren_raw": "381 475 342",
+    "siret_raw": "381 475 342 00030",
+    "vat_raw": "FR56381475342",
+    "capital_raw": "15 246,00 €",
+    "legal_form_raw": "SCI, société civile immobilière",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "5 RUE NICEPHORE NIEPCE, 35136 SAINT-JACQUES-DE-LA-LANDE",
+    "activite_raw": "Location de terrains et d'autres biens immobiliers"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "CREDIT AGRICOLE DU MORBIHAN",
+        "Associé indéfiniment responsable",
+        "SIREN :",
+        "777903816",
+        "Depuis le 18/05/2012",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"credit-agricole-du-morbihan-777903816\"> CREDIT AGRICOLE DU MORBIHAN </a></div><span class=\"qualite\"> Associé indéfiniment responsable </span><div class=\"age-siren\"><span>SIREN : <a href=\"credit-agricole-du-morbihan-777903816\">777903816</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 18/05/2012 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\""
+    },
+    {
+      "parts_raw": [
+        "CAISSE REGIONALE DE CREDIT AGRICOLE",
+        "Gérant et associé indéfiniment responsable",
+        "SIREN :",
+        "775590847",
+        "Depuis le 18/05/2012",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"caisse-regionale-de-credit-agricole-775590847\"> CAISSE REGIONALE DE CREDIT AGRICOLE </a></div><span class=\"qualite\"> Gérant et associé indéfiniment responsable </span><div class=\"age-siren\"><span>SIREN : <a href=\"caisse-regionale-de-credit-agricole-775590847\">775590847</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 18/05/2012 </span><div class=\"notification\"><a class=\"short-label butt"
+    },
+    {
+      "parts_raw": [
+        "CAISSE REGIONALE DE CREDIT AGRICOLE MUTUEL DES COTES D'ARMOR",
+        "Associé indéfiniment responsable",
+        "SIREN :",
+        "777456179",
+        "Depuis le 18/05/2012",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"caisse-regionale-de-credit-agricole-mutuel-des-cotes-darmor-777456179\"> CAISSE REGIONALE DE CREDIT AGRICOLE MUTUEL DES COTES D'ARMOR </a></div><span class=\"qualite\"> Associé indéfiniment responsable </span><div class=\"age-siren\"><span>SIREN : <a href=\"caisse-regionale-de-credit-agricole-mutuel-des-cotes-darmor-777456179\">777456179</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 18/05/2"
+    },
+    {
+      "parts_raw": [
+        "CAISSE REGIONALE DE CREDIT AGRICOLE MUTUEL DU FINISTERE",
+        "Associé indéfiniment responsable",
+        "SIREN :",
+        "778134601",
+        "Depuis le 18/05/2012",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"caisse-regionale-de-credit-agricole-mutuel-du-finistere-778134601\"> CAISSE REGIONALE DE CREDIT AGRICOLE MUTUEL DU FINISTERE </a></div><span class=\"qualite\"> Associé indéfiniment responsable </span><div class=\"age-siren\"><span>SIREN : <a href=\"caisse-regionale-de-credit-agricole-mutuel-du-finistere-778134601\">778134601</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 18/05/2012 </span><d"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "CA CREDIT AGRICOLE : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "CA CREDIT AGRICOLE\n381 475 342",
+      "CA CREDIT AGRICOLE\nSIREN :",
+      "CA CREDIT AGRICOLE\nActivité principale déclarée :",
+      "CA CREDIT AGRICOLE applique soit différente.\n:",
+      "CA CREDIT AGRICOLE\nSiège et établissement principal",
+      "CA CREDIT AGRICOLE\nLeaflet",
+      "CA CREDIT AGRICOLE\nAucune information financière disponible.",
+      "CA CREDIT AGRICOLE\nCREDIT AGRICOLE DU MORBIHAN",
+      "CA CREDIT AGRICOLE\nAccès restreint aux données des bénéficiaires effectifs"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "SCI ATLANTICA CREDIT AGRICOLE"
+      },
+      {
+        "year": "2026",
+        "context": "Création :"
+      },
+      {
+        "year": "2011",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2011",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2012",
+        "context": "Suivre"
+      },
+      {
+        "year": "2012",
+        "context": "Suivre"
+      },
+      {
+        "year": "2012",
+        "context": "Suivre"
+      },
+      {
+        "year": "2012",
+        "context": "Suivre"
+      },
+      {
+        "year": "2012",
+        "context": "Procès-verbal d'assemblée générale extraordinaire"
+      },
+      {
+        "year": "2012",
+        "context": "Procès-verbal d'assemblée générale extraordinaire"
+      },
+      {
+        "year": "2012",
+        "context": "Procès-verbal d'assemblée générale extraordinaire"
+      },
+      {
+        "year": "2012",
+        "context": "Procès-verbal d'assemblée générale"
+      },
+      {
+        "year": "2007",
+        "context": "Liste des sièges sociaux antérieurs"
+      },
+      {
+        "year": "2012",
+        "context": "RCS de Rennes"
+      },
+      {
+        "year": "2012",
+        "context": "Bodacc B n°20120100, annonce n°983"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "5 RUE NICEPHORE NIEPCE, 35136 SAINT-JACQUES-DE-LA-LANDE"
+        ],
+        [
+          "Activité :",
+          "Location de terrains et d'autres biens immobiliers"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2026)"
+        ],
+        [
+          "Création :",
+          "07/02/1991"
+        ],
+        [
+          "Dirigeants :",
+          "CREDIT AGRICOLE DU MORBIHAN,CAISSE REGIONALE DE CREDIT AGRICOLE,CAISSE REGIONALE DE CREDIT AGRICOLE MUTUEL DES COTES D'ARMOR, et1 autre."
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "381 475 342"
+        ],
+        [
+          "SIRET (siège) :",
+          "381 475 342 00030"
+        ],
+        [
+          "Forme juridique :",
+          "SCI, société civile immobilière"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR56381475342"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de RENNES , le 16/02/1994 )"
+        ],
+        [
+          "",
+          "Voir 2 observations du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 16/02/1994)"
+        ],
+        [
+          "Numéro RCS :",
+          "381 475 342 R.C.S. Rennes"
+        ],
+        [
+          "Capital social :",
+          "15 246,00 €"
+        ]
+      ],
+      "row_count": 9
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "propriété et gestion de locaux mis à usage professionnel (début : 01.12.1993)"
+        ],
+        [
+          "Code NAF ou APE :",
+          "68.20B(Location de terrains et d'autres biens immobiliers)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités immobilières"
+        ],
+        [
+          "Formes d'exercice :",
+          "Gestion de biens, Commerciale"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que SCI ATLANTICA CREDIT AGRICOLE applique soit différente.:",
+          "Immobilier - IDCC 1527"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "5 RUE NICEPHORE NIEPCE35136 SAINT-JACQUES-DE-LA-LANDE"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Expert-comptable immobilier",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Gestion locative",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Assurance",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de SCI ATLANTICA CREDIT AGRICOLE\nAucune information financière disponible."
+  },
+  "full_text_length": 10853,
+  "full_text_preview": "Société SCI ATLANTICA CREDIT AGRICOLE : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos différentes solutions selon vos besoins\nDécouvrez les autres services Pappers\nFormalités d’entreprise\nAnnonces légales, création d'entreprise, registres dématérialisés\nPappers Services\nL'actualité institutionnelle\nTextes de lois, amendements, questions et députés\nPappers Politique\nVotre\nveille juridique\nConsultez la jurisprudence et activez une veille personnalisée\nPappers Justice\nToute la donnée immobilière\nProspectez et détecter des opportunités immobilières\nPappers Immobilier\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nSCI ATLANTICA CREDIT AGRICOLE\n381 475 342\n·\nActive\nAdresse :\n5 RUE NICEPHORE NIEPCE, 35136 SAINT-JACQUES-DE-LA-LANDE\nActiv"
+}

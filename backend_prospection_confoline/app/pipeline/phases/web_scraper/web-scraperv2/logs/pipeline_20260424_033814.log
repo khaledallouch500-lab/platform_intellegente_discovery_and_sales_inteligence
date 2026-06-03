@@ -1,0 +1,99 @@
+2026-04-24 03:38:14,126 [INFO] Initialisation du scorer LLM (Ollama)...
+2026-04-24 03:38:14,127 [INFO] Scorer LLM prêt — modèle : llama3.1:8b
+2026-04-24 03:38:14,127 [INFO] Pipeline démarré (Stratégie B) — 1 URL(s)
+2026-04-24 03:38:14,128 [INFO]   HTML welcome → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html
+2026-04-24 03:38:14,128 [INFO]   Markdown     → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md
+2026-04-24 03:38:14,128 [INFO]   JSON final   → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\final
+2026-04-24 03:38:14,128 [INFO] [1/1] https://www.proxym-group.com
+2026-04-24 03:38:14,129 [INFO] 
+2026-04-24 03:38:14,129 [INFO] ============================================================
+2026-04-24 03:38:14,129 [INFO] TRAITEMENT : https://www.proxym-group.com
+2026-04-24 03:38:14,129 [INFO] ============================================================
+2026-04-24 03:38:14,130 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 03:38:14,130 [INFO] Scrapper 1 → https://www.proxym-group.com
+2026-04-24 03:38:14,255 [INFO]   Crawl4AI : https://www.proxym-group.com
+2026-04-24 03:38:33,912 [INFO]   Contenu valide (crawl4ai)
+2026-04-24 03:38:33,914 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_proxym-group_com.md
+2026-04-24 03:38:33,914 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_proxym-group_com.md  [méthode: crawl4ai]
+2026-04-24 03:38:33,915 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-24 03:38:47,444 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_proxym-group_com.html
+2026-04-24 03:38:47,769 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-24 03:38:47,809 [INFO]   LLM scorer — 25 liens à classifier (modèle: llama3.1:8b)
+2026-04-24 03:38:47,810 [INFO]   [regex] [clients] (score=1.08) https://www.proxym-group.com/retail-banking
+2026-04-24 03:38:47,810 [INFO]   [regex] [services] (score=1.08) https://www.proxym-group.com/corporate-banking
+2026-04-24 03:38:47,811 [INFO]   [regex] [services] (score=1.08) https://www.proxym-group.com/microfinance
+2026-04-24 03:38:47,811 [INFO]   [regex] [clients] (score=1.08) https://www.proxym-group.com/non-life-insurance
+2026-04-24 03:38:47,812 [INFO]   [regex] [services] (score=1.08) https://www.proxym-group.com/omnichannel-experience
+2026-04-24 03:38:47,812 [INFO]   [regex] [clients] (score=1.08) https://www.proxym-group.com/digital-onboarding
+2026-04-24 03:38:47,812 [INFO]   [regex] [services] (score=1.08) https://www.proxym-group.com/digital-branch
+2026-04-24 03:38:47,813 [INFO]   [regex] [team] (score=1.08) https://www.proxym-group.com/contact-us
+2026-04-24 03:38:47,813 [INFO]   [regex] [services] (score=1.08) https://www.proxym-group.com/implementation-services
+2026-04-24 03:38:47,813 [INFO]   [regex] [services] (score=1.08) https://www.proxym-group.com/support-services
+2026-04-24 03:38:47,814 [INFO]   [regex] [services] (score=1.08) https://www.proxym-group.com/managed-agile-services
+2026-04-24 03:38:47,814 [INFO]   [regex] [about] (score=1.08) https://www.proxym-group.com/about-us
+2026-04-24 03:38:47,814 [INFO]   [regex] [services] (score=1.08) https://www.proxym-group.com/our-clients
+2026-04-24 03:38:47,814 [INFO]   [regex] [team] (score=1.08) https://www.proxym-group.com/open-positions
+2026-04-24 03:38:47,814 [INFO]   [regex] [team] (score=1.08) https://www.proxym-group.com/internship-book
+2026-04-24 03:38:47,815 [INFO]   [regex] [services] (score=1.08) https://www.proxym-group.com/digital-engagement-suite
+2026-04-24 03:38:47,815 [INFO]   16 classifiés par regex, 9 envoyés à Ollama
+2026-04-24 03:39:01,288 [INFO]   [llm]   [services] https://www.proxym-group.com/life-insurance
+2026-04-24 03:39:01,289 [INFO]   [llm]   [services] https://www.proxym-group.com/insurise-pension
+2026-04-24 03:39:01,289 [INFO]   [llm]   [technology] https://www.proxym-group.com/digital-engagement-platform
+2026-04-24 03:39:01,290 [INFO]   [llm]   [team] https://www.proxym-group.com/digital-engage
+2026-04-24 03:39:01,291 [INFO]   [llm]   [services] https://www.proxym-group.com/digital-lending
+2026-04-24 03:39:01,291 [INFO]   [llm]   [about] https://www.proxym-group.com/insights
+2026-04-24 03:39:01,292 [INFO]   [llm]   [contact] https://www.proxym-group.com/request-demo
+2026-04-24 03:39:01,293 [INFO]   9 pages sélectionnées (contact=1, autres=8) : ['contact', 'about', 'about', 'team', 'team', 'services', 'services', 'clients', 'clients']
+2026-04-24 03:39:01,294 [INFO]   9 pages sélectionnées :
+2026-04-24 03:39:01,294 [INFO]     [about] score=1.08  https://www.proxym-group.com/about-us
+2026-04-24 03:39:01,295 [INFO]     [team] score=1.08  https://www.proxym-group.com/contact-us
+2026-04-24 03:39:01,296 [INFO]     [services] score=1.08  https://www.proxym-group.com/corporate-banking
+2026-04-24 03:39:01,296 [INFO]     [clients] score=1.08  https://www.proxym-group.com/retail-banking
+2026-04-24 03:39:01,297 [INFO]     [contact] score=0.92  https://www.proxym-group.com/request-demo
+2026-04-24 03:39:01,298 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-04-24 03:39:01,298 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-04-24 03:39:01,299 [INFO]   [about] https://www.proxym-group.com/about-us
+2026-04-24 03:39:01,317 [INFO]     Crawl4AI : https://www.proxym-group.com/about-us
+2026-04-24 03:39:19,359 [WARNING]     Contenu invalide (wrong_page)
+2026-04-24 03:39:19,360 [INFO]     Pause 2.6s
+2026-04-24 03:39:21,986 [INFO]   [team] https://www.proxym-group.com/contact-us
+2026-04-24 03:39:22,114 [INFO]     Crawl4AI : https://www.proxym-group.com/contact-us
+2026-04-24 03:39:38,336 [WARNING]     Contenu invalide (wrong_page)
+2026-04-24 03:39:38,337 [INFO]     Pause 4.2s
+2026-04-24 03:39:42,591 [INFO]   [services] https://www.proxym-group.com/corporate-banking
+2026-04-24 03:39:42,595 [INFO]     Crawl4AI : https://www.proxym-group.com/corporate-banking
+2026-04-24 03:39:58,047 [WARNING]     Contenu invalide (wrong_page)
+2026-04-24 03:39:58,047 [INFO]     Pause 4.4s
+2026-04-24 03:40:02,441 [INFO]   [clients] https://www.proxym-group.com/retail-banking
+2026-04-24 03:40:02,446 [INFO]     Crawl4AI : https://www.proxym-group.com/retail-banking
+2026-04-24 03:40:16,034 [WARNING]     Contenu invalide (wrong_page)
+2026-04-24 03:40:16,034 [INFO]     Pause 2.6s
+2026-04-24 03:40:18,597 [INFO]   [contact] https://www.proxym-group.com/request-demo
+2026-04-24 03:40:18,622 [INFO]     Crawl4AI contact (networkidle) : https://www.proxym-group.com/request-demo
+2026-04-24 03:40:29,007 [WARNING]     Contenu invalide (wrong_page)
+2026-04-24 03:40:29,007 [INFO]     Pause 2.2s
+2026-04-24 03:40:31,167 [WARNING]   Aucune page secondaire recuperee
+2026-04-24 03:40:31,168 [INFO]   [debug] secondary_pages keys: ['about', 'team', 'services', 'clients', 'contact']
+2026-04-24 03:40:31,168 [INFO]   [debug] internal_urls keys: ['about', 'team', 'services', 'clients', 'contact']
+2026-04-24 03:40:31,169 [INFO]   OK : 0/5 pages scrapées
+2026-04-24 03:40:31,170 [INFO]   Scraping terminé : 1 fichier(s) markdown
+2026-04-24 03:40:31,174 [INFO] EXTRACTION — Phase unique (regex + Ollama + validation)
+2026-04-24 03:40:31,175 [INFO]   [extract] Page [welcome] : www_proxym-group_com.md
+2026-04-24 03:40:31,235 [INFO]     [regex] email=None | phone=None
+2026-04-24 03:40:31,236 [INFO]     [Ollama] appel sur 23384 chars...
+2026-04-24 03:41:16,962 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 03:41:16,962 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 03:41:16,965 [INFO]     [extract] company_name=Proxym | services=14 | clients=11
+2026-04-24 03:41:16,965 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-04-24 03:41:16,967 [INFO]   Extraction OK : company_name=Proxym
+2026-04-24 03:41:16,967 [WARNING]   [post-processing] champs vides : ['email', 'phone', 'address', 'technologies']
+2026-04-24 03:41:16,968 [INFO]   ✅ SUCCÈS : https://www.proxym-group.com
+2026-04-24 03:41:16,969 [INFO] Dataset final : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\final\sales_intelligence_20260424_034116.json
+2026-04-24 03:41:16,969 [INFO] 
+2026-04-24 03:41:16,970 [INFO] ============================================================
+2026-04-24 03:41:16,970 [INFO] PIPELINE TERMINÉ — Stratégie B
+2026-04-24 03:41:16,970 [INFO] Succès  : 1/1
+2026-04-24 03:41:16,970 [INFO] Échecs  : 0
+2026-04-24 03:41:16,970 [INFO] Skipped : 0
+2026-04-24 03:41:16,970 [INFO] HTML sauvegardés dans : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html
+2026-04-24 03:41:16,971 [INFO] ============================================================

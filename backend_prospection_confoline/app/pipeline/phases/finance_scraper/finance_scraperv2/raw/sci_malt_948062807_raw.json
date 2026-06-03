@@ -1,0 +1,310 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/sci-malt-948062807",
+    "scraped_at": "2026-03-31T16:26:40.539849+00:00",
+    "match_score": 25,
+    "match_detail": "nom partiel +25",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "SCI MALT",
+    "main_bloc_pairs": {
+      "Adresse ": "ZAC DE LA MILLONNE, 21 RUE DU PRADET, 83140 SIX-FOURS-LES-PLAGES",
+      "Activité ": "Location de terrains et d'autres biens immobiliers",
+      "Effectif ": "0 salarié",
+      "Création ": "02/01/2023",
+      "Dirigeants ": "LUISE"
+    },
+    "siren_raw": "948 062 807",
+    "siret_raw": "948 062 807 00011",
+    "vat_raw": "FR23948062807",
+    "capital_raw": "1 000,00 €",
+    "legal_form_raw": "SCI, société civile immobilière",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "ZAC DE LA MILLONNE, 21 RUE DU PRADET, 83140 SIX-FOURS-LES-PLAGES",
+    "activite_raw": "Location de terrains et d'autres biens immobiliers"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "LUISE",
+        "Associé commandité",
+        "SIREN :",
+        "953757952",
+        "Depuis le 30/12/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"luise-953757952\"> LUISE </a></div><span class=\"qualite\"> Associé commandité </span><div class=\"age-siren\"><span>SIREN : <a href=\"luise-953757952\">953757952</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 30/12/2023 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span>"
+    },
+    {
+      "parts_raw": [
+        "NGUYEN-NAN Luan",
+        "(Nguyen-nan)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Associé indéfiniment responsable",
+        "29 ans - 09/1996",
+        "Depuis le 17/01/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/luan_nguyen-nan_1996-09\"> NGUYEN-NAN Luan <span class=\"personne-nom-usage\"> (Nguyen-nan) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Associé indéfiniment responsable </span><div class=\"age-siren\"><span> 29 ans - 09/1996 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 17/01/2023 </span><div class=\"notification\"><a c"
+    },
+    {
+      "parts_raw": [
+        "NGUYEN-NAN Ty-Lee",
+        "(Nguyen-nan)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Associé indéfiniment responsable",
+        "32 ans - 10/1993",
+        "Depuis le 17/01/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/ty-lee_nguyen-nan_1993-10\"> NGUYEN-NAN Ty-Lee <span class=\"personne-nom-usage\"> (Nguyen-nan) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Associé indéfiniment responsable </span><div class=\"age-siren\"><span> 32 ans - 10/1993 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 17/01/2023 </span><div class=\"notification\">"
+    },
+    {
+      "parts_raw": [
+        "NGUYEN Alexandre",
+        "(Nguyen)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Gérant et associé indéfiniment responsable",
+        "59 ans - 06/1966",
+        "Depuis le 02/01/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/alexandre_nguyen_1966-06\"> NGUYEN Alexandre <span class=\"personne-nom-usage\"> (Nguyen) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Gérant et associé indéfiniment responsable </span><div class=\"age-siren\"><span> 59 ans - 06/1966 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 02/01/2023 </span><div class=\"notificati"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "SCI MALT"
+      },
+      {
+        "year": "2026",
+        "context": "Création :"
+      },
+      {
+        "year": "2023",
+        "context": "Dirigeants :"
+      },
+      {
+        "year": "2023",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2026",
+        "context": "Découvrir Pappers Immobilier, toutes les données immobilières centralisées sur une plateforme unique"
+      },
+      {
+        "year": "2023",
+        "context": "Etablissements de l'entreprise SCI MALT"
+      },
+      {
+        "year": "2023",
+        "context": "Suivre"
+      },
+      {
+        "year": "2023",
+        "context": "Suivre"
+      },
+      {
+        "year": "2023",
+        "context": "Suivre"
+      },
+      {
+        "year": "2023",
+        "context": "Suivre"
+      },
+      {
+        "year": "2023",
+        "context": "RCS de Toulon"
+      },
+      {
+        "year": "2023",
+        "context": "Rédiger et publier une annonce légale sur Pappers Services"
+      },
+      {
+        "year": "2024",
+        "context": "Nature"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "ZAC DE LA MILLONNE, 21 RUE DU PRADET, 83140 SIX-FOURS-LES-PLAGES"
+        ],
+        [
+          "Activité :",
+          "Location de terrains et d'autres biens immobiliers"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2026)"
+        ],
+        [
+          "Création :",
+          "02/01/2023"
+        ],
+        [
+          "Dirigeants :",
+          "LUISE,NGUYEN-NAN Luan,NGUYEN-NAN Ty-Lee,NGUYEN Alexandre"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "948 062 807"
+        ],
+        [
+          "SIRET (siège) :",
+          "948 062 807 00011"
+        ],
+        [
+          "Forme juridique :",
+          "SCI, société civile immobilière"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR23948062807"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de TOULON , le 17/01/2023 )"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT"
+        ],
+        [
+          "Numéro RCS :",
+          "948 062 807 R.C.S. Toulon"
+        ],
+        [
+          "Capital social :",
+          "1 000,00 €"
+        ]
+      ],
+      "row_count": 8
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Acquisitions, administration et exploitation par bail, locations de biens immobiliers."
+        ],
+        [
+          "Code NAF ou APE :",
+          "68.20B(Location de terrains et d'autres biens immobiliers)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités immobilières"
+        ],
+        [
+          "Forme d'exercice :",
+          "Gestion de biens"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que SCI MALT applique soit différente.:",
+          "Immobilier - IDCC 1527"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "ZAC DE LA MILLONNE21 RUE DU PRADET83140 SIX-FOURS-LES-PLAGES"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Expert-comptable immobilier",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Gestion locative",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Assurance",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de SCI MALT\nAucune information financière disponible."
+  },
+  "full_text_length": 8265,
+  "full_text_preview": "Société SCI MALT : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nSCI MALT\n948 062 807\n·\nActive\nAdresse :\nZAC DE LA MILLONNE, 21 RUE DU PRADET, 83140 SIX-FOURS-LES-PLAGES\nActivité :\nLocation de terrains et d'autres biens immobiliers\nEffectif :\n0 salarié\n(donnée 2026)\nCréation :\n02/01/2023\nDirigeants :\nLUISE\n,\nNGUYEN-NAN Luan\n,\nNGUYEN-NAN Ty-Lee\n,\nNGUYEN Alexandre\nSuivre cette entreprise\nInformations juridiques de SCI MALT\nSIREN :\n948 062 807\nSIRET (siège) :\n948 062 807 00011\nForme juridique :\nSCI, société civile immobilière\nNuméro de TVA :\nFR23948062807\nInscription au RCS :\nINSCRIT\n(au greffe de TOULON , le 17/01/2023 )\nInscription au RNE :\nINSCRIT\nNuméro RCS :\n948 062 807 R.C.S. Toulon\nC"
+}

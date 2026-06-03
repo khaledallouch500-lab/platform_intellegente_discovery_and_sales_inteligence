@@ -1,0 +1,269 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/malt-979069457",
+    "scraped_at": "2026-03-31T16:26:51.320705+00:00",
+    "match_score": 60,
+    "match_detail": "nom exact +40",
+    "match_level": "⚠️ Moyen"
+  },
+  "identite": {
+    "company_name_raw": "MALT",
+    "main_bloc_pairs": {
+      "Adresse ": "VAL DE L'ORGE, 97119 VIEUX-HABITANTS",
+      "Activité ": "Travaux d'installation électrique dans tous locaux",
+      "Effectif ": "Au moins 1 salarié",
+      "Création ": "01/08/2023",
+      "Dirigeant ": "Metura Loélia"
+    },
+    "siren_raw": "979 069 457",
+    "siret_raw": "979 069 457 00013",
+    "vat_raw": "FR77979069457",
+    "capital_raw": "2 000,00 €",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Au moins 1 salarié",
+    "adresse_raw": "VAL DE L'ORGE, 97119 VIEUX-HABITANTS",
+    "activite_raw": "Travaux d'installation électrique dans tous locaux"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Metura Loélia",
+        "Président",
+        "25 ans - 11/2000",
+        "Depuis le 29/06/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/loelia_metura_2000-11\"> Metura Loélia </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span> 25 ans - 11/2000 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 29/06/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div cla"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "MALT"
+      },
+      {
+        "year": "2023",
+        "context": "Dirigeant :"
+      },
+      {
+        "year": "2023",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2023",
+        "context": "Nom commercial :"
+      },
+      {
+        "year": "2000",
+        "context": "Depuis le 29/06/2024"
+      },
+      {
+        "year": "2023",
+        "context": "Certificat du dépositaire des fonds correspondant aux souscriptions avec en annexe la liste des sous"
+      },
+      {
+        "year": "2023",
+        "context": "Rechercher dans les documents"
+      },
+      {
+        "year": "2023",
+        "context": "RCS de Basse-Terre"
+      },
+      {
+        "year": "2023",
+        "context": "Cartographie de MALT"
+      },
+      {
+        "year": "2023",
+        "context": "Nature"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "VAL DE L'ORGE, 97119 VIEUX-HABITANTS"
+        ],
+        [
+          "Activité :",
+          "Travaux d'installation électrique dans tous locaux"
+        ],
+        [
+          "Effectif :",
+          "Au moins 1 salarié"
+        ],
+        [
+          "Création :",
+          "01/08/2023"
+        ],
+        [
+          "Dirigeant :",
+          "Metura Loélia"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "979 069 457"
+        ],
+        [
+          "SIRET (siège) :",
+          "979 069 457 00013"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR77979069457"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de BASSE-TERRE , le 07/09/2023 )"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT"
+        ],
+        [
+          "Numéro RCS :",
+          "979 069 457 R.C.S. Basse-terre"
+        ],
+        [
+          "Capital social :",
+          "2 000,00 €"
+        ]
+      ],
+      "row_count": 8
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Travaux d'installation électrique dans tous locaux"
+        ],
+        [
+          "Autres activités :",
+          "Petits bricolages, petits travaux de maçonnerie Formation aux métiers de l'électricité"
+        ],
+        [
+          "Code NAF ou APE :",
+          "43.21A(Travaux d'installation électrique dans tous locaux)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Travaux de construction spécialisés"
+        ],
+        [
+          "Formes d'exercice :",
+          "Artisanale réglementée, Libérale non réglementée"
+        ],
+        [
+          "Convention collective :",
+          "Ouvriers du bâtiment et des travaux publics de la Guadeloupe et dépendances - IDCC 2328"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 7
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "VAL DE L'ORGE97119 VIEUX-HABITANTS"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de MALT\nAucune information financière disponible."
+  },
+  "full_text_length": 7733,
+  "full_text_preview": "Société MALT (979069457) : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nMALT\n979 069 457\n·\nActive\nAdresse :\nVAL DE L'ORGE, 97119 VIEUX-HABITANTS\nActivité :\nTravaux d'installation électrique dans tous locaux\nEffectif :\nAu moins 1 salarié\nCréation :\n01/08/2023\nDirigeant :\nMetura Loélia\nSuivre cette entreprise\nVoir les statuts\nSolvabilité\nInformations juridiques de MALT\nSIREN :\n979 069 457\nSIRET (siège) :\n979 069 457 00013\nForme juridique :\nSAS, société par actions simplifiée\nNuméro de TVA :\nFR77979069457\nInscription au RCS :\nINSCRIT\n(au greffe de BASSE-TERRE , le 07/09/2023 )\nInscription au RNE :\nINSCRIT\nNuméro RCS :\n979 069 457 R.C.S. Basse-terre\nCapital social :\n2 000,00 €\nAvis situatio"
+}

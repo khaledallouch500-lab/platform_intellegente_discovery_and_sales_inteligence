@@ -1,0 +1,55 @@
+[
+    {
+        "company_id": null,
+        "company_name": "SATORIPOP",
+        "website_url": "https://www.satoripop.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/satoripop",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": "Tunisie",
+        "services": [
+            "AI-driven customer interaction management",
+            "Integrated order & warehouse management",
+            "Digital Front-to-Back Platform for Non-Life Insurance",
+            "Smart Appointment Scheduling",
+            "360° real-time customer insights",
+            "Smart Document Management",
+            "AI & Advanced Technologies",
+            "Data Management & ETL",
+            "Custom Software Development",
+            "App Management & Support"
+        ],
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": 2014,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Agentic AI",
+            "Generative AI & Virtual Assistants",
+            "AI & Machine Learning Solutions",
+            "Data Architecture & Infrastructure",
+            "ETL & Data Integration",
+            "Business Intelligence & Dashboards",
+            "Data Security & Compliance",
+            "AI",
+            "Agentic AI & Autonomous Workflows",
+            "DevOps & CI/CD Automation",
+            "Managed Application & Support Services",
+            "Microsoft 365 (Business, Enterprise, Education)",
+            "Windows Server",
+            "SQL Server",
+            "Exchange"
+        ]
+    }
+]

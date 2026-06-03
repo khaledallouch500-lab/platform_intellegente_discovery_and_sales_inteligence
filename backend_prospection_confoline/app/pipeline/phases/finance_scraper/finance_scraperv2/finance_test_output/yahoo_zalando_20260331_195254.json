@@ -1,0 +1,31 @@
+{
+  "source": "yahoo",
+  "data": {
+    "exchange": "MUN",
+    "shortname": "Zalando SE                    N",
+    "quoteType": "EQUITY",
+    "symbol": "ZAL1.MU",
+    "index": "quotes",
+    "score": 20003.0,
+    "typeDisp": "equity",
+    "longname": "Zalando SE",
+    "exchDisp": "Munich",
+    "sector": "Consumer Cyclical",
+    "sectorDisp": "Consumer Cyclical",
+    "industry": "Internet Retail",
+    "industryDisp": "Internet Retail",
+    "isYahooFinance": true,
+    "longName": "Zalando SE",
+    "shortName": "Zalando SE                    N",
+    "currency": "EUR",
+    "regularMarketPrice": 10.4,
+    "_match_score": 1.0,
+    "_match_method": "domain",
+    "_match_level": "excellent",
+    "_domain": "zalando.com",
+    "_website_url": "https://www.zalando.com",
+    "_cached_at": 1774979574.4504247
+  },
+  "error": null,
+  "_elapsed_s": 12.9
+}

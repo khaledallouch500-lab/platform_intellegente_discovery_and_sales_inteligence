@@ -1,0 +1,106 @@
+import React from "react";
+import {
+  Box, Stack, Avatar, Typography, IconButton, InputBase, Badge, Button,
+} from "@mui/material";
+import NotificationsIcon from "@mui/icons-material/NotificationsNone";
+import SearchIcon from "@mui/icons-material/Search";
+import KeyboardCommandKeyIcon from "@mui/icons-material/KeyboardCommandKey";
+import AddIcon from "@mui/icons-material/Add";
+import KeyboardReturnIcon from "@mui/icons-material/KeyboardReturn";
+import ExpandMoreIcon from "@mui/icons-material/ExpandMore";
+import { useNavigate } from "react-router-dom";
+
+export default function Topbar() {
+  const navigate = useNavigate();
+  const [search, setSearch] = React.useState("");
+
+  const handleSearch = () => {
+    if (!search) return;
+    navigate(`/company?q=${encodeURIComponent(search)}`);
+  };
+
+  return (
+    <Box sx={{
+      px: 3, py: 1.5,
+      background: "#fff",
+      borderBottom: "1px solid rgba(0,0,0,0.07)",
+      display: "flex",
+      alignItems: "center",
+      gap: 2,
+    }}>
+      {/* Search bar */}
+      <Box sx={{
+        flex: 1,
+        display: "flex",
+        alignItems: "center",
+        background: "#F9FAFB",
+        border: "1px solid rgba(0,0,0,0.09)",
+        borderRadius: "12px",
+        px: 2,
+        py: 0.8,
+        gap: 1,
+        maxWidth: 500,
+        cursor: "text",
+      }}>
+        <SearchIcon sx={{ fontSize: 18, color: "#9CA3AF" }} />
+        <InputBase
+          sx={{ flex: 1, fontSize: 14, color: "#374151" }}
+          placeholder="Rechercher une entreprise, un domaine ou un contact..."
+          value={search}
+          onChange={(e) => setSearch(e.target.value)}
+          onKeyDown={(e) => { if (e.key === "Enter") handleSearch(); }}
+        />
+        <Box sx={{
+          display: "flex", alignItems: "center", gap: 0.3,
+          background: "#E5E7EB", borderRadius: 6, px: 0.8, py: 0.2,
+        }}>
+          <Typography sx={{ fontSize: 10, fontWeight: 700, color: "#6B7280" }}>⌘K</Typography>
+        </Box>
+      </Box>
+
+      <Box sx={{ flex: 1 }} />
+
+      {/* New Discovery button */}
+      <Button
+        variant="contained"
+        startIcon={<AddIcon />}
+        onClick={() => navigate("/new-discovery")}
+        sx={{
+          background: "linear-gradient(135deg, #6B5CE7, #5B5BD6)",
+          color: "#fff",
+          fontWeight: 700,
+          fontSize: 14,
+          px: 2.5,
+          py: 1,
+          borderRadius: "10px",
+          boxShadow: "0 4px 12px rgba(107,92,231,0.3)",
+          "&:hover": { background: "linear-gradient(135deg, #5B4CD6, #4B4BC6)" },
+          whiteSpace: "nowrap",
+        }}
+      >
+        New Discovery
+      </Button>
+
+      {/* Notification bell */}
+      <IconButton sx={{ color: "#6B7280" }}>
+        <Badge badgeContent={3} color="error" sx={{ "& .MuiBadge-badge": { fontSize: 10, fontWeight: 800 } }}>
+          <NotificationsIcon sx={{ fontSize: 22 }} />
+        </Badge>
+      </IconButton>
+
+      {/* User */}
+      <Stack direction="row" alignItems="center" spacing={1} sx={{
+        background: "#F9FAFB",
+        border: "1px solid rgba(0,0,0,0.08)",
+        borderRadius: "10px",
+        px: 1.5,
+        py: 0.6,
+        cursor: "pointer",
+      }}>
+        <Avatar sx={{ width: 26, height: 26, fontSize: 12, fontWeight: 700, background: "#6B5CE7" }}>AB</Avatar>
+        <Typography sx={{ fontSize: 13, fontWeight: 700, color: "#374151" }}>Admin</Typography>
+        <ExpandMoreIcon sx={{ fontSize: 16, color: "#9CA3AF" }} />
+      </Stack>
+    </Box>
+  );
+}

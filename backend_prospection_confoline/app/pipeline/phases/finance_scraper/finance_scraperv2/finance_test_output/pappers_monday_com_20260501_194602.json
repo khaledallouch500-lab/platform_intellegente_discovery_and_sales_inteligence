@@ -1,0 +1,70 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\mondaycom_sas_933423774_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-05-01T18:46:02.349181+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/mondaycom-sas-933423774",
+      "scraped_at": "2026-05-01T18:46:01.727664+00:00",
+      "match_score": 100,
+      "match_level": "✅ Excellent"
+    },
+    "identite": {
+      "company_name": "MONDAY.COM SAS",
+      "siren": "933423774",
+      "siret": "93342377400019",
+      "vat_number": "FR62933423774",
+      "naf_code": null,
+      "legal_form": "SASU, société par actions simplifiée unipersonnelle",
+      "capital_raw": "1,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "1 RUE FAVART, 75002 PARIS 02",
+      "code_postal": "75002",
+      "ville": "PARIS",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Conseil en systèmes et logiciels informatiques",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "Au moins 1 salarié",
+      "min": 1,
+      "max": 1,
+      "label": "TPE"
+    },
+    "dirigeants": [
+      {
+        "nom": "Nawi Ben Azra Shiran",
+        "titre": "Président",
+        "age": 42,
+        "naissance": "10/2024",
+        "is_pdg": false,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "regex_fallback",
+      "annees_disponibles": [
+        "2026"
+      ],
+      "historique": {
+        "2026": {
+          "ca_estimate": {
+            "value": 14.9,
+            "unit": "EUR",
+            "raw": "14,90€"
+          }
+        }
+      },
+      "derniere_annee": "2026",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 16.9
+}

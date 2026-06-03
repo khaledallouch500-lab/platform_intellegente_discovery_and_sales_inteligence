@@ -1,0 +1,61 @@
+[
+    {
+        "company_id": "a3cba0e5-bd0a-41a7-9403-22e45e78169b",
+        "company_name": "Olivesoft",
+        "website_url": "https://www.olivesoft.fr",
+        "logo_url": "https://www.olivesoft.fr/sites/default/files/olivesoft-logo_0.svg",
+        "linkedin_url": "https://www.linkedin.com/company/olivesoft",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Intégration de données",
+            "Dashboard & BI",
+            "Développement IA",
+            "Écosystème Salesforce",
+            "Data Platform",
+            "Salesforce ecosystem integration partner",
+            "Qlik & Talend distribution and integration partner",
+            "Datadog monitoring services advanced partner"
+        ],
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Salesforce",
+            "Qlik",
+            "Talend",
+            "Datadog",
+            "SSIS (Microsoft)",
+            "MuleSoft",
+            "Boomi",
+            "Workato",
+            "n8n",
+            "Power BI",
+            "Tableau",
+            "Qlik Sense",
+            "Google Data Studio / Looker Studio",
+            "Machine learning",
+            "Deep learning",
+            "Traitement du langage naturel (NLP)",
+            "Vision par ordinateur",
+            "Intelligence artificielle générative",
+            "Snowflake",
+            "Google Cloud Platform (GCP)",
+            "Microsoft Azure",
+            "Databricks",
+            "Apache Kafka"
+        ]
+    }
+]

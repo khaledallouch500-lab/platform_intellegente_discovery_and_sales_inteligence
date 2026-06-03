@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_contentsquare_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_contentsquare_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_contentsquare_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_contentsquare_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_contentsquare_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_contentsquare_com_services.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://contentsquare.com/contact-us",
+        "about": "https://contentsquare.com/customers/audi",
+        "clients": "https://contentsquare.com/platform/conversation-intelligence",
+        "team": "https://contentsquare.com/solutions/teams/digital-marketing",
+        "services": "https://contentsquare.com/solutions/use-case/optimize-journeys"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://contentsquare.com/contact-us",
+            "text": "Contact Us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://contentsquare.com/customers/audi",
+            "text": "Read Audi's story",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://contentsquare.com/platform/conversation-intelligence",
+            "text": "Conversation Intelligence Know why customers reach out",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://contentsquare.com/solutions/teams/digital-marketing",
+            "text": "Digital Marketing",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://contentsquare.com/solutions/use-case/optimize-journeys",
+            "text": "Optimize journeys",
+            "score": 1.0,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_contentsquare_com.html"
+}

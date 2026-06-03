@@ -1,0 +1,1163 @@
+2026-04-24 07:40:44,350 [INFO] Initialisation du scorer LLM (Ollama)...
+2026-04-24 07:40:44,350 [INFO] Scorer LLM prêt — modèle : llama3.1:8b
+2026-04-24 07:40:44,350 [INFO] Pipeline démarré (Stratégie B) — 10 URL(s)
+2026-04-24 07:40:44,350 [INFO]   HTML welcome → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html
+2026-04-24 07:40:44,351 [INFO]   Markdown     → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md
+2026-04-24 07:40:44,351 [INFO]   JSON final   → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\final
+2026-04-24 07:40:44,351 [INFO] [1/10] https://www.soprasteria.com
+2026-04-24 07:40:44,351 [INFO] 
+2026-04-24 07:40:44,351 [INFO] ============================================================
+2026-04-24 07:40:44,351 [INFO] TRAITEMENT : https://www.soprasteria.com
+2026-04-24 07:40:44,351 [INFO] ============================================================
+2026-04-24 07:40:44,352 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 07:40:44,352 [INFO] Scrapper 1 → https://www.soprasteria.com
+2026-04-24 07:40:44,496 [INFO]   Crawl4AI : https://www.soprasteria.com
+2026-04-24 07:40:59,855 [INFO]   Contenu valide (crawl4ai)
+2026-04-24 07:40:59,857 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_soprasteria_com.md
+2026-04-24 07:40:59,858 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_soprasteria_com.md  [méthode: crawl4ai]
+2026-04-24 07:40:59,858 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-24 07:41:18,075 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_soprasteria_com.html
+2026-04-24 07:41:18,384 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-24 07:41:18,455 [INFO]   LLM scorer — 18 liens à classifier (modèle: llama3.1:8b)
+2026-04-24 07:41:18,456 [INFO]   [regex] [team] (score=1.08) https://www.soprasteria.com/careers
+2026-04-24 07:41:18,457 [INFO]   [regex] [services] (score=1.00) https://www.soprasteria.com/services/information-battle/the-global-economic-impact-of-disinformation
+2026-04-24 07:41:18,458 [INFO]   [regex] [about] (score=1.00) https://www.soprasteria.com/about-us/corporate-responsibility/financing-sopra-steria-accelerates-impact-innovation-for-sustainable-transition
+2026-04-24 07:41:18,458 [INFO]   [skip] domaine différent : https://careers.soprasteria.com
+2026-04-24 07:41:18,458 [INFO]   [regex] [contact] (score=1.03) https://www.soprasteria.com/footer/contact-us
+2026-04-24 07:41:18,459 [INFO]   4 classifiés par regex, 13 envoyés à Ollama
+2026-04-24 07:41:46,773 [INFO]   [llm]   [about] https://www.soprasteria.com/search
+2026-04-24 07:41:46,774 [INFO]   [llm]   [clients] https://www.soprasteria.com/newsroom/publications/details/cs-group-sopra-steria-selected-by-cnes-to-structure-the-future-european-space-surveillance-offering
+2026-04-24 07:41:46,774 [INFO]   [llm]   [technology] https://www.soprasteria.com/insights/details/space-reliability-begins-on-the-ground
+2026-04-24 07:41:46,774 [INFO]   [llm]   [technology] https://www.soprasteria.com/insights/details/space-debris
+2026-04-24 07:41:46,775 [INFO]   [llm]   [technology] https://www.soprasteria.com/insights/details/ground-control-to-major-ai-how-ai-tuned-space-traffic-control-from-nightmare-to-autopilot
+2026-04-24 07:41:46,775 [INFO]   [llm]   [contact] https://www.soprasteria.com/footer/personal-data-protection-charter
+2026-04-24 07:41:46,776 [INFO]   [llm]   [contact] https://www.soprasteria.com/footer/site-map
+2026-04-24 07:41:46,776 [INFO]   [llm]   [contact] https://www.soprasteria.com/footer/accessibility
+2026-04-24 07:41:46,776 [INFO]   9 pages sélectionnées (contact=2, autres=7) : ['contact', 'contact', 'about', 'about', 'team', 'services', 'clients', 'technology', 'technology']
+2026-04-24 07:41:46,777 [INFO]   9 pages sélectionnées :
+2026-04-24 07:41:46,777 [INFO]     [team] score=1.08  https://www.soprasteria.com/careers
+2026-04-24 07:41:46,778 [INFO]     [contact] score=1.03  https://www.soprasteria.com/footer/contact-us
+2026-04-24 07:41:46,778 [INFO]     [about] score=1.0  https://www.soprasteria.com/about-us/corporate-responsibility/financing-sopra-steria-accelerates-impact-innovation-for-sustainable-transition
+2026-04-24 07:41:46,779 [INFO]     [services] score=1.0  https://www.soprasteria.com/services/information-battle/the-global-economic-impact-of-disinformation
+2026-04-24 07:41:46,779 [INFO]     [clients] score=0.92  https://www.soprasteria.com/newsroom/publications/details/cs-group-sopra-steria-selected-by-cnes-to-structure-the-future-european-space-surveillance-offering
+2026-04-24 07:41:46,780 [INFO]     [technology] score=0.92  https://www.soprasteria.com/insights/details/space-reliability-begins-on-the-ground
+2026-04-24 07:41:46,780 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-04-24 07:41:46,780 [INFO]   ? — 6 pages internes — methode: crawl4ai
+2026-04-24 07:41:46,781 [INFO]   [team] https://www.soprasteria.com/careers
+2026-04-24 07:41:48,963 [INFO]     Crawl4AI : https://www.soprasteria.com/careers
+2026-04-24 07:42:02,714 [INFO]     Contenu valide (valid)
+2026-04-24 07:42:02,714 [INFO]     Pause 3.5s
+2026-04-24 07:42:06,271 [INFO]   [contact] https://www.soprasteria.com/footer/contact-us
+2026-04-24 07:42:06,277 [INFO]     Crawl4AI contact (networkidle) : https://www.soprasteria.com/footer/contact-us
+2026-04-24 07:42:16,422 [WARNING]     Contenu invalide (bot_blocked)
+2026-04-24 07:42:16,423 [INFO]     Pause 3.6s
+2026-04-24 07:42:20,077 [INFO]   [about] https://www.soprasteria.com/about-us/corporate-responsibility/financing-sopra-steria-accelerates-impact-innovation-for-sustainable-transition
+2026-04-24 07:42:20,078 [INFO]     Crawl4AI : https://www.soprasteria.com/about-us/corporate-responsibility/financing-sopra-steria-accelerates-impact-innovation-for-sustainable-transition
+2026-04-24 07:42:36,728 [INFO]     Contenu valide (valid)
+2026-04-24 07:42:36,728 [INFO]     Pause 3.4s
+2026-04-24 07:42:40,149 [INFO]   [services] https://www.soprasteria.com/services/information-battle/the-global-economic-impact-of-disinformation
+2026-04-24 07:42:40,159 [INFO]     Crawl4AI : https://www.soprasteria.com/services/information-battle/the-global-economic-impact-of-disinformation
+2026-04-24 07:42:55,801 [INFO]     Contenu valide (valid)
+2026-04-24 07:42:55,801 [INFO]     Pause 3.3s
+2026-04-24 07:42:59,151 [INFO]   [clients] https://www.soprasteria.com/newsroom/publications/details/cs-group-sopra-steria-selected-by-cnes-to-structure-the-future-european-space-surveillance-offering
+2026-04-24 07:42:59,236 [INFO]     Crawl4AI : https://www.soprasteria.com/newsroom/publications/details/cs-group-sopra-steria-selected-by-cnes-to-structure-the-future-european-space-surveillance-offering
+2026-04-24 07:43:14,367 [INFO]     Contenu valide (valid)
+2026-04-24 07:43:14,368 [INFO]     Pause 4.9s
+2026-04-24 07:43:19,263 [INFO]   [technology] https://www.soprasteria.com/insights/details/space-reliability-begins-on-the-ground
+2026-04-24 07:43:19,283 [INFO]     Crawl4AI : https://www.soprasteria.com/insights/details/space-reliability-begins-on-the-ground
+2026-04-24 07:43:39,534 [INFO]     Contenu valide (valid)
+2026-04-24 07:43:39,535 [INFO]     Pause 5.0s
+2026-04-24 07:43:44,503 [INFO]   5/6 pages scrapees
+2026-04-24 07:43:44,503 [INFO]   OK : 5/6 pages scrapées
+2026-04-24 07:43:44,504 [INFO]   Sauvegardé : www_soprasteria_com_team.md
+2026-04-24 07:43:44,506 [INFO]   Sauvegardé : www_soprasteria_com_about.md
+2026-04-24 07:43:44,510 [INFO]   Sauvegardé : www_soprasteria_com_services.md
+2026-04-24 07:43:44,514 [INFO]   Sauvegardé : www_soprasteria_com_clients.md
+2026-04-24 07:43:44,519 [INFO]   Sauvegardé : www_soprasteria_com_technology.md
+2026-04-24 07:43:44,520 [INFO]   Scraping terminé : 6 fichier(s) markdown
+2026-04-24 07:43:44,524 [INFO] EXTRACTION — Phase unique (regex + Ollama + validation)
+2026-04-24 07:43:44,525 [INFO]   [extract] Page [welcome] : www_soprasteria_com.md
+2026-04-24 07:43:44,643 [INFO]     [regex] email=None | phone=None
+2026-04-24 07:43:44,644 [INFO]     [Ollama] appel sur 9833 chars...
+2026-04-24 07:44:15,102 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:44:15,102 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:44:15,103 [WARNING]   [validate] HALLUCINATION détectée — champ 'company_size' : '0' absent → null
+2026-04-24 07:44:15,104 [INFO]     [extract] company_name=Sopra Steria | services=8 | clients=0
+2026-04-24 07:44:15,104 [INFO]   [extract] Page [team] : www_soprasteria_com_team.md
+2026-04-24 07:44:15,425 [INFO]     [regex] email=None | phone=None
+2026-04-24 07:44:15,426 [INFO]     [Ollama] appel sur 39175 chars...
+2026-04-24 07:44:34,157 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:44:34,158 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:44:34,161 [WARNING]   [validate] HALLUCINATION détectée — champ 'company_size' : '50' absent → null
+2026-04-24 07:44:34,163 [INFO]     [extract] company_name=Sopra Steria | services=3 | clients=0
+2026-04-24 07:44:34,163 [INFO]   [extract] Page [about] : www_soprasteria_com_about.md
+2026-04-24 07:44:34,432 [INFO]     [regex] email=None | phone=None
+2026-04-24 07:44:34,433 [INFO]     [Ollama] appel sur 26383 chars...
+2026-04-24 07:44:58,714 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:44:58,715 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:44:58,718 [WARNING]   [validate] HALLUCINATION détectée — champ 'company_size' : '0' absent → null
+2026-04-24 07:44:58,719 [INFO]     [extract] company_name=None | services=8 | clients=0
+2026-04-24 07:44:58,719 [INFO]   [extract] Page [services] : www_soprasteria_com_services.md
+2026-04-24 07:44:58,766 [INFO]     [regex] email=None | phone=None
+2026-04-24 07:44:58,766 [INFO]     [Ollama] appel sur 14353 chars...
+2026-04-24 07:45:26,163 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:45:26,164 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:45:26,171 [WARNING]   [validate] HALLUCINATION détectée — champ 'company_size' : '0' absent → null
+2026-04-24 07:45:26,172 [INFO]     [extract] company_name=None | services=9 | clients=0
+2026-04-24 07:45:26,172 [INFO]   [extract] Page [clients] : www_soprasteria_com_clients.md
+2026-04-24 07:45:26,326 [INFO]     [regex] email=None | phone=None
+2026-04-24 07:45:26,327 [INFO]     [Ollama] appel sur 18121 chars...
+2026-04-24 07:45:51,338 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:45:51,339 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:45:51,342 [WARNING]   [validate] HALLUCINATION détectée — champ 'company_size' : '0' absent → null
+2026-04-24 07:45:51,343 [INFO]     [extract] company_name=None | services=8 | clients=0
+2026-04-24 07:45:51,343 [INFO]   [extract] Page [technology] : www_soprasteria_com_technology.md
+2026-04-24 07:45:51,533 [INFO]     [regex] email=None | phone=None
+2026-04-24 07:45:51,534 [INFO]     [Ollama] appel sur 19432 chars...
+2026-04-24 07:46:17,918 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:46:17,919 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:46:17,922 [WARNING]   [validate] HALLUCINATION détectée — champ 'company_size' : '0' absent → null
+2026-04-24 07:46:17,923 [INFO]     [extract] company_name=None | services=8 | clients=0
+2026-04-24 07:46:17,924 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-04-24 07:46:17,930 [INFO]   [country] détecté via TLD/texte → Tunisie
+2026-04-24 07:46:17,939 [INFO]   Extraction OK : company_name=Sopra Steria
+2026-04-24 07:46:17,942 [WARNING]   [post-processing] champs vides : ['email', 'phone', 'address']
+2026-04-24 07:46:17,943 [INFO]   ✅ SUCCÈS : https://www.soprasteria.com
+2026-04-24 07:46:17,945 [INFO] [2/10] https://www.wavestone.com
+2026-04-24 07:46:17,946 [INFO]   Pause anti-ban : 4.9s
+2026-04-24 07:46:22,904 [INFO] 
+2026-04-24 07:46:22,904 [INFO] ============================================================
+2026-04-24 07:46:22,904 [INFO] TRAITEMENT : https://www.wavestone.com
+2026-04-24 07:46:22,905 [INFO] ============================================================
+2026-04-24 07:46:22,905 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 07:46:22,905 [INFO] Scrapper 1 → https://www.wavestone.com
+2026-04-24 07:46:23,067 [INFO]   Crawl4AI : https://www.wavestone.com
+2026-04-24 07:46:35,475 [INFO]   Contenu valide (crawl4ai)
+2026-04-24 07:46:35,477 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_wavestone_com.md
+2026-04-24 07:46:35,477 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_wavestone_com.md  [méthode: crawl4ai]
+2026-04-24 07:46:35,477 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-24 07:46:47,561 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_wavestone_com.html
+2026-04-24 07:46:47,806 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-24 07:46:47,857 [INFO]   LLM scorer — 117 liens à classifier (modèle: llama3.1:8b)
+2026-04-24 07:46:47,858 [INFO]   [regex] [team] (score=1.03) https://www.wavestone.com/en/who-we-are/leadership
+2026-04-24 07:46:47,858 [INFO]   [skip] article/news : https://www.wavestone.com/en/who-we-are/news
+2026-04-24 07:46:47,859 [INFO]   [regex] [team] (score=1.03) https://www.wavestone.com/en/what-we-do/wealth-asset-management
+2026-04-24 07:46:47,860 [INFO]   [regex] [services] (score=1.03) https://www.wavestone.com/en/what-we-do/cybersecurity-services
+2026-04-24 07:46:47,860 [INFO]   [regex] [services] (score=1.03) https://www.wavestone.com/en/what-we-do/software-consulting-services
+2026-04-24 07:46:47,861 [INFO]   [regex] [clients] (score=1.03) https://www.wavestone.com/en/what-we-do/customer-experience-consulting
+2026-04-24 07:46:47,862 [INFO]   [regex] [team] (score=1.03) https://www.wavestone.com/en/what-we-do/change-management-consulting
+2026-04-24 07:46:47,863 [INFO]   [regex] [team] (score=1.03) https://www.wavestone.com/en/what-we-do/project-management-consulting
+2026-04-24 07:46:47,864 [INFO]   [regex] [services] (score=1.03) https://www.wavestone.com/en/what-we-do/strategic-sourcing-consulting
+2026-04-24 07:46:47,865 [INFO]   [regex] [services] (score=1.00) https://www.wavestone.com/en/what-we-do/cybersecurity-services/cert-wavestone
+2026-04-24 07:46:47,865 [INFO]   [regex] [clients] (score=1.03) https://www.wavestone.com/en/what-we-do/client-stories
+2026-04-24 07:46:47,866 [INFO]   [skip] article/news : https://www.wavestone.com/en/news/cybersecurity-europe-wavestone-strong-performer-forrester-2025
+2026-04-24 07:46:47,867 [INFO]   [regex] [about] (score=1.03) https://www.wavestone.com/en/clients-story/accor-drives-sustainable-growth-with-csrd-reporting
+2026-04-24 07:46:47,867 [INFO]   [regex] [technology] (score=1.03) https://www.wavestone.com/en/what-we-think/cybersecurity
+2026-04-24 07:46:47,867 [INFO]   [regex] [clients] (score=1.03) https://www.wavestone.com/en/what-we-think/customer-experience
+2026-04-24 07:46:47,867 [INFO]   [regex] [technology] (score=1.03) https://www.wavestone.com/en/what-we-think/technology-driven-transformation
+2026-04-24 07:46:47,868 [INFO]   [skip] article/news : https://www.wavestone.com/en/insight/technology-trends-2026
+2026-04-24 07:46:47,868 [INFO]   [skip] article/news : https://www.wavestone.com/en/insight/csr-barometer-2025-esg-data-ai
+2026-04-24 07:46:47,869 [INFO]   [regex] [team] (score=1.08) https://www.wavestone.com/en/careers
+2026-04-24 07:46:47,870 [INFO]   [skip] domaine différent : https://austria-career.wavestone.com/en
+2026-04-24 07:46:47,870 [INFO]   [regex] [team] (score=1.03) https://www.wavestone.com/en/careers/our-offers/?city=new-york%2Cpittsburgh&sort=desc
+2026-04-24 07:46:47,871 [INFO]   [regex] [team] (score=1.03) https://www.wavestone.com/en/careers/our-offers/?city=paris%2Cnantes%2Cmarseille%2Clyon&sort=desc
+2026-04-24 07:46:47,872 [INFO]   [skip] domaine différent : https://germany-career.wavestone.com/en
+2026-04-24 07:46:47,872 [INFO]   [regex] [team] (score=1.03) https://www.wavestone.com/en/careers/our-offers/?city=luxembourg&sort=desc
+2026-04-24 07:46:47,872 [INFO]   [skip] domaine différent : https://poland-career.wavestone.com
+2026-04-24 07:46:47,873 [INFO]   [skip] domaine différent : https://romania-career.wavestone.com
+2026-04-24 07:46:47,873 [INFO]   [skip] domaine différent : https://switzerland-career.wavestone.com/en
+2026-04-24 07:46:47,874 [INFO]   [regex] [team] (score=1.03) https://www.wavestone.com/en/careers/our-offers/?city=geneva&sort=desc
+2026-04-24 07:46:47,875 [INFO]   [regex] [team] (score=1.03) https://www.wavestone.com/en/careers/our-offers/?city=london&sort=desc
+2026-04-24 07:46:47,876 [INFO]   [skip] domaine différent : https://canada-career.wavestone.com
+2026-04-24 07:46:47,876 [INFO]   [regex] [team] (score=1.03) https://www.wavestone.com/en/careers/our-offers/?city=hong-kong&sort=desc
+2026-04-24 07:46:47,877 [INFO]   [regex] [team] (score=1.03) https://www.wavestone.com/en/careers/our-offers/?city=singapore&sort=desc
+2026-04-24 07:46:47,878 [INFO]   [regex] [team] (score=1.03) https://www.wavestone.com/en/careers/our-offers/?city=casablanca&sort=desc
+2026-04-24 07:46:47,878 [INFO]   [skip] article/news : https://www.wavestone.com/en/news/wavestone-recruit-1000-talents-2026
+2026-04-24 07:46:47,880 [INFO]   [regex] [contact] (score=1.08) https://www.wavestone.com/en/locations
+2026-04-24 07:46:47,880 [INFO]   [regex] [contact] (score=1.03) https://www.wavestone.com/en/locations/austria
+2026-04-24 07:46:47,880 [INFO]   [regex] [contact] (score=1.03) https://www.wavestone.com/en/locations/belgium
+2026-04-24 07:46:47,881 [INFO]   [regex] [contact] (score=1.03) https://www.wavestone.com/en/locations/bosnia-herzegovina
+2026-04-24 07:46:47,882 [INFO]   [regex] [contact] (score=1.03) https://www.wavestone.com/en/locations/germany
+2026-04-24 07:46:47,882 [INFO]   [regex] [contact] (score=1.03) https://www.wavestone.com/en/location/france
+2026-04-24 07:46:47,883 [INFO]   [regex] [contact] (score=1.03) https://www.wavestone.com/en/locations/italy
+2026-04-24 07:46:47,883 [INFO]   [regex] [contact] (score=1.03) https://www.wavestone.com/en/locations/luxembourg
+2026-04-24 07:46:47,884 [INFO]   [regex] [contact] (score=1.03) https://www.wavestone.com/en/locations/poland
+2026-04-24 07:46:47,885 [INFO]   [regex] [contact] (score=1.03) https://www.wavestone.com/en/locations/romania
+2026-04-24 07:46:47,885 [INFO]   [regex] [contact] (score=1.03) https://www.wavestone.com/en/locations/spain
+2026-04-24 07:46:47,886 [INFO]   [regex] [contact] (score=1.03) https://www.wavestone.com/en/locations/switzerland
+2026-04-24 07:46:47,886 [INFO]   [regex] [contact] (score=1.03) https://www.wavestone.com/en/locations/united-kingdom
+2026-04-24 07:46:47,887 [INFO]   [regex] [contact] (score=1.03) https://www.wavestone.com/en/locations/canada
+2026-04-24 07:46:47,887 [INFO]   [regex] [contact] (score=1.03) https://www.wavestone.com/en/location/north-america
+2026-04-24 07:46:47,887 [INFO]   [regex] [contact] (score=1.03) https://www.wavestone.com/en/locations/hong-kong
+2026-04-24 07:46:47,888 [INFO]   [regex] [contact] (score=1.03) https://www.wavestone.com/en/locations/singapore
+2026-04-24 07:46:47,888 [INFO]   [regex] [contact] (score=1.03) https://www.wavestone.com/en/locations/morocco
+2026-04-24 07:46:47,889 [INFO]   [skip] article/news : https://www.wavestone.com/en/insight/technology-trends-2026/?utm_source=homepage&utm_medium=banner&utm_campaign=tech-trends-2026
+2026-04-24 07:46:47,889 [INFO]   [skip] article/news : https://www.wavestone.com/en/news/women-entrepreneurs-tech-2026
+2026-04-24 07:46:47,890 [INFO]   [skip] article/news : https://www.wavestone.com/en/news/wavestone-long-term-growth-champions-2026
+2026-04-24 07:46:47,890 [INFO]   [regex] [clients] (score=1.03) https://www.wavestone.com/en/what-we-do/case-studies
+2026-04-24 07:46:47,891 [INFO]   [skip] article/news : https://www.wavestone.com/en/insight/ciso-radar-top-30-actions-for-2030
+2026-04-24 07:46:47,891 [INFO]   [skip] article/news : https://www.wavestone.com/en/insight/2025-wavestone-cert-report
+2026-04-24 07:46:47,891 [INFO]   [regex] [about] (score=1.03) https://www.wavestone.com/en/clients-story/helvetia-document-processing-genai
+2026-04-24 07:46:47,891 [INFO]   [skip] article/news : https://www.wavestone.com/en/insight/global-ai-survey-2025-ai-adoption
+2026-04-24 07:46:47,892 [INFO]   [skip] article/news : https://www.wavestone.com/en/news/wavestone-vivatech-tech-leaders-breakfast-partnership-2026
+2026-04-24 07:46:47,892 [INFO]   [skip] article/news : https://www.wavestone.com/en/event/wavestone-at-iot-ai-rail-2026-in-cologne
+2026-04-24 07:46:47,892 [INFO]   [regex] [contact] (score=1.08) https://www.wavestone.com/en/get-in-touch
+2026-04-24 07:46:47,892 [INFO]   [regex] [contact] (score=1.08) https://www.wavestone.com/en/get-in-touch/?request=Press
+2026-04-24 07:46:47,893 [INFO]   45 classifiés par regex, 53 envoyés à Ollama
+2026-04-24 07:47:45,138 [INFO]   [llm]   [about] https://www.wavestone.com/en/who-we-are
+2026-04-24 07:47:45,139 [INFO]   [llm]   [about] https://www.wavestone.com/en/who-we-are/commitments
+2026-04-24 07:47:45,140 [INFO]   [llm]   [about] https://www.wavestone.com/en/who-we-are/commitments/business-ethics
+2026-04-24 07:47:45,140 [INFO]   [llm]   [about] https://www.wavestone.com/en/who-we-are/commitments/diversity-and-inclusion
+2026-04-24 07:47:45,140 [INFO]   [llm]   [about] https://www.wavestone.com/en/who-we-are/commitments/our-responsible-consulting-approach
+2026-04-24 07:47:45,141 [INFO]   [llm]   [about] https://www.wavestone.com/en/who-we-are/commitments/societal-initiatives
+2026-04-24 07:47:45,141 [INFO]   [llm]   [services] https://www.wavestone.com/en/what-we-do
+2026-04-24 07:47:45,141 [INFO]   [llm]   [services] https://www.wavestone.com/en/what-we-do/automotive-consulting
+2026-04-24 07:47:45,142 [INFO]   [llm]   [services] https://www.wavestone.com/en/what-we-do/banking-consulting
+2026-04-24 07:47:45,142 [INFO]   [llm]   [services] https://www.wavestone.com/en/what-we-do/beauty-luxury
+2026-04-24 07:47:45,143 [INFO]   [llm]   [services] https://www.wavestone.com/en/what-we-do/energy-consulting
+2026-04-24 07:47:45,143 [INFO]   [llm]   [services] https://www.wavestone.com/en/what-we-do/government-consulting
+2026-04-24 07:47:45,144 [INFO]   [llm]   [services] https://www.wavestone.com/en/what-we-do/business-insurance-consulting
+2026-04-24 07:47:45,144 [INFO]   [llm]   [services] https://www.wavestone.com/en/what-we-do/life-sciences-consulting
+2026-04-24 07:47:45,145 [INFO]   [llm]   [services] https://www.wavestone.com/en/what-we-do/industry-consulting
+2026-04-24 07:47:45,145 [INFO]   [llm]   [services] https://www.wavestone.com/en/what-we-do/retail-consulting
+2026-04-24 07:47:45,146 [INFO]   [llm]   [services] https://www.wavestone.com/en/what-we-do/consulting-logistics
+2026-04-24 07:47:45,146 [INFO]   [llm]   [technology] https://www.wavestone.com/en/what-we-do/ai-consulting
+2026-04-24 07:47:45,147 [INFO]   [llm]   [technology] https://www.wavestone.com/en/what-we-do/iot-consulting
+2026-04-24 07:47:45,147 [INFO]   [llm]   [technology] https://www.wavestone.com/en/what-we-do/it-strategy-consulting-cto-advisory
+2026-04-24 07:47:45,148 [INFO]   [llm]   [technology] https://www.wavestone.com/en/what-we-do/sap-consulting
+2026-04-24 07:47:45,148 [INFO]   [llm]   [services] https://www.wavestone.com/en/what-we-do/business-strategy-consulting
+2026-04-24 07:47:45,149 [INFO]   [llm]   [services] https://www.wavestone.com/en/what-we-do/compliance-consulting
+2026-04-24 07:47:45,149 [INFO]   [llm]   [services] https://www.wavestone.com/en/what-we-do/corporate-finance-consulting-procurement-hr
+2026-04-24 07:47:45,149 [INFO]   [llm]   [services] https://www.wavestone.com/en/what-we-do/operating-model-consulting
+2026-04-24 07:47:45,149 [INFO]   [llm]   [services] https://www.wavestone.com/en/what-we-do/supply-chain-consulting
+2026-04-24 07:47:45,150 [INFO]   [llm]   [about] https://www.wavestone.com/en/what-we-do/sustainability-consulting
+2026-04-24 07:47:45,151 [INFO]   [llm]   [about] https://www.wavestone.com/en/what-we-think
+2026-04-24 07:47:45,151 [INFO]   [llm]   [services] https://www.wavestone.com/en/what-we-think/regulation-risk
+2026-04-24 07:47:45,152 [INFO]   [llm]   [technology] https://www.wavestone.com/en/what-we-think/data-ai
+2026-04-24 07:47:45,152 [INFO]   [llm]   [about] https://www.wavestone.com/en/what-we-think/sustainability
+2026-04-24 07:47:45,153 [INFO]   [llm]   [about] https://www.wavestone.com/en/what-we-think/insights
+2026-04-24 07:47:45,154 [INFO]   [llm]   [contact] https://www.wavestone.com/en/what-we-do/events
+2026-04-24 07:47:45,155 [INFO]   [llm]   [clients] https://www.wavestone.com/en/investors
+2026-04-24 07:47:45,155 [INFO]   [llm]   [clients] https://www.wavestone.com/en/investors/regulated-information
+2026-04-24 07:47:45,156 [INFO]   [llm]   [clients] https://www.wavestone.com/en/investors/financial-documents
+2026-04-24 07:47:45,156 [INFO]   [llm]   [clients] https://www.wavestone.com/en/investors/financial-calendar
+2026-04-24 07:48:02,515 [INFO]   [llm]   [about] https://www.wavestone.com/en/investors/key-indicators
+2026-04-24 07:48:02,516 [INFO]   [llm]   [about] https://www.wavestone.com/en/investors/corporate-governance
+2026-04-24 07:48:02,516 [INFO]   [llm]   [about] https://www.wavestone.com/en/investors/becoming-a-shareholder
+2026-04-24 07:48:02,517 [INFO]   [llm]   [about] https://www.wavestone.com/en/investors/shareholders-handbook
+2026-04-24 07:48:02,517 [INFO]   [llm]   [about] https://www.wavestone.com/en/investors/letters-to-shareholders
+2026-04-24 07:48:02,518 [INFO]   [llm]   [contact] https://www.wavestone.com/en/investors/how-to-participate-to-the-general-annual-meeting
+2026-04-24 07:48:02,518 [INFO]   [llm]   [clients] https://www.wavestone.com/en/investors/general-meeting-documents
+2026-04-24 07:48:02,518 [INFO]   [llm]   [services] https://www.wavestone.com/en/investors/shareholders-club
+2026-04-24 07:48:02,519 [INFO]   [llm]   [technology] https://www.wavestone.com/en/accessibility-statement
+2026-04-24 07:48:02,519 [INFO]   [llm]   [technology] https://www.wavestone.com/en/data-protection
+2026-04-24 07:48:02,520 [INFO]   9 pages sélectionnées (contact=2, autres=7) : ['contact', 'contact', 'about', 'about', 'team', 'team', 'services', 'services', 'clients']
+2026-04-24 07:48:02,520 [INFO]   9 pages sélectionnées :
+2026-04-24 07:48:02,521 [INFO]     [contact] score=1.08  https://www.wavestone.com/en/locations
+2026-04-24 07:48:02,522 [INFO]     [about] score=1.03  https://www.wavestone.com/en/clients-story/accor-drives-sustainable-growth-with-csrd-reporting
+2026-04-24 07:48:02,522 [INFO]     [team] score=1.03  https://www.wavestone.com/en/who-we-are/leadership
+2026-04-24 07:48:02,523 [INFO]     [services] score=1.03  https://www.wavestone.com/en/what-we-do/cybersecurity-services
+2026-04-24 07:48:02,523 [INFO]     [clients] score=1.03  https://www.wavestone.com/en/what-we-do/customer-experience-consulting
+2026-04-24 07:48:02,524 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-04-24 07:48:02,524 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-04-24 07:48:02,525 [INFO]   [contact] https://www.wavestone.com/en/locations
+2026-04-24 07:48:02,616 [INFO]     Crawl4AI contact (networkidle) : https://www.wavestone.com/en/locations
+2026-04-24 07:48:12,725 [INFO]     Contenu valide (valid)
+2026-04-24 07:48:12,725 [INFO]     Pause 2.0s
+2026-04-24 07:48:14,772 [INFO]   [about] https://www.wavestone.com/en/clients-story/accor-drives-sustainable-growth-with-csrd-reporting
+2026-04-24 07:48:14,774 [INFO]     Crawl4AI : https://www.wavestone.com/en/clients-story/accor-drives-sustainable-growth-with-csrd-reporting
+2026-04-24 07:48:28,365 [INFO]     Contenu valide (valid)
+2026-04-24 07:48:28,366 [INFO]     Pause 3.7s
+2026-04-24 07:48:32,048 [INFO]   [team] https://www.wavestone.com/en/who-we-are/leadership
+2026-04-24 07:48:32,064 [INFO]     Crawl4AI : https://www.wavestone.com/en/who-we-are/leadership
+2026-04-24 07:48:48,274 [INFO]     Contenu valide (valid)
+2026-04-24 07:48:48,275 [INFO]     Pause 4.1s
+2026-04-24 07:48:52,350 [INFO]   [services] https://www.wavestone.com/en/what-we-do/cybersecurity-services
+2026-04-24 07:48:52,352 [INFO]     Crawl4AI : https://www.wavestone.com/en/what-we-do/cybersecurity-services
+2026-04-24 07:49:05,579 [INFO]     Contenu valide (valid)
+2026-04-24 07:49:05,579 [INFO]     Pause 3.9s
+2026-04-24 07:49:09,532 [INFO]   [clients] https://www.wavestone.com/en/what-we-do/customer-experience-consulting
+2026-04-24 07:49:20,629 [WARNING]     Domaine inexistant : https://www.wavestone.com/en/what-we-do/customer-experience-consulting
+2026-04-24 07:49:20,630 [INFO]     Pause 4.5s
+2026-04-24 07:49:25,139 [INFO]   4/5 pages scrapees
+2026-04-24 07:49:25,140 [INFO]   OK : 4/5 pages scrapées
+2026-04-24 07:49:25,143 [INFO]   Sauvegardé : www_wavestone_com_contact.md
+2026-04-24 07:49:25,148 [INFO]   Sauvegardé : www_wavestone_com_about.md
+2026-04-24 07:49:25,151 [INFO]   Sauvegardé : www_wavestone_com_team.md
+2026-04-24 07:49:25,154 [INFO]   Sauvegardé : www_wavestone_com_services.md
+2026-04-24 07:49:25,156 [INFO]   Scraping terminé : 5 fichier(s) markdown
+2026-04-24 07:49:25,162 [INFO] EXTRACTION — Phase unique (regex + Ollama + validation)
+2026-04-24 07:49:25,163 [INFO]   [extract] Page [welcome] : www_wavestone_com.md
+2026-04-24 07:49:25,398 [INFO]     [regex] email=jane.smith@xxx.com | phone=0000000000
+2026-04-24 07:49:25,398 [INFO]     [Ollama] appel sur 24026 chars...
+2026-04-24 07:50:01,433 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:50:01,435 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:50:01,443 [WARNING]   [validate] HALLUCINATION détectée — champ 'company_size' : '0' absent → null
+2026-04-24 07:50:01,445 [INFO]     [extract] company_name=Wavestone | services=6 | clients=0
+2026-04-24 07:50:01,445 [INFO]   [extract] Page [contact] : www_wavestone_com_contact.md
+2026-04-24 07:50:01,639 [INFO]     [regex] email=jane.smith@xxx.com | phone=0000000000
+2026-04-24 07:50:01,640 [INFO]     [Ollama] appel sur 23036 chars...
+2026-04-24 07:50:32,650 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:50:32,653 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:50:32,662 [INFO]     [extract] company_name=Wavestone | services=6 | clients=0
+2026-04-24 07:50:32,663 [INFO]   [extract] Page [about] : www_wavestone_com_about.md
+2026-04-24 07:50:32,947 [INFO]     [regex] email=jane.smith@xxx.com | phone=0000000000
+2026-04-24 07:50:32,948 [INFO]     [Ollama] appel sur 29215 chars...
+2026-04-24 07:50:53,837 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:50:53,838 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:50:53,839 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'personalized advertising and content' absent → supprimé
+2026-04-24 07:50:53,845 [INFO]     [extract] company_name=None | services=5 | clients=1
+2026-04-24 07:50:53,846 [INFO]   [extract] Page [team] : www_wavestone_com_team.md
+2026-04-24 07:50:54,046 [INFO]     [regex] email=jane.smith@xxx.com | phone=0000000000
+2026-04-24 07:50:54,047 [INFO]     [Ollama] appel sur 24413 chars...
+2026-04-24 07:51:15,644 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:51:15,645 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:51:15,646 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'personalized advertising and content' absent → supprimé
+2026-04-24 07:51:15,651 [INFO]     [extract] company_name=None | services=5 | clients=1
+2026-04-24 07:51:15,651 [INFO]   [extract] Page [services] : www_wavestone_com_services.md
+2026-04-24 07:51:15,817 [INFO]     [regex] email=cert@wavestone.com | phone=+33 1 49 03 27 26
+2026-04-24 07:51:15,817 [INFO]     [Ollama] appel sur 29815 chars...
+2026-04-24 07:51:38,276 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:51:38,277 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:51:38,278 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'personalized advertising and content' absent → supprimé
+2026-04-24 07:51:38,280 [INFO]     [extract] company_name=None | services=6 | clients=1
+2026-04-24 07:51:38,280 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-04-24 07:51:38,324 [INFO]   Extraction OK : company_name=Wavestone
+2026-04-24 07:51:38,327 [WARNING]   [post-processing] champs vides : ['phone', 'address']
+2026-04-24 07:51:38,328 [INFO]   ✅ SUCCÈS : https://www.wavestone.com
+2026-04-24 07:51:38,331 [INFO] [3/10] https://www.extia.fr
+2026-04-24 07:51:38,331 [INFO]   Pause anti-ban : 4.9s
+2026-04-24 07:51:43,269 [INFO] 
+2026-04-24 07:51:43,271 [INFO] ============================================================
+2026-04-24 07:51:43,272 [INFO] TRAITEMENT : https://www.extia.fr
+2026-04-24 07:51:43,272 [INFO] ============================================================
+2026-04-24 07:51:43,273 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 07:51:43,274 [INFO] Scrapper 1 → https://www.extia.fr
+2026-04-24 07:51:43,525 [INFO]   Crawl4AI : https://www.extia.fr
+2026-04-24 07:51:57,096 [INFO]   Contenu valide (crawl4ai)
+2026-04-24 07:51:57,098 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_extia_fr.md
+2026-04-24 07:51:57,099 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_extia_fr.md  [méthode: crawl4ai]
+2026-04-24 07:51:57,099 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-24 07:52:10,198 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_extia_fr.html
+2026-04-24 07:52:10,487 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-24 07:52:10,513 [WARNING]   Aucun lien interne trouvé — scraping welcome seulement
+2026-04-24 07:52:10,513 [INFO]   Scraping terminé : 1 fichier(s) markdown
+2026-04-24 07:52:10,516 [INFO] EXTRACTION — Phase unique (regex + Ollama + validation)
+2026-04-24 07:52:10,517 [INFO]   [extract] Page [welcome] : www_extia_fr.md
+2026-04-24 07:52:10,613 [INFO]     [regex] email=None | phone=0123456789
+2026-04-24 07:52:10,614 [INFO]     [Ollama] appel sur 8587 chars...
+2026-04-24 07:52:32,832 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:52:32,833 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:52:32,833 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'conseil spécialisé dans les métiers de l’IT et du digital' absent → supprimé
+2026-04-24 07:52:32,840 [INFO]     [extract] company_name=Extia | services=0 | clients=0
+2026-04-24 07:52:32,840 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-04-24 07:52:32,845 [INFO]   Extraction OK : company_name=Extia
+2026-04-24 07:52:32,846 [WARNING]   [post-processing] champs vides : ['email', 'address', 'services', 'technologies']
+2026-04-24 07:52:32,846 [INFO]   ✅ SUCCÈS : https://www.extia.fr
+2026-04-24 07:52:32,848 [INFO] [4/10] https://www.scalian.com
+2026-04-24 07:52:32,849 [INFO]   Pause anti-ban : 3.5s
+2026-04-24 07:52:36,310 [INFO] 
+2026-04-24 07:52:36,311 [INFO] ============================================================
+2026-04-24 07:52:36,312 [INFO] TRAITEMENT : https://www.scalian.com
+2026-04-24 07:52:36,312 [INFO] ============================================================
+2026-04-24 07:52:36,313 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 07:52:36,313 [INFO] Scrapper 1 → https://www.scalian.com
+2026-04-24 07:52:36,466 [INFO]   Crawl4AI : https://www.scalian.com
+2026-04-24 07:52:49,130 [INFO]   Contenu valide (crawl4ai)
+2026-04-24 07:52:49,132 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_scalian_com.md
+2026-04-24 07:52:49,132 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_scalian_com.md  [méthode: crawl4ai]
+2026-04-24 07:52:49,132 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-24 07:53:01,071 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_scalian_com.html
+2026-04-24 07:53:01,359 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-24 07:53:01,398 [INFO]   LLM scorer — 46 liens à classifier (modèle: llama3.1:8b)
+2026-04-24 07:53:01,400 [INFO]   [regex] [services] (score=1.08) https://www.scalian.com/expertises
+2026-04-24 07:53:01,401 [INFO]   [regex] [services] (score=1.03) https://www.scalian.com/expertise/cloud-infrastructure-performance
+2026-04-24 07:53:01,401 [INFO]   [regex] [services] (score=1.03) https://www.scalian.com/expertises/cybersecurite
+2026-04-24 07:53:01,402 [INFO]   [regex] [services] (score=1.03) https://www.scalian.com/expertises/digital-solutions
+2026-04-24 07:53:01,402 [INFO]   [regex] [services] (score=1.03) https://www.scalian.com/expertises/ia-data
+2026-04-24 07:53:01,402 [INFO]   [regex] [about] (score=1.03) https://www.scalian.com/expertise/mission-critical-software
+2026-04-24 07:53:01,403 [INFO]   [regex] [about] (score=1.03) https://www.scalian.com/expertise/mission-critical-systems
+2026-04-24 07:53:01,403 [INFO]   [regex] [team] (score=1.03) https://www.scalian.com/expertise/project-management
+2026-04-24 07:53:01,404 [INFO]   [regex] [services] (score=1.03) https://www.scalian.com/expertises/servicenow
+2026-04-24 07:53:01,404 [INFO]   [regex] [services] (score=1.03) https://www.scalian.com/expertise/simulation
+2026-04-24 07:53:01,404 [INFO]   [regex] [about] (score=1.03) https://www.scalian.com/expertise/supervision
+2026-04-24 07:53:01,405 [INFO]   [regex] [services] (score=1.03) https://www.scalian.com/expertise/supply-chain-manufacturing
+2026-04-24 07:53:01,405 [INFO]   [regex] [services] (score=1.03) https://www.scalian.com/expertise/sustainability
+2026-04-24 07:53:01,405 [INFO]   [regex] [services] (score=1.03) https://www.scalian.com/expertises/scalian-consulting
+2026-04-24 07:53:01,406 [INFO]   [regex] [services] (score=1.03) https://www.scalian.com/expertises/produits-solutions
+2026-04-24 07:53:01,406 [INFO]   [regex] [services] (score=1.00) https://www.scalian.com/expertises/produits-solutions/banc-de-test-generique
+2026-04-24 07:53:01,407 [INFO]   [regex] [services] (score=1.03) https://www.scalian.com/expertises/business-security-tool
+2026-04-24 07:53:01,408 [INFO]   [regex] [services] (score=1.00) https://www.scalian.com/expertises/produits-solutions/produits-avioniques
+2026-04-24 07:53:01,409 [INFO]   [regex] [services] (score=1.00) https://www.scalian.com/expertises/produits-solutions/unmanned-systems
+2026-04-24 07:53:01,409 [INFO]   [regex] [services] (score=1.00) https://www.scalian.com/expertises/solutions/solutions-de-simulation
+2026-04-24 07:53:01,410 [INFO]   [regex] [services] (score=1.00) https://www.scalian.com/expertises/produits-solutions/swing
+2026-04-24 07:53:01,410 [INFO]   [regex] [technology] (score=1.03) https://www.scalian.com/secteurs/defense-securite
+2026-04-24 07:53:01,411 [INFO]   [regex] [services] (score=1.03) https://www.scalian.com/secteurs/retail-services
+2026-04-24 07:53:01,411 [INFO]   [regex] [about] (score=1.03) https://www.scalian.com/notre-groupe/presentation
+2026-04-24 07:53:01,411 [INFO]   [regex] [about] (score=1.03) https://www.scalian.com/notre-groupe/vision-et-engagements
+2026-04-24 07:53:01,411 [INFO]   [regex] [about] (score=1.00) https://www.scalian.com/notre-groupe/vision-et-engagements/ethique-compliance
+2026-04-24 07:53:01,411 [INFO]   [regex] [services] (score=1.03) https://www.scalian.com/expertises/rd-innovation
+2026-04-24 07:53:01,412 [INFO]   [regex] [about] (score=1.00) https://www.scalian.com/notre-groupe/vision-et-engagements/certifications-et-adhesions
+2026-04-24 07:53:01,412 [INFO]   [regex] [about] (score=1.03) https://www.scalian.com/notre-groupe/gouvernance
+2026-04-24 07:53:01,412 [INFO]   [skip] domaine différent : https://careers.scalian.com
+2026-04-24 07:53:01,412 [INFO]   [regex] [services] (score=1.03) https://www.scalian.com/expertises/solutions
+2026-04-24 07:53:01,412 [INFO]   [regex] [contact] (score=1.08) https://www.scalian.com/contact
+2026-04-24 07:53:01,413 [INFO]   31 classifiés par regex, 14 envoyés à Ollama
+2026-04-24 07:53:21,136 [INFO]   [llm]   [services] https://www.scalian.com/secteurs
+2026-04-24 07:53:21,137 [INFO]   [llm]   [services] https://www.scalian.com/secteurs/aeronautique
+2026-04-24 07:53:21,137 [INFO]   [llm]   [services] https://www.scalian.com/secteurs/automobile
+2026-04-24 07:53:21,138 [INFO]   [llm]   [services] https://www.scalian.com/secteurs/banque-assurance
+2026-04-24 07:53:21,138 [INFO]   [llm]   [services] https://www.scalian.com/secteurs/energie
+2026-04-24 07:53:21,138 [INFO]   [llm]   [services] https://www.scalian.com/secteurs/environnement
+2026-04-24 07:53:21,139 [INFO]   [llm]   [services] https://www.scalian.com/secteurs/autres-industries
+2026-04-24 07:53:21,139 [INFO]   [llm]   [services] https://www.scalian.com/secteurs/ferroviaire
+2026-04-24 07:53:21,140 [INFO]   [llm]   [services] https://www.scalian.com/secteurs/spatial
+2026-04-24 07:53:21,140 [INFO]   [llm]   [services] https://www.scalian.com/secteurs/telecommunications
+2026-04-24 07:53:21,141 [INFO]   [llm]   [services] https://www.scalian.com/secteurs/sante
+2026-04-24 07:53:21,142 [INFO]   [llm]   [about] https://www.scalian.com/notre-groupe
+2026-04-24 07:53:21,142 [INFO]   [llm]   [team] https://www.scalian.com/notre-groupe/nos-implantations
+2026-04-24 07:53:21,143 [INFO]   8 pages sélectionnées (contact=1, autres=7) : ['contact', 'about', 'about', 'team', 'team', 'services', 'services', 'technology']
+2026-04-24 07:53:21,143 [INFO]   8 pages sélectionnées :
+2026-04-24 07:53:21,143 [INFO]     [contact] score=1.08  https://www.scalian.com/contact
+2026-04-24 07:53:21,144 [INFO]     [services] score=1.08  https://www.scalian.com/expertises
+2026-04-24 07:53:21,145 [INFO]     [about] score=1.03  https://www.scalian.com/expertise/mission-critical-software
+2026-04-24 07:53:21,146 [INFO]     [team] score=1.03  https://www.scalian.com/expertise/project-management
+2026-04-24 07:53:21,147 [INFO]     [technology] score=1.03  https://www.scalian.com/secteurs/defense-securite
+2026-04-24 07:53:21,147 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-04-24 07:53:21,148 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-04-24 07:53:21,148 [INFO]   [contact] https://www.scalian.com/contact
+2026-04-24 07:53:21,168 [INFO]     Crawl4AI contact (networkidle) : https://www.scalian.com/contact
+2026-04-24 07:54:35,181 [INFO]     Pause 3.8s
+2026-04-24 07:54:39,008 [INFO]   [services] https://www.scalian.com/expertises
+2026-04-24 07:54:39,030 [INFO]     Crawl4AI : https://www.scalian.com/expertises
+2026-04-24 07:54:52,093 [INFO]     Contenu valide (valid)
+2026-04-24 07:54:52,094 [INFO]     Pause 2.2s
+2026-04-24 07:54:54,311 [INFO]   [about] https://www.scalian.com/expertise/mission-critical-software
+2026-04-24 07:54:54,323 [INFO]     Crawl4AI : https://www.scalian.com/expertise/mission-critical-software
+2026-04-24 07:55:07,574 [INFO]     Contenu valide (valid)
+2026-04-24 07:55:07,574 [INFO]     Pause 4.3s
+2026-04-24 07:55:11,832 [INFO]   [team] https://www.scalian.com/expertise/project-management
+2026-04-24 07:55:11,849 [INFO]     Crawl4AI : https://www.scalian.com/expertise/project-management
+2026-04-24 07:55:25,177 [INFO]     Contenu valide (valid)
+2026-04-24 07:55:25,178 [INFO]     Pause 3.8s
+2026-04-24 07:55:29,026 [INFO]   [technology] https://www.scalian.com/secteurs/defense-securite
+2026-04-24 07:55:29,048 [INFO]     Crawl4AI : https://www.scalian.com/secteurs/defense-securite
+2026-04-24 07:55:42,009 [INFO]     Contenu valide (valid)
+2026-04-24 07:55:42,009 [INFO]     Pause 2.0s
+2026-04-24 07:55:44,030 [INFO]   4/5 pages scrapees
+2026-04-24 07:55:44,031 [INFO]   OK : 4/5 pages scrapées
+2026-04-24 07:55:44,037 [INFO]   Sauvegardé : www_scalian_com_services.md
+2026-04-24 07:55:44,039 [INFO]   Sauvegardé : www_scalian_com_about.md
+2026-04-24 07:55:44,043 [INFO]   Sauvegardé : www_scalian_com_team.md
+2026-04-24 07:55:44,045 [INFO]   Sauvegardé : www_scalian_com_technology.md
+2026-04-24 07:55:44,046 [INFO]   Scraping terminé : 5 fichier(s) markdown
+2026-04-24 07:55:44,047 [INFO] EXTRACTION — Phase unique (regex + Ollama + validation)
+2026-04-24 07:55:44,049 [INFO]   [extract] Page [welcome] : www_scalian_com.md
+2026-04-24 07:55:44,170 [INFO]     [regex] email=None | phone=None
+2026-04-24 07:55:44,171 [INFO]     [Ollama] appel sur 13823 chars...
+2026-04-24 07:56:19,908 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:56:19,909 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:56:19,913 [WARNING]   [validate] HALLUCINATION détectée — champ 'company_size' : '6000' absent → null
+2026-04-24 07:56:19,913 [INFO]     [extract] company_name=None | services=13 | clients=0
+2026-04-24 07:56:19,914 [INFO]   [extract] Page [services] : www_scalian_com_services.md
+2026-04-24 07:56:20,079 [INFO]     [regex] email=None | phone=None
+2026-04-24 07:56:20,080 [INFO]     [Ollama] appel sur 11088 chars...
+2026-04-24 07:57:01,565 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:57:01,567 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:57:01,571 [INFO]     [extract] company_name=None | services=16 | clients=0
+2026-04-24 07:57:01,572 [INFO]   [extract] Page [about] : www_scalian_com_about.md
+2026-04-24 07:57:01,737 [INFO]     [regex] email=None | phone=None
+2026-04-24 07:57:01,738 [INFO]     [Ollama] appel sur 12201 chars...
+2026-04-24 07:57:50,297 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:57:50,298 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:57:50,303 [INFO]     [extract] company_name=Scalian | services=16 | clients=0
+2026-04-24 07:57:50,304 [INFO]   [extract] Page [team] : www_scalian_com_team.md
+2026-04-24 07:57:50,536 [INFO]     [regex] email=None | phone=None
+2026-04-24 07:57:50,536 [INFO]     [Ollama] appel sur 14547 chars...
+2026-04-24 07:58:29,954 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:58:29,955 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:58:29,960 [INFO]     [extract] company_name=Scalian | services=16 | clients=0
+2026-04-24 07:58:29,960 [INFO]   [extract] Page [technology] : www_scalian_com_technology.md
+2026-04-24 07:58:30,132 [INFO]     [regex] email=None | phone=None
+2026-04-24 07:58:30,133 [INFO]     [Ollama] appel sur 11958 chars...
+2026-04-24 07:58:55,204 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:58:55,205 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:58:55,207 [INFO]     [extract] company_name=Scalian | services=6 | clients=0
+2026-04-24 07:58:55,207 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-04-24 07:58:55,215 [INFO]   Extraction OK : company_name=Scalian
+2026-04-24 07:58:55,216 [WARNING]   [post-processing] champs vides : ['email', 'phone', 'address']
+2026-04-24 07:58:55,216 [INFO]   ✅ SUCCÈS : https://www.scalian.com
+2026-04-24 07:58:55,218 [INFO] [5/10] https://www.hardis-group.com
+2026-04-24 07:58:55,218 [INFO]   Pause anti-ban : 3.8s
+2026-04-24 07:58:59,056 [INFO] 
+2026-04-24 07:58:59,056 [INFO] ============================================================
+2026-04-24 07:58:59,057 [INFO] TRAITEMENT : https://www.hardis-group.com
+2026-04-24 07:58:59,057 [INFO] ============================================================
+2026-04-24 07:58:59,057 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 07:58:59,058 [INFO] Scrapper 1 → https://www.hardis-group.com
+2026-04-24 07:58:59,139 [INFO]   Crawl4AI : https://www.hardis-group.com
+2026-04-24 07:59:12,135 [INFO]   Contenu valide (crawl4ai)
+2026-04-24 07:59:12,137 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_hardis-group_com.md
+2026-04-24 07:59:12,138 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_hardis-group_com.md  [méthode: crawl4ai]
+2026-04-24 07:59:12,138 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-24 07:59:24,343 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_hardis-group_com.html
+2026-04-24 07:59:24,631 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-24 07:59:24,661 [INFO]   LLM scorer — 34 liens à classifier (modèle: llama3.1:8b)
+2026-04-24 07:59:24,661 [INFO]   [regex] [services] (score=1.03) https://www.hardis-group.com/tech/hardis-tech-services
+2026-04-24 07:59:24,662 [INFO]   [regex] [technology] (score=1.03) https://www.hardis-group.com/tech/hardis-supply-chain
+2026-04-24 07:59:24,662 [INFO]   [regex] [technology] (score=1.03) https://www.hardis-group.com/tech/cloudity-integrateur-salesforce
+2026-04-24 07:59:24,662 [INFO]   [regex] [technology] (score=1.03) https://www.hardis-group.com/tech/numerique-responsable
+2026-04-24 07:59:24,663 [INFO]   [regex] [technology] (score=1.03) https://www.hardis-group.com/tech/cybersecurite
+2026-04-24 07:59:24,663 [INFO]   [regex] [technology] (score=1.03) https://www.hardis-group.com/tech/data
+2026-04-24 07:59:24,663 [INFO]   [regex] [technology] (score=1.03) https://www.hardis-group.com/tech/ia-intelligence-artificielle
+2026-04-24 07:59:24,663 [INFO]   [regex] [technology] (score=1.03) https://www.hardis-group.com/tech/cloud
+2026-04-24 07:59:24,664 [INFO]   [regex] [services] (score=1.03) https://www.hardis-group.com/business/services
+2026-04-24 07:59:24,664 [INFO]   [regex] [services] (score=1.03) https://www.hardis-group.com/business/assurance-services-financiers
+2026-04-24 07:59:24,664 [INFO]   [regex] [about] (score=1.08) https://www.hardis-group.com/vision/?f_post_type=news
+2026-04-24 07:59:24,665 [INFO]   [regex] [about] (score=1.08) https://www.hardis-group.com/vision/?f_post_type=post
+2026-04-24 07:59:24,665 [INFO]   [regex] [about] (score=1.08) https://www.hardis-group.com/vision/?f_post_type=press-releases
+2026-04-24 07:59:24,665 [INFO]   [regex] [about] (score=1.08) https://www.hardis-group.com/vision/?f_post_type=client-projects
+2026-04-24 07:59:24,666 [INFO]   [regex] [about] (score=1.08) https://www.hardis-group.com/vision/?f_post_type=webinars
+2026-04-24 07:59:24,666 [INFO]   [regex] [about] (score=1.08) https://www.hardis-group.com/vision/?f_post_type=white-papers
+2026-04-24 07:59:24,666 [INFO]   [regex] [about] (score=1.08) https://www.hardis-group.com/vision/?f_post_type=use-cases
+2026-04-24 07:59:24,667 [INFO]   [regex] [about] (score=1.08) https://www.hardis-group.com/vision/?f_post_type=podcasts
+2026-04-24 07:59:24,667 [INFO]   [regex] [about] (score=1.03) https://www.hardis-group.com/vision/evenements
+2026-04-24 07:59:24,667 [INFO]   [regex] [technology] (score=1.03) https://www.hardis-group.com/we-are-hardis-group/tech-for-good
+2026-04-24 07:59:24,667 [INFO]   [regex] [contact] (score=1.03) https://www.hardis-group.com/we-are-hardis-group/nos-agences
+2026-04-24 07:59:24,668 [INFO]   [regex] [team] (score=1.08) https://www.hardis-group.com/job-offers/?keyword
+2026-04-24 07:59:24,668 [INFO]   [regex] [contact] (score=1.08) https://www.hardis-group.com/contact
+2026-04-24 07:59:24,668 [INFO]   [regex] [about] (score=1.08) https://www.hardis-group.com/vision/?f_post_type=posts
+2026-04-24 07:59:24,669 [INFO]   [regex] [technology] (score=1.08) https://www.hardis-group.com/tech
+2026-04-24 07:59:24,669 [INFO]   [regex] [about] (score=1.08) https://www.hardis-group.com/vision
+2026-04-24 07:59:24,669 [INFO]   26 classifiés par regex, 8 envoyés à Ollama
+2026-04-24 07:59:36,870 [INFO]   [llm]   [services] https://www.hardis-group.com/business/transport-logistique
+2026-04-24 07:59:36,871 [INFO]   [llm]   [services] https://www.hardis-group.com/business/cpg-fmcg
+2026-04-24 07:59:36,872 [INFO]   [llm]   [services] https://www.hardis-group.com/business/industrie-et-manufacture
+2026-04-24 07:59:36,872 [INFO]   [llm]   [about] https://www.hardis-group.com/we-are-hardis-group/nous-connaitre
+2026-04-24 07:59:36,872 [INFO]   [llm]   [contact] https://www.hardis-group.com/join-us
+2026-04-24 07:59:36,873 [INFO]   [llm]   [about] https://www.hardis-group.com/plan-du-site
+2026-04-24 07:59:36,873 [INFO]   [llm]   [about] https://www.hardis-group.com/ethique-et-compliance
+2026-04-24 07:59:36,874 [INFO]   9 pages sélectionnées (contact=2, autres=7) : ['contact', 'contact', 'about', 'about', 'team', 'services', 'services', 'technology', 'technology']
+2026-04-24 07:59:36,874 [INFO]   9 pages sélectionnées :
+2026-04-24 07:59:36,875 [INFO]     [contact] score=1.08  https://www.hardis-group.com/contact
+2026-04-24 07:59:36,877 [INFO]     [about] score=1.08  https://www.hardis-group.com/vision/?f_post_type=news
+2026-04-24 07:59:36,878 [INFO]     [team] score=1.08  https://www.hardis-group.com/job-offers/?keyword
+2026-04-24 07:59:36,878 [INFO]     [services] score=1.03  https://www.hardis-group.com/tech/hardis-tech-services
+2026-04-24 07:59:36,880 [INFO]     [technology] score=1.03  https://www.hardis-group.com/tech/hardis-supply-chain
+2026-04-24 07:59:36,880 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-04-24 07:59:36,881 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-04-24 07:59:36,881 [INFO]   [contact] https://www.hardis-group.com/contact
+2026-04-24 07:59:36,894 [INFO]     Crawl4AI contact (networkidle) : https://www.hardis-group.com/contact
+2026-04-24 07:59:43,935 [INFO]     Contenu valide (valid)
+2026-04-24 07:59:43,936 [INFO]     Pause 2.3s
+2026-04-24 07:59:46,202 [INFO]   [about] https://www.hardis-group.com/vision/?f_post_type=news
+2026-04-24 07:59:46,204 [INFO]     Crawl4AI : https://www.hardis-group.com/vision/?f_post_type=news
+2026-04-24 07:59:59,196 [INFO]     Contenu valide (valid)
+2026-04-24 07:59:59,196 [INFO]     Pause 2.3s
+2026-04-24 08:00:01,539 [INFO]   [team] https://www.hardis-group.com/job-offers/?keyword
+2026-04-24 08:00:01,541 [INFO]     Crawl4AI : https://www.hardis-group.com/job-offers/?keyword
+2026-04-24 08:00:14,968 [INFO]     Contenu valide (valid)
+2026-04-24 08:00:14,969 [INFO]     Pause 2.8s
+2026-04-24 08:00:17,789 [INFO]   [services] https://www.hardis-group.com/tech/hardis-tech-services
+2026-04-24 08:00:17,791 [INFO]     Crawl4AI : https://www.hardis-group.com/tech/hardis-tech-services
+2026-04-24 08:00:30,742 [INFO]     Contenu valide (valid)
+2026-04-24 08:00:30,743 [INFO]     Pause 4.7s
+2026-04-24 08:00:35,471 [INFO]   [technology] https://www.hardis-group.com/tech/hardis-supply-chain
+2026-04-24 08:00:35,472 [INFO]     Crawl4AI : https://www.hardis-group.com/tech/hardis-supply-chain
+2026-04-24 08:00:48,651 [INFO]     Contenu valide (valid)
+2026-04-24 08:00:48,652 [INFO]     Pause 4.6s
+2026-04-24 08:00:53,264 [INFO]   5/5 pages scrapees
+2026-04-24 08:00:53,265 [INFO]   OK : 5/5 pages scrapées
+2026-04-24 08:00:53,267 [INFO]   Sauvegardé : www_hardis-group_com_contact.md
+2026-04-24 08:00:53,270 [INFO]   Sauvegardé : www_hardis-group_com_about.md
+2026-04-24 08:00:53,274 [INFO]   Sauvegardé : www_hardis-group_com_team.md
+2026-04-24 08:00:53,279 [INFO]   Sauvegardé : www_hardis-group_com_services.md
+2026-04-24 08:00:53,322 [INFO]   Sauvegardé : www_hardis-group_com_technology.md
+2026-04-24 08:00:53,323 [INFO]   Scraping terminé : 6 fichier(s) markdown
+2026-04-24 08:00:53,328 [INFO] EXTRACTION — Phase unique (regex + Ollama + validation)
+2026-04-24 08:00:53,330 [INFO]   [extract] Page [welcome] : www_hardis-group_com.md
+2026-04-24 08:00:53,475 [INFO]     [regex] email=None | phone=None
+2026-04-24 08:00:53,476 [INFO]     [Ollama] appel sur 17531 chars...
+2026-04-24 08:01:13,732 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 08:01:13,733 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:01:13,735 [INFO]     [extract] company_name=Hardis Group | services=3 | clients=0
+2026-04-24 08:01:13,735 [INFO]   [extract] Page [contact] : www_hardis-group_com_contact.md
+2026-04-24 08:01:13,857 [INFO]     [regex] email=nom@example.com | phone=+33612345678
+2026-04-24 08:01:13,858 [INFO]     [Ollama] appel sur 10451 chars...
+2026-04-24 08:01:34,807 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 08:01:34,807 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:01:34,808 [INFO]     [extract] company_name=None | services=3 | clients=0
+2026-04-24 08:01:34,809 [INFO]   [extract] Page [about] : www_hardis-group_com_about.md
+2026-04-24 08:01:34,862 [INFO]     [regex] email=None | phone=None
+2026-04-24 08:01:34,863 [INFO]     [Ollama] appel sur 13450 chars...
+2026-04-24 08:01:57,572 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 08:01:57,574 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:01:57,575 [INFO]     [extract] company_name=Hardis Group | services=1 | clients=0
+2026-04-24 08:01:57,576 [INFO]   [extract] Page [team] : www_hardis-group_com_team.md
+2026-04-24 08:01:57,704 [INFO]     [regex] email=None | phone=None
+2026-04-24 08:01:57,705 [INFO]     [Ollama] appel sur 14016 chars...
+2026-04-24 08:02:33,056 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 08:02:33,057 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:02:33,058 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'Gestion du consentement aux cookies' absent → supprimé
+2026-04-24 08:02:33,063 [INFO]     [extract] company_name=Hardis Group | services=3 | clients=0
+2026-04-24 08:02:33,064 [INFO]   [extract] Page [services] : www_hardis-group_com_services.md
+2026-04-24 08:02:33,226 [INFO]     [regex] email=None | phone=None
+2026-04-24 08:02:33,228 [INFO]     [Ollama] appel sur 16976 chars...
+2026-04-24 08:03:01,929 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 08:03:01,929 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:03:01,931 [WARNING]   [validate] HALLUCINATION détectée — champ 'company_size' : '800' absent → null
+2026-04-24 08:03:01,931 [INFO]     [extract] company_name=None | services=4 | clients=0
+2026-04-24 08:03:01,932 [INFO]   [extract] Page [technology] : www_hardis-group_com_technology.md
+2026-04-24 08:03:02,000 [INFO]     [regex] email=None | phone=None
+2026-04-24 08:03:02,001 [INFO]     [Ollama] appel sur 17036 chars...
+2026-04-24 08:03:27,540 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 08:03:27,540 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:03:27,541 [WARNING]   [validate] HALLUCINATION détectée — champ 'company_size' : '+680 collaborateurs et des équipes qui continuent de s'agrandir' absent du markdown → null
+2026-04-24 08:03:27,542 [INFO]     [extract] company_name=None | services=3 | clients=0
+2026-04-24 08:03:27,542 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-04-24 08:03:27,545 [INFO]   [country] détecté via TLD/texte → Tunisie
+2026-04-24 08:03:27,547 [INFO]   Extraction OK : company_name=Hardis Group
+2026-04-24 08:03:27,547 [WARNING]   [post-processing] champs vides : ['address']
+2026-04-24 08:03:27,548 [INFO]   ✅ SUCCÈS : https://www.hardis-group.com
+2026-04-24 08:03:27,549 [INFO] [6/10] https://www.devoteam.com
+2026-04-24 08:03:27,550 [INFO]   Pause anti-ban : 2.2s
+2026-04-24 08:03:29,785 [INFO] 
+2026-04-24 08:03:29,787 [INFO] ============================================================
+2026-04-24 08:03:29,788 [INFO] TRAITEMENT : https://www.devoteam.com
+2026-04-24 08:03:29,789 [INFO] ============================================================
+2026-04-24 08:03:29,790 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 08:03:29,791 [INFO] Scrapper 1 → https://www.devoteam.com
+2026-04-24 08:03:29,867 [INFO]   Crawl4AI : https://www.devoteam.com
+2026-04-24 08:03:44,313 [INFO]   Contenu valide (crawl4ai)
+2026-04-24 08:03:44,316 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_devoteam_com.md
+2026-04-24 08:03:44,317 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_devoteam_com.md  [méthode: crawl4ai]
+2026-04-24 08:03:44,317 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-24 08:03:58,172 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_devoteam_com.html
+2026-04-24 08:03:58,454 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-24 08:03:58,510 [INFO]   LLM scorer — 128 liens à classifier (modèle: llama3.1:8b)
+2026-04-24 08:03:58,511 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/services/ai-ml
+2026-04-24 08:03:58,511 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/services/cloud-managed-services
+2026-04-24 08:03:58,511 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/services/cloud-native-architecture
+2026-04-24 08:03:58,512 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/services/cloud-native-apps-development
+2026-04-24 08:03:58,512 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/services/cybersecurity
+2026-04-24 08:03:58,512 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/services/data
+2026-04-24 08:03:58,512 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/services/digital-transformation-consulting
+2026-04-24 08:03:58,513 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/services/digital-workplace
+2026-04-24 08:03:58,513 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/services/sustainable-it
+2026-04-24 08:03:58,513 [INFO]   [skip] domaine différent : https://training.devoteam.com
+2026-04-24 08:03:58,514 [INFO]   [regex] [services] (score=1.08) https://www.devoteam.com/amazon-web-services
+2026-04-24 08:03:58,514 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/amazon-web-services/start-with-aws
+2026-04-24 08:03:58,514 [INFO]   [regex] [services] (score=1.08) https://www.devoteam.com/amazon-web-services-cloud-adoption
+2026-04-24 08:03:58,515 [INFO]   [regex] [services] (score=1.00) https://www.devoteam.com/amazon-web-services/amazon-web-services-machine-learning-ai/data-analytics
+2026-04-24 08:03:58,515 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/amazon-web-services/aws-generative-ai
+2026-04-24 08:03:58,515 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/amazon-web-services/transformation
+2026-04-24 08:03:58,516 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/amazon-web-services/security
+2026-04-24 08:03:58,516 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/amazon-web-services/cloud-native-development-app-modernization
+2026-04-24 08:03:58,517 [INFO]   [regex] [technology] (score=1.08) https://www.devoteam.com/google-cloud
+2026-04-24 08:03:58,517 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/google-cloud/accelerators
+2026-04-24 08:03:58,518 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/google-cloud/ml-ai
+2026-04-24 08:03:58,518 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/google-cloud/data-solutions
+2026-04-24 08:03:58,519 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/google-cloud/security
+2026-04-24 08:03:58,519 [INFO]   [regex] [services] (score=1.08) https://www.devoteam.com/google-cloud-support
+2026-04-24 08:03:58,519 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/google-cloud/it-infrastructure-modernisation
+2026-04-24 08:03:58,519 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/google-cloud/app-modernisation
+2026-04-24 08:03:58,520 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/google-cloud/digital-workplace
+2026-04-24 08:03:58,520 [INFO]   [regex] [services] (score=1.08) https://www.devoteam.com/google-chrome-os-solutions
+2026-04-24 08:03:58,520 [INFO]   [regex] [technology] (score=1.08) https://www.devoteam.com/google-cloud-training
+2026-04-24 08:03:58,520 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/microsoft/intelligent-cloud
+2026-04-24 08:03:58,521 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/microsoft/microsoft-azure-ai-services
+2026-04-24 08:03:58,521 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/microsoft/cloud-native-applications
+2026-04-24 08:03:58,521 [INFO]   [regex] [services] (score=1.08) https://www.devoteam.com/servicenow
+2026-04-24 08:03:58,521 [INFO]   [regex] [clients] (score=1.08) https://www.devoteam.com/customer-workflows
+2026-04-24 08:03:58,522 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/servicenow/employee-workflows
+2026-04-24 08:03:58,522 [INFO]   [regex] [team] (score=1.03) https://www.devoteam.com/servicenow/esm-workflows
+2026-04-24 08:03:58,522 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/servicenow/governance-risk-and-compliance-workflows
+2026-04-24 08:03:58,523 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/servicenow/managed-shared-services
+2026-04-24 08:03:58,523 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/servicenow/technology-workflows
+2026-04-24 08:03:58,523 [INFO]   [regex] [services] (score=1.08) https://www.devoteam.com/atlassian-consulting-services
+2026-04-24 08:03:58,524 [INFO]   [regex] [partners] (score=1.08) https://www.devoteam.com/databricks-elite-partner
+2026-04-24 08:03:58,524 [INFO]   [regex] [partners] (score=1.08) https://www.devoteam.com/official-mulesoft-partner-consultancy
+2026-04-24 08:03:58,525 [INFO]   [regex] [partners] (score=1.08) https://www.devoteam.com/snowflake-premier-partner
+2026-04-24 08:03:58,525 [INFO]   [regex] [partners] (score=1.08) https://www.devoteam.com/partners
+2026-04-24 08:03:58,526 [INFO]   [regex] [about] (score=1.08) https://www.devoteam.com/about-us
+2026-04-24 08:03:58,526 [INFO]   [skip] article/news : https://www.devoteam.com/event
+2026-04-24 08:03:58,527 [INFO]   [regex] [team] (score=1.08) https://www.devoteam.com/devoteam-foundation
+2026-04-24 08:03:58,527 [INFO]   [regex] [team] (score=1.03) https://www.devoteam.com/join-us/aws-team
+2026-04-24 08:03:58,527 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/join-us/cybersecurity
+2026-04-24 08:03:58,528 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/join-us/google-cloud
+2026-04-24 08:03:58,528 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/join-us/multi-cloud
+2026-04-24 08:03:58,528 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/join-us/servicenow
+2026-04-24 08:03:58,529 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/join-us/tech-business-leader
+2026-04-24 08:03:58,530 [INFO]   [regex] [partners] (score=1.08) https://www.devoteam.com/strategic-partnerships
+2026-04-24 08:03:58,530 [INFO]   [regex] [technology] (score=1.08) https://www.devoteam.com/download-the-techradar
+2026-04-24 08:03:58,530 [INFO]   [regex] [services] (score=1.08) https://www.devoteam.com/services
+2026-04-24 08:03:58,530 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/whitepaper/techradar-2026-edition
+2026-04-24 08:03:58,531 [INFO]   [regex] [about] (score=1.08) https://www.devoteam.com/success-story
+2026-04-24 08:03:58,531 [INFO]   [regex] [about] (score=1.03) https://www.devoteam.com/success-story/how-collibra-added-three-new-automation-features-to-their-data-intelligence-platform-through-a-gen-ai-hackathon
+2026-04-24 08:03:58,531 [INFO]   [regex] [about] (score=1.03) https://www.devoteam.com/success-story/from-generative-ai-to-your-screen-bouygues-telecom
+2026-04-24 08:03:58,532 [INFO]   [regex] [about] (score=1.03) https://www.devoteam.com/success-story/coca-cola-hbc-gains-visibility-into-its-entire-project-universe
+2026-04-24 08:03:58,532 [INFO]   [regex] [about] (score=1.03) https://www.devoteam.com/success-story/sede-veolia-aws-cloud-iot-efficiency
+2026-04-24 08:03:58,532 [INFO]   [regex] [about] (score=1.03) https://www.devoteam.com/success-story/andstad-belgium-google-cloud-data-analytics
+2026-04-24 08:03:58,533 [INFO]   [regex] [about] (score=1.03) https://www.devoteam.com/success-story/sg-societe-generale-takes-on-the-challenge-of-cloud-transformation
+2026-04-24 08:03:58,535 [INFO]   [regex] [about] (score=1.03) https://www.devoteam.com/success-story/strawberrys-knowledge-revolution-with-the-scout-ai-chatbot
+2026-04-24 08:03:58,535 [INFO]   [regex] [technology] (score=1.08) https://www.devoteam.com/tech2tech
+2026-04-24 08:03:58,536 [INFO]   [skip] article/news : https://www.devoteam.com/personal-data
+2026-04-24 08:03:58,536 [INFO]   [skip] article/news : https://www.devoteam.com/digital-accessibility
+2026-04-24 08:03:58,537 [INFO]   64 classifiés par regex, 60 envoyés à Ollama
+2026-04-24 08:04:56,266 [INFO]   [llm]   [services] https://www.devoteam.com/microsoft
+2026-04-24 08:04:56,267 [INFO]   [llm]   [services] https://www.devoteam.com/microsoft/data
+2026-04-24 08:04:56,267 [INFO]   [llm]   [technology] https://www.devoteam.com/microsoft/security
+2026-04-24 08:04:56,267 [INFO]   [llm]   [technology] https://www.devoteam.com/microsoft/modern-work
+2026-04-24 08:04:56,268 [INFO]   [llm]   [services] https://www.devoteam.com/microsoft/businessapp
+2026-04-24 08:04:56,268 [INFO]   [llm]   [about] https://www.devoteam.com/microsoft/sustainability
+2026-04-24 08:04:56,269 [INFO]   [llm]   [team] https://www.devoteam.com/creator-workflows
+2026-04-24 08:04:56,269 [INFO]   [llm]   [about] https://www.devoteam.com/magazine
+2026-04-24 08:04:56,269 [INFO]   [llm]   [about] https://www.devoteam.com/awards-recognition
+2026-04-24 08:04:56,270 [INFO]   [llm]   [contact] https://www.devoteam.com/our-offices
+2026-04-24 08:04:56,270 [INFO]   [llm]   [contact] https://www.devoteam.com/investors
+2026-04-24 08:04:56,270 [INFO]   [llm]   [about] https://www.devoteam.com/corporate-social-responsibility
+2026-04-24 08:04:56,271 [INFO]   [llm]   [about] https://www.devoteam.com/corporate-social-responsibility/value-initiatives
+2026-04-24 08:04:56,271 [INFO]   [llm]   [about] https://www.devoteam.com/corporate-social-responsibility/environment
+2026-04-24 08:04:56,271 [INFO]   [llm]   [about] https://www.devoteam.com/corporate-social-responsibility/ethics
+2026-04-24 08:04:56,272 [INFO]   [llm]   [team] https://www.devoteam.com/corporate-social-responsibility/people
+2026-04-24 08:04:56,272 [INFO]   [llm]   [team] https://www.devoteam.com/join-us
+2026-04-24 08:04:56,273 [INFO]   [llm]   [team] https://www.devoteam.com/join-us/our-values
+2026-04-24 08:04:56,273 [INFO]   [llm]   [team] https://www.devoteam.com/join-us/perks
+2026-04-24 08:04:56,275 [INFO]   [llm]   [team] https://www.devoteam.com/people
+2026-04-24 08:04:56,275 [INFO]   [llm]   [team] https://www.devoteam.com/jobs
+2026-04-24 08:04:56,276 [INFO]   [llm]   [services] https://www.devoteam.com/join-us/business-consulting
+2026-04-24 08:04:56,276 [INFO]   [llm]   [technology] https://www.devoteam.com/join-us/data
+2026-04-24 08:04:56,276 [INFO]   [llm]   [technology] https://www.devoteam.com/join-us/microsoft
+2026-04-24 08:04:56,277 [INFO]   [llm]   [services] https://www.devoteam.com/join-us/product-design
+2026-04-24 08:04:56,277 [INFO]   [llm]   [team] https://www.devoteam.com/join-us/experienced-talent
+2026-04-24 08:04:56,278 [INFO]   [llm]   [team] https://www.devoteam.com/join-us/promising-talent
+2026-04-24 08:04:56,278 [INFO]   [llm]   [team] https://www.devoteam.com/join-us/students
+2026-04-24 08:04:56,279 [INFO]   [llm]   [contact] https://www.devoteam.com/get-in-touch
+2026-04-24 08:05:23,263 [INFO]   [llm]   [services] https://www.devoteam.com/en-nl
+2026-04-24 08:05:23,265 [INFO]   [llm]   [technology] https://www.devoteam.com/no
+2026-04-24 08:05:23,265 [INFO]   [llm]   [services] https://www.devoteam.com/en-pt
+2026-04-24 08:05:23,265 [INFO]   [llm]   [partners] https://www.devoteam.com/pt
+2026-04-24 08:05:23,266 [INFO]   [llm]   [partners] https://www.devoteam.com/sr
+2026-04-24 08:05:23,266 [INFO]   [llm]   [services] https://www.devoteam.com/sk
+2026-04-24 08:05:23,267 [INFO]   [llm]   [services] https://www.devoteam.com/es
+2026-04-24 08:05:23,267 [INFO]   [llm]   [services] https://www.devoteam.com/en-se
+2026-04-24 08:05:23,268 [INFO]   [llm]   [technology] https://www.devoteam.com/se
+2026-04-24 08:05:23,269 [INFO]   [llm]   [about] https://www.devoteam.com/ch
+2026-04-24 08:05:23,269 [INFO]   [llm]   [about] https://www.devoteam.com/uk
+2026-04-24 08:05:23,269 [INFO]   [llm]   [clients] https://www.devoteam.com/insights
+2026-04-24 08:05:23,270 [INFO]   [llm]   [services] https://www.devoteam.com/whitepaper/enterprise-ai-agents
+2026-04-24 08:05:23,270 [INFO]   [llm]   [services] https://www.devoteam.com/whitepaper/ai-implementations-across-industries
+2026-04-24 08:05:23,271 [INFO]   [llm]   [services] https://www.devoteam.com/whitepaper/ai-strategy-playbook
+2026-04-24 08:05:23,271 [INFO]   [llm]   [team] https://www.devoteam.com/cto-perspective
+2026-04-24 08:05:23,271 [INFO]   [llm]   [partners] https://www.devoteam.com/corporate-social-responsibility/ethics/ethics-alert-system
+2026-04-24 08:05:23,272 [INFO]   [llm]   [contact] https://www.devoteam.com/temporary-accessibility-statement
+2026-04-24 08:05:23,272 [INFO]   9 pages sélectionnées (contact=2, autres=7) : ['contact', 'contact', 'about', 'about', 'team', 'team', 'services', 'services', 'clients']
+2026-04-24 08:05:23,273 [INFO]   9 pages sélectionnées :
+2026-04-24 08:05:23,274 [INFO]     [about] score=1.08  https://www.devoteam.com/about-us
+2026-04-24 08:05:23,274 [INFO]     [team] score=1.08  https://www.devoteam.com/devoteam-foundation
+2026-04-24 08:05:23,274 [INFO]     [clients] score=1.08  https://www.devoteam.com/customer-workflows
+2026-04-24 08:05:23,275 [INFO]     [services] score=1.03  https://www.devoteam.com/services/ai-ml
+2026-04-24 08:05:23,275 [INFO]     [contact] score=0.92  https://www.devoteam.com/our-offices
+2026-04-24 08:05:23,275 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-04-24 08:05:23,276 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-04-24 08:05:23,276 [INFO]   [about] https://www.devoteam.com/about-us
+2026-04-24 08:05:23,278 [INFO]     Crawl4AI : https://www.devoteam.com/about-us
+2026-04-24 08:05:38,046 [INFO]     Contenu valide (valid)
+2026-04-24 08:05:38,047 [INFO]     Pause 4.2s
+2026-04-24 08:05:42,238 [INFO]   [team] https://www.devoteam.com/devoteam-foundation
+2026-04-24 08:05:42,247 [INFO]     Crawl4AI : https://www.devoteam.com/devoteam-foundation
+2026-04-24 08:05:56,596 [INFO]     Contenu valide (valid)
+2026-04-24 08:05:56,597 [INFO]     Pause 2.6s
+2026-04-24 08:05:59,187 [INFO]   [clients] https://www.devoteam.com/customer-workflows
+2026-04-24 08:05:59,204 [INFO]     Crawl4AI : https://www.devoteam.com/customer-workflows
+2026-04-24 08:06:15,075 [INFO]     Contenu valide (valid)
+2026-04-24 08:06:15,075 [INFO]     Pause 2.6s
+2026-04-24 08:06:17,700 [INFO]   [services] https://www.devoteam.com/services/ai-ml
+2026-04-24 08:06:17,713 [INFO]     Crawl4AI : https://www.devoteam.com/services/ai-ml
+2026-04-24 08:06:32,085 [INFO]     Contenu valide (valid)
+2026-04-24 08:06:32,085 [INFO]     Pause 2.1s
+2026-04-24 08:06:34,246 [INFO]   [contact] https://www.devoteam.com/our-offices
+2026-04-24 08:06:34,256 [INFO]     Crawl4AI contact (networkidle) : https://www.devoteam.com/our-offices
+2026-04-24 08:06:43,076 [INFO]     Contenu valide (valid)
+2026-04-24 08:06:43,076 [INFO]     Pause 3.9s
+2026-04-24 08:06:47,012 [INFO]   5/5 pages scrapees
+2026-04-24 08:06:47,013 [INFO]   OK : 5/5 pages scrapées
+2026-04-24 08:06:47,055 [INFO]   Sauvegardé : www_devoteam_com_about.md
+2026-04-24 08:06:47,060 [INFO]   Sauvegardé : www_devoteam_com_team.md
+2026-04-24 08:06:47,064 [INFO]   Sauvegardé : www_devoteam_com_clients.md
+2026-04-24 08:06:47,069 [INFO]   Sauvegardé : www_devoteam_com_services.md
+2026-04-24 08:06:47,072 [INFO]   Sauvegardé : www_devoteam_com_contact.md
+2026-04-24 08:06:47,073 [INFO]   Scraping terminé : 6 fichier(s) markdown
+2026-04-24 08:06:47,077 [INFO] EXTRACTION — Phase unique (regex + Ollama + validation)
+2026-04-24 08:06:47,078 [INFO]   [extract] Page [welcome] : www_devoteam_com.md
+2026-04-24 08:06:47,296 [INFO]     [regex] email=None | phone=None
+2026-04-24 08:06:47,296 [INFO]     [Ollama] appel sur 28552 chars...
+2026-04-24 08:07:19,474 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 08:07:19,475 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:07:19,481 [INFO]     [extract] company_name=None | services=4 | clients=9
+2026-04-24 08:07:19,482 [INFO]   [extract] Page [about] : www_devoteam_com_about.md
+2026-04-24 08:07:19,835 [INFO]     [regex] email=None | phone=None
+2026-04-24 08:07:19,836 [INFO]     [Ollama] appel sur 29051 chars...
+2026-04-24 08:08:00,286 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 08:08:00,287 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:08:00,299 [INFO]     [extract] company_name=None | services=4 | clients=9
+2026-04-24 08:08:00,300 [INFO]   [extract] Page [team] : www_devoteam_com_team.md
+2026-04-24 08:08:00,631 [INFO]     [regex] email=None | phone=None
+2026-04-24 08:08:00,634 [INFO]     [Ollama] appel sur 24922 chars...
+2026-04-24 08:08:40,963 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 08:08:40,965 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:08:40,974 [INFO]     [extract] company_name=None | services=4 | clients=9
+2026-04-24 08:08:40,975 [INFO]   [extract] Page [clients] : www_devoteam_com_clients.md
+2026-04-24 08:08:41,217 [INFO]     [regex] email=None | phone=None
+2026-04-24 08:08:41,218 [INFO]     [Ollama] appel sur 22853 chars...
+2026-04-24 08:09:22,310 [WARNING]   [Ollama] JSON invalide : Expecting ',' delimiter: line 26 column 14 (char 468) | réponse brute : {
+  "company_name": null,
+  "services": [
+    "Cloud Managed Services",
+    "Cloud Native Architecture",
+    "Cloud Native App Development",
+    "Digital Transformation Consulting"
+  ],
+  "clients": [
+2026-04-24 08:09:22,311 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:09:22,312 [INFO]     [extract] company_name=None | services=0 | clients=0
+2026-04-24 08:09:22,313 [INFO]   [extract] Page [services] : www_devoteam_com_services.md
+2026-04-24 08:09:22,795 [INFO]     [regex] email=None | phone=None
+2026-04-24 08:09:22,795 [INFO]     [Ollama] appel sur 54722 chars...
+2026-04-24 08:09:51,625 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 08:09:51,626 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:09:51,636 [WARNING]   [validate] HALLUCINATION détectée — champ 'company_size' : '0' absent → null
+2026-04-24 08:09:51,637 [INFO]     [extract] company_name=None | services=4 | clients=0
+2026-04-24 08:09:51,638 [INFO]   [extract] Page [contact] : www_devoteam_com_contact.md
+2026-04-24 08:09:51,749 [INFO]     [regex] email=id.dt.sales@devoteam.com | phone=+33 1 41 49 48 48
+2026-04-24 08:09:51,750 [INFO]     [Ollama] appel sur 26988 chars...
+2026-04-24 08:10:33,803 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 08:10:33,804 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:10:33,818 [WARNING]   [validate] HALLUCINATION détectée — champ 'address' : '73 rue Anatole France, 92300 Levallois Perret, France' absent du markdown → null
+2026-04-24 08:10:33,819 [INFO]     [extract] company_name=None | services=4 | clients=9
+2026-04-24 08:10:33,819 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-04-24 08:10:33,820 [INFO]   [fallback] company_name depuis URL : DEVOTEAM
+2026-04-24 08:10:33,825 [INFO]   Extraction OK : company_name=DEVOTEAM
+2026-04-24 08:10:33,825 [WARNING]   [post-processing] champs vides : ['address']
+2026-04-24 08:10:33,826 [INFO]   ✅ SUCCÈS : https://www.devoteam.com
+2026-04-24 08:10:33,829 [INFO] [7/10] https://www.aubay.com
+2026-04-24 08:10:33,830 [INFO]   Pause anti-ban : 3.4s
+2026-04-24 08:10:37,231 [INFO] 
+2026-04-24 08:10:37,233 [INFO] ============================================================
+2026-04-24 08:10:37,234 [INFO] TRAITEMENT : https://www.aubay.com
+2026-04-24 08:10:37,235 [INFO] ============================================================
+2026-04-24 08:10:37,235 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 08:10:37,236 [INFO] Scrapper 1 → https://www.aubay.com
+2026-04-24 08:10:37,404 [INFO]   Crawl4AI : https://www.aubay.com
+2026-04-24 08:10:50,516 [INFO]   Contenu valide (crawl4ai)
+2026-04-24 08:10:50,518 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_aubay_com.md
+2026-04-24 08:10:50,518 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_aubay_com.md  [méthode: crawl4ai]
+2026-04-24 08:10:50,519 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-24 08:11:04,772 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_aubay_com.html
+2026-04-24 08:11:05,156 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-24 08:11:05,188 [INFO]   LLM scorer — 17 liens à classifier (modèle: llama3.1:8b)
+2026-04-24 08:11:05,189 [INFO]   [skip] domaine différent : https://blog.aubay.com
+2026-04-24 08:11:05,189 [INFO]   [regex] [about] (score=1.03) https://aubay.com/investisseurs/gouvernance
+2026-04-24 08:11:05,190 [INFO]   [regex] [about] (score=1.03) https://aubay.com/investisseurs/developpement-durable
+2026-04-24 08:11:05,191 [INFO]   [skip] domaine différent : https://blog.aubay.com/handicap-et-numerique-comprendre-les-usages-pour-concevoir-des-services-accessibles
+2026-04-24 08:11:05,191 [INFO]   2 classifiés par regex, 13 envoyés à Ollama
+2026-04-24 08:11:26,843 [INFO]   [llm]   [about] https://aubay.com/home-aubay
+2026-04-24 08:11:26,844 [INFO]   [llm]   [about] https://aubay.com/investisseurs
+2026-04-24 08:11:26,844 [INFO]   [llm]   [about] https://aubay.com/investisseurs/actionnariat
+2026-04-24 08:11:26,845 [INFO]   [llm]   [about] https://aubay.com/investisseurs/agenda
+2026-04-24 08:11:26,846 [INFO]   [llm]   [about] https://aubay.com/investisseurs/ethique-anticorruption
+2026-04-24 08:11:26,847 [INFO]   [llm]   [about] https://aubay.com/investisseurs/informations-financieres
+2026-04-24 08:11:26,847 [INFO]   [llm]   [about] https://aubay.com/investisseurs/assemblee-generale
+2026-04-24 08:11:26,848 [INFO]   [llm]   [about] https://aubay.com/investisseurs/communiques-financiers
+2026-04-24 08:11:26,848 [INFO]   [llm]   [about] https://aubay.com/investisseurs/informations-reglementees
+2026-04-24 08:11:26,848 [INFO]   [llm]   [team] https://aubay.com/aubay-x-0
+2026-04-24 08:11:26,849 [INFO]   [llm]   [technology] https://aubay.com/declaration-accessibilite
+2026-04-24 08:11:26,849 [WARNING]   [scorer] Aucune page contact classifiée — fallback URL
+2026-04-24 08:11:26,852 [INFO]   4 pages sélectionnées (contact=0, autres=4) : ['about', 'about', 'team', 'technology']
+2026-04-24 08:11:26,852 [INFO]   4 pages sélectionnées :
+2026-04-24 08:11:26,853 [INFO]     [about] score=1.03  https://aubay.com/investisseurs/gouvernance
+2026-04-24 08:11:26,854 [INFO]     [team] score=0.92  https://aubay.com/aubay-x-0
+2026-04-24 08:11:26,854 [INFO]     [technology] score=0.92  https://aubay.com/declaration-accessibilite
+2026-04-24 08:11:26,855 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-04-24 08:11:26,855 [INFO]   ? — 3 pages internes — methode: crawl4ai
+2026-04-24 08:11:26,856 [INFO]   [about] https://aubay.com/investisseurs/gouvernance
+2026-04-24 08:11:26,878 [INFO]     Crawl4AI : https://aubay.com/investisseurs/gouvernance
+2026-04-24 08:11:39,707 [INFO]     Contenu valide (valid)
+2026-04-24 08:11:39,707 [INFO]     Pause 2.1s
+2026-04-24 08:11:41,783 [INFO]   [team] https://aubay.com/aubay-x-0
+2026-04-24 08:11:41,796 [INFO]     Crawl4AI : https://aubay.com/aubay-x-0
+2026-04-24 08:11:55,755 [INFO]     Contenu valide (valid)
+2026-04-24 08:11:55,755 [INFO]     Pause 3.8s
+2026-04-24 08:11:59,552 [INFO]   [technology] https://aubay.com/declaration-accessibilite
+2026-04-24 08:11:59,558 [INFO]     Crawl4AI : https://aubay.com/declaration-accessibilite
+2026-04-24 08:12:12,483 [INFO]     Contenu valide (valid)
+2026-04-24 08:12:12,484 [INFO]     Pause 4.5s
+2026-04-24 08:12:16,982 [INFO]   3/3 pages scrapees
+2026-04-24 08:12:16,984 [INFO]   OK : 3/3 pages scrapées
+2026-04-24 08:12:16,989 [INFO]   Sauvegardé : www_aubay_com_about.md
+2026-04-24 08:12:16,995 [INFO]   Sauvegardé : www_aubay_com_team.md
+2026-04-24 08:12:17,000 [INFO]   Sauvegardé : www_aubay_com_technology.md
+2026-04-24 08:12:17,001 [INFO]   Scraping terminé : 4 fichier(s) markdown
+2026-04-24 08:12:17,005 [INFO] EXTRACTION — Phase unique (regex + Ollama + validation)
+2026-04-24 08:12:17,005 [INFO]   [extract] Page [welcome] : www_aubay_com.md
+2026-04-24 08:12:17,021 [INFO]     [regex] email=aubayuk@aubay.com | phone=+33 (0)1 46 10 67 67
+2026-04-24 08:12:17,022 [INFO]     [Ollama] appel sur 19699 chars...
+2026-04-24 08:13:00,420 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 08:13:00,421 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:13:00,427 [WARNING]   [validate] HALLUCINATION détectée — champ 'company_size' : '9000' absent → null
+2026-04-24 08:13:00,429 [INFO]     [extract] company_name=Aubay | services=9 | clients=0
+2026-04-24 08:13:00,429 [INFO]   [extract] Page [about] : www_aubay_com_about.md
+2026-04-24 08:13:00,625 [INFO]     [regex] email=equipecomunication@aubay.com | phone=+33 1 46 10 67 67
+2026-04-24 08:13:00,626 [INFO]     [Ollama] appel sur 16645 chars...
+2026-04-24 08:13:41,488 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 08:13:41,490 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:13:41,496 [WARNING]   [validate] HALLUCINATION détectée — champ 'address' : '13 rue Louis Pasteur, 92100 Boulogne-Billancourt' absent du markdown → null
+2026-04-24 08:13:41,497 [INFO]     [extract] company_name=Aubay | services=13 | clients=0
+2026-04-24 08:13:41,497 [INFO]   [extract] Page [team] : www_aubay_com_team.md
+2026-04-24 08:13:41,677 [INFO]     [regex] email=equipecommunication@aubay.com | phone=+33 1 46 10 67 67
+2026-04-24 08:13:41,678 [INFO]     [Ollama] appel sur 9289 chars...
+2026-04-24 08:14:13,384 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 08:14:13,385 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:14:13,388 [WARNING]   [validate] HALLUCINATION détectée — champ 'address' : '13 rue Louis Pasteur, 92100 Boulogne-Billancourt' absent du markdown → null
+2026-04-24 08:14:13,388 [INFO]     [extract] company_name=Aubay | services=8 | clients=0
+2026-04-24 08:14:13,389 [INFO]   [extract] Page [technology] : www_aubay_com_technology.md
+2026-04-24 08:14:13,470 [INFO]     [regex] email=accessibilite@aubay.com | phone=+33 (0)1 46 10 67 67
+2026-04-24 08:14:13,470 [INFO]     [Ollama] appel sur 13260 chars...
+2026-04-24 08:14:37,398 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 08:14:37,399 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:14:37,407 [INFO]     [extract] company_name=Aubay | services=3 | clients=0
+2026-04-24 08:14:37,407 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-04-24 08:14:37,412 [INFO]   Extraction OK : company_name=Aubay
+2026-04-24 08:14:37,414 [INFO]   [post-processing] tous les champs requis présents ✓
+2026-04-24 08:14:37,415 [INFO]   ✅ SUCCÈS : https://www.aubay.com
+2026-04-24 08:14:37,417 [INFO] [8/10] https://www.infotel.com
+2026-04-24 08:14:37,418 [INFO]   Pause anti-ban : 3.8s
+2026-04-24 08:14:41,238 [INFO] 
+2026-04-24 08:14:41,238 [INFO] ============================================================
+2026-04-24 08:14:41,238 [INFO] TRAITEMENT : https://www.infotel.com
+2026-04-24 08:14:41,239 [INFO] ============================================================
+2026-04-24 08:14:41,239 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 08:14:41,239 [INFO] Scrapper 1 → https://www.infotel.com
+2026-04-24 08:14:41,344 [INFO]   Crawl4AI : https://www.infotel.com
+2026-04-24 08:14:55,239 [INFO]   Contenu valide (crawl4ai)
+2026-04-24 08:14:55,242 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_infotel_com.md
+2026-04-24 08:14:55,242 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_infotel_com.md  [méthode: crawl4ai]
+2026-04-24 08:14:55,243 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-24 08:15:09,813 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_infotel_com.html
+2026-04-24 08:15:10,132 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-24 08:15:10,199 [INFO]   LLM scorer — 38 liens à classifier (modèle: llama3.1:8b)
+2026-04-24 08:15:10,202 [INFO]   [regex] [about] (score=1.08) https://infotel.com/groupe-identite
+2026-04-24 08:15:10,203 [INFO]   [regex] [services] (score=1.08) https://infotel.com/services
+2026-04-24 08:15:10,204 [INFO]   [regex] [services] (score=1.08) https://infotel.com/conception-produit
+2026-04-24 08:15:10,204 [INFO]   [regex] [services] (score=1.08) https://infotel.com/ingenierie-logicielle
+2026-04-24 08:15:10,205 [INFO]   [regex] [services] (score=1.08) https://infotel.com/services-manages
+2026-04-24 08:15:10,206 [INFO]   [regex] [services] (score=1.08) https://infotel.com/offres
+2026-04-24 08:15:10,206 [INFO]   [regex] [services] (score=1.08) https://infotel.com/infotel-augmented
+2026-04-24 08:15:10,207 [INFO]   [regex] [services] (score=1.08) https://infotel.com/gamme-ibm
+2026-04-24 08:15:10,207 [INFO]   [regex] [clients] (score=1.08) https://infotel.com/rapports-et-documents-de-reference
+2026-04-24 08:15:10,207 [INFO]   [regex] [team] (score=1.08) https://infotel.com/carriere
+2026-04-24 08:15:10,208 [INFO]   [regex] [team] (score=1.08) https://infotel.com/processus-de-recrutement-2
+2026-04-24 08:15:10,208 [INFO]   [regex] [team] (score=1.08) https://infotel.com/offre-d-emploi
+2026-04-24 08:15:10,208 [INFO]   [regex] [contact] (score=1.08) https://infotel.com/contact
+2026-04-24 08:15:10,209 [INFO]   13 classifiés par regex, 25 envoyés à Ollama
+2026-04-24 08:15:47,603 [INFO]   [llm]   [about] https://infotel.com/le-groupe-infotel
+2026-04-24 08:15:47,603 [INFO]   [llm]   [about] https://infotel.com/le-groupe-rse
+2026-04-24 08:15:47,604 [INFO]   [llm]   [about] https://infotel.com/egalitepro
+2026-04-24 08:15:47,604 [INFO]   [llm]   [about] https://infotel.com/nos-implantations
+2026-04-24 08:15:47,605 [INFO]   [llm]   [about] https://infotel.com/strategie
+2026-04-24 08:15:47,605 [INFO]   [llm]   [services] https://infotel.com/secteur-activite
+2026-04-24 08:15:47,606 [INFO]   [llm]   [clients] https://infotel.com/actualites
+2026-04-24 08:15:47,606 [INFO]   [llm]   [services] https://infotel.com/methodes-pilotage-organisation
+2026-04-24 08:15:47,607 [INFO]   [llm]   [services] https://infotel.com/logiciels
+2026-04-24 08:15:47,608 [INFO]   [llm]   [services] https://infotel.com/gamme-gestion-documentaire
+2026-04-24 08:15:47,609 [INFO]   [llm]   [services] https://infotel.com/gamme-aerospace
+2026-04-24 08:15:47,609 [INFO]   [llm]   [technology] https://infotel.com/gamme-conformite
+2026-04-24 08:15:47,610 [INFO]   [llm]   [partners] https://infotel.com/investisseurs
+2026-04-24 08:15:47,611 [INFO]   [llm]   [about] https://infotel.com/information-reglementee-du-groupe
+2026-04-24 08:15:47,612 [INFO]   [llm]   [about] https://infotel.com/capital-et-droits-de-vote
+2026-04-24 08:15:47,612 [INFO]   [llm]   [about] https://infotel.com/programmes-de-rachats-actions-propres
+2026-04-24 08:15:47,613 [INFO]   [llm]   [contact] https://infotel.com/communiques-financiers
+2026-04-24 08:15:47,614 [INFO]   [llm]   [team] https://infotel.com/pourquoi-infotel
+2026-04-24 08:15:47,614 [INFO]   [llm]   [team] https://infotel.com/preparer
+2026-04-24 08:15:47,615 [INFO]   [llm]   [team] https://infotel.com/candidature
+2026-04-24 08:15:47,616 [INFO]   9 pages sélectionnées (contact=2, autres=7) : ['contact', 'contact', 'about', 'about', 'team', 'team', 'services', 'services', 'clients']
+2026-04-24 08:15:47,617 [INFO]   9 pages sélectionnées :
+2026-04-24 08:15:47,617 [INFO]     [contact] score=1.08  https://infotel.com/contact
+2026-04-24 08:15:47,618 [INFO]     [about] score=1.08  https://infotel.com/groupe-identite
+2026-04-24 08:15:47,619 [INFO]     [team] score=1.08  https://infotel.com/carriere
+2026-04-24 08:15:47,619 [INFO]     [services] score=1.08  https://infotel.com/services
+2026-04-24 08:15:47,620 [INFO]     [clients] score=1.08  https://infotel.com/rapports-et-documents-de-reference
+2026-04-24 08:15:47,621 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-04-24 08:15:47,621 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-04-24 08:15:47,622 [INFO]   [contact] https://infotel.com/contact
+2026-04-24 08:15:47,645 [INFO]     Crawl4AI contact (networkidle) : https://infotel.com/contact
+2026-04-24 08:15:55,790 [INFO]     Contenu valide (valid)
+2026-04-24 08:15:55,790 [INFO]     Pause 3.3s
+2026-04-24 08:15:59,132 [INFO]   [about] https://infotel.com/groupe-identite
+2026-04-24 08:15:59,134 [INFO]     Crawl4AI : https://infotel.com/groupe-identite
+2026-04-24 08:16:13,484 [INFO]     Contenu valide (valid)
+2026-04-24 08:16:13,484 [INFO]     Pause 4.5s
+2026-04-24 08:16:17,969 [INFO]   [team] https://infotel.com/carriere
+2026-04-24 08:16:17,970 [INFO]     Crawl4AI : https://infotel.com/carriere
+2026-04-24 08:16:31,470 [INFO]     Contenu valide (valid)
+2026-04-24 08:16:31,470 [INFO]     Pause 2.8s
+2026-04-24 08:16:34,317 [INFO]   [services] https://infotel.com/services
+2026-04-24 08:16:34,318 [INFO]     Crawl4AI : https://infotel.com/services
+2026-04-24 08:16:48,804 [INFO]     Contenu valide (valid)
+2026-04-24 08:16:48,804 [INFO]     Pause 3.4s
+2026-04-24 08:16:52,250 [INFO]   [clients] https://infotel.com/rapports-et-documents-de-reference
+2026-04-24 08:16:52,251 [INFO]     Crawl4AI : https://infotel.com/rapports-et-documents-de-reference
+2026-04-24 08:17:05,647 [INFO]     Contenu valide (valid)
+2026-04-24 08:17:05,648 [INFO]     Pause 4.1s
+2026-04-24 08:17:09,770 [INFO]   5/5 pages scrapees
+2026-04-24 08:17:09,770 [INFO]   OK : 5/5 pages scrapées
+2026-04-24 08:17:09,775 [INFO]   Sauvegardé : www_infotel_com_contact.md
+2026-04-24 08:17:09,781 [INFO]   Sauvegardé : www_infotel_com_about.md
+2026-04-24 08:17:09,785 [INFO]   Sauvegardé : www_infotel_com_team.md
+2026-04-24 08:17:09,788 [INFO]   Sauvegardé : www_infotel_com_services.md
+2026-04-24 08:17:09,793 [INFO]   Sauvegardé : www_infotel_com_clients.md
+2026-04-24 08:17:09,794 [INFO]   Scraping terminé : 6 fichier(s) markdown
+2026-04-24 08:17:09,798 [INFO] EXTRACTION — Phase unique (regex + Ollama + validation)
+2026-04-24 08:17:09,799 [INFO]   [extract] Page [welcome] : www_infotel_com.md
+2026-04-24 08:17:09,909 [INFO]     [regex] email=None | phone=None
+2026-04-24 08:17:09,911 [INFO]     [Ollama] appel sur 10627 chars...
+2026-04-24 08:17:46,542 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 08:17:46,543 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:17:46,544 [WARNING]   [validate] HALLUCINATION détectée — 'technologies' item 'AWS' absent → supprimé
+2026-04-24 08:17:46,545 [WARNING]   [validate] HALLUCINATION détectée — 'technologies' item 'SAP' absent → supprimé
+2026-04-24 08:17:46,546 [WARNING]   [validate] HALLUCINATION détectée — 'technologies' item 'Salesforce' absent → supprimé
+2026-04-24 08:17:46,547 [WARNING]   [validate] HALLUCINATION détectée — champ 'company_size' : '100' absent → null
+2026-04-24 08:17:46,548 [INFO]     [extract] company_name=Infotel | services=4 | clients=0
+2026-04-24 08:17:46,548 [INFO]   [extract] Page [contact] : www_infotel_com_contact.md
+2026-04-24 08:17:46,708 [INFO]     [regex] email=None | phone=None
+2026-04-24 08:17:46,708 [INFO]     [Ollama] appel sur 5819 chars...
+2026-04-24 08:18:23,915 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 08:18:23,916 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:18:23,918 [INFO]     [extract] company_name=Infotel | services=4 | clients=0
+2026-04-24 08:18:23,919 [INFO]   [extract] Page [about] : www_infotel_com_about.md
+2026-04-24 08:18:24,107 [INFO]     [regex] email=None | phone=None
+2026-04-24 08:18:24,109 [INFO]     [Ollama] appel sur 9590 chars...
+2026-04-24 08:19:03,217 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 08:19:03,218 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:19:03,226 [INFO]     [extract] company_name=Infotel | services=4 | clients=0
+2026-04-24 08:19:03,227 [INFO]   [extract] Page [team] : www_infotel_com_team.md
+2026-04-24 08:19:03,384 [INFO]     [regex] email=None | phone=None
+2026-04-24 08:19:03,385 [INFO]     [Ollama] appel sur 10800 chars...
+2026-04-24 08:19:33,847 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 08:19:33,848 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:19:33,849 [WARNING]   [validate] HALLUCINATION détectée — champ 'company_size' : '18' absent → null
+2026-04-24 08:19:33,850 [INFO]     [extract] company_name=Infotel | services=4 | clients=0
+2026-04-24 08:19:33,850 [INFO]   [extract] Page [services] : www_infotel_com_services.md
+2026-04-24 08:19:34,050 [INFO]     [regex] email=None | phone=None
+2026-04-24 08:19:34,051 [INFO]     [Ollama] appel sur 13600 chars...
+2026-04-24 08:20:07,829 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 08:20:07,830 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:20:07,832 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'L'ingénierie numérique' absent → supprimé
+2026-04-24 08:20:07,833 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'Ingénierie logicielle, Maintenance & Services d'infrastructure' absent → supprimé
+2026-04-24 08:20:07,835 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'Transformation des organisations, des modèles opérationnels & de la culture d'entreprise' absent → supprimé
+2026-04-24 08:20:07,836 [INFO]     [extract] company_name=None | services=2 | clients=0
+2026-04-24 08:20:07,837 [INFO]   [extract] Page [clients] : www_infotel_com_clients.md
+2026-04-24 08:20:08,043 [INFO]     [regex] email=None | phone=None
+2026-04-24 08:20:08,044 [INFO]     [Ollama] appel sur 12286 chars...
+2026-04-24 08:20:49,422 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 08:20:49,423 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:20:49,425 [INFO]     [extract] company_name=None | services=4 | clients=0
+2026-04-24 08:20:49,426 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-04-24 08:20:49,434 [INFO]   Extraction OK : company_name=Infotel
+2026-04-24 08:20:49,435 [WARNING]   [post-processing] champs vides : ['email', 'phone', 'address']
+2026-04-24 08:20:49,435 [INFO]   ✅ SUCCÈS : https://www.infotel.com
+2026-04-24 08:20:49,437 [INFO] [9/10] https://www.sword-group.com
+2026-04-24 08:20:49,438 [INFO]   Pause anti-ban : 5.0s
+2026-04-24 08:20:54,424 [INFO] 
+2026-04-24 08:20:54,425 [INFO] ============================================================
+2026-04-24 08:20:54,425 [INFO] TRAITEMENT : https://www.sword-group.com
+2026-04-24 08:20:54,426 [INFO] ============================================================
+2026-04-24 08:20:54,426 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 08:20:54,427 [INFO] Scrapper 1 → https://www.sword-group.com
+2026-04-24 08:20:54,537 [INFO]   Crawl4AI : https://www.sword-group.com
+2026-04-24 08:21:09,335 [WARNING]   Crawl4AI insuffisant → FlareSolverr
+2026-04-24 08:21:13,394 [ERROR]   FlareSolverr echoue : https://www.sword-group.com
+2026-04-24 08:21:13,395 [ERROR]   ÉCHEC scraping : Scraper1 échec total sur https://www.sword-group.com
+2026-04-24 08:21:13,411 [ERROR] Traceback (most recent call last):
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 808, in process_company
+    md_paths, metadata = await scrape_all(url, logger)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 500, in scrape_all
+    raise RuntimeError(f"Scraper1 échec total sur {url}")
+RuntimeError: Scraper1 échec total sur https://www.sword-group.com
+
+2026-04-24 08:21:13,412 [ERROR]   ❌ ÉCHEC : https://www.sword-group.com
+2026-04-24 08:21:13,415 [INFO] [10/10] https://www.claranet.com
+2026-04-24 08:21:13,416 [INFO]   Pause anti-ban : 4.0s
+2026-04-24 08:21:17,463 [INFO] 
+2026-04-24 08:21:17,464 [INFO] ============================================================
+2026-04-24 08:21:17,465 [INFO] TRAITEMENT : https://www.claranet.com
+2026-04-24 08:21:17,465 [INFO] ============================================================
+2026-04-24 08:21:17,466 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 08:21:17,466 [INFO] Scrapper 1 → https://www.claranet.com
+2026-04-24 08:21:17,683 [INFO]   Crawl4AI : https://www.claranet.com
+2026-04-24 08:21:30,422 [INFO]   Contenu valide (crawl4ai)
+2026-04-24 08:21:30,426 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_claranet_com.md
+2026-04-24 08:21:30,427 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_claranet_com.md  [méthode: crawl4ai]
+2026-04-24 08:21:30,428 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-24 08:21:42,472 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_claranet_com.html
+2026-04-24 08:21:42,912 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-24 08:21:42,962 [INFO]   LLM scorer — 2 liens à classifier (modèle: llama3.1:8b)
+2026-04-24 08:21:42,962 [INFO]   [regex] [about] (score=1.08) https://www.claranet.com/about-us
+2026-04-24 08:21:42,963 [INFO]   [regex] [contact] (score=1.08) https://www.claranet.com/contact-us
+2026-04-24 08:21:42,964 [INFO]   2 classifiés par regex, 0 envoyés à Ollama
+2026-04-24 08:21:42,964 [INFO]   2 pages sélectionnées (contact=1, autres=1) : ['contact', 'about']
+2026-04-24 08:21:42,965 [INFO]   2 pages sélectionnées :
+2026-04-24 08:21:42,965 [INFO]     [contact] score=1.08  https://www.claranet.com/contact-us
+2026-04-24 08:21:42,965 [INFO]     [about] score=1.08  https://www.claranet.com/about-us
+2026-04-24 08:21:42,965 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-04-24 08:21:42,966 [INFO]   ? — 2 pages internes — methode: crawl4ai
+2026-04-24 08:21:42,966 [INFO]   [contact] https://www.claranet.com/contact-us
+2026-04-24 08:21:42,967 [INFO]     Crawl4AI contact (networkidle) : https://www.claranet.com/contact-us
+2026-04-24 08:21:50,011 [INFO]     Contenu valide (valid)
+2026-04-24 08:21:50,011 [INFO]     Pause 2.9s
+2026-04-24 08:21:52,892 [INFO]   [about] https://www.claranet.com/about-us
+2026-04-24 08:21:52,942 [INFO]     Crawl4AI : https://www.claranet.com/about-us
+2026-04-24 08:22:06,172 [INFO]     Contenu valide (valid)
+2026-04-24 08:22:06,173 [INFO]     Pause 4.4s
+2026-04-24 08:22:10,571 [INFO]   2/2 pages scrapees
+2026-04-24 08:22:10,572 [INFO]   OK : 2/2 pages scrapées
+2026-04-24 08:22:10,574 [INFO]   Sauvegardé : www_claranet_com_contact.md
+2026-04-24 08:22:10,577 [INFO]   Sauvegardé : www_claranet_com_about.md
+2026-04-24 08:22:10,579 [INFO]   Scraping terminé : 3 fichier(s) markdown
+2026-04-24 08:22:10,583 [INFO] EXTRACTION — Phase unique (regex + Ollama + validation)
+2026-04-24 08:22:10,585 [INFO]   [extract] Page [welcome] : www_claranet_com.md
+2026-04-24 08:22:10,623 [INFO]     [regex] email=None | phone=None
+2026-04-24 08:22:10,624 [INFO]     [Ollama] appel sur 5234 chars...
+2026-04-24 08:22:39,064 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 08:22:39,065 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:22:39,068 [WARNING]   [validate] HALLUCINATION détectée — champ 'company_size' : '0' absent → null
+2026-04-24 08:22:39,069 [INFO]     [extract] company_name=None | services=6 | clients=5
+2026-04-24 08:22:39,070 [INFO]   [extract] Page [contact] : www_claranet_com_contact.md
+2026-04-24 08:22:39,158 [INFO]     [regex] email=None | phone=None
+2026-04-24 08:22:39,160 [INFO]     [Ollama] appel sur 2611 chars...
+2026-04-24 08:22:50,637 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 08:22:50,638 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:22:50,639 [WARNING]   [validate] HALLUCINATION détectée — champ 'address' : '11 Rue du Faubourg Poissonnière, 75009 Paris ](https://www.claranet.com/fr/contactez-nous/)' absent du markdown → null
+2026-04-24 08:22:50,640 [INFO]     [extract] company_name=None | services=0 | clients=0
+2026-04-24 08:22:50,640 [INFO]   [extract] Page [about] : www_claranet_com_about.md
+2026-04-24 08:22:50,770 [INFO]     [regex] email=None | phone=None
+2026-04-24 08:22:50,772 [INFO]     [Ollama] appel sur 3785 chars...
+2026-04-24 08:23:14,774 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 08:23:14,775 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 08:23:14,780 [WARNING]   [validate] HALLUCINATION détectée — champ 'company_size' : '10K + business customers, 3,300 staff' absent du markdown → null
+2026-04-24 08:23:14,783 [WARNING]   [validate] HALLUCINATION détectée — 'clients_logos' item 'fr lp 2020 cp partner google  circl' absent → supprimé
+2026-04-24 08:23:14,785 [INFO]     [extract] company_name=Claranet | services=7 | clients=0
+2026-04-24 08:23:14,785 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-04-24 08:23:14,789 [INFO]   Extraction OK : company_name=Claranet
+2026-04-24 08:23:14,790 [WARNING]   [post-processing] champs vides : ['email', 'phone', 'address']
+2026-04-24 08:23:14,790 [INFO]   ✅ SUCCÈS : https://www.claranet.com
+2026-04-24 08:23:14,798 [INFO] Dataset final : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\final\sales_intelligence_20260424_082314.json
+2026-04-24 08:23:14,799 [INFO] 
+2026-04-24 08:23:14,799 [INFO] ============================================================
+2026-04-24 08:23:14,800 [INFO] PIPELINE TERMINÉ — Stratégie B
+2026-04-24 08:23:14,800 [INFO] Succès  : 9/10
+2026-04-24 08:23:14,801 [INFO] Échecs  : 1
+2026-04-24 08:23:14,801 [INFO] Skipped : 0
+2026-04-24 08:23:14,801 [INFO] HTML sauvegardés dans : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html
+2026-04-24 08:23:14,802 [INFO] ============================================================

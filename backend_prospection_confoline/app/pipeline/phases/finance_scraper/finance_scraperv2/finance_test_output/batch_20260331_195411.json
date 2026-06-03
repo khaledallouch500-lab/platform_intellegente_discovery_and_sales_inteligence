@@ -1,0 +1,182 @@
+[
+  {
+    "name": "BNP Paribas",
+    "country": "France",
+    "cas": "",
+    "source": "pappers",
+    "score": 65,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "AXA",
+    "country": "France",
+    "cas": "",
+    "source": "pappers",
+    "score": 65,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "Carrefour",
+    "country": "France",
+    "cas": "",
+    "source": "pappers",
+    "score": 65,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "Société Générale",
+    "country": "France",
+    "cas": "",
+    "source": "pappers",
+    "score": 40,
+    "resultat": "⚠️ score bas",
+    "error": null
+  },
+  {
+    "name": "Engie",
+    "country": "France",
+    "cas": "",
+    "source": "pappers",
+    "score": 60,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "Renault",
+    "country": "France",
+    "cas": "",
+    "source": "pappers",
+    "score": 60,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "Cdiscount",
+    "country": "France",
+    "cas": "",
+    "source": "pappers",
+    "score": 65,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "Crédit Agricole",
+    "country": "France",
+    "cas": "",
+    "source": "pappers",
+    "score": null,
+    "resultat": "❌ erreur",
+    "error": "no_results"
+  },
+  {
+    "name": "Natixis",
+    "country": "France",
+    "cas": "",
+    "source": "pappers",
+    "score": 65,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "Veolia",
+    "country": "France",
+    "cas": "",
+    "source": "pappers",
+    "score": 65,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "HSBC",
+    "country": "United Kingdom",
+    "cas": "",
+    "source": "yahoo",
+    "score": 1.0,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "Allianz",
+    "country": "Germany",
+    "cas": "",
+    "source": "yahoo",
+    "score": 0.865,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "ING Group",
+    "country": "Netherlands",
+    "cas": "",
+    "source": "yahoo",
+    "score": 0.895,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "Zalando",
+    "country": "Germany",
+    "cas": "",
+    "source": "yahoo",
+    "score": 1.0,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "Generali",
+    "country": "Italy",
+    "cas": "",
+    "source": "yahoo",
+    "score": 1.0,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "Santander",
+    "country": "Spain",
+    "cas": "",
+    "source": "yahoo",
+    "score": 0.97,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "Booking Holdings",
+    "country": "United States",
+    "cas": "",
+    "source": "yahoo",
+    "score": 1.0,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "Zurich Insurance",
+    "country": "Switzerland",
+    "cas": "",
+    "source": "yahoo",
+    "score": 1.0,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "ABN AMRO",
+    "country": "Netherlands",
+    "cas": "",
+    "source": "yahoo",
+    "score": 0.582,
+    "resultat": "✅ ok",
+    "error": null
+  },
+  {
+    "name": "Fnac Darty",
+    "country": "France",
+    "cas": "",
+    "source": "pappers",
+    "score": 80,
+    "resultat": "✅ ok",
+    "error": null
+  }
+]

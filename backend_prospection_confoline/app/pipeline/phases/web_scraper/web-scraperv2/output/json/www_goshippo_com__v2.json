@@ -1,0 +1,50 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_goshippo_com_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_goshippo_com__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_goshippo_com__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_goshippo_com__services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_goshippo_com__clients.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://goshippo.com/contact",
+        "about": "https://goshippo.com/about",
+        "team": "https://goshippo.com/jobs",
+        "services": "https://goshippo.com/products/shipping",
+        "clients": "https://goshippo.com/shippo-for-smb"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://goshippo.com/contact",
+            "text": "Contact us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://goshippo.com/about",
+            "text": "About Us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://goshippo.com/jobs",
+            "text": "Jobs",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://goshippo.com/products/shipping",
+            "text": "Shipping app overview",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://goshippo.com/shippo-for-smb",
+            "text": "Small and mid-size businesses",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_goshippo_com_.html"
+}

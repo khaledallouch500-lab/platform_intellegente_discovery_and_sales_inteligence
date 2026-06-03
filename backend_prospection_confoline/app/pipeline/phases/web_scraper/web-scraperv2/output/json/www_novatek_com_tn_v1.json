@@ -1,0 +1,35 @@
+{
+    "company_id": "c9c862cb-8686-404e-8998-571572b8ed65",
+    "company_name": null,
+    "website_url": "https://www.novatek.com.tn",
+    "logo_url": "https://www.novatek.com.tn/__ovh/common/img/logo-white.png",
+    "linkedin_url": null,
+    "email": null,
+    "phone": null,
+    "address": null,
+    "region": null,
+    "country": null,
+    "services": null,
+    "partners": null,
+    "clients": null,
+    "team_members": null,
+    "founded_year": null,
+    "company_size": null,
+    "finance": {
+        "revenue": null,
+        "chiffre_affaire": {
+            "how_much": null,
+            "year": null
+        }
+    },
+    "technologies": null,
+    "raw_markdown": "[![](https://www.novatek.com.tn/__ovh/common/img/logo-white.png)](https://www.ovhcloud.com/)\n  \n![](https://www.novatek.com.tn/__ovh/common/img/icon-traffic-cone.png)  \n  \n\n# Site en construction\n![](https://www.novatek.com.tn/__ovh/common/img/shadow.png)  \n  \n\nBesoin d'assistance ou d'informations ?\n  \n\n[![](https://www.novatek.com.tn/__ovh/common/img/icon-book.png) Guides ](https://docs.ovh.com/fr/hosting/ \"Guides\")\n[![](https://www.novatek.com.tn/__ovh/common/img/icon-speech-bubble.png) Forum ](https://community.ovh.com/ \"Forum\")\n[![](https://www.novatek.com.tn/__ovh/common/img/icon-user-support.png) Contact ](https://help.ovhcloud.com/fr/ \"Contact\")\n[![](https://www.novatek.com.tn/__ovh/common/img/icon-app-gear.png) Espace Client ](https://www.ovh.com/manager/ \"Espace Client\")\n  \n\n© Copyright 1999-2026 [OVHcloud](https://www.ovhcloud.com/)\n",
+    "welcome_paragraphs": [
+        "Site en construction",
+        "Besoin d'assistance ou d'informations ?",
+        "Guides Forum Espace Client"
+    ],
+    "_welcome_clean_text": "Site en construction Besoin d'assistance ou d'informations ? Guides Forum Espace Client",
+    "source_file": "www_novatek_com_tn.md",
+    "scrape_method": "crawl4ai"
+}

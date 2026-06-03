@@ -1,0 +1,86 @@
+{
+    "company_name": "CAPGEMINI",
+    "services": [
+        "Cloud",
+        "Customer first",
+        "Cybersecurity",
+        "Data and artificial intelligence",
+        "Enterprise management",
+        "Intelligent industry",
+        "Sustainable business"
+    ],
+    "clients": [
+        "Peugeot Sport",
+        "Rugby",
+        "Ryder Cup",
+        "Tour de France",
+        "The 37th America’s Cup"
+    ],
+    "technologies": [
+        "AI",
+        "cloud",
+        "data",
+        "artificial intelligence",
+        "connectivity",
+        "software",
+        "digital engineering",
+        "platforms",
+        "Java",
+        "Peugeot Sport",
+        "Rugby",
+        "Ryder Cup",
+        "Tour de France",
+        "The 37th America’s Cup"
+    ],
+    "founded_year": null,
+    "company_size": null,
+    "linkedin_url": "https://www.linkedin.com/company/capgemini",
+    "logo_url": "https://www.capgemini.com/wp-content/themes/capgemini2025/assets/images/Frog_logo_white.svg",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "address": null,
+    "country": "France",
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_capgemini_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_capgemini_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_capgemini_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_capgemini_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_capgemini_com_clients.md"
+    ],
+    "region": "Europe",
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.capgemini.com/contact-us",
+            "text": "Contact us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.capgemini.com/about-us",
+            "text": "About us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.capgemini.com/careers",
+            "text": "Careers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.capgemini.com/services",
+            "text": "Services",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.capgemini.com/insights/hot-topics/marketing-for-customer-experience",
+            "text": "Marketing for customer experience",
+            "score": 1.0,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.capgemini.com"
+}

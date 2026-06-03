@@ -1,0 +1,99 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\xebia_479783540_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T16:25:31.722493+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/xebia-479783540",
+      "scraped_at": "2026-03-31T16:25:31.456393+00:00",
+      "match_score": 60,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "XEBIA",
+      "siren": "479783540",
+      "siret": "47978354000020",
+      "vat_number": "FR30479783540",
+      "naf_code": null,
+      "legal_form": "SAS, société par actions simplifiée",
+      "capital_raw": "79 785,41 €"
+    },
+    "localisation": {
+      "adresse_raw": "4 PL DE LA DEFENSE, 92400 COURBEVOIE",
+      "code_postal": "92400",
+      "ville": "COURBEVOIE",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Programmation informatique",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "0 salarié",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [],
+    "finances": {
+      "source": "html_table",
+      "annees_disponibles": [
+        "2017",
+        "2016"
+      ],
+      "historique": {
+        "2017": {
+          "ebitda": {
+            "value": -11400,
+            "unit": "EUR",
+            "raw": "-11,4K"
+          },
+          "ca": {
+            "value": 648000,
+            "unit": "EUR",
+            "raw": "648K"
+          },
+          "dettes_financieres": {
+            "value": 650,
+            "unit": "EUR",
+            "raw": "650"
+          },
+          "capitaux_propres": {
+            "value": 1780000,
+            "unit": "EUR",
+            "raw": "1,78M"
+          }
+        },
+        "2016": {
+          "ebitda": {
+            "value": -69300,
+            "unit": "EUR",
+            "raw": "-69,3K"
+          },
+          "ca": {
+            "value": 1020000,
+            "unit": "EUR",
+            "raw": "1,02M"
+          },
+          "dettes_financieres": {
+            "value": 1490,
+            "unit": "EUR",
+            "raw": "1,49K"
+          },
+          "capitaux_propres": {
+            "value": 2480000,
+            "unit": "EUR",
+            "raw": "2,48M"
+          }
+        }
+      },
+      "derniere_annee": "2017",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 22.9
+}

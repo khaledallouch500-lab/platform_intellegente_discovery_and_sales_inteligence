@@ -1,0 +1,112 @@
+{
+    "company_name": "Shopify",
+    "services": [
+        "paiement",
+        "marketing",
+        "publicité",
+        "campagnes",
+        "réductions",
+        "automatisation des flux de travail",
+        "commerce",
+        "Concevoir son site web",
+        "Outil de création de site web",
+        "Thèmes",
+        "Domaines",
+        "Comptes clients",
+        "Sidekick",
+        "Vendre partout",
+        "En ligne"
+    ],
+    "clients": [
+        "baboontothemoon.com",
+        "glossier.com",
+        "magicspoon.com",
+        "atoms.com",
+        "austinmotelstore.com",
+        "spanx.com",
+        "fiadh.ie",
+        "chompbrand.com",
+        "manorsgolf.com",
+        "eatofflimits.com",
+        "drakerelated.com",
+        "gostbooks.com",
+        "ChatGPT",
+        "Google",
+        "Copilot"
+    ],
+    "technologies": [
+        "Shopify Markets",
+        "Shopify Shipping",
+        "Hydrogen : le framework de commerce headless de Shopify",
+        "Shopify Checkout",
+        "AI",
+        "Shopify",
+        "shopify plus",
+        "shopify flow",
+        "sidekick",
+        "shopify search & discovery",
+        "openai",
+        "acumatica",
+        "netsuite",
+        "microsoft",
+        "shopify extensions"
+    ],
+    "founded_year": 2006,
+    "company_size": 0,
+    "linkedin_url": "https://www.linkedin.com/company/shopify",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "logo_url": null,
+    "address": null,
+    "country": "France",
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_shopify_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_shopify_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_shopify_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_shopify_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_shopify_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_shopify_com_technology.md"
+    ],
+    "team_members": [
+        {
+            "name": "Joel Johansson",
+            "title": "CEO"
+        }
+    ],
+    "region": "Europe",
+    "scored_navigation": {
+        "team": {
+            "url": "https://www.shopify.com/careers",
+            "text": "Carrières",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.shopify.com/customer-accounts",
+            "text": "Comptes clients",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.shopify.com/plus/solutions/b2b-ecommerce",
+            "text": "B2B",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.shopify.com/international",
+            "text": "International",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://www.shopify.com/online",
+            "text": "En ligne",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.shopify.com"
+}

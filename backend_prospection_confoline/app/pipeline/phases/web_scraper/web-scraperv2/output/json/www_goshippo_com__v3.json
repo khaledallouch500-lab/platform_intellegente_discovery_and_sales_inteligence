@@ -1,0 +1,68 @@
+{
+    "company_name": "Shippo",
+    "services": [
+        "scalable shipping tools",
+        "API and dashboard",
+        "API support"
+    ],
+    "clients": [
+        "Cao Chocolates",
+        "Pause video",
+        "Play video"
+    ],
+    "technologies": [
+        "Shippo intelligence",
+        "Shippo MCP",
+        "API documentation"
+    ],
+    "founded_year": 2013,
+    "company_size": null,
+    "linkedin_url": "https://linkedin.com/company/shippo",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "logo_url": null,
+    "address": null,
+    "country": null,
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_goshippo_com_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_goshippo_com__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_goshippo_com__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_goshippo_com__services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_goshippo_com__clients.md"
+    ],
+    "scored_navigation": {
+        "contact": {
+            "url": "https://goshippo.com/contact",
+            "text": "Contact us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://goshippo.com/about",
+            "text": "About Us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://goshippo.com/jobs",
+            "text": "Jobs",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://goshippo.com/products/shipping",
+            "text": "Shipping app overview",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://goshippo.com/shippo-for-smb",
+            "text": "Small and mid-size businesses",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.goshippo.com"
+}

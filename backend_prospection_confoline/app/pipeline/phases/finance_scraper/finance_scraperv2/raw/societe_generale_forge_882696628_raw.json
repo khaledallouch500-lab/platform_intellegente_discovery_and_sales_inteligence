@@ -1,0 +1,792 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/societe-generale-forge-882696628",
+    "scraped_at": "2026-03-31T17:43:40.710402+00:00",
+    "match_score": 0,
+    "match_detail": "",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "SOCIETE GENERALE - FORGE",
+    "main_bloc_pairs": {
+      "Adresse ": "17 COURS VALMY, 92800 PUTEAUX",
+      "Activité ": "Traitement de données, hébergement et activités connexes",
+      "Effectif ": "Entre 6 et 9 salariés",
+      "Création ": "18/02/2020",
+      "Dirigeants ": "Mather Laura"
+    },
+    "siren_raw": "882 696 628",
+    "siret_raw": "882 696 628 00016",
+    "vat_raw": "FR81882696628",
+    "naf_raw": "9500F",
+    "capital_raw": "28 954 397,70 €",
+    "legal_form_raw": "SA à conseil d'administration (s.a.i.)",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Entre 6 et 9 salariés",
+    "adresse_raw": "17 COURS VALMY, 92800 PUTEAUX",
+    "activite_raw": "Traitement de données, hébergement et activités connexes"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "PRICEWATERHOUSECOOPERS AUDIT",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "672006483",
+        "Depuis le 31/10/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"pricewaterhousecoopers-audit-672006483\"> PRICEWATERHOUSECOOPERS AUDIT </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"pricewaterhousecoopers-audit-672006483\">672006483</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 31/10/2024 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i cla"
+    },
+    {
+      "parts_raw": [
+        "Mather Laura",
+        "Administrateur",
+        "55 ans - 07/1970",
+        "Depuis le 21/02/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/laura_mather_1970-07\"> Mather Laura </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 55 ans - 07/1970 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 21/02/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div "
+    },
+    {
+      "parts_raw": [
+        "Fleury Alexandre",
+        "Président du conseil d'administration, Administrateur",
+        "52 ans - 03/1974",
+        "Depuis le 19/10/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/alexandre_fleury_1974-03\"> Fleury Alexandre </a></div><span class=\"qualite\"> Président du conseil d'administration, Administrateur </span><div class=\"age-siren\"><span> 52 ans - 03/1974 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 19/10/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; mar"
+    },
+    {
+      "parts_raw": [
+        "Duzan Stephane",
+        "Directeur général délégué",
+        "51 ans - 09/1974",
+        "Depuis le 29/07/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/stephane_duzan_1974-09\"> Duzan Stephane </a></div><span class=\"qualite\"> Directeur général délégué </span><div class=\"age-siren\"><span> 51 ans - 09/1974 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 29/07/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre<"
+    },
+    {
+      "parts_raw": [
+        "Stenger Jean-Marc",
+        "Directeur général, Administrateur",
+        "49 ans - 08/1976",
+        "Depuis le 12/07/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jean-marc_stenger_1976-08\"> Stenger Jean-Marc </a></div><span class=\"qualite\"> Directeur général, Administrateur </span><div class=\"age-siren\"><span> 49 ans - 08/1976 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 12/07/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i"
+    },
+    {
+      "parts_raw": [
+        "Durouchoux David",
+        "Directeur général délégué",
+        "49 ans - 09/1976",
+        "Depuis le 29/09/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/david_durouchoux_1976-09\"> Durouchoux David </a></div><span class=\"qualite\"> Directeur général délégué </span><div class=\"age-siren\"><span> 49 ans - 09/1976 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 29/09/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Sui"
+    },
+    {
+      "parts_raw": [
+        "SOCIETE GENERALE VENTURES",
+        "Ancien administrateur",
+        "SIREN :",
+        "853061679",
+        "Du 30/03/2020 au 16/07/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"societe-generale-ventures-853061679\"> SOCIETE GENERALE VENTURES </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span>SIREN : <a href=\"societe-generale-ventures-853061679\">853061679</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 30/03/2020 au 16/07/2025 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far"
+    },
+    {
+      "parts_raw": [
+        "DELOITTE & ASSOCIES",
+        "Ancien commissaire aux comptes titulaire",
+        "SIREN :",
+        "572028041",
+        "Du 12/07/2021 au 30/10/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"deloitte-associes-572028041\"> DELOITTE &amp; ASSOCIES </a></div><span class=\"qualite\"> Ancien commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"deloitte-associes-572028041\">572028041</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 12/07/2021 au 30/10/2024 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"fa"
+    },
+    {
+      "parts_raw": [
+        "Krupa Slawomir",
+        "Ancien administrateur",
+        "51 ans - 06/1974",
+        "Du 29/07/2022 au 14/01/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/slawomir_krupa_1974-06\"> Krupa Slawomir </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 51 ans - 06/1974 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 29/07/2022 au 14/01/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><sp"
+    },
+    {
+      "parts_raw": [
+        "LOO Albert",
+        "Ancien administrateur",
+        "62 ans - 02/1964",
+        "Du 30/03/2020 au 03/10/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/albert_loo_1964-02\"> LOO Albert </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 62 ans - 02/1964 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 30/03/2020 au 03/10/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivr"
+    },
+    {
+      "parts_raw": [
+        "DUZAN Stéphane",
+        "Ancien directeur général délégué",
+        "51 ans - 10/1974",
+        "Du 29/09/2020 au 29/07/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/stephane_duzan_1974-10\"> DUZAN Stéphane </a></div><span class=\"qualite\"> Ancien directeur général délégué </span><div class=\"age-siren\"><span> 51 ans - 10/1974 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 29/09/2020 au 29/07/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1p"
+    },
+    {
+      "parts_raw": [
+        "PAQUIN Lionel",
+        "Ancien administrateur",
+        "55 ans - 08/1970",
+        "Du 30/03/2020 au 30/05/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/lionel_paquin_1970-08\"> PAQUIN Lionel </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 55 ans - 08/1970 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 30/03/2020 au 30/05/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n4,46K",
+      "CA (%)\n-93",
+      "CA)\n-81,7K",
+      "CA)\n-109K",
+      "CA)\n27,4K",
+      "CA (j)\n0",
+      "CA (%)\n-32,2K",
+      "CA (%)\n-9,17K"
+    ],
+    "resultat_lines": [
+      "Résultat net\nEffectif",
+      "Résultat net (€)\n-4,72M",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n-1,77M",
+      "EBITDA (%)\n-39,8K",
+      "EBITDA)\n5,9"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n13M",
+      "fonds propres (%)\n-12,8"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n5,9K",
+      "endettement (Gearing)\n-0,8"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "SOCIETE GENERALE - FORGE"
+      },
+      {
+        "year": "2022",
+        "context": "Création :"
+      },
+      {
+        "year": "2020",
+        "context": "Dirigeants :"
+      },
+      {
+        "year": "2020",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2020",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2020",
+        "context": "Etablissements de l'entreprise SOCIETE GENERALE - FORGE"
+      },
+      {
+        "year": "2023",
+        "context": "2022"
+      },
+      {
+        "year": "2021",
+        "context": "2020"
+      },
+      {
+        "year": "2023",
+        "context": "2022"
+      },
+      {
+        "year": "2021",
+        "context": "2020"
+      },
+      {
+        "year": "2023",
+        "context": "2022"
+      },
+      {
+        "year": "2021",
+        "context": "2020"
+      },
+      {
+        "year": "2023",
+        "context": "2022"
+      },
+      {
+        "year": "2021",
+        "context": "2020"
+      },
+      {
+        "year": "2023",
+        "context": "2022"
+      },
+      {
+        "year": "2021",
+        "context": "2020"
+      },
+      {
+        "year": "2023",
+        "context": "2022"
+      },
+      {
+        "year": "2021",
+        "context": "2020"
+      },
+      {
+        "year": "2023",
+        "context": "2022"
+      },
+      {
+        "year": "2021",
+        "context": "2020"
+      },
+      {
+        "year": "2006",
+        "context": "Depuis le 31/10/2024"
+      },
+      {
+        "year": "2024",
+        "context": "Suivre"
+      },
+      {
+        "year": "2022",
+        "context": "Suivre"
+      },
+      {
+        "year": "2022",
+        "context": "Suivre"
+      },
+      {
+        "year": "2021",
+        "context": "Suivre"
+      },
+      {
+        "year": "2020",
+        "context": "Suivre"
+      },
+      {
+        "year": "2020",
+        "context": "Suivre"
+      },
+      {
+        "year": "2028",
+        "context": "Du 12/07/2021 au 30/10/2024"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "17 COURS VALMY, 92800 PUTEAUX"
+        ],
+        [
+          "Activité :",
+          "Traitement de données, hébergement et activités connexes"
+        ],
+        [
+          "Effectif :",
+          "Entre 6 et 9 salariés(donnée 2022)"
+        ],
+        [
+          "Création :",
+          "18/02/2020"
+        ],
+        [
+          "Dirigeants :",
+          "Mather Laura,Fleury Alexandre,Duzan Stephane,Stenger Jean-Marc,Durouchoux David"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "882 696 628"
+        ],
+        [
+          "SIRET (siège) :",
+          "882 696 628 00016"
+        ],
+        [
+          "Numéro LEI :",
+          "969500FX8K40ZDW4F377"
+        ],
+        [
+          "Forme juridique :",
+          "SA à conseil d'administration (s.a.i.)"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR81882696628"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de NANTERRE , le 30/03/2020 )"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 30/03/2020)"
+        ],
+        [
+          "Numéro RCS :",
+          "882 696 628 R.C.S. Nanterre"
+        ],
+        [
+          "Capital social :",
+          "28 954 397,70 €"
+        ]
+      ],
+      "row_count": 9
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "L'émission et le placement de monnaie électronique, y compris sous forme de crypto-actifs émis sur un ou plusieurs registres distribués, la fourniture des services d'investissement, des services sur actifs...Voir plus"
+        ],
+        [
+          "Code NAF ou APE :",
+          "63.11Z(Traitement de données, hébergement et activités connexes)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Services d'information"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collective :",
+          "Sociétés financières - IDCC 478"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "",
+          "4,46K",
+          "63,3K",
+          ""
+        ],
+        [
+          "Marge brute (€)",
+          "",
+          "2,21M",
+          "99,8K",
+          "2"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "",
+          "-1,77M",
+          "-1,67M",
+          "-296K"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "",
+          "-1,99M",
+          "-1,67M",
+          "-296K"
+        ],
+        [
+          "Résultat net (€)",
+          "-4,72M",
+          "-1,66M",
+          "-1,4M",
+          "-296K"
+        ],
+        [
+          "Croissance",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "",
+          "-93",
+          "",
+          ""
+        ],
+        [
+          "Taux de marge brute (%)",
+          "",
+          "49,6K",
+          "158",
+          ""
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "",
+          "-39,8K",
+          "-2,63K",
+          ""
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "",
+          "-44,7K",
+          "-2,64K",
+          ""
+        ],
+        [
+          "Gestion BFR",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "BFR (€)",
+          "",
+          "-997K",
+          "1,56K",
+          "-147K"
+        ],
+        [
+          "BFR exploitation (€)",
+          "",
+          "-1,33M",
+          "-472K",
+          "-246K"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "",
+          "335K",
+          "473K",
+          "98,9K"
+        ],
+        [
+          "BFR (j de CA)",
+          "",
+          "-81,7K",
+          "9",
+          ""
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "",
+          "-109K",
+          "-2,72K",
+          ""
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "",
+          "27,4K",
+          "2,73K",
+          ""
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "",
+          "123",
+          "235",
+          ""
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "",
+          "186",
+          "123",
+          "303"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "",
+          "0",
+          "0",
+          ""
+        ],
+        [
+          "Autonomie financière",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "",
+          "-1,43M",
+          "-1,4M",
+          "-296K"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "",
+          "-32,2K",
+          "-2,21K",
+          ""
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "",
+          "9,5M",
+          "13,5M",
+          "6,07M"
+        ],
+        [
+          "Couverture du BFR",
+          "",
+          "-9,5",
+          "8,66K",
+          "-41,3"
+        ],
+        [
+          "Trésorerie (€)",
+          "",
+          "10,5M",
+          "13,5M",
+          "6,22M"
+        ],
+        [
+          "Dettes financières (€)",
+          "",
+          "5,9K",
+          "32,2K",
+          ""
+        ],
+        [
+          "Capacité de remboursement",
+          "",
+          "7,3",
+          "9,7",
+          "21"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "",
+          "-0,8",
+          "-0,9",
+          "-0,9"
+        ],
+        [
+          "Autonomie financière (%)",
+          "",
+          "88",
+          "95,8",
+          "96,5"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "",
+          "5,9",
+          "8,1",
+          "21"
+        ],
+        [
+          "Solvabilité",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "",
+          "1,76M",
+          "645K",
+          "246K"
+        ],
+        [
+          "Liquidité générale",
+          "",
+          "6,4",
+          "21,9",
+          "25,7"
+        ],
+        [
+          "Couverture des dettes",
+          "",
+          "-0,3",
+          "-0,1",
+          "-0,1"
+        ],
+        [
+          "Fonds propres (€)",
+          "",
+          "13M",
+          "14,6M",
+          "6,71M"
+        ],
+        [
+          "Rentabilité",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "Marge nette (%)",
+          "",
+          "-37,3K",
+          "-2,21K",
+          ""
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "",
+          "-12,8",
+          "-9,6",
+          "-4,4"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "",
+          "-11,3",
+          "-9,2",
+          "-4,3"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "",
+          "-408K",
+          "-1,42M",
+          "-296K"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "",
+          "-9,17K",
+          "-2,25K",
+          ""
+        ],
+        [
+          "Structure d'activité",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "Effectif",
+          "",
+          "",
+          "2",
+          ""
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "",
+          "1,35M",
+          "240K",
+          ""
+        ],
+        [
+          "Salaires / CA (%)",
+          "",
+          "30,2K",
+          "379",
+          ""
+        ],
+        [
+          "Impôts et taxes (€)",
+          "",
+          "17,7K",
+          "2,8K",
+          ""
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "",
+          "4,46K",
+          "26,8K",
+          ""
+        ]
+      ],
+      "row_count": 49
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Sites internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "17 COURS VALMY92800 PUTEAUX"
+        ]
+      ],
+      "row_count": 5
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2023\n2022\n2021\n2020\nChiffre d'affaires (€)\n4,46K\n63,3K\nMarge brute (€)\n2,21M\n99,8K\n2\nEBITDA - EBE (€)\n-1,77M\n-1,67M\n-296K\nRésultat d'exploitation (€)\n-1,99M\n-1,67M\n-296K\nRésultat net (€)\n-4,72M\n-1,66M\n-1,4M\n-296K\nCroissance\n2023\n2022\n2021\n2020\nTaux de croissance du CA (%)\n-93\nTaux de marge brute (%)\n49,6K\n158\nTaux de marge d'EBITDA (%)\n-39,8K\n-2,63K\nTaux de marge opérationnelle (%)\n-44,7K\n-2,64K\nGestion BFR\n2023\n2022\n2021\n2020\nBFR (€)\n-997K\n1,56K\n-147K\nBFR exploitation (€)\n-1,33M\n-472K\n-246K\nBFR hors exploitation (€)\n335K\n473K\n98,9K\nBFR (j de CA)\n-81,7K\n9\nBFR exploitation (j de CA)\n-109K\n-2,72K\nBFR hors exploitation (j de CA)\n27,4K\n2,73K\nDélai de paiement clients (j)\n123\n235\nDélai de paiement fournisseurs (j)\n186\n123\n303\nRatio des stocks / CA (j)\n0\n0\nAutonomie financière\n2023\n2022\n2021\n2020\nCapacité d'autofinancement (€)\n-1,43M\n-1,4M\n-296K\nCapacité d'autofinancement / CA (%)\n-32,2K\n-2,21K\nFonds de roulement net global (€)\n9,5M\n13,5M\n6,07M\nCouverture du BFR\n-9,5\n8,66K\n-41,3\nTrésorerie (€)\n10,5M\n13,5M\n6,22M\nDettes financières (€)\n5,9K\n32,2K\nCapacité de remboursement\n7,3\n9,7\n21\nRatio d'endettement (Gearing)\n-0,8\n-0,9\n-0,9\nAutonomie financière (%)\n88\n95,8\n96,5\nTaux de levier (DFN/EBITDA)\n5,9\n8,1\n21\nSolvabilité\n2023\n2022\n2021\n2020\nÉtat des dettes à 1 an au plus (€)\n1,76M\n645K\n246K\nLiquidité générale\n6,4\n21,9\n25,7\nCouverture des dettes\n-0,3\n-0,1\n-0,1\nFonds propres (€)\n13M\n14,6M\n6,71M\nRentabilité\n2023\n2022\n2021\n2020\nMarge nette (%)\n-37,3K\n-2,21K\nRentabilité sur fonds propres (%)\n-12,8\n-9,6\n-4,4\nRentabilité économique (%)\n-11,3\n-9,2\n-4,3\nValeur ajoutée (€)\n-408K\n-1,42M\n-296K\nValeur ajoutée / CA (%)\n-9,17K\n-2,25K\nStructure d'activité\n2023\n2022\n2021\n2020\nEffectif\n2\nSalaires et charges sociales (€)\n1,35M\n240K\nSalaires / CA (%)\n30,2K\n379\nImpôts et taxes (€)\n17,7K\n2,8K\nChiffre d'affaires à l'export (€)\n4,46K\n26,8K"
+    ],
+    "id_finances": "Finances de SOCIETE GENERALE - FORGE\nChiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2023\n2022\n2021\n2020\nChiffre d'affaires (€)\n4,46K\n63,3K\nMarge brute (€)\n2,21M\n99,8K\n2\nEBITDA - EBE (€)\n-1,77M\n-1,67M\n-296K\nRésultat d'exploitation (€)\n-1,99M\n-1,67M\n-296K\nRésultat net (€)\n-4,72M\n-1,66M\n-1,4M\n-296K\nCroissance\n2023\n2022\n2021\n2020\nTaux de croissance du CA (%)\n-93\nTaux de marge brute (%)\n49,6K\n158\nTaux de marge d'EBITDA (%)\n-39,8K\n-2,63K\nTaux de marge opérationnelle (%)\n-44,7K\n-2,64K\nGestion BFR\n2023\n2022\n2021\n2020\nBFR (€)\n-997K\n1,56K\n-147K\nBFR exploitation (€)\n-1,33M\n-472K\n-246K\nBFR hors exploitation (€)\n335K\n473K\n98,9K\nBFR (j de CA)\n-81,7K\n9\nBFR exploitation (j de CA)\n-109K\n-2,72K\nBFR hors exploitation (j de CA)\n27,4K\n2,73K\nDélai de paiement clients (j)\n123\n235\nDélai de paiement fournisseurs (j)\n186\n123\n303\nRatio des stocks / CA (j)\n0\n0\nAutonomie financière\n2023\n2022\n2021\n2020\nCapacité d'autofinancement (€)\n-1,43M\n-1,4M\n-296K\nCapacité d'autofinancement / CA (%)\n-32,2K\n-2,21K\nFonds de roulement net global (€)\n9,5M\n13,5M\n6,07M\nCouverture du BFR\n-9,5\n8,66K\n-41,3\nTrésorerie (€)\n10,5M\n13,5M\n6,22M\nDettes financières (€)\n5,9K\n32,2K\nCapacité de remboursement\n7,3\n9,7\n21\nRatio d'endettement (Gearing)\n-0,8\n-0,9\n-0,9\nAutonomie financière (%)\n88\n95,8\n96,5\nTaux de levier (DFN/EBITDA)\n5,9\n8,1\n21\nSolvabilité\n2023\n2022\n2021\n2020\nÉtat des dettes à 1 an au plus (€)\n1,76M\n645K\n246K\nLiquidité générale\n6,4\n21,9\n25,7\nCouverture des dettes\n-0,3\n-0,1\n-0,1\nFonds propres (€)\n13M\n14,6M\n6,71M\nRentabilité\n2023\n2022\n2021\n2020\nMarge nette (%)\n-37,3K\n-2,21K\nRentabilité sur fonds propres (%)\n-12,8\n-9,6\n-4,4\nRentabilité économique (%)\n-11,3\n-9,2\n-4,3\nValeur ajoutée (€)\n-408K\n-1,42M\n-296K\nValeur ajoutée / CA (%)\n-9,17K\n-2,25K\nStructure d'activité\n2023\n2022\n2021\n2020\nEffectif\n2\nSalaires et charges sociales (€)\n1,35M\n240K\nSalaires / CA (%)\n30,2K\n379\nImpôts et taxes (€)\n17,7K\n2,8K\nChiffre d'affaires à l'export (€)\n4,46K\n26,8K"
+  },
+  "full_text_length": 28402,
+  "full_text_preview": "SOCIETE GENERALE - FORGE : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos différentes solutions selon vos besoins\nDécouvrez les autres services Pappers\nFormalités d’entreprise\nAnnonces légales, création d'entreprise, registres dématérialisés\nPappers Services\nL'actualité institutionnelle\nTextes de lois, amendements, questions et députés\nPappers Politique\nVotre\nveille juridique\nConsultez la jurisprudence et activez une veille personnalisée\nPappers Justice\nToute la donnée immobilière\nProspectez et détecter des opportunités immobilières\nPappers Immobilier\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nSOCIETE GENERALE - FORGE\n882 696 628\n·\nActive\nAdresse :\n17 COURS VALMY, 92800 PUTEAUX\nActivité :\nTraitement de données, hébergement et "
+}

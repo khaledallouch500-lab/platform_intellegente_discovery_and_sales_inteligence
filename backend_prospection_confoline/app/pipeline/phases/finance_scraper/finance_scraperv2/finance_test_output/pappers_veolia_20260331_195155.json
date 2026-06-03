@@ -1,0 +1,145 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\gie_veolia_placements_829275056_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T17:51:55.845798+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/gie-veolia-placements-829275056",
+      "scraped_at": "2026-03-31T17:51:55.240520+00:00",
+      "match_score": 65,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "GIE VEOLIA PLACEMENTS",
+      "siren": "829275056",
+      "siret": "82927505600010",
+      "vat_number": "FR26829275056",
+      "naf_code": null,
+      "legal_form": "GIE, groupement d'intérêt économique",
+      "capital_raw": "82.99"
+    },
+    "localisation": {
+      "adresse_raw": "30 RUE MADELEINE VIONNET, 93300 AUBERVILLIERS",
+      "code_postal": "93300",
+      "ville": "AUBERVILLIERS",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Autres activités de soutien aux entreprises n.c.a.",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "0 salarié",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [],
+    "finances": {
+      "source": "html_table",
+      "annees_disponibles": [
+        "2024",
+        "2023",
+        "2022",
+        "2021"
+      ],
+      "historique": {
+        "2024": {
+          "ebitda": {
+            "value": -39800,
+            "unit": "EUR",
+            "raw": "-39,8K"
+          },
+          "ca": {
+            "value": 68200000,
+            "unit": "EUR",
+            "raw": "68,2M"
+          },
+          "dettes_financieres": {
+            "value": 742000000,
+            "unit": "EUR",
+            "raw": "742M"
+          },
+          "capitaux_propres": {
+            "value": 1.05,
+            "unit": "EUR",
+            "raw": "1,05Mds"
+          }
+        },
+        "2023": {
+          "ebitda": {
+            "value": -38800,
+            "unit": "EUR",
+            "raw": "-38,8K"
+          },
+          "ca": {
+            "value": 51700000,
+            "unit": "EUR",
+            "raw": "51,7M"
+          },
+          "dettes_financieres": {
+            "value": 645000000,
+            "unit": "EUR",
+            "raw": "645M"
+          },
+          "capitaux_propres": {
+            "value": 1.04,
+            "unit": "EUR",
+            "raw": "1,04Mds"
+          }
+        },
+        "2022": {
+          "ebitda": {
+            "value": -28000,
+            "unit": "EUR",
+            "raw": "-28K"
+          },
+          "ca": {
+            "value": 9340000,
+            "unit": "EUR",
+            "raw": "9,34M"
+          },
+          "dettes_financieres": {
+            "value": 1.62,
+            "unit": "EUR",
+            "raw": "1,62Mds"
+          },
+          "capitaux_propres": {
+            "value": 9340000,
+            "unit": "EUR",
+            "raw": "9,34M"
+          }
+        },
+        "2021": {
+          "ebitda": {
+            "value": -29100,
+            "unit": "EUR",
+            "raw": "-29,1K"
+          },
+          "ca": {
+            "value": 3490000,
+            "unit": "EUR",
+            "raw": "3,49M"
+          },
+          "dettes_financieres": {
+            "value": 1.16,
+            "unit": "EUR",
+            "raw": "1,16Mds"
+          },
+          "capitaux_propres": {
+            "value": 3490000,
+            "unit": "EUR",
+            "raw": "3,49M"
+          }
+        }
+      },
+      "derniere_annee": "2024",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 79.8
+}

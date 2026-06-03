@@ -1,0 +1,418 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/totalenergies-investments-853835239",
+    "scraped_at": "2026-03-31T17:17:54.730482+00:00",
+    "match_score": 65,
+    "match_detail": "nom partiel +25 | code postal exact (92400) +40",
+    "match_level": "⚠️ Moyen"
+  },
+  "identite": {
+    "company_name_raw": "TOTALENERGIES INVESTMENTS",
+    "main_bloc_pairs": {
+      "Adresse ": "DEFENSE 6, 2 PLACE JEAN MILLIER, 92400 COURBEVOIE",
+      "Activité ": "Activités des sièges sociaux",
+      "Effectif ": "0 salarié",
+      "Création ": "01/09/2019",
+      "Dirigeants ": "TOULOUSE Denis"
+    },
+    "siren_raw": "853 835 239",
+    "siret_raw": "853 835 239 00015",
+    "vat_raw": "FR54853835239",
+    "capital_raw": "70.10",
+    "legal_form_raw": "GIE, groupement d'intérêt économique",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "DEFENSE 6, 2 PLACE JEAN MILLIER, 92400 COURBEVOIE",
+    "activite_raw": "Activités des sièges sociaux"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "TOULOUSE Denis",
+        "Administrateur",
+        "60 ans - 04/1965",
+        "Depuis le 17/12/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/denis_toulouse_1965-04\"> TOULOUSE Denis </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 60 ans - 04/1965 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 17/12/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><"
+    },
+    {
+      "parts_raw": [
+        "ROZENBAUM Agathe",
+        "(RAMEIX)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Contrôleur de gestion",
+        "40 ans - 05/1985",
+        "Depuis le 17/12/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/agathe_rameix_1985-05\"> ROZENBAUM Agathe <span class=\"personne-nom-usage\"> (RAMEIX) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Contrôleur de gestion </span><div class=\"age-siren\"><span> 40 ans - 05/1985 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 17/12/2024 </span><div class=\"notification\"><a class=\"short-labe"
+    },
+    {
+      "parts_raw": [
+        "BOISSON Antoine",
+        "Contrôleur des comptes",
+        "48 ans - 02/1977",
+        "Depuis le 17/12/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/antoine_boisson_1977-02\"> BOISSON Antoine </a></div><span class=\"qualite\"> Contrôleur des comptes </span><div class=\"age-siren\"><span> 48 ans - 02/1977 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 17/12/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</"
+    },
+    {
+      "parts_raw": [
+        "TotalEnergies Treasury",
+        "Membre",
+        "SIREN :",
+        "325952166",
+        "Depuis le 12/09/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"totalenergies-treasury-325952166\"> TotalEnergies Treasury </a></div><span class=\"qualite\"> Membre </span><div class=\"age-siren\"><span>SIREN : <a href=\"totalenergies-treasury-325952166\">325952166</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 12/09/2019 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; ma"
+    },
+    {
+      "parts_raw": [
+        "TotalEnergies Finance",
+        "Membre",
+        "SIREN :",
+        "399542430",
+        "Depuis le 12/09/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"totalenergies-finance-399542430\"> TotalEnergies Finance </a></div><span class=\"qualite\"> Membre </span><div class=\"age-siren\"><span>SIREN : <a href=\"totalenergies-finance-399542430\">399542430</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 12/09/2019 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margi"
+    },
+    {
+      "parts_raw": [
+        "Jan Gwenola",
+        "Ancien administrateur",
+        "47 ans - 07/1978",
+        "Du 03/08/2023 au 17/12/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/gwenola_jan_1978-07\"> Jan Gwenola </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 47 ans - 07/1978 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 03/08/2023 au 17/12/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Sui"
+    },
+    {
+      "parts_raw": [
+        "Bigot Eric",
+        "Ancien contrôleur des comptes",
+        "54 ans - 05/1971",
+        "Du 09/12/2020 au 02/11/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/eric_bigot_1971-05\"> Bigot Eric </a></div><span class=\"qualite\"> Ancien contrôleur des comptes </span><div class=\"age-siren\"><span> 54 ans - 05/1971 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 09/12/2020 au 02/11/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><sp"
+    },
+    {
+      "parts_raw": [
+        "Wolkenstein Marie-Sophie",
+        "Ancien administrateur",
+        "59 ans - 12/1966",
+        "Du 10/02/2022 au 17/10/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/marie-sophie_wolkenstein_1966-12\"> Wolkenstein Marie-Sophie </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 59 ans - 12/1966 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 10/02/2022 au 17/10/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margi"
+    },
+    {
+      "parts_raw": [
+        "Bozec Eric",
+        "Ancien contrôleur de gestion",
+        "60 ans - 11/1965",
+        "Du 09/12/2020 au 17/10/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/eric_bozec_1965-11\"> Bozec Eric </a></div><span class=\"qualite\"> Ancien contrôleur de gestion </span><div class=\"age-siren\"><span> 60 ans - 11/1965 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 09/12/2020 au 17/10/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><spa"
+    },
+    {
+      "parts_raw": [
+        "Larenaudie Antoine",
+        "Ancien administrateur",
+        "67 ans - 01/1959",
+        "Du 27/01/2020 au 13/02/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/antoine_larenaudie_1959-01\"> Larenaudie Antoine </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 67 ans - 01/1959 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 27/01/2020 au 13/02/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\""
+    },
+    {
+      "parts_raw": [
+        "LERENAUDIE Antoine",
+        "Ancien administrateur",
+        "67 ans - 01/1959",
+        "Du 12/09/2019 au 19/07/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/antoine_lerenaudie_1959-01\"> LERENAUDIE Antoine </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 67 ans - 01/1959 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 12/09/2019 au 19/07/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\""
+    },
+    {
+      "parts_raw": [
+        "SIGONNEY Pierre",
+        "Ancien contrôleur de gestion",
+        "67 ans - 05/1958",
+        "Du 12/09/2019 au 09/12/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/pierre_sigonney_1958-05\"> SIGONNEY Pierre </a></div><span class=\"qualite\"> Ancien contrôleur de gestion </span><div class=\"age-siren\"><span> 67 ans - 05/1958 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 12/09/2019 au 09/12/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;"
+    },
+    {
+      "parts_raw": [
+        "L'HENORET Cedric",
+        "Ancien contrôleur des comptes",
+        "57 ans - 04/1968",
+        "Du 12/09/2019 au 09/12/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/cedric_l'henoret_1968-04\"> L'HENORET Cedric </a></div><span class=\"qualite\"> Ancien contrôleur des comptes </span><div class=\"age-siren\"><span> 57 ans - 04/1968 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 12/09/2019 au 09/12/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "TOTALENERGIES INVESTMENTS"
+      },
+      {
+        "year": "2026",
+        "context": "Création :"
+      },
+      {
+        "year": "2019",
+        "context": "Dirigeants :"
+      },
+      {
+        "year": "2019",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2019",
+        "context": "Etablissements de l'entreprise TOTALENERGIES INVESTMENTS"
+      },
+      {
+        "year": "2024",
+        "context": "Suivre"
+      },
+      {
+        "year": "2024",
+        "context": "Suivre"
+      },
+      {
+        "year": "2024",
+        "context": "Suivre"
+      },
+      {
+        "year": "2019",
+        "context": "Suivre"
+      },
+      {
+        "year": "2019",
+        "context": "Suivre"
+      },
+      {
+        "year": "2023",
+        "context": "Suivre"
+      },
+      {
+        "year": "2020",
+        "context": "Suivre"
+      },
+      {
+        "year": "2022",
+        "context": "Suivre"
+      },
+      {
+        "year": "2020",
+        "context": "Suivre"
+      },
+      {
+        "year": "2020",
+        "context": "Suivre"
+      },
+      {
+        "year": "2019",
+        "context": "Suivre"
+      },
+      {
+        "year": "2019",
+        "context": "Suivre"
+      },
+      {
+        "year": "2019",
+        "context": "Suivre"
+      },
+      {
+        "year": "2023",
+        "context": "Procès-verbal d'assemblée générale ordinaire"
+      },
+      {
+        "year": "2022",
+        "context": "Procès-verbal d'assemblée générale extraordinaire"
+      },
+      {
+        "year": "2021",
+        "context": "Procès-verbal d'assemblée générale ordinaire"
+      },
+      {
+        "year": "2020",
+        "context": "Statuts constitutifs"
+      },
+      {
+        "year": "2019",
+        "context": "Rechercher dans les documents"
+      },
+      {
+        "year": "2024",
+        "context": "RCS de Nanterre"
+      },
+      {
+        "year": "2024",
+        "context": "MODIFICATION"
+      },
+      {
+        "year": "2024",
+        "context": "RCS de Nanterre"
+      },
+      {
+        "year": "2024",
+        "context": "MODIFICATION"
+      },
+      {
+        "year": "2024",
+        "context": "RCS de Nanterre"
+      },
+      {
+        "year": "2024",
+        "context": "MODIFICATION"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "DEFENSE 6, 2 PLACE JEAN MILLIER, 92400 COURBEVOIE"
+        ],
+        [
+          "Activité :",
+          "Activités des sièges sociaux"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2026)"
+        ],
+        [
+          "Création :",
+          "01/09/2019"
+        ],
+        [
+          "Dirigeants :",
+          "TOULOUSE Denis,ROZENBAUM Agathe,BOISSON Antoine,TotalEnergies Treasury,TotalEnergies Finance"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "853 835 239"
+        ],
+        [
+          "SIRET (siège) :",
+          "853 835 239 00015"
+        ],
+        [
+          "Forme juridique :",
+          "GIE, groupement d'intérêt économique"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR54853835239"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de NANTERRE , le 12/09/2019 )"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT"
+        ],
+        [
+          "Numéro RCS :",
+          "853 835 239 R.C.S. Nanterre"
+        ],
+        [
+          "Capital social :",
+          "Inconnu"
+        ]
+      ],
+      "row_count": 8
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Faciliter et développer l'activité de ses membres et à cet effet procéder à des recommandations recherches et services lies en matière de placements et effectuer toutes opérations de placement de la trésorerie...Voir plus"
+        ],
+        [
+          "Code NAF ou APE :",
+          "70.10Z(Activités des sièges sociaux)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités des sièges sociaux ; conseil de gestion"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ]
+      ],
+      "row_count": 4
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "DEFENSE 62 PLACE JEAN MILLIER92400 COURBEVOIE"
+        ]
+      ],
+      "row_count": 5
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de TOTALENERGIES INVESTMENTS\nAucune information financière disponible."
+  },
+  "full_text_length": 12180,
+  "full_text_preview": "Société TOTALENERGIES INVESTMENTS : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nTOTALENERGIES INVESTMENTS\n853 835 239\n·\nActive\nAdresse :\nDEFENSE 6, 2 PLACE JEAN MILLIER, 92400 COURBEVOIE\nActivité :\nActivités des sièges sociaux\nEffectif :\n0 salarié\n(donnée 2026)\nCréation :\n01/09/2019\nDirigeants :\nTOULOUSE Denis\n,\nROZENBAUM Agathe\n,\nBOISSON Antoine\n,\nTotalEnergies Treasury\n,\nTotalEnergies Finance\nSuivre cette entreprise\nVoir les statuts\nInformations juridiques de TOTALENERGIES INVESTMENTS\nSIREN :\n853 835 239\nSIRET (siège) :\n853 835 239 00015\nForme juridique :\nGIE, groupement d'intérêt économique\nNuméro de TVA :\nFR54853835239\nInscription au RCS :\nINSCRIT\n(au greffe de NANTERRE , le 12/09/"
+}

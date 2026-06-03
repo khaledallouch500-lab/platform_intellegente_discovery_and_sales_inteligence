@@ -1,0 +1,60 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\cdiscount_voyages_498137876_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T17:47:51.532301+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/cdiscount-voyages-498137876",
+      "scraped_at": "2026-03-31T17:47:50.857171+00:00",
+      "match_score": 65,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "CDISCOUNT VOYAGES",
+      "siren": "498137876",
+      "siret": "49813787600021",
+      "vat_number": "FR18498137876",
+      "naf_code": null,
+      "legal_form": "SAS, société par actions simplifiée",
+      "capital_raw": "125 000,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "120 AU 126, 120 QUAI DE BACALAN, 33000 BORDEAUX",
+      "code_postal": "33000",
+      "ville": "BORDEAUX",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Activités des voyagistes",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "0 salarié",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [
+      {
+        "nom": "CDISCOUNT",
+        "titre": "Président",
+        "age": null,
+        "naissance": "4240",
+        "is_pdg": false,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "regex_fallback",
+      "annees_disponibles": [],
+      "historique": {},
+      "derniere_annee": null,
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 52.2
+}

@@ -1,0 +1,50 @@
+[
+    {
+        "company_id": null,
+        "company_name": "CLARANET",
+        "website_url": "https://www.claranet.com",
+        "logo_url": null,
+        "linkedin_url": null,
+        "email": null,
+        "phone": null,
+        "address": "11 Rue du Faubourg Poissonnière 75009 Paris Italy Claranet Italia.",
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Cloud",
+            "Cybersecurity",
+            "Connectivity",
+            "Workplace productivity",
+            "Applications",
+            "Data & AI",
+            "workplace solutions"
+        ],
+        "partners": null,
+        "clients": [
+            "Salvation Army Trading Company Ltd (SATCoL)",
+            "Super Bock Group (SBG)",
+            "Kier Group",
+            "Airbus",
+            "Veolia Environnement SA",
+            "pastille nutanix",
+            "pastille fortinet",
+            "pastille veeam",
+            "pastille ibm"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": 0,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "AWS",
+            "Microsoft",
+            "Kubernetes"
+        ]
+    }
+]

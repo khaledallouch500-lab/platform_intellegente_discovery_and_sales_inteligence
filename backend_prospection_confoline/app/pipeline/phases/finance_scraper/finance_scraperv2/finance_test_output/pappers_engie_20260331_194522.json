@@ -1,0 +1,154 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\engie_542107651_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T17:45:22.590642+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/engie-542107651",
+      "scraped_at": "2026-03-31T17:45:20.174608+00:00",
+      "match_score": 60,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "ENGIE",
+      "siren": "542107651",
+      "siret": "54210765114459",
+      "vat_number": "FR13542107651",
+      "naf_code": "2024F",
+      "legal_form": "SA à conseil d'administration (s.a.i.)",
+      "capital_raw": "2 435 285 011,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "67 RUE JULES FERRY, 92250 LA GARENNE-COLOMBES",
+      "code_postal": "92250",
+      "ville": "LA GARENNE-COLOMBES",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Commerce de combustibles gazeux par conduites",
+      "naf_code": "2024F",
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "Entre 2 000 et 4 999 salariés",
+      "min": 999,
+      "max": 999,
+      "label": "ETI"
+    },
+    "dirigeants": [
+      {
+        "nom": "Clamadieu Jean",
+        "titre": "Président du conseil d'administration, Administrateur",
+        "age": 67,
+        "naissance": "06/2018",
+        "is_pdg": true,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "html_table",
+      "annees_disponibles": [
+        "2024",
+        "2023",
+        "2022",
+        "2021"
+      ],
+      "historique": {
+        "2024": {
+          "ca": {
+            "value": 40.8,
+            "unit": "EUR",
+            "raw": "40,8Mds"
+          },
+          "ebitda": {
+            "value": 711000000,
+            "unit": "EUR",
+            "raw": "711M"
+          },
+          "dettes_financieres": {
+            "value": 49.3,
+            "unit": "EUR",
+            "raw": "49,3Mds"
+          },
+          "capitaux_propres": {
+            "value": 29.4,
+            "unit": "EUR",
+            "raw": "29,4Mds"
+          }
+        },
+        "2023": {
+          "ca": {
+            "value": 54.1,
+            "unit": "EUR",
+            "raw": "54,1Mds"
+          },
+          "ebitda": {
+            "value": -495000000,
+            "unit": "EUR",
+            "raw": "-495M"
+          },
+          "dettes_financieres": {
+            "value": 47.1,
+            "unit": "EUR",
+            "raw": "47,1Mds"
+          },
+          "capitaux_propres": {
+            "value": 28.4,
+            "unit": "EUR",
+            "raw": "28,4Mds"
+          }
+        },
+        "2022": {
+          "ca": {
+            "value": 68500,
+            "unit": "EUR",
+            "raw": "68,5K"
+          },
+          "ebitda": {
+            "value": 5.19,
+            "unit": "EUR",
+            "raw": "5,19Mds"
+          },
+          "dettes_financieres": {
+            "value": 92.1,
+            "unit": "EUR",
+            "raw": "92,1Mds"
+          },
+          "capitaux_propres": {
+            "value": 39.3,
+            "unit": "EUR",
+            "raw": "39,3Mds"
+          }
+        },
+        "2021": {
+          "ca": {
+            "value": 36.2,
+            "unit": "EUR",
+            "raw": "36,2Mds"
+          },
+          "ebitda": {
+            "value": -831000000,
+            "unit": "EUR",
+            "raw": "-831M"
+          },
+          "dettes_financieres": {
+            "value": 39.4,
+            "unit": "EUR",
+            "raw": "39,4Mds"
+          },
+          "capitaux_propres": {
+            "value": 31.2,
+            "unit": "EUR",
+            "raw": "31,2Mds"
+          }
+        }
+      },
+      "derniere_annee": "2024",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 58.8
+}

@@ -1,0 +1,97 @@
+{
+    "company_name": "PENNYLANE",
+    "services": [
+        "facturation électronique",
+        "gestion des achats",
+        "trésorerie en temps réel",
+        "comptabilité complète",
+        "compte & carte pro",
+        "facture électronique",
+        "plateforme agréée",
+        "conseils actionnables et opportuns",
+        "saisie",
+        "révision",
+        "déclarations",
+        "gestion interne",
+        "intelligence artificielle",
+        "dépôt de capital",
+        "accompagnement"
+    ],
+    "clients": [
+        "Keobiz",
+        "Dafinity",
+        "Groupe Cofimé",
+        "Impulsa",
+        "Vicompte",
+        "Tree Partners Advisory",
+        "Lecussan",
+        "Ruff et Associés",
+        "Yellodit",
+        "Advanced Conseil",
+        "MR Capital",
+        "Socogec",
+        "Eurofiscalis",
+        "Anexis",
+        "CPA"
+    ],
+    "technologies": [
+        "Pennylane",
+        "Erplain",
+        "Factur-X",
+        "UBL",
+        "CII",
+        "XML"
+    ],
+    "founded_year": null,
+    "company_size": 300,
+    "email": "https://www.tiktok.com/@pennylane.fr",
+    "linkedin_url": "https://www.linkedin.com/company/pennylaneaccounting",
+    "logo_url": "https://www.pennylane.com/_nuxt/logo-white.BdAS5uKh.png",
+    "_source_page": "welcome",
+    "phone": null,
+    "address": null,
+    "country": "France",
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_pennylane_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_pennylane_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_pennylane_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_pennylane_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_pennylane_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_pennylane_com_about.md"
+    ],
+    "region": "Europe",
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.pennylane.com/fr/contact",
+            "text": "Contactez-nous !",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.pennylane.com/fr/carrieres",
+            "text": "On recrute !",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.pennylane.com/fr/expert-comptable",
+            "text": "Cabinet expertise comptable",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.pennylane.com/fr/expert-comptable/temoignages",
+            "text": "Témoignages cabinets",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.pennylane.com/fr/fiches-pratiques/facture-electronique/reforme-facturation-electronique",
+            "text": "Comprendre la facture électronique",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.pennylane.com"
+}

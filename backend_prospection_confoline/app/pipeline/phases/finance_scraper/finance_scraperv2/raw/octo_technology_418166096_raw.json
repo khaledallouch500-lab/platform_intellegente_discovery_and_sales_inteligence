@@ -1,0 +1,1051 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/octo-technology-418166096",
+    "scraped_at": "2026-03-31T16:24:22.042869+00:00",
+    "match_score": 40,
+    "match_detail": "code postal exact (75002) +40",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "OCTO-TECHNOLOGY",
+    "main_bloc_pairs": {
+      "Adresse ": "34 AVENUE DE L'OPERA, 75002 PARIS",
+      "Activité ": "Conseil en systèmes et logiciels informatiques",
+      "Effectif ": "Entre 500 et 999 salariés",
+      "Création ": "01/04/1998",
+      "Dirigeant ": "Roux Olivier"
+    },
+    "siren_raw": "418 166 096",
+    "siret_raw": "418 166 096 00069",
+    "vat_raw": "FR16418166096",
+    "naf_raw": "9500A",
+    "capital_raw": "509 525,30 €",
+    "legal_form_raw": "SASU, société par actions simplifiée unipersonnelle",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Entre 500 et 999 salariés",
+    "adresse_raw": "34 AVENUE DE L'OPERA, 75002 PARIS",
+    "activite_raw": "Conseil en systèmes et logiciels informatiques"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Roux Olivier",
+        "Président",
+        "45 ans - 07/1980",
+        "Depuis le 31/01/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/olivier_roux_1980-07\"> Roux Olivier </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span> 45 ans - 07/1980 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 31/01/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div class"
+    },
+    {
+      "parts_raw": [
+        "KPMG",
+        "Commissaire aux comptes titulaire",
+        "Depuis le 15/06/2017"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"#\"> KPMG </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 15/06/2017 </span></span></li>"
+    },
+    {
+      "parts_raw": [
+        "Cinquin Ludovic",
+        "Ancien président, Membre du directoire",
+        "54 ans - 01/1972",
+        "Du 17/12/2020 au 22/02/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/ludovic_cinquin_1972-01\"> Cinquin Ludovic </a></div><span class=\"qualite\"> Ancien président, Membre du directoire </span><div class=\"age-siren\"><span> 54 ans - 01/1972 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 17/12/2020 au 22/02/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin"
+    },
+    {
+      "parts_raw": [
+        "Simon Jean",
+        "Ancien commissaire aux comptes suppléant",
+        "67 ans - 02/1959",
+        "Du 27/04/2017 au 21/03/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jean_simon_1959-02\"> Simon Jean </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span> 67 ans - 02/1959 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 27/04/2017 au 21/03/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1p"
+    },
+    {
+      "parts_raw": [
+        "MAZARS",
+        "Ancien commissaire aux comptes titulaire",
+        "SIREN :",
+        "784824153",
+        "Du 27/04/2017 au 21/03/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"mazars-784824153\"> MAZARS </a></div><span class=\"qualite\"> Ancien commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"mazars-784824153\">784824153</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 27/04/2017 au 21/03/2022 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; ma"
+    },
+    {
+      "parts_raw": [
+        "Girard Olivier",
+        "Ancien président du conseil de surveillance",
+        "61 ans - 03/1965",
+        "Du 20/02/2019 au 17/12/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/olivier_girard_1965-03\"> Girard Olivier </a></div><span class=\"qualite\"> Ancien président du conseil de surveillance </span><div class=\"age-siren\"><span> 61 ans - 03/1965 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 20/02/2019 au 17/12/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; mar"
+    },
+    {
+      "parts_raw": [
+        "Jouini Sihem",
+        "(Ben Mahmoud)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien membre du conseil de surveillance",
+        "59 ans - 03/1967",
+        "Du 27/04/2017 au 17/12/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/sihem_ben mahmoud_1967-03\"> Jouini Sihem <span class=\"personne-nom-usage\"> (Ben Mahmoud) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien membre du conseil de surveillance </span><div class=\"age-siren\"><span> 59 ans - 03/1967 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 27/04/2017 au 17/12/2020 </span><div cla"
+    },
+    {
+      "parts_raw": [
+        "Campbell Allan",
+        "Ancien membre du conseil de surveillance",
+        "65 ans - 03/1961",
+        "Du 27/04/2017 au 17/12/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/allan_campbell_1961-03\"> Campbell Allan </a></div><span class=\"qualite\"> Ancien membre du conseil de surveillance </span><div class=\"age-siren\"><span> 65 ans - 03/1961 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 27/04/2017 au 17/12/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin"
+    },
+    {
+      "parts_raw": [
+        "Bokobza Jean",
+        "Ancien membre du conseil de surveillance",
+        "64 ans - 04/1961",
+        "Du 27/04/2017 au 17/12/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jean_bokobza_1961-04\"> Bokobza Jean </a></div><span class=\"qualite\"> Ancien membre du conseil de surveillance </span><div class=\"age-siren\"><span> 64 ans - 04/1961 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 27/04/2017 au 17/12/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top"
+    },
+    {
+      "parts_raw": [
+        "Donnay Laurent",
+        "Ancien membre du directoire",
+        "53 ans - 10/1972",
+        "Du 15/09/2017 au 25/10/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/laurent_donnay_1972-10\"> Donnay Laurent </a></div><span class=\"qualite\"> Ancien membre du directoire </span><div class=\"age-siren\"><span> 53 ans - 10/1972 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 15/09/2017 au 25/10/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"><"
+    },
+    {
+      "parts_raw": [
+        "Delorme Pascal",
+        "Ancien membre du directoire",
+        "63 ans - 12/1962",
+        "Du 15/09/2017 au 25/10/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/pascal_delorme_1962-12\"> Delorme Pascal </a></div><span class=\"qualite\"> Ancien membre du directoire </span><div class=\"age-siren\"><span> 63 ans - 12/1962 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 15/09/2017 au 25/10/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"><"
+    },
+    {
+      "parts_raw": [
+        "HISQUIN Francois",
+        "Ancien président du directoire",
+        "61 ans - 01/1965",
+        "Du 27/04/2017 au 15/03/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/francois_hisquin_1965-01\"> HISQUIN Francois </a></div><span class=\"qualite\"> Ancien président du directoire </span><div class=\"age-siren\"><span> 61 ans - 01/1965 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 27/04/2017 au 15/03/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: "
+    },
+    {
+      "parts_raw": [
+        "Nibourel Christian",
+        "Ancien président du conseil de surveillance",
+        "68 ans - 01/1958",
+        "Du 27/04/2017 au 20/02/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/christian_nibourel_1958-01\"> Nibourel Christian </a></div><span class=\"qualite\"> Ancien président du conseil de surveillance </span><div class=\"age-siren\"><span> 68 ans - 01/1958 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 27/04/2017 au 20/02/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: "
+    },
+    {
+      "parts_raw": [
+        "BCRH & ASSOCIES",
+        "Ancien commissaire aux comptes suppléant",
+        "SIREN :",
+        "490092574",
+        "Du 27/04/2017 au 27/06/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"bcrh-associes-490092574\"> BCRH &amp; ASSOCIES </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"bcrh-associes-490092574\">490092574</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 27/04/2017 au 27/06/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" s"
+    },
+    {
+      "parts_raw": [
+        "Plantin Jean",
+        "Ancien commissaire aux comptes titulaire",
+        "67 ans - 01/1959",
+        "Du 27/04/2017 au 15/09/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jean_plantin_1959-01\"> Plantin Jean </a></div><span class=\"qualite\"> Ancien commissaire aux comptes titulaire </span><div class=\"age-siren\"><span> 67 ans - 01/1959 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 27/04/2017 au 15/09/2017 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top"
+    },
+    {
+      "parts_raw": [
+        "Degonse Gérard",
+        "Ancien autre",
+        "78 ans - 07/1947",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/gerard_degonse_1947-07\"> Degonse Gérard </a></div><span class=\"qualite\"> Ancien autre </span><div class=\"age-siren\"><span> 78 ans - 07/1947 </span></div></span><span class=\"dirigeant-right\"><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div class=\"el-overlay\" style=\"z-index: 2036"
+    },
+    {
+      "parts_raw": [
+        "APPALOOSA TECHNOLOGY",
+        "Président",
+        "SIREN :",
+        "801364258",
+        "Depuis le 10/03/2014",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"appaloosa-technology-801364258\" rel=\"nofollow\" title=\"APPALOOSA TECHNOLOGY\"> APPALOOSA TECHNOLOGY </a></div><span class=\"qualite\">Président</span><div class=\"age-siren\"><span>SIREN : <a href=\"appaloosa-technology-801364258\">801364258</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 10/03/2014 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"fa"
+    },
+    {
+      "parts_raw": [
+        "ELCURATOR",
+        "Président",
+        "SIREN :",
+        "809501679",
+        "Depuis le 23/01/2015",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"elcurator-809501679\" rel=\"nofollow\" title=\"ELCURATOR\"> ELCURATOR </a></div><span class=\"qualite\">Président</span><div class=\"age-siren\"><span>SIREN : <a href=\"elcurator-809501679\">809501679</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 23/01/2015 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n115M",
+      "CA (%)\n-8,6",
+      "CA)\n35,5",
+      "CA)\n70,3",
+      "CA)\n-34,8",
+      "CA (j)\n0",
+      "CA (%)\n6,8",
+      "CA (%)\n73,6"
+    ],
+    "resultat_lines": [
+      "Résultat net\nEffectif",
+      "Résultat net (€)\n6,96M",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n10,4M",
+      "EBITDA (%)\n9",
+      "EBITDA)\n0",
+      "EBITDA - EBE (€)\n4,42M",
+      "EBITDA (%)\n9,4",
+      "EBITDA)\n-1,9"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n52M",
+      "fonds propres (%)\n13,4",
+      "Fonds propres (€)\n17,2M",
+      "fonds propres (%)\n0"
+    ],
+    "dettes_lines": [
+      "endettement (Gearing)\n0",
+      "endettement (Gearing)\n-0,5"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "OCTO-TECHNOLOGY"
+      },
+      {
+        "year": "2022",
+        "context": "Création :"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2016",
+        "context": "Nom commercial :"
+      },
+      {
+        "year": "2022",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2023",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2005",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2016",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2002",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2005",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2002",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2025",
+        "context": "2024"
+      },
+      {
+        "year": "2023",
+        "context": "2022"
+      },
+      {
+        "year": "2025",
+        "context": "2024"
+      },
+      {
+        "year": "2023",
+        "context": "2022"
+      },
+      {
+        "year": "2025",
+        "context": "2024"
+      },
+      {
+        "year": "2023",
+        "context": "2022"
+      },
+      {
+        "year": "2025",
+        "context": "2024"
+      },
+      {
+        "year": "2023",
+        "context": "2022"
+      },
+      {
+        "year": "2025",
+        "context": "2024"
+      },
+      {
+        "year": "2023",
+        "context": "2022"
+      },
+      {
+        "year": "2025",
+        "context": "2024"
+      },
+      {
+        "year": "2023",
+        "context": "2022"
+      },
+      {
+        "year": "2025",
+        "context": "2024"
+      },
+      {
+        "year": "2023",
+        "context": "2022"
+      },
+      {
+        "year": "2016",
+        "context": "Chiffre d'affaires (€)"
+      },
+      {
+        "year": "2016",
+        "context": "Taux de croissance du CA (%)"
+      },
+      {
+        "year": "2016",
+        "context": "BFR (€)"
+      },
+      {
+        "year": "2016",
+        "context": "Capacité d'autofinancement / CA (%)"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "34 AVENUE DE L'OPERA, 75002 PARIS"
+        ],
+        [
+          "Activité :",
+          "Conseil en systèmes et logiciels informatiques"
+        ],
+        [
+          "Effectif :",
+          "Entre 500 et 999 salariés(donnée 2022)"
+        ],
+        [
+          "Création :",
+          "01/04/1998"
+        ],
+        [
+          "Dirigeant :",
+          "Roux Olivier"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "418 166 096"
+        ],
+        [
+          "SIRET (siège) :",
+          "418 166 096 00069"
+        ],
+        [
+          "Numéro LEI :",
+          "969500A6THD2TUJXPA22"
+        ],
+        [
+          "Forme juridique :",
+          "SASU, société par actions simplifiée unipersonnelle"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR16418166096"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de PARIS , le 27/03/1998 )"
+        ],
+        [
+          "",
+          "Voir 1 observation du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 27/03/1998)"
+        ],
+        [
+          "Numéro RCS :",
+          "418 166 096 R.C.S. Paris"
+        ],
+        [
+          "Capital social :",
+          "509 525,30 €"
+        ]
+      ],
+      "row_count": 10
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "La conception le développement et la mise en oeuvre d'information et d'applications par le conseil et la mise en oeuvre innovante d'expertises technologiques et méthodologiques , la conception le développement...Voir plus"
+        ],
+        [
+          "Code NAF ou APE :",
+          "62.02A(Conseil en systèmes et logiciels informatiques)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Programmation, conseil et autres activités informatiques"
+        ],
+        [
+          "Formes d'exercice :",
+          "Commerciale, Libérale non réglementée"
+        ],
+        [
+          "Convention collective :",
+          "Bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/08/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2025",
+          "2024",
+          "2023",
+          "2022"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "115M",
+          "126M",
+          "146M",
+          "152M"
+        ],
+        [
+          "Marge brute (€)",
+          "115M",
+          "126M",
+          "146M",
+          "152M"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "10,4M",
+          "13,1M",
+          "15,7M",
+          "18,2M"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "9,56M",
+          "12,3M",
+          "14,6M",
+          "17,1M"
+        ],
+        [
+          "Résultat net (€)",
+          "6,96M",
+          "10,4M",
+          "10,6M",
+          "11,8M"
+        ],
+        [
+          "Croissance",
+          "2025",
+          "2024",
+          "2023",
+          "2022"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "-8,6",
+          "-13,6",
+          "-4",
+          "18,7"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "100",
+          "100",
+          "100",
+          "100"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "9",
+          "10,4",
+          "10,7",
+          "12"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "8,3",
+          "9,7",
+          "10",
+          "11,2"
+        ],
+        [
+          "Gestion BFR",
+          "2025",
+          "2024",
+          "2023",
+          "2022"
+        ],
+        [
+          "BFR (€)",
+          "11,2M",
+          "9,97M",
+          "3,23M",
+          "-9,7M"
+        ],
+        [
+          "BFR exploitation (€)",
+          "22,2M",
+          "21,3M",
+          "24M",
+          "40M"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-11M",
+          "-11,3M",
+          "-20,8M",
+          "-49,8M"
+        ],
+        [
+          "BFR (j de CA)",
+          "35,5",
+          "28,8",
+          "8,1",
+          "-23,3"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "70,3",
+          "61,5",
+          "60",
+          "96"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-34,8",
+          "-32,7",
+          "-51,9",
+          "-119"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "77,4",
+          "71,8",
+          "74,5",
+          "115"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "26,7",
+          "42,1",
+          "54,2",
+          "57,3"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Autonomie financière",
+          "2025",
+          "2024",
+          "2023",
+          "2022"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "7,82M",
+          "11,1M",
+          "11,7M",
+          "10M"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "6,8",
+          "8,8",
+          "8",
+          "6,6"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "11,3M",
+          "10,5M",
+          "3,74M",
+          "-8,24M"
+        ],
+        [
+          "Couverture du BFR",
+          "1",
+          "1,1",
+          "1,2",
+          "0,8"
+        ],
+        [
+          "Trésorerie (€)",
+          "56,1K",
+          "511K",
+          "514K",
+          "1,47M"
+        ],
+        [
+          "Capacité de remboursement",
+          "0",
+          "0",
+          "0",
+          "-0,1"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Autonomie financière (%)",
+          "66,7",
+          "62,8",
+          "54,5",
+          "36,1"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "0",
+          "0",
+          "0",
+          "-0,1"
+        ],
+        [
+          "Solvabilité",
+          "2025",
+          "2024",
+          "2023",
+          "2022"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "25,7M",
+          "",
+          "38,1M",
+          "60,9M"
+        ],
+        [
+          "Liquidité générale",
+          "1,4",
+          "",
+          "1,1",
+          "0,9"
+        ],
+        [
+          "Couverture des dettes",
+          "-729",
+          "-79,4",
+          "-81,6",
+          "-29,5"
+        ],
+        [
+          "Fonds propres (€)",
+          "52M",
+          "51M",
+          "45,7M",
+          "35M"
+        ],
+        [
+          "Rentabilité",
+          "2025",
+          "2024",
+          "2023",
+          "2022"
+        ],
+        [
+          "Marge nette (%)",
+          "6",
+          "8,2",
+          "7,3",
+          "7,7"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "13,4",
+          "20,3",
+          "23,3",
+          "33,6"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "8,9",
+          "12,7",
+          "12,7",
+          "12,1"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "84,9M",
+          "95,2M",
+          "107M",
+          "102M"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "73,6",
+          "75,4",
+          "73,2",
+          "67,1"
+        ],
+        [
+          "Structure d'activité",
+          "2025",
+          "2024",
+          "2023",
+          "2022"
+        ],
+        [
+          "Effectif",
+          "726",
+          "",
+          "923",
+          ""
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "72,6M",
+          "80M",
+          "88,9M",
+          "81,3M"
+        ],
+        [
+          "Salaires / CA (%)",
+          "62,9",
+          "63,4",
+          "60,8",
+          "53,4"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "1,82M",
+          "2,06M",
+          "2,47M",
+          "2,61M"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "row_count": 48
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Performance",
+          "2016"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "47,3M"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "4,42M"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "4,42M"
+        ],
+        [
+          "Croissance",
+          "2016"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "23"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "0"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "9,4"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "9,4"
+        ],
+        [
+          "Gestion BFR",
+          "2016"
+        ],
+        [
+          "BFR (€)",
+          "-14M"
+        ],
+        [
+          "BFR exploitation (€)",
+          "-2,67M"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-11,3M"
+        ],
+        [
+          "BFR (j de CA)",
+          "-108"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "-20,6"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-87,3"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "0"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "0"
+        ],
+        [
+          "Autonomie financière",
+          "2016"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "0"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "12,9M"
+        ],
+        [
+          "Couverture du BFR",
+          "-0,9"
+        ],
+        [
+          "Trésorerie (€)",
+          "8,32M"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "-0,5"
+        ],
+        [
+          "Autonomie financière (%)",
+          "49,4"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "-1,9"
+        ],
+        [
+          "Solvabilité",
+          "2016"
+        ],
+        [
+          "Couverture des dettes",
+          "-0,6"
+        ],
+        [
+          "Fonds propres (€)",
+          "17,2M"
+        ],
+        [
+          "Rentabilité",
+          "2016"
+        ],
+        [
+          "Marge nette (%)",
+          "0"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "0"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "0"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "47,3M"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "100"
+        ],
+        [
+          "Structure d'activité",
+          "2016"
+        ],
+        [
+          "Salaires / CA (%)",
+          "0"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "-1,23M"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "0"
+        ]
+      ],
+      "row_count": 39
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Sites internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "34 AVENUE DE L'OPERA75002 PARIS"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 6,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Formalités juridiques",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Commissaire aux comptes",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2025\n2024\n2023\n2022\nChiffre d'affaires (€)\n115M\n126M\n146M\n152M\nMarge brute (€)\n115M\n126M\n146M\n152M\nEBITDA - EBE (€)\n10,4M\n13,1M\n15,7M\n18,2M\nRésultat d'exploitation (€)\n9,56M\n12,3M\n14,6M\n17,1M\nRésultat net (€)\n6,96M\n10,4M\n10,6M\n11,8M\nCroissance\n2025\n2024\n2023\n2022\nTaux de croissance du CA (%)\n-8,6\n-13,6\n-4\n18,7\nTaux de marge brute (%)\n100\n100\n100\n100\nTaux de marge d'EBITDA (%)\n9\n10,4\n10,7\n12\nTaux de marge opérationnelle (%)\n8,3\n9,7\n10\n11,2\nGestion BFR\n2025\n2024\n2023\n2022\nBFR (€)\n11,2M\n9,97M\n3,23M\n-9,7M\nBFR exploitation (€)\n22,2M\n21,3M\n24M\n40M\nBFR hors exploitation (€)\n-11M\n-11,3M\n-20,8M\n-49,8M\nBFR (j de CA)\n35,5\n28,8\n8,1\n-23,3\nBFR exploitation (j de CA)\n70,3\n61,5\n60\n96\nBFR hors exploitation (j de CA)\n-34,8\n-32,7\n-51,9\n-119\nDélai de paiement clients (j)\n77,4\n71,8\n74,5\n115\nDélai de paiement fournisseurs (j)\n26,7\n42,1\n54,2\n57,3\nRatio des stocks / CA (j)\n0\n0\n0\n0\nAutonomie financière\n2025\n2024\n2023\n2022\nCapacité d'autofinancement (€)\n7,82M\n11,1M\n11,7M\n10M\nCapacité d'autofinancement / CA (%)\n6,8\n8,8\n8\n6,6\nFonds de roulement net global (€)\n11,3M\n10,5M\n3,74M\n-8,24M\nCouverture du BFR\n1\n1,1\n1,2\n0,8\nTrésorerie (€)\n56,1K\n511K\n514K\n1,47M\nCapacité de remboursement\n0\n0\n0\n-0,1\nRatio d'endettement (Gearing)\n0\n0\n0\n0\nAutonomie financière (%)\n66,7\n62,8\n54,5\n36,1\nTaux de levier (DFN/EBITDA)\n0\n0\n0\n-0,1\nSolvabilité\n2025\n2024\n2023\n2022\nÉtat des dettes à 1 an au plus (€)\n25,7M\n38,1M\n60,9M\nLiquidité générale\n1,4\n1,1\n0,9\nCouverture des dettes\n-729\n-79,4\n-81,6\n-29,5\nFonds propres (€)\n52M\n51M\n45,7M\n35M\nRentabilité\n2025\n2024\n2023\n2022\nMarge nette (%)\n6\n8,2\n7,3\n7,7\nRentabilité sur fonds propres (%)\n13,4\n20,3\n23,3\n33,6\nRentabilité économique (%)\n8,9\n12,7\n12,7\n12,1\nValeur ajoutée (€)\n84,9M\n95,2M\n107M\n102M\nValeur ajoutée / CA (%)\n73,6\n75,4\n73,2\n67,1\nStructure d'activité\n2025\n2024\n2023\n2022\nEffectif\n726\n923\nSalaires et charges sociales (€)\n72,6M\n80M\n88,9M\n81,3M\nSalaires / CA (%)\n62,9\n63,4\n60,8\n53,4\nImpôts et taxes (€)\n1,82M\n2,06M\n2,47M\n2,61M\nChiffre d'affaires à l'export (€)\n0\n0\n0\n0\nPerformance\n2016\nChiffre d'affaires (€)\n47,3M\nEBITDA - EBE (€)\n4,42M\nRésultat d'exploitation (€)\n4,42M\nCroissance\n2016\nTaux de croissance du CA (%)\n23\nTaux de marge brute (%)\n0\nTaux de marge d'EBITDA (%)\n9,4\nTaux de marge opérationnelle (%)\n9,4\nGestion BFR\n2016\nBFR (€)\n-14M\nBFR exploitation (€)\n-2,67M\nBFR hors exploitation (€)\n-11,3M\nBFR (j de CA)\n-108\nBFR exploitation (j de CA)\n-20,6\nBFR hors exploitation (j de CA)\n-87,3\nDélai de paiement clients (j)\n0\nRatio des stocks / CA (j)\n0\nAutonomie financière\n2016\nCapacité d'autofinancement / CA (%)\n0\nFonds de roulement net global (€)\n12,9M\nCouverture du BFR\n-0,9\nTrésorerie (€)\n8,32M\nRatio d'endettement (Gearing)\n-0,5\nAutonomie financière (%)\n49,4\nTaux de levier (DFN/EBITDA)\n-1,9\nSolvabilité\n2016\nCouverture des dettes\n-0,6\nFonds propres (€)\n17,2M\nRentabilité\n2016\nMarge nette (%)\n0\nRentabilité sur fonds propres (%)\n0\nRentabilité économique (%)\n0\nValeur ajoutée (€)\n47,3M\nValeur ajoutée / CA (%)\n100\nStructure d'activité\n2016\nSalaires / CA (%)\n0\nImpôts et taxes (€)\n-1,23M\nChiffre d'affaires à l'export (€)\n0\nComptes sociaux\nComptes consolidés"
+    ],
+    "id_finances": "Finances de OCTO-TECHNOLOGY\nChiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2025\n2024\n2023\n2022\nChiffre d'affaires (€)\n115M\n126M\n146M\n152M\nMarge brute (€)\n115M\n126M\n146M\n152M\nEBITDA - EBE (€)\n10,4M\n13,1M\n15,7M\n18,2M\nRésultat d'exploitation (€)\n9,56M\n12,3M\n14,6M\n17,1M\nRésultat net (€)\n6,96M\n10,4M\n10,6M\n11,8M\nCroissance\n2025\n2024\n2023\n2022\nTaux de croissance du CA (%)\n-8,6\n-13,6\n-4\n18,7\nTaux de marge brute (%)\n100\n100\n100\n100\nTaux de marge d'EBITDA (%)\n9\n10,4\n10,7\n12\nTaux de marge opérationnelle (%)\n8,3\n9,7\n10\n11,2\nGestion BFR\n2025\n2024\n2023\n2022\nBFR (€)\n11,2M\n9,97M\n3,23M\n-9,7M\nBFR exploitation (€)\n22,2M\n21,3M\n24M\n40M\nBFR hors exploitation (€)\n-11M\n-11,3M\n-20,8M\n-49,8M\nBFR (j de CA)\n35,5\n28,8\n8,1\n-23,3\nBFR exploitation (j de CA)\n70,3\n61,5\n60\n96\nBFR hors exploitation (j de CA)\n-34,8\n-32,7\n-51,9\n-119\nDélai de paiement clients (j)\n77,4\n71,8\n74,5\n115\nDélai de paiement fournisseurs (j)\n26,7\n42,1\n54,2\n57,3\nRatio des stocks / CA (j)\n0\n0\n0\n0\nAutonomie financière\n2025\n2024\n2023\n2022\nCapacité d'autofinancement (€)\n7,82M\n11,1M\n11,7M\n10M\nCapacité d'autofinancement / CA (%)\n6,8\n8,8\n8\n6,6\nFonds de roulement net global (€)\n11,3M\n10,5M\n3,74M\n-8,24M\nCouverture du BFR\n1\n1,1\n1,2\n0,8\nTrésorerie (€)\n56,1K\n511K\n514K\n1,47M\nCapacité de remboursement\n0\n0\n0\n-0,1\nRatio d'endettement (Gearing)\n0\n0\n0\n0\nAutonomie financière (%)\n66,7\n62,8\n54,5\n36,1\nTaux de levier (DFN/EBITDA)\n0\n0\n0\n-0,1\nSolvabilité\n2025\n2024\n2023\n2022\nÉtat des dettes à 1 an au plus (€)\n25,7M\n38,1M\n60,9M\nLiquidité générale\n1,4\n1,1\n0,9\nCouverture des dettes\n-729\n-79,4\n-81,6\n-29,5\nFonds propres (€)\n52M\n51M\n45,7M\n35M\nRentabilité\n2025\n2024\n2023\n2022\nMarge nette (%)\n6\n8,2\n7,3\n7,7\nRentabilité sur fonds propres (%)\n13,4\n20,3\n23,3\n33,6\nRentabilité économique (%)\n8,9\n12,7\n12,7\n12,1\nValeur ajoutée (€)\n84,9M\n95,2M\n107M\n102M\nValeur ajoutée / CA (%)\n73,6\n75,4\n73,2\n67,1\nStructure d'activité\n2025\n2024\n2023\n2022\nEffectif\n726\n923\nSalaires et charges sociales (€)\n72,6M\n80M\n88,9M\n81,3M\nSalaires / CA (%)\n62,9\n63,4\n60,8\n53,4\nImpôts et taxes (€)\n1,82M\n2,06M\n2,47M\n2,61M\nChiffre d'affaires à l'export (€)\n0\n0\n0\n0\nPerformance\n2016\nChiffre d'affaires (€)\n47,3M\nEBITDA - EBE (€)\n4,42M\nRésultat d'exploitation (€)\n4,42M\nCroissance\n2016\nTaux de croissance du CA (%)\n23\nTaux de marge brute (%)\n0\nTaux de marge d'EBITDA (%)\n9,4\nTaux de marge opérationnelle (%)\n9,4\nGestion BFR\n2016\nBFR (€)\n-14M\nBFR exploitation (€)\n-2,67M\nBFR hors exploitation (€)\n-11,3M\nBFR (j de CA)\n-108\nBFR exploitation (j de CA)\n-20,6\nBFR hors exploitation (j de CA)\n-87,3\nDélai de paiement clients (j)\n0\nRatio des stocks / CA (j)\n0\nAutonomie financière\n2016\nCapacité d'autofinancement / CA (%)\n0\nFonds de roulement net global (€)\n12,9M\nCouverture du BFR\n-0,9\nTrésorerie (€)\n8,32M\nRatio d'endettement (Gearing)\n-0,5\nAutonomie financière (%)\n49,4\nTaux de levier (DFN/EBITDA)\n-1,9\nSolvabilité\n2016\nCouverture des dettes\n-0,6\nFonds propres (€)\n17,2M\nRentabilité\n2016\nMarge nette (%)\n0\nRentabilité sur fonds propres (%)\n0\nRentabilité économique (%)\n0\nValeur ajoutée (€)\n47,3M\nValeur ajoutée / CA (%)\n100\nStructure d'activité\n2016\nSalaires / CA (%)\n0\nImpôts et taxes (€)\n-1,23M\nChiffre d'affaires à l'export (€)\n0\nComptes sociaux\nComptes consolidés"
+  },
+  "full_text_length": 93815,
+  "full_text_preview": "Société OCTO-TECHNOLOGY : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nOCTO-TECHNOLOGY\n418 166 096\n·\nActive\nCotée en bourse\nAdresse :\n34 AVENUE DE L'OPERA, 75002 PARIS\nActivité :\nConseil en systèmes et logiciels informatiques\nEffectif :\nEntre 500 et 999 salariés\n(donnée 2022)\nCréation :\n01/04/1998\nDirigeant :\nRoux Olivier\nSuivre cette entreprise\nVoir les statuts\nVoir les comptes\nSolvabilité\nInformations juridiques de OCTO-TECHNOLOGY\nSIREN :\n418 166 096\nSIRET (siège) :\n418 166 096 00069\nNuméro LEI :\n969500A6THD2TUJXPA22\nForme juridique :\nSASU, société par actions simplifiée unipersonnelle\nNuméro de TVA :\nFR16418166096\nInscription au RCS :\nINSCRIT\n(au greffe de PARIS , le 27/03/1998 )\nVoi"
+}

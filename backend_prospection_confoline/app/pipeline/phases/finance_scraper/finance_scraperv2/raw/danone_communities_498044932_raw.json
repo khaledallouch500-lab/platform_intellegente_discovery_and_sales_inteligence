@@ -1,0 +1,661 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/danone-communities-498044932",
+    "scraped_at": "2026-03-31T17:24:35.506153+00:00",
+    "match_score": 45,
+    "match_detail": "nom partiel +25 | ville commune +20",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "DANONE. COMMUNITIES",
+    "main_bloc_pairs": {
+      "Adresse ": "91-93, 91 BOULEVARD PASTEUR, 75015 PARIS",
+      "Activité ": "Gestion de fonds",
+      "Effectif ": "0 salarié",
+      "Création ": "04/05/2007",
+      "Dirigeants ": "Sacchi Laurent"
+    },
+    "siren_raw": "498 044 932",
+    "siret_raw": "498 044 932 00024",
+    "vat_raw": "FR61498044932",
+    "capital_raw": "16 000 000,00 €",
+    "legal_form_raw": "Fonds à forme sociétale à conseil d'administration",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "91-93, 91 BOULEVARD PASTEUR, 75015 PARIS",
+    "activite_raw": "Gestion de fonds"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Sacchi Laurent",
+        "Président du conseil d'administration, Administrateur",
+        "61 ans - 06/1964",
+        "Depuis le 09/08/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/laurent_sacchi_1964-06\"> Sacchi Laurent </a></div><span class=\"qualite\"> Président du conseil d'administration, Administrateur </span><div class=\"age-siren\"><span> 61 ans - 06/1964 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 09/08/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-"
+    },
+    {
+      "parts_raw": [
+        "Bourdais Matthias",
+        "Directeur général",
+        "43 ans - 05/1982",
+        "Depuis le 21/10/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/matthias_bourdais_1982-05\"> Bourdais Matthias </a></div><span class=\"qualite\"> Directeur général </span><div class=\"age-siren\"><span> 43 ans - 05/1982 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 21/10/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</s"
+    },
+    {
+      "parts_raw": [
+        "Mazon Valérie",
+        "Autre",
+        "61 ans - 02/1965",
+        "Depuis le 09/03/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/valerie_mazon_1965-02\"> Mazon Valérie </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span> 61 ans - 02/1965 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 09/03/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div class=\""
+    },
+    {
+      "parts_raw": [
+        "DELOITTE & ASSOCIES",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "572028041",
+        "Depuis le 07/02/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"deloitte-associes-572028041\"> DELOITTE &amp; ASSOCIES </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"deloitte-associes-572028041\">572028041</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 07/02/2019 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"mar"
+    },
+    {
+      "parts_raw": [
+        "DANONE",
+        "Administrateur",
+        "SIREN :",
+        "552032534",
+        "Depuis le 08/02/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"danone-552032534\"> DANONE </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span>SIREN : <a href=\"danone-552032534\">552032534</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 08/02/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span><"
+    },
+    {
+      "parts_raw": [
+        "Bernard De Saint Affrique Antoine",
+        "Ancien autre",
+        "61 ans - 12/1964",
+        "Du 21/11/2022 au 30/10/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/antoine_bernard de saint affrique_1964-12\"> Bernard De Saint Affrique Antoine </a></div><span class=\"qualite\"> Ancien autre </span><div class=\"age-siren\"><span> 61 ans - 12/1964 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 21/11/2022 au 30/10/2025 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7"
+    },
+    {
+      "parts_raw": [
+        "Yunus Muhammad",
+        "Ancien administrateur",
+        "85 ans - 06/1940",
+        "1 alerte detectée",
+        "Du 16/02/2017 au 30/10/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/muhammad_yunus_1940-06\"> Yunus Muhammad </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 85 ans - 06/1940 </span></div><span><span data-v-41ca5c38=\"\" plain=\"\"> 1 alerte detectée </span><div class=\"el-overlay\" style=\"z-index: 2020; display: none;\"><div aria-describedby=\"el-id-6427-45\" aria-labelledby=\"el-id-6427-44\" aria-modal=\"true\" class=\"el-overlay-dialog\" r"
+    },
+    {
+      "parts_raw": [
+        "De Sousa Fabrice",
+        "Ancien directeur général",
+        "47 ans - 04/1978",
+        "Du 03/06/2020 au 21/11/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/fabrice_de sousa_1978-04\"> De Sousa Fabrice </a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"><span> 47 ans - 04/1978 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 03/06/2020 au 21/11/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\">"
+    },
+    {
+      "parts_raw": [
+        "FABER Emmanuel",
+        "Ancien président du conseil d'administration",
+        "62 ans - 01/1964",
+        "Du 05/09/2018 au 09/06/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/emmanuel_faber_1964-01\"> FABER Emmanuel </a></div><span class=\"qualite\"> Ancien président du conseil d'administration </span><div class=\"age-siren\"><span> 62 ans - 01/1964 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 05/09/2018 au 09/06/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; ma"
+    },
+    {
+      "parts_raw": [
+        "GALVEZ RUIZ Bertha",
+        "Ancien administrateur",
+        "63 ans - 02/1963",
+        "1 alerte detectée",
+        "Du 16/02/2017 au 09/06/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/bertha_galvez ruiz_1963-02\"> GALVEZ RUIZ Bertha </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 63 ans - 02/1963 </span></div><span><span data-v-41ca5c38=\"\" plain=\"\"> 1 alerte detectée </span><div class=\"el-overlay\" style=\"z-index: 2027; display: none;\"><div aria-describedby=\"el-id-6427-59\" aria-labelledby=\"el-id-6427-58\" aria-modal=\"true\" class=\"el-overlay-d"
+    },
+    {
+      "parts_raw": [
+        "Bazina Corinne",
+        "Ancien directeur général délégué",
+        "55 ans - 03/1971",
+        "Du 15/06/2021 au 20/04/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/corinne_bazina_1971-03\"> Bazina Corinne </a></div><span class=\"qualite\"> Ancien directeur général délégué </span><div class=\"age-siren\"><span> 55 ans - 03/1971 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 15/06/2021 au 20/04/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1p"
+    },
+    {
+      "parts_raw": [
+        "MARCHANT Emmanuel",
+        "Ancien directeur général délégué",
+        "57 ans - 02/1969",
+        "Du 16/02/2017 au 15/06/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/emmanuel_marchant_1969-02\"> MARCHANT Emmanuel </a></div><span class=\"qualite\"> Ancien directeur général délégué </span><div class=\"age-siren\"><span> 57 ans - 02/1969 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 16/02/2017 au 15/06/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-t"
+    },
+    {
+      "parts_raw": [
+        "NOWAK-PRZYGODZKA Maria",
+        "Ancien administrateur",
+        "91 ans - 03/1935",
+        "Du 16/02/2017 au 08/06/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/maria_nowak-przygodzka_1935-03\"> NOWAK-PRZYGODZKA Maria </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 91 ans - 03/1935 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 16/02/2017 au 08/06/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-to"
+    },
+    {
+      "parts_raw": [
+        "Rigouzzo Luc",
+        "Ancien administrateur",
+        "62 ans - 06/1963",
+        "Du 16/02/2017 au 14/01/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/luc_rigouzzo_1963-06\"> Rigouzzo Luc </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 62 ans - 06/1963 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 16/02/2017 au 14/01/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>S"
+    },
+    {
+      "parts_raw": [
+        "Azzouz Mathieu",
+        "Ancien directeur général",
+        "47 ans - 04/1978",
+        "Du 16/02/2017 au 03/06/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/mathieu_azzouz_1978-04\"> Azzouz Mathieu </a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"><span> 47 ans - 04/1978 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 16/02/2017 au 03/06/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i>"
+    },
+    {
+      "parts_raw": [
+        "MAZARS & GUERARD",
+        "Ancien commissaire aux comptes titulaire",
+        "SIREN :",
+        "784824153",
+        "Du 16/02/2017 au 11/09/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"mazars-guerard-784824153\"> MAZARS &amp; GUERARD </a></div><span class=\"qualite\"> Ancien commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"mazars-guerard-784824153\">784824153</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 16/02/2017 au 11/09/2019 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell"
+    },
+    {
+      "parts_raw": [
+        "RANGEON Jean",
+        "Ancien commissaire aux comptes suppléant",
+        "78 ans - 09/1947",
+        "Du 16/02/2017 au 11/09/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jean_rangeon_1947-09\"> RANGEON Jean </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span> 78 ans - 09/1947 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 16/02/2017 au 11/09/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top"
+    },
+    {
+      "parts_raw": [
+        "Terisse Pierre",
+        "Ancien administrateur",
+        "59 ans - 04/1966",
+        "Du 07/11/2017 au 05/09/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/pierre_terisse_1966-04\"> Terisse Pierre </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 59 ans - 04/1966 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 07/11/2017 au 05/09/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><sp"
+    },
+    {
+      "parts_raw": [
+        "RIBOUD Franck",
+        "Ancien président du conseil d'administration",
+        "70 ans - 11/1955",
+        "Du 16/02/2017 au 05/09/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/franck_riboud_1955-11\"> RIBOUD Franck </a></div><span class=\"qualite\"> Ancien président du conseil d'administration </span><div class=\"age-siren\"><span> 70 ans - 11/1955 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 16/02/2017 au 05/09/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; marg"
+    },
+    {
+      "parts_raw": [
+        "Davis Lorna",
+        "Ancien administrateur",
+        "66 ans - 11/1959",
+        "Du 16/02/2017 au 07/11/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/lorna_davis_1959-11\"> Davis Lorna </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 66 ans - 11/1959 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 16/02/2017 au 07/11/2017 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Sui"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\nMarge brute (€)",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "Résultat net\nPerformance",
+      "Résultat net (€)\n-213K",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n0"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n92M",
+      "fonds propres (%)\n-0,3"
+    ],
+    "dettes_lines": [
+      "endettement (Gearing)\n0"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "DANONE. COMMUNITIES"
+      },
+      {
+        "year": "2026",
+        "context": "Création :"
+      },
+      {
+        "year": "2007",
+        "context": "Dirigeants :"
+      },
+      {
+        "year": "2007",
+        "context": "Voir 1 observation du greffe"
+      },
+      {
+        "year": "2007",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2021",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2007",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2021",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2023",
+        "context": "2020"
+      },
+      {
+        "year": "2019",
+        "context": "2018"
+      },
+      {
+        "year": "2023",
+        "context": "2020"
+      },
+      {
+        "year": "2019",
+        "context": "2018"
+      },
+      {
+        "year": "2023",
+        "context": "2020"
+      },
+      {
+        "year": "2019",
+        "context": "2018"
+      },
+      {
+        "year": "2023",
+        "context": "2020"
+      },
+      {
+        "year": "2019",
+        "context": "2018"
+      },
+      {
+        "year": "2023",
+        "context": "2020"
+      },
+      {
+        "year": "2019",
+        "context": "2018"
+      },
+      {
+        "year": "2024",
+        "context": "Suivre"
+      },
+      {
+        "year": "2022",
+        "context": "Suivre"
+      },
+      {
+        "year": "2022",
+        "context": "Suivre"
+      },
+      {
+        "year": "2028",
+        "context": "Depuis le 07/02/2019"
+      },
+      {
+        "year": "2032",
+        "context": "Depuis le 08/02/2018"
+      },
+      {
+        "year": "2022",
+        "context": "Suivre"
+      },
+      {
+        "year": "2017",
+        "context": "Suivre"
+      },
+      {
+        "year": "2020",
+        "context": "Suivre"
+      },
+      {
+        "year": "2018",
+        "context": "Suivre"
+      },
+      {
+        "year": "2017",
+        "context": "Suivre"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "91-93, 91 BOULEVARD PASTEUR, 75015 PARIS"
+        ],
+        [
+          "Activité :",
+          "Gestion de fonds"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2026)"
+        ],
+        [
+          "Création :",
+          "04/05/2007"
+        ],
+        [
+          "Dirigeants :",
+          "Sacchi Laurent,Bourdais Matthias,Mazon Valérie,DANONE"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "498 044 932"
+        ],
+        [
+          "SIRET (siège) :",
+          "498 044 932 00024"
+        ],
+        [
+          "Forme juridique :",
+          "Fonds à forme sociétale à conseil d'administration"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR61498044932"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de PARIS , le 25/05/2007 )"
+        ],
+        [
+          "",
+          "Voir 1 observation du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 25/05/2007)"
+        ],
+        [
+          "Numéro RCS :",
+          "498 044 932 R.C.S. Paris"
+        ],
+        [
+          "Capital social :",
+          "16 000 000,00 €"
+        ]
+      ],
+      "row_count": 9
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Constitution et gestion d'un portefeuille d'instruments financiers et de dépôts."
+        ],
+        [
+          "Code NAF ou APE :",
+          "66.30Z(Gestion de fonds)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités auxiliaires de services financiers et d'assurance"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que DANONE. COMMUNITIES applique soit différente.:",
+          "Établissements financiers - IDCC 478"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2023",
+          "2020",
+          "2019",
+          "2018"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Marge brute (€)",
+          "",
+          "0",
+          "",
+          ""
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "",
+          "0",
+          "",
+          ""
+        ],
+        [
+          "Résultat net (€)",
+          "-213K",
+          "-274K",
+          "-236K",
+          "-223K"
+        ],
+        [
+          "Gestion BFR",
+          "2023",
+          "2020",
+          "2019",
+          "2018"
+        ],
+        [
+          "BFR (€)",
+          "",
+          "-42,4K",
+          "-51,1K",
+          "2,93K"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "",
+          "-42,4K",
+          "-51,1K",
+          "2,93K"
+        ],
+        [
+          "Autonomie financière",
+          "2023",
+          "2020",
+          "2019",
+          "2018"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "",
+          "-274K",
+          "-236K",
+          "-223K"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "",
+          "92M",
+          "78,9M",
+          "75,7M"
+        ],
+        [
+          "Couverture du BFR",
+          "",
+          "-2,17K",
+          "-1,54K",
+          "25,8K"
+        ],
+        [
+          "Capacité de remboursement",
+          "",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Autonomie financière (%)",
+          "",
+          "100",
+          "99,9",
+          "100"
+        ],
+        [
+          "Solvabilité",
+          "2023",
+          "2020",
+          "2019",
+          "2018"
+        ],
+        [
+          "Fonds propres (€)",
+          "",
+          "92M",
+          "78,9M",
+          "75,7M"
+        ],
+        [
+          "Rentabilité",
+          "2023",
+          "2020",
+          "2019",
+          "2018"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "",
+          "-0,3",
+          "-0,3",
+          "-0,3"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "",
+          "-0,3",
+          "-0,3",
+          "-0,3"
+        ]
+      ],
+      "row_count": 20
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "91-9391 BOULEVARD PASTEUR75015 PARIS"
+        ]
+      ],
+      "row_count": 5
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nPerformance\n2023\n2020\n2019\n2018\nChiffre d'affaires (€)\nMarge brute (€)\n0\nEBITDA - EBE (€)\n0\nRésultat net (€)\n-213K\n-274K\n-236K\n-223K\nGestion BFR\n2023\n2020\n2019\n2018\nBFR (€)\n-42,4K\n-51,1K\n2,93K\nBFR hors exploitation (€)\n-42,4K\n-51,1K\n2,93K\nAutonomie financière\n2023\n2020\n2019\n2018\nCapacité d'autofinancement (€)\n-274K\n-236K\n-223K\nFonds de roulement net global (€)\n92M\n78,9M\n75,7M\nCouverture du BFR\n-2,17K\n-1,54K\n25,8K\nCapacité de remboursement\n0\n0\n0\nRatio d'endettement (Gearing)\n0\n0\n0\nAutonomie financière (%)\n100\n99,9\n100\nSolvabilité\n2023\n2020\n2019\n2018\nFonds propres (€)\n92M\n78,9M\n75,7M\nRentabilité\n2023\n2020\n2019\n2018\nRentabilité sur fonds propres (%)\n-0,3\n-0,3\n-0,3\nRentabilité économique (%)\n-0,3\n-0,3\n-0,3"
+    ],
+    "id_finances": "Finances de DANONE. COMMUNITIES\nChiffre d'affaires\nRésultat net\nPerformance\n2023\n2020\n2019\n2018\nChiffre d'affaires (€)\nMarge brute (€)\n0\nEBITDA - EBE (€)\n0\nRésultat net (€)\n-213K\n-274K\n-236K\n-223K\nGestion BFR\n2023\n2020\n2019\n2018\nBFR (€)\n-42,4K\n-51,1K\n2,93K\nBFR hors exploitation (€)\n-42,4K\n-51,1K\n2,93K\nAutonomie financière\n2023\n2020\n2019\n2018\nCapacité d'autofinancement (€)\n-274K\n-236K\n-223K\nFonds de roulement net global (€)\n92M\n78,9M\n75,7M\nCouverture du BFR\n-2,17K\n-1,54K\n25,8K\nCapacité de remboursement\n0\n0\n0\nRatio d'endettement (Gearing)\n0\n0\n0\nAutonomie financière (%)\n100\n99,9\n100\nSolvabilité\n2023\n2020\n2019\n2018\nFonds propres (€)\n92M\n78,9M\n75,7M\nRentabilité\n2023\n2020\n2019\n2018\nRentabilité sur fonds propres (%)\n-0,3\n-0,3\n-0,3\nRentabilité économique (%)\n-0,3\n-0,3\n-0,3"
+  },
+  "full_text_length": 27295,
+  "full_text_preview": "Société DANONE. COMMUNITIES : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nDANONE. COMMUNITIES\n498 044 932\n·\nActive\nAdresse :\n91-93, 91 BOULEVARD PASTEUR, 75015 PARIS\nActivité :\nGestion de fonds\nEffectif :\n0 salarié\n(donnée 2026)\nCréation :\n04/05/2007\nDirigeants :\nSacchi Laurent\n,\nBourdais Matthias\n,\nMazon Valérie\n,\nDANONE\nSuivre cette entreprise\nVoir les statuts\nVoir les comptes\nSolvabilité\nInformations juridiques de DANONE. COMMUNITIES\nSIREN :\n498 044 932\nSIRET (siège) :\n498 044 932 00024\nForme juridique :\nFonds à forme sociétale à conseil d'administration\nNuméro de TVA :\nFR61498044932\nInscription au RCS :\nINSCRIT\n(au greffe de PARIS , le 25/05/2007 )\nVoir 1 observation du greffe\nInsc"
+}

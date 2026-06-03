@@ -1,0 +1,278 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/alten-services-480115898",
+    "scraped_at": "2026-03-31T16:31:50.081822+00:00",
+    "match_score": 65,
+    "match_detail": "nom partiel +25 | code postal exact (92100) +40",
+    "match_level": "⚠️ Moyen"
+  },
+  "identite": {
+    "company_name_raw": "ALTEN SERVICES",
+    "main_bloc_pairs": {
+      "Adresse ": "40 AV ANDRE MORIZET, 92100 BOULOGNE-BILLANCOURT",
+      "Activité ": "Conseil pour les affaires et autres conseils de gestion",
+      "Effectif ": "0 salarié",
+      "Création ": "21/12/2004",
+      "Dirigeant ": "ALTEN"
+    },
+    "siren_raw": "480 115 898",
+    "siret_raw": "480 115 898 00011",
+    "vat_raw": "FR41480115898",
+    "capital_raw": "70.22",
+    "legal_form_raw": "SARL, société à responsabilité limitée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "40 AV ANDRE MORIZET, 92100 BOULOGNE-BILLANCOURT",
+    "activite_raw": "Conseil pour les affaires et autres conseils de gestion"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "ALTEN",
+        "Autre",
+        "SIREN :",
+        "348607417",
+        "Depuis le 02/07/2008",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"alten-348607417\"> ALTEN </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"alten-348607417\">348607417</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 02/07/2008 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div clas"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "ALTEN SERVICES"
+      },
+      {
+        "year": "2008",
+        "context": "Adresse :"
+      },
+      {
+        "year": "2008",
+        "context": "Création :"
+      },
+      {
+        "year": "2004",
+        "context": "Dirigeant :"
+      },
+      {
+        "year": "2008",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2007",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2004",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2008",
+        "context": "Finances de ALTEN SERVICES"
+      },
+      {
+        "year": "2008",
+        "context": "Suivre"
+      },
+      {
+        "year": "2008",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2004",
+        "context": "Comptes annuels de ALTEN SERVICES"
+      },
+      {
+        "year": "2008",
+        "context": "RCS de Nanterre"
+      },
+      {
+        "year": "2008",
+        "context": "MODIFICATION"
+      },
+      {
+        "year": "2008",
+        "context": "RCS de Nanterre"
+      },
+      {
+        "year": "2008",
+        "context": "Bodacc B n°20080115, annonce n°3386"
+      },
+      {
+        "year": "2004",
+        "context": "Nature"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "40 AV ANDRE MORIZET, 92100 BOULOGNE-BILLANCOURT"
+        ],
+        [
+          "Activité :",
+          "Conseil pour les affaires et autres conseils de gestion"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2008)"
+        ],
+        [
+          "Création :",
+          "21/12/2004"
+        ],
+        [
+          "Dirigeant :",
+          "ALTEN"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "480 115 898"
+        ],
+        [
+          "SIRET (siège) :",
+          "480 115 898 00011"
+        ],
+        [
+          "Forme juridique :",
+          "SARL, société à responsabilité limitée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR41480115898"
+        ],
+        [
+          "Inscription au RCS :",
+          "RADIÉ(du greffe de NANTERRE, le 20/06/2008)"
+        ],
+        [
+          "Inscription au RNE :",
+          "RADIÉ(le 06/05/2007)"
+        ],
+        [
+          "Numéro RCS :",
+          "480 115 898 R.C.S. Nanterre"
+        ],
+        [
+          "Capital social :",
+          "Inconnu"
+        ]
+      ],
+      "row_count": 8
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Code NAF ou APE :",
+          "70.22Z(Conseil pour les affaires et autres conseils de gestion)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités des sièges sociaux ; conseil de gestion"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que ALTEN SERVICES applique soit différente.:",
+          "Bureaux d'études techniques et sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31 Décembre"
+        ]
+      ],
+      "row_count": 4
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "40 AV ANDRE MORIZET92100 BOULOGNE-BILLANCOURT"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de ALTEN SERVICES\nAucune information financière disponible."
+  },
+  "full_text_length": 7254,
+  "full_text_preview": "Société ALTEN SERVICES : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nALTEN SERVICES\n480 115 898\n·\nRadiée depuis le 20/06/2008\nAdresse :\n40 AV ANDRE MORIZET, 92100 BOULOGNE-BILLANCOURT\nActivité :\nConseil pour les affaires et autres conseils de gestion\nEffectif :\n0 salarié\n(donnée 2008)\nCréation :\n21/12/2004\nDirigeant :\nALTEN\nSuivre cette entreprise\nInformations juridiques de ALTEN SERVICES\nSIREN :\n480 115 898\nSIRET (siège) :\n480 115 898 00011\nForme juridique :\nSARL, société à responsabilité limitée\nNuméro de TVA :\nFR41480115898\nInscription au RCS :\nRADIÉ\n(du greffe de NANTERRE, le 20/06/2008)\nInscription au RNE :\nRADIÉ\n(le 06/05/2007)\nNuméro RCS :\n480 115 898 R.C.S. Nanterre\nCapital soc"
+}

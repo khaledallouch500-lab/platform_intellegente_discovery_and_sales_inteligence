@@ -1,0 +1,1086 @@
+﻿// @ts-nocheck
+/**
+ * CompanyReport.tsx — Confoline Sales Intelligence
+ * Ultra-premium company intelligence report
+ * Route: /company/:id/report  OR  /company/report?name=Salesforce
+ *
+ * Design: cohesive with MainLayout (no own topbar/sidebar)
+ * Data: 100% from backend — no mock data, no fake scores
+ */
+
+import React from "react";
+import { useNavigate, useParams, useLocation } from "react-router-dom";
+import { pipelineService } from "../services/pipeline.service";
+import type { CompanyReport as TCompanyReport } from "../services/pipeline.service";
+
+// ── Helpers ───────────────────────────────────────────────────────────────────
+
+function fmtScore(v?: number | string | null): string {
+  if (v === null || v === undefined) return "—";
+  const n = typeof v === "string" ? parseFloat(v) : v;
+  return isNaN(n) ? "—" : n.toFixed(1);
+}
+
+function fmtInt(v?: number | string | null): string {
+  if (v === null || v === undefined) return "—";
+  const n = typeof v === "string" ? parseFloat(v) : v;
+  return isNaN(n) ? "—" : String(Math.round(n));
+}
+
+function fmtPct(v?: number | null): string {
+  if (v === null || v === undefined) return "—";
+  return `${Math.round(v * 100)}%`;
+}
+
+function fmtDate(iso?: string | null): string {
+  if (!iso) return "—";
+  try {
+    return new Date(iso).toLocaleString("en-US", {
+      day: "numeric", month: "short", year: "numeric",
+      hour: "2-digit", minute: "2-digit",
+    });
+  } catch { return iso; }
+}
+
+function initials(name?: string): string {
+  if (!name) return "?";
+  return name.split(" ").map(w => w[0]).join("").toUpperCase().slice(0, 2);
+}
+
+function normalizeReport(raw: TCompanyReport) {
+  const name = (raw.name || raw.company_name || "Unknown Company") as string;
+  const score = typeof raw.final_score === "number" ? raw.final_score :
+    typeof raw.final_score === "string" ? parseFloat(raw.final_score) : 0;
+  return { ...raw, name, _score: isNaN(score) ? 0 : score };
+}
+
+type LabelCfg = { bg: string; color: string; border: string; glow: string };
+function getLabelCfg(label?: string): LabelCfg {
+  if (label === "HOT")  return { bg: "#FEF2F2", color: "#DC2626", border: "#FECACA", glow: "rgba(220,38,38,0.15)" };
+  if (label === "WARM") return { bg: "#FFFBEB", color: "#D97706", border: "#FDE68A", glow: "rgba(217,119,6,0.15)" };
+  return                       { bg: "#F1F5F9", color: "#64748B", border: "#CBD5E1", glow: "rgba(100,116,139,0.1)" };
+}
+
+function getScoreColor(score: number): string {
+  if (score >= 75) return "#DC2626";
+  if (score >= 45) return "#D97706";
+  return "#64748B";
+}
+
+function getDecisionText(label?: string, score?: number, cf?: number): { title: string; body: string; color: string } {
+  const s = score ?? 0;
+  const c = cf ?? 0;
+  if (label === "HOT" || s >= 75) return {
+    title: "High-priority target — Immediate outreach recommended",
+    body: `Strong ICP fit with a score of ${fmtInt(score)}/100${c > 0 ? ` and ${fmtPct(c)} confiance` : ""}. Act now before competitors engage.`,
+    color: "#DC2626",
+  };
+  if (label === "WARM" || s >= 45) return {
+    title: "Promising account — Prepare a targeted pitch",
+    body: `Solid signals detected${c > 0 ? ` (confiance: ${fmtPct(c)})` : ""}. Review score breakdown and align messaging before outreach.`,
+    color: "#D97706",
+  };
+  return {
+    title: "Low priority — Monitor or enrich data before outreach",
+    body: `Score of ${fmtInt(score)}/100 suggests limited fit at this time. Consider enrichment or revisiting in the next quarter.`,
+    color: "#64748B",
+  };
+}
+
+function dimPct(value?: number, max?: number): number {
+  if (!value || !max) return 0;
+  return Math.min(100, Math.round((value / max) * 100));
+}
+
+function safeStr(v: unknown, fallback = "—"): string {
+  if (!v) return fallback;
+  return String(v);
+}
+
+function safeArr(v: unknown): string[] {
+  if (!v || !Array.isArray(v)) return [];
+  return (v as unknown[]).map(String).filter(Boolean);
+}
+
+function getApiBaseUrlForPdf(): string {
+  return (
+    import.meta.env.VITE_API_BASE_URL ||
+    import.meta.env.VITE_API_URL ||
+    "http://127.0.0.1:8000/api/v1"
+  ).replace(/\/$/, "");
+}
+
+function getAuthTokenForPdf(): string | null {
+  const direct =
+    localStorage.getItem("token") ||
+    localStorage.getItem("access_token") ||
+    localStorage.getItem("authToken");
+
+  if (direct) return direct;
+
+  for (const key of ["auth", "user", "currentUser"]) {
+    try {
+      const raw = localStorage.getItem(key);
+      if (!raw) continue;
+      const parsed = JSON.parse(raw);
+      const token = parsed?.token || parsed?.access_token || parsed?.accessToken;
+      if (token) return token;
+    } catch {
+      // ignore malformed localStorage
+    }
+  }
+
+  return null;
+}
+
+async function exportCompanyFullPdf(companyId: string, companyName?: string) {
+  if (!companyId) throw new Error("Missing company id for PDF export.");
+
+  const token = getAuthTokenForPdf();
+  const response = await fetch(`${getApiBaseUrlForPdf()}/discovery/${companyId}/export-pdf`, {
+    method: "GET",
+    headers: token ? { Authorization: `Bearer ${token}` } : {},
+  });
+
+  if (!response.ok) {
+    const message = await response.text().catch(() => "");
+    throw new Error(message || `PDF export failed with status ${response.status}`);
+  }
+
+  const blob = await response.blob();
+  const url = window.URL.createObjectURL(blob);
+
+  const safeName = (companyName || "company")
+    .replace(/[^a-zA-Z0-9._-]+/g, "-")
+    .replace(/^-+|-+$/g, "")
+    .slice(0, 80) || "company";
+
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = `company-report-${safeName}.pdf`;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+
+  window.URL.revokeObjectURL(url);
+}
+
+
+// ── Styles ────────────────────────────────────────────────────────────────────
+
+const CSS = `
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Figtree:wght@400;500;600;700&display=swap');
+
+.cr2 { --blue:#6254E8; --violet:#7C3AED; --teal:#0891B2; --green:#16A34A; --amber:#D97706; --red:#DC2626;
+       --bg:#F5F7FB; --bg1:#fff; --bg2:#F8FAFC; --bg3:#EEF2FF;
+       --border:rgba(15,23,42,0.08); --border-md:rgba(15,23,42,0.12);
+       --text:#0F172A; --text2:#64748B; --text3:#94A3B8;
+       --mono:'JetBrains Mono',monospace; --sans:'Figtree',system-ui,sans-serif; --display:'Syne',system-ui,sans-serif;
+       --r-sm:6px; --r-md:10px; --r-lg:14px; --r-xl:20px; --r-full:9999px;
+       font-family:var(--sans); color:var(--text); font-size:13px; line-height:1.55; }
+.cr2 *, .cr2 *::before, .cr2 *::after { box-sizing:border-box; }
+
+/* Tabs nav */
+.cr2-tabs { display:flex; gap:2px; background:#F1F5F9; border-radius:12px; padding:4px; }
+.cr2-tab { padding:8px 16px; border-radius:9px; border:none; cursor:pointer; font-size:13px; font-weight:600;
+           font-family:var(--sans); color:var(--text2); background:transparent; transition:all 0.15s; white-space:nowrap; }
+.cr2-tab:hover { color:var(--text); background:rgba(255,255,255,0.6); }
+.cr2-tab.active { background:#fff; color:var(--blue); box-shadow:0 1px 4px rgba(15,23,42,0.08); }
+
+/* Section */
+.cr2-section { background:#fff; border-radius:16px; border:1px solid var(--border); padding:24px; margin-bottom:16px; }
+.cr2-section-title { font-family:var(--display); font-size:15px; font-weight:700; color:var(--text);
+                     margin:0 0 18px; display:flex; align-items:center; gap:8px; }
+.cr2-section-title .icon { font-size:16px; }
+
+/* KPI grid */
+.cr2-kpi-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(140px,1fr)); gap:12px; }
+.cr2-kpi { background:var(--bg2); border:1px solid var(--border); border-radius:12px; padding:14px 16px; }
+.cr2-kpi-label { font-family:var(--mono); font-size:10px; font-weight:600; letter-spacing:0.08em;
+                 color:var(--text3); text-transform:uppercase; margin-bottom:6px; }
+.cr2-kpi-value { font-size:22px; font-weight:900; font-family:var(--display); line-height:1; }
+.cr2-kpi-sub { font-size:11px; color:var(--text3); margin-top:4px; }
+
+/* Progress bar */
+.cr2-bar-wrap { height:8px; background:#F1F5F9; border-radius:999px; overflow:hidden; margin-top:6px; }
+.cr2-bar { height:100%; border-radius:999px; transition:width 0.6s ease; }
+
+/* Tags */
+.cr2-tag { display:inline-flex; align-items:center; font-family:var(--mono); font-size:10px; font-weight:600;
+           padding:3px 9px; border-radius:var(--r-full); border:1px solid; letter-spacing:0.04em; }
+
+/* Dim card */
+.cr2-dim { background:#FAFBFF; border:1px solid var(--border); border-radius:12px; padding:16px 18px; }
+.cr2-dim-head { display:flex; align-items:center; justify-content:space-between; margin-bottom:8px; }
+.cr2-dim-label { font-size:12px; font-weight:700; color:var(--text); }
+.cr2-dim-score { font-family:var(--mono); font-size:13px; font-weight:700; }
+
+/* Chip */
+.cr2-chip { display:inline-block; padding:4px 10px; border-radius:var(--r-full); font-size:12px; font-weight:600;
+            background:var(--bg3); color:var(--blue); border:1px solid rgba(98,84,232,0.15); margin:3px; }
+.cr2-chip.tech { background:#F0FDF4; color:var(--green); border-color:rgba(22,163,74,0.15); }
+.cr2-chip.neg  { background:#FEF2F2; color:var(--red);   border-color:rgba(220,38,38,0.15); }
+
+/* Info table */
+.cr2-info-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:12px; }
+.cr2-info-item { }
+.cr2-info-key { font-family:var(--mono); font-size:10px; font-weight:600; letter-spacing:0.08em;
+                color:var(--text3); text-transform:uppercase; margin-bottom:3px; }
+.cr2-info-val { font-size:13px; font-weight:600; color:var(--text); word-break:break-word; }
+.cr2-info-val a { color:var(--blue); text-decoration:none; }
+.cr2-info-val a:hover { text-decoration:underline; }
+
+/* Decision card */
+.cr2-decision { border-radius:16px; padding:22px 24px; margin-bottom:16px; border:1.5px solid; }
+
+/* Empty state */
+.cr2-empty { text-align:center; padding:32px 16px; color:var(--text3); font-size:13px; }
+
+/* Expand toggle */
+.cr2-expand-btn { background:none; border:none; cursor:pointer; font-size:12px; color:var(--text2);
+                  font-family:var(--sans); font-weight:600; padding:4px 0; display:flex; align-items:center; gap:4px; }
+.cr2-expand-btn:hover { color:var(--text); }
+
+/* Skeleton */
+.cr2-skel { background:linear-gradient(90deg,#F1F5F9 25%,#E2E8F0 50%,#F1F5F9 75%);
+            background-size:400% 100%; animation:cr2-shimmer 1.4s ease infinite; border-radius:8px; }
+@keyframes cr2-shimmer { 0%{background-position:100% 0} 100%{background-position:-100% 0} }
+
+/* Animations */
+@keyframes cr2-fadeUp { from{opacity:0;transform:translateY(12px)} to{opacity:1;transform:translateY(0)} }
+.cr2-animated { animation:cr2-fadeUp 0.35s ease both; }
+.cr2-animated-d1 { animation-delay:0.05s; }
+.cr2-animated-d2 { animation-delay:0.1s; }
+.cr2-animated-d3 { animation-delay:0.15s; }
+.cr2-animated-d4 { animation-delay:0.2s; }
+`;
+
+// ── Skeleton Loading ──────────────────────────────────────────────────────────
+
+function LoadingSkeleton() {
+  return (
+    <div className="cr2">
+      <style>{CSS}</style>
+{/* Hero skeleton */}
+      <div style={{ background: "#fff", border: "1px solid rgba(15,23,42,0.08)", borderRadius: 20, padding: "28px 32px", marginBottom: 16 }}>
+        <div style={{ display: "flex", gap: 20, alignItems: "flex-start" }}>
+          <div className="cr2-skel" style={{ width: 72, height: 72, borderRadius: 18, flexShrink: 0 }} />
+          <div style={{ flex: 1 }}>
+            <div className="cr2-skel" style={{ height: 14, width: 120, marginBottom: 10 }} />
+            <div className="cr2-skel" style={{ height: 28, width: 260, marginBottom: 10 }} />
+            <div className="cr2-skel" style={{ height: 12, width: 200 }} />
+          </div>
+          <div style={{ textAlign: "right" }}>
+            <div className="cr2-skel" style={{ height: 60, width: 80, borderRadius: 14, marginBottom: 8 }} />
+            <div className="cr2-skel" style={{ height: 40, width: 80, borderRadius: 12 }} />
+          </div>
+        </div>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(6,1fr)", gap: 10, marginTop: 22 }}>
+          {[...Array(6)].map((_, i) => (
+            <div key={i} className="cr2-skel" style={{ height: 56, borderRadius: 10 }} />
+          ))}
+        </div>
+      </div>
+      {/* KPI skeleton */}
+      <div style={{ background: "#fff", border: "1px solid rgba(15,23,42,0.08)", borderRadius: 16, padding: 24, marginBottom: 16 }}>
+        <div className="cr2-skel" style={{ height: 16, width: 140, marginBottom: 18 }} />
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(140px,1fr))", gap: 12 }}>
+          {[...Array(6)].map((_, i) => (
+            <div key={i} className="cr2-skel" style={{ height: 80, borderRadius: 12 }} />
+          ))}
+        </div>
+      </div>
+      {/* Body skeleton */}
+      {[...Array(3)].map((_, i) => (
+        <div key={i} style={{ background: "#fff", border: "1px solid rgba(15,23,42,0.08)", borderRadius: 16, padding: 24, marginBottom: 16 }}>
+          <div className="cr2-skel" style={{ height: 16, width: 180, marginBottom: 16 }} />
+          <div className="cr2-skel" style={{ height: 80, borderRadius: 10 }} />
+        </div>
+      ))}
+      <div style={{ textAlign: "center", color: "#94A3B8", fontSize: 12, marginTop: 24, fontFamily: "'JetBrains Mono', monospace" }}>
+        Loading company intelligence report…
+      </div>
+    </div>
+  );
+}
+
+// ── Error State ───────────────────────────────────────────────────────────────
+
+function ErrorState({ message, onBack, onDiscover }: { message: string; onBack: () => void; onDiscover: () => void }) {
+  return (
+    <div className="cr2">
+      <style>{CSS}</style>
+      <div style={{ maxWidth: 480, margin: "80px auto", textAlign: "center", padding: "0 16px" }}>
+        <div style={{ fontSize: 48, marginBottom: 16 }}>⚠️</div>
+        <div style={{ fontFamily: "'Syne',sans-serif", fontSize: 20, fontWeight: 800, color: "#0F172A", marginBottom: 8 }}>
+          Report Not Found
+        </div>
+        <div style={{ fontSize: 14, color: "#64748B", lineHeight: 1.7, marginBottom: 28 }}>
+          {message || "This company report may not have been generated yet."}
+        </div>
+        <div style={{ display: "flex", gap: 10, justifyContent: "center", flexWrap: "wrap" }}>
+          <button onClick={onBack} style={{
+            padding: "10px 20px", borderRadius: 10, border: "1px solid #E5E7EB",
+            background: "#fff", cursor: "pointer", fontWeight: 700, fontSize: 13, color: "#64748B",
+          }}>← Back to Prospects</button>
+          <button onClick={onDiscover} style={{
+            padding: "10px 20px", borderRadius: 10, border: "none",
+            background: "linear-gradient(135deg,#6254E8,#4F8EF7)", cursor: "pointer",
+            fontWeight: 800, fontSize: 13, color: "#fff", boxShadow: "0 4px 14px rgba(98,84,232,0.3)",
+          }}>Launch New Discovery</button>
+        
+            <button onClick={handleExportPdf} disabled={pdfExporting} style={{
+              padding: "7px 14px", borderRadius: 9, border: "1px solid rgba(98,84,232,0.25)",
+              background: pdfExporting ? "#E5E7EB" : "#fff", cursor: pdfExporting ? "not-allowed" : "pointer",
+              fontWeight: 700, fontSize: 12, color: pdfExporting ? "#94A3B8" : "#6254E8", fontFamily: "inherit",
+            }}>{pdfExporting ? "Exporting..." : "Export Full PDF"}</button></div>
+      </div>
+    </div>
+  );
+}
+
+// ── Score Ring SVG ────────────────────────────────────────────────────────────
+
+function ScoreRing({ score, color, size = 80 }: { score: number; color: string; size?: number }) {
+  const r = (size - 10) / 2;
+  const circ = 2 * Math.PI * r;
+  const pct = Math.min(100, Math.max(0, score)) / 100;
+  return (
+    <svg width={size} height={size} style={{ transform: "rotate(-90deg)" }}>
+      <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="#F1F5F9" strokeWidth={8} />
+      <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke={color} strokeWidth={8}
+        strokeDasharray={circ} strokeDashoffset={circ * (1 - pct)}
+        strokeLinecap="round" style={{ transition: "stroke-dashoffset 1s ease" }} />
+    </svg>
+  );
+}
+
+// ── Breakdown Expandable ──────────────────────────────────────────────────────
+
+function BreakdownDetail({ data }: { data: unknown }) {
+  const [open, setOpen] = React.useState(false);
+  if (!data) return null;
+
+  let content: React.ReactNode;
+  if (typeof data === "string") {
+    content = <div style={{ fontSize: 12, color: "#64748B", lineHeight: 1.7, whiteSpace: "pre-wrap" }}>{data}</div>;
+  } else if (Array.isArray(data)) {
+    content = (
+      <ul style={{ margin: 0, paddingLeft: 16 }}>
+        {(data as unknown[]).map((item, i) => (
+          <li key={i} style={{ fontSize: 12, color: "#64748B", lineHeight: 1.8 }}>{String(item)}</li>
+        ))}
+      </ul>
+    );
+  } else if (typeof data === "object" && data !== null) {
+    const entries = Object.entries(data as Record<string, unknown>);
+    content = (
+      <div style={{ display: "flex", flexDirection: "column", gap: 4 }}>
+        {entries.map(([k, v]) => (
+          <div key={k} style={{ display: "flex", gap: 8 }}>
+            <span style={{ fontSize: 11, color: "#94A3B8", fontFamily: "monospace", flexShrink: 0, minWidth: 120 }}>{k}</span>
+            <span style={{ fontSize: 12, color: "#475569" }}>{String(v)}</span>
+          </div>
+        ))}
+      </div>
+    );
+  }
+
+  return (
+    <div style={{ marginTop: 8 }}>
+      <button className="cr2-expand-btn" onClick={() => setOpen(!open)}>
+        {open ? "▲ Hide details" : "▼ Show details"}
+      </button>
+      {open && (
+        <div style={{ marginTop: 8, padding: "12px 14px", borderRadius: 10, background: "#F8FAFC", border: "1px solid rgba(15,23,42,0.06)" }}>
+          {content}
+        </div>
+      )}
+    </div>
+  );
+}
+
+// ── Main Component ────────────────────────────────────────────────────────────
+
+export default function CompanyReport() {
+  const navigate = useNavigate();
+  const { id: paramId } = useParams<{ id: string }>();
+  const { search } = useLocation();
+  const qp = new URLSearchParams(search);
+  const qName = qp.get("name") ?? "";
+
+  const [report, setReport]   = React.useState<TCompanyReport | null>(null);
+  const [loading, setLoading] = React.useState(true);
+  const [error, setError]     = React.useState<string | null>(null);
+  const [tab, setTab]         = React.useState("opportunity");
+  const [pdfExporting, setPdfExporting] = React.useState(false);
+
+  // Inject CSS once
+  React.useEffect(() => {
+    const id = "cr2-style";
+    if (!document.getElementById(id)) {
+      const s = document.createElement("style");
+      s.id = id; s.textContent = CSS;
+      document.head.appendChild(s);
+    }
+  }, []);
+
+  // Load report
+  React.useEffect(() => {
+    let cancelled = false;
+    setLoading(true); setError(null);
+
+    const load = async () => {
+      try {
+        let data: TCompanyReport | null = null;
+
+        if (paramId) {
+          // Direct ID lookup
+          try { data = await pipelineService.getCompanyReport(paramId); }
+          catch { data = null; }
+        }
+
+        if (!data && qName) {
+          // Name-based lookup using safe frontend matching
+          data = await pipelineService.findCompanyByName(qName);
+          // If we got an ID from findCompanyByName, load the full report
+          if (data?.company_id) {
+            try { data = await pipelineService.getCompanyReport(String(data.company_id)); }
+            catch { /* keep partial data */ }
+          } else if (data?.id) {
+            try { data = await pipelineService.getCompanyReport(String(data.id)); }
+            catch { /* keep partial data */ }
+          }
+        }
+
+        if (!cancelled) {
+          setReport(data);
+          if (!data) setError("Report not found. It may not have been generated yet.");
+        }
+      } catch (e: unknown) {
+        if (!cancelled) setError(e instanceof Error ? e.message : "Failed to load report.");
+      } finally {
+        if (!cancelled) setLoading(false);
+      }
+    };
+
+    load();
+    return () => { cancelled = true; };
+  }, [paramId, qName]);
+
+  if (loading) return <LoadingSkeleton />;
+
+  if (error || !report) return (
+    <ErrorState
+      message={error ?? "Report not found."}
+      onBack={() => navigate("/prospects")}
+      onDiscover={() => navigate("/new-discovery")}
+    />
+  );
+
+  const r = normalizeReport(report);
+  const score     = r._score;
+  const scoreDisp = Math.round(score);
+  const label     = r.label as string | undefined;
+  const lCfg      = getLabelCfg(label);
+  const sColor    = getScoreColor(score);
+  const cf        = r.confiance_factor as number | undefined;
+  const decision  = getDecisionText(label, score, cf);
+
+  const dims = [
+    { key: "d1", label: "D1 · ICP Fit",   color: "#5B8EF7", value: r.d1_score as number | undefined, max: 30, breakdown: r.d1_breakdown },
+    { key: "d2", label: "D2 · Need",       color: "#9B6EF5", value: r.d2_score as number | undefined, max: 25, breakdown: r.d2_breakdown },
+    { key: "d3", label: "D3 · Capacity",   color: "#3DD68C", value: r.d3_score as number | undefined, max: 20, breakdown: r.d3_breakdown },
+    { key: "d4", label: "D4 · Timing",     color: "#F5A623", value: r.d4_score as number | undefined, max: 15, breakdown: r.d4_breakdown },
+    { key: "d5", label: "D5 · Tech Stack", color: "#2DD4BF", value: r.d5_score as number | undefined, max: 10, breakdown: r.d5_breakdown },
+  ];
+
+  const keywords    = safeArr(r.top_keywords);
+  const techs       = safeArr(r.top_technologies);
+  const nbSignals   = r.nb_signals_total as number | undefined;
+  const nbNeg       = r.nb_negatif as number | undefined;
+  const topSig      = r.top_signal_type as string | undefined;
+  const latestSig   = r.latest_signal_date as string | undefined;
+  const hasFinancials = !!r.financials_summary;
+  const hasReviews    = !!r.reviews_summary;
+
+  const diag = r.commercial_diagnosis || {};
+  const executive = diag.executive_summary || {};
+  const whyTarget = diag.why_target || {};
+  const painPoints = Array.isArray(diag.pain_points) ? diag.pain_points : [];
+  const recommendedServices = Array.isArray(diag.recommended_services) ? diag.recommended_services : [];
+  const evidenceItems = Array.isArray(diag.evidence) ? diag.evidence : [];
+  const salesCall = diag.sales_call || {};
+
+  const TABS = [
+    { id: "opportunity", label: "Opportunit?" },
+    { id: "problems",    label: "Probl?mes" },
+    { id: "services",    label: "Services" },
+    { id: "sales",       label: "Appel commercial" },
+    { id: "evidence",    label: "Preuves" },
+    { id: "company",     label: "Donn?es entreprise" },
+    { id: "score",       label: "D?tails du score" },
+  ];
+
+  const handleExportPdf = async () => {
+    const companyId = String(r.company_id || paramId || "");
+    try {
+      setPdfExporting(true);
+      await exportCompanyFullPdf(companyId, r.name);
+    } catch (e) {
+      alert(e instanceof Error ? e.message : "PDF export failed.");
+    } finally {
+      setPdfExporting(false);
+    }
+  };
+
+
+  return (
+    <div className="cr2">
+      <style>{CSS}</style>
+
+      <button
+        className="cr2-export-pdf-floating"
+        onClick={handleExportPdf}
+        disabled={pdfExporting}
+        style={{
+          position: "sticky",
+          top: 12,
+          zIndex: 50,
+          float: "right",
+          marginBottom: 12,
+          padding: "10px 16px",
+          borderRadius: 12,
+          border: "1px solid rgba(98,84,232,0.25)",
+          background: pdfExporting ? "#E5E7EB" : "linear-gradient(135deg,#6254E8,#4F8EF7)",
+          cursor: pdfExporting ? "not-allowed" : "pointer",
+          fontWeight: 800,
+          fontSize: 13,
+          color: pdfExporting ? "#94A3B8" : "#fff",
+          fontFamily: "inherit",
+          boxShadow: pdfExporting ? "none" : "0 6px 18px rgba(98,84,232,0.28)",
+        }}
+      >
+        {pdfExporting ? "Exporting PDF..." : "Export Full PDF"}
+      </button>
+
+
+      {/* ──────────────────────────────────────────────────────────────
+          HERO — Executive Summary
+      ────────────────────────────────────────────────────────────── */}
+      <div style={{
+        background: "#fff",
+        border: "1px solid rgba(15,23,42,0.08)",
+        borderRadius: 20,
+        padding: "28px 32px",
+        marginBottom: 16,
+        position: "relative",
+        overflow: "hidden",
+      }} className="cr2-animated">
+        {/* Gradient orb */}
+        <div style={{ position: "absolute", top: -60, right: -60, width: 220, height: 220,
+          borderRadius: "50%", background: `radial-gradient(circle, ${lCfg.glow}, transparent 70%)`,
+          pointerEvents: "none" }} />
+
+        {/* Top action bar */}
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 22 }}>
+          <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
+            <button onClick={() => navigate("/prospects")} style={{
+              padding: "7px 14px", borderRadius: 9, border: "1px solid rgba(15,23,42,0.12)",
+              background: "#fff", cursor: "pointer", fontWeight: 700, fontSize: 12,
+              color: "#64748B", fontFamily: "inherit", display: "flex", alignItems: "center", gap: 5,
+            }}>← Back to Prospects</button>
+            <button onClick={() => navigate("/new-discovery")} style={{
+              padding: "7px 14px", borderRadius: 9, border: "none",
+              background: "linear-gradient(135deg,#6254E8,#4F8EF7)", cursor: "pointer",
+              fontWeight: 700, fontSize: 12, color: "#fff", fontFamily: "inherit",
+            }}>+ New Discovery</button>
+          </div>
+          <div style={{ display: "flex", gap: 8, alignItems: "center" }}>
+            {r.computed_at && (
+              <span style={{ fontSize: 11, color: "#94A3B8", fontFamily: "monospace" }}>
+                Generated {fmtDate(r.computed_at as string)}
+              </span>
+            )}
+          </div>
+        </div>
+
+        {/* Company identity row */}
+        <div style={{ display: "flex", gap: 20, alignItems: "flex-start", flexWrap: "wrap" }}>
+          {/* Avatar */}
+          <div style={{
+            width: 72, height: 72, borderRadius: 18, flexShrink: 0,
+            background: `linear-gradient(135deg, #6254E8, #7C3AED)`,
+            display: "flex", alignItems: "center", justifyContent: "center",
+            fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: 24, color: "#fff",
+            boxShadow: "0 4px 16px rgba(98,84,232,0.25)",
+          }}>
+            {initials(r.name)}
+          </div>
+
+          {/* Name + meta */}
+          <div style={{ flex: 1, minWidth: 0 }}>
+            <div style={{ display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap", marginBottom: 6 }}>
+              {label && (
+                <span className="cr2-tag" style={{ background: lCfg.bg, color: lCfg.color, borderColor: lCfg.border }}>
+                  {label === "HOT" ? "🔥" : label === "WARM" ? "⚡" : "❄"} {label}
+                </span>
+              )}
+              {r.cluster_label && (
+                <span className="cr2-tag" style={{ background: "#EEF2FF", color: "#6254E8", borderColor: "rgba(98,84,232,0.2)" }}>
+                  {safeStr(r.cluster_label)}
+                </span>
+              )}
+              {r.priority_rank != null && (
+                <span className="cr2-tag" style={{ background: "#F0FDF4", color: "#16A34A", borderColor: "rgba(22,163,74,0.2)" }}>
+                  Rank #{fmtInt(r.priority_rank as number)}
+                </span>
+              )}
+            </div>
+
+            <h1 style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: 26,
+              color: "#0F172A", margin: "0 0 8px", lineHeight: 1.15, letterSpacing: "-0.02em" }}>
+              {r.name}
+            </h1>
+
+            <div style={{ display: "flex", gap: 14, flexWrap: "wrap" }}>
+              {r.country && <span style={{ fontSize: 13, color: "#64748B" }}>📍 {[r.city, r.country].filter(Boolean).join(", ")}</span>}
+              {(r.sector || r.industry) && <span style={{ fontSize: 13, color: "#64748B" }}>🏢 {safeStr(r.sector || r.industry)}</span>}
+              {r.employee_bucket && <span style={{ fontSize: 13, color: "#64748B" }}>👥 {safeStr(r.employee_bucket)} employees</span>}
+              {r.founded_year && <span style={{ fontSize: 13, color: "#64748B" }}>📅 Founded {safeStr(r.founded_year)}</span>}
+              {r.website && (
+                <a href={r.website as string} target="_blank" rel="noopener noreferrer" style={{ fontSize: 13, color: "#6254E8", fontWeight: 600 }}>
+                  🌐 {(r.website as string).replace(/https?:\/\//, "").replace(/\/$/, "")}
+                </a>
+              )}
+              {r.linkedin_url && (
+                <a href={r.linkedin_url as string} target="_blank" rel="noopener noreferrer" style={{ fontSize: 13, color: "#0A66C2", fontWeight: 600 }}>
+                  in LinkedIn
+                </a>
+              )}
+            </div>
+          </div>
+
+          {/* Score hero */}
+          <div style={{ flexShrink: 0, display: "flex", flexDirection: "column", alignItems: "center", gap: 12 }}>
+            <div style={{ position: "relative", display: "inline-flex" }}>
+              <ScoreRing score={scoreDisp} color={sColor} size={88} />
+              <div style={{ position: "absolute", inset: 0, display: "flex", flexDirection: "column",
+                alignItems: "center", justifyContent: "center" }}>
+                <span style={{ fontFamily: "'Syne',sans-serif", fontSize: 24, fontWeight: 900, color: sColor, lineHeight: 1 }}>
+                  {scoreDisp}
+                </span>
+                <span style={{ fontSize: 9, color: "#94A3B8", fontWeight: 700, letterSpacing: "0.05em" }}>/100</span>
+              </div>
+            </div>
+            {r.recommended_service && (
+              <div style={{
+                padding: "6px 12px", borderRadius: 10, textAlign: "center",
+                background: "#F5F3FF", border: "1px solid rgba(124,58,237,0.2)", maxWidth: 120,
+              }}>
+                <div style={{ fontSize: 9, color: "#94A3B8", fontWeight: 700, letterSpacing: "0.07em", textTransform: "uppercase" }}>Service</div>
+                <div style={{ fontSize: 12, fontWeight: 800, color: "#7C3AED", marginTop: 2 }}>{safeStr(r.recommended_service)}</div>
+              </div>
+            )}
+          </div>
+        </div>
+
+        {/* KPI strip under identity */}
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(180px,1fr))", gap: 10, marginTop: 22 }}>
+          <div style={{ padding: "12px 16px", borderRadius: 14, background: "#F8FAFC", border: "1px solid rgba(15,23,42,0.08)" }}>
+            <div style={{ fontSize: 10, color: "#94A3B8", fontWeight: 800, letterSpacing: "0.08em", marginBottom: 5 }}>INTELLIGENCE SCORE</div>
+            <div style={{ fontSize: 24, fontWeight: 950, color: "#6254E8" }}>{scoreDisp}/100</div>
+          </div>
+        </div>
+      </div>
+
+      {/* ──────────────────────────────────────────────────────────────
+          TAB NAVIGATION
+      ────────────────────────────────────────────────────────────── */}
+      <div style={{ overflowX: "auto", marginBottom: 16 }}>
+        <div className="cr2-tabs">
+          {TABS.map(t => (
+            <button key={t.id} className={`cr2-tab${tab === t.id ? " active" : ""}`}
+              onClick={() => setTab(t.id)}>
+              {t.label}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      {/* ──────────────────────────────────────────────────────────────
+          TAB: OVERVIEW
+      ────────────────────────────────────────────────────────────── */}
+
+      {tab === "opportunity" && (
+        <div className="cr2-animated">
+          <div className="cr2-section" style={{ background: "linear-gradient(135deg,#FFFFFF,#F5F3FF)", border: "1px solid rgba(98,84,232,0.16)" }}>
+            <div className="cr2-section-title"><span className="icon">??</span> R?sum? commercial ex?cutif</div>
+
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(150px,1fr))", gap: 12, marginBottom: 18 }}>
+              <div className="cr2-kpi">
+                <div className="cr2-kpi-label">Score</div>
+                <div className="cr2-kpi-value" style={{ color: sColor }}>{executive.score ?? scoreDisp}</div>
+                <div className="cr2-kpi-sub">out of 100</div>
+              </div>
+
+              <div className="cr2-kpi">
+                <div className="cr2-kpi-label">Label</div>
+                <div className="cr2-kpi-value" style={{ color: lCfg.color }}>{executive.label || label || "?"}</div>
+              </div>
+
+              <div className="cr2-kpi">
+                <div className="cr2-kpi-label">Priorit?</div>
+                <div className="cr2-kpi-value" style={{ color: "#6254E8" }}>{executive.priority_level || "?"}</div>
+              </div>
+
+              <div className="cr2-kpi">
+                <div className="cr2-kpi-label">Service principal</div>
+                <div style={{ fontSize: 14, fontWeight: 900, color: "#0F172A", lineHeight: 1.35 }}>
+                  {executive.main_recommended_service || r.recommended_service || "Audit qualit? applicative"}
+                </div>
+              </div>
+            </div>
+
+            <div style={{ padding: "18px 20px", borderRadius: 14, background: "#fff", border: "1px solid rgba(15,23,42,0.08)" }}>
+              <div style={{ fontSize: 11, fontWeight: 800, color: "#6254E8", letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: 8 }}>
+                Pourquoi cette entreprise est int?ressante
+              </div>
+              <div style={{ fontSize: 14, color: "#334155", lineHeight: 1.8, fontWeight: 600 }}>
+                {executive.summary || whyTarget.text || `${r.name} is interesting for Confoline because its score, digital profile and detected signals suggest a potential fit with Confoline services such as testing, monitoring, observability and IT Service Management.`}
+              </div>
+            </div>
+          </div>
+
+          <div className="cr2-section">
+            <div className="cr2-section-title"><span className="icon">?</span> Pourquoi Confoline devrait cibler cette entreprise</div>
+            <div style={{ fontSize: 14, color: "#475569", lineHeight: 1.8, marginBottom: 14 }}>
+              {whyTarget.text || executive.summary || "This company can be qualified as a commercial opportunity based on its score, profile and available signals."}
+            </div>
+
+            <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
+              {(whyTarget.fit_with_confoline || ["Qualit? logicielle et tests", "Monitoring et observabilit?", "IT Service Management", "Am?lioration de la performance et de la fiabilit?"]).map((x: string) => (
+                <span key={x} className="cr2-chip">{x}</span>
+              ))}
+            </div>
+          </div>
+        </div>
+      )}
+
+      {tab === "problems" && (
+        <div className="cr2-animated">
+          <div className="cr2-section">
+            <div className="cr2-section-title"><span className="icon">??</span> Probl?mes d?tect?s / Pain points</div>
+
+            {painPoints.length > 0 ? (
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(260px,1fr))", gap: 14 }}>
+                {painPoints.map((p: any, i: number) => (
+                  <div key={i} style={{ padding: "18px 20px", borderRadius: 14, background: "#FAFBFF", border: "1px solid rgba(15,23,42,0.08)" }}>
+                    <div style={{ fontSize: 15, fontWeight: 900, color: "#0F172A", marginBottom: 8 }}>{p.title || "Probl?me potentiel"}</div>
+                    <div style={{ fontSize: 13, color: "#475569", lineHeight: 1.7, marginBottom: 12 }}>{p.problem}</div>
+
+                    {p.interpretation && (
+                      <div style={{ padding: "10px 12px", borderRadius: 10, background: "#EEF2FF", border: "1px solid rgba(98,84,232,0.16)", marginBottom: 10 }}>
+                        <div className="cr2-info-key">Comment l?interpr?ter</div>
+                        <div style={{ fontSize: 12, color: "#3730A3", lineHeight: 1.6 }}>{p.interpretation}</div>
+                      </div>
+                    )}
+
+                    {p.business_impact && (
+                      <div style={{ padding: "10px 12px", borderRadius: 10, background: "#F8FAFC", border: "1px solid rgba(15,23,42,0.06)", marginBottom: 10 }}>
+                        <div className="cr2-info-key">Pourquoi c?est important pour Confoline</div>
+                        <div style={{ fontSize: 12, color: "#475569", lineHeight: 1.6 }}>{p.business_impact}</div>
+                      </div>
+                    )}
+
+                    <div className="cr2-info-key">Source du signal</div>
+                    <div style={{ fontSize: 12, color: "#64748B", lineHeight: 1.6, marginBottom: 10 }}>{p.signal_source || "Available commercial and technical signals"}</div>
+
+                    {Array.isArray(p.evidence_used) && p.evidence_used.length > 0 && (
+                      <div style={{ marginBottom: 12 }}>
+                        <div className="cr2-info-key">Preuves exactes utilis?es</div>
+                        <div style={{ display: "flex", flexDirection: "column", gap: 6, marginTop: 6 }}>
+                          {p.evidence_used.map((ev: any, j: number) => (
+                            <div key={j} style={{ padding: "8px 10px", borderRadius: 9, background: "#fff", border: "1px solid rgba(15,23,42,0.06)" }}>
+                              <div style={{ fontSize: 11, fontWeight: 800, color: "#0F172A" }}>{ev.label}</div>
+                              <div style={{ fontSize: 12, color: "#475569", lineHeight: 1.5, wordBreak: "break-word" }}>
+                                {Array.isArray(ev.value) ? ev.value.join(", ") : typeof ev.value === "object" ? JSON.stringify(ev.value) : String(ev.value)}
+                              </div>
+                              <div style={{ fontSize: 10, color: "#94A3B8", marginTop: 3 }}>{ev.source}</div>
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+
+                    {p.question_to_ask && (
+                      <div style={{ padding: "10px 12px", borderRadius: 10, background: "#FFFBEB", border: "1px solid #FDE68A", marginBottom: 12 }}>
+                        <div className="cr2-info-key">Question ? poser pendant l?appel</div>
+                        <div style={{ fontSize: 12, color: "#92400E", lineHeight: 1.6 }}>{p.question_to_ask}</div>
+                      </div>
+                    )}
+
+                    <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
+                      <span className="cr2-tag" style={{ background: "#EEF2FF", color: "#6254E8", borderColor: "rgba(98,84,232,0.2)" }}>
+                        {p.confiance || "Medium"} confiance
+                      </span>
+                      <span className="cr2-tag" style={{ background: "#F0FDF4", color: "#16A34A", borderColor: "rgba(22,163,74,0.2)" }}>
+                        {p.related_service || "Confoline service"}
+                      </span>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            ) : (
+              <div className="cr2-empty">Aucun probl?me commercial g?n?r? pour le moment.</div>
+            )}
+          </div>
+        </div>
+      )}
+
+      {tab === "services" && (
+        <div className="cr2-animated">
+          <div className="cr2-section">
+            <div className="cr2-section-title"><span className="icon">???</span> Services Confoline recommand?s</div>
+
+            {recommendedServices.length > 0 ? (
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(260px,1fr))", gap: 14 }}>
+                {recommendedServices.map((s: any, i: number) => (
+                  <div key={i} style={{ padding: "18px 20px", borderRadius: 14, background: s.priority === "Primary" ? "#F5F3FF" : "#FAFBFF", border: s.priority === "Primary" ? "1px solid rgba(98,84,232,0.25)" : "1px solid rgba(15,23,42,0.08)" }}>
+                    <div style={{ fontSize: 10, fontWeight: 900, color: s.priority === "Primary" ? "#6254E8" : "#94A3B8", letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: 6 }}>
+                      {s.priority || "Secondary"}
+                    </div>
+                    <div style={{ fontSize: 16, fontWeight: 900, color: "#0F172A", marginBottom: 8 }}>{s.service}</div>
+                    <div style={{ fontSize: 13, color: "#475569", lineHeight: 1.7, marginBottom: 12 }}>{s.why}</div>
+
+                    {Array.isArray(s.evidence) && s.evidence.length > 0 && (
+                      <ul style={{ margin: "6px 0 12px", paddingLeft: 18 }}>
+                        {s.evidence.map((e: string, j: number) => (
+                          <li key={j} style={{ fontSize: 12, color: "#64748B", lineHeight: 1.6 }}>{e}</li>
+                        ))}
+                      </ul>
+                    )}
+
+                    <div style={{ padding: "10px 12px", borderRadius: 10, background: "#fff", border: "1px solid rgba(15,23,42,0.06)", fontSize: 12, color: "#475569", lineHeight: 1.6 }}>
+                      <strong>Angle commercial :</strong> {s.sales_angle || "Use this service as a discussion point during qualification."}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            ) : (
+              <div className="cr2-empty">Aucun service recommand? g?n?r? pour le moment.</div>
+            )}
+          </div>
+        </div>
+      )}
+
+      {tab === "sales" && (
+        <div className="cr2-animated">
+          <div className="cr2-section">
+            <div className="cr2-section-title"><span className="icon">??</span> Pr?paration de l?appel commercial</div>
+
+            <div style={{ padding: "18px 20px", borderRadius: 14, background: "#F8FAFC", border: "1px solid rgba(15,23,42,0.08)", marginBottom: 16 }}>
+              <div className="cr2-info-key">Pitch d?ouverture</div>
+              <div style={{ fontSize: 14, lineHeight: 1.8, color: "#334155", fontWeight: 600 }}>
+                {salesCall.opening_pitch || "Bonjour, nous accompagnons les entreprises sur les sujets de qualit? logicielle, monitoring, observability, tests fonctionnels et non fonctionnels. Est-ce que ces sujets font partie de vos priorit?s actuelles ?"}
+              </div>
+            </div>
+
+            <div className="cr2-section-title"><span className="icon">?</span> Questions ? poser</div>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(260px,1fr))", gap: 10, marginBottom: 18 }}>
+              {(salesCall.questions || []).map((q: string, i: number) => (
+                <div key={i} style={{ padding: "12px 14px", borderRadius: 12, background: "#fff", border: "1px solid rgba(15,23,42,0.08)", fontSize: 13, color: "#475569", lineHeight: 1.6 }}>
+                  {q}
+                </div>
+              ))}
+            </div>
+
+            <div className="cr2-section-title"><span className="icon">??</span> Objections possibles</div>
+            <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+              {(salesCall.objections || []).map((o: any, i: number) => (
+                <div key={i} style={{ padding: "14px 16px", borderRadius: 12, background: "#FAFBFF", border: "1px solid rgba(15,23,42,0.08)" }}>
+                  <div style={{ fontSize: 13, fontWeight: 800, color: "#0F172A", marginBottom: 5 }}>{o.objection}</div>
+                  <div style={{ fontSize: 13, color: "#64748B", lineHeight: 1.7 }}>{o.response}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      )}
+
+      {tab === "evidence" && (
+        <div className="cr2-animated">
+          <div className="cr2-section">
+            <div className="cr2-section-title"><span className="icon">??</span> Preuves et signaux</div>
+
+            {evidenceItems.length > 0 ? (
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(260px,1fr))", gap: 14 }}>
+                {evidenceItems.map((e: any, i: number) => (
+                  <div key={i} style={{ padding: "16px 18px", borderRadius: 14, background: "#FAFBFF", border: "1px solid rgba(15,23,42,0.08)" }}>
+                    <div style={{ display: "flex", justifyContent: "space-between", gap: 8, alignItems: "center", marginBottom: 8 }}>
+                      <div style={{ fontSize: 14, fontWeight: 900, color: "#0F172A" }}>{e.source}</div>
+                      <span className="cr2-tag" style={{ background: "#EEF2FF", color: "#6254E8", borderColor: "rgba(98,84,232,0.2)" }}>{e.strength || "Medium"}</span>
+                    </div>
+                    <div style={{ fontSize: 12, color: "#64748B", lineHeight: 1.7, marginBottom: 10 }}>{e.summary}</div>
+                    {Array.isArray(e.items) && e.items.length > 0 && (
+                      <div style={{ display: "flex", flexWrap: "wrap" }}>
+                        {e.items.slice(0, 10).map((x: string, j: number) => <span key={j} className="cr2-chip">{String(x)}</span>)}
+                      </div>
+                    )}
+                  </div>
+                ))}
+              </div>
+            ) : (
+              <div className="cr2-empty">Aucune preuve g?n?r?e pour le moment.</div>
+            )}
+          </div>
+        </div>
+      )}
+
+
+      {tab === "overview" && (
+        <>
+          {/* Executive Decision Card */}
+          <div className={`cr2-decision cr2-animated`} style={{
+            background: `${decision.color}08`,
+            borderColor: `${decision.color}30`,
+          }}>
+            <div style={{ display: "flex", gap: 14, alignItems: "flex-start" }}>
+              <div style={{ fontSize: 22, marginTop: 2 }}>
+                {label === "HOT" ? "🎯" : label === "WARM" ? "📊" : "📋"}
+              </div>
+              <div style={{ flex: 1 }}>
+                <div style={{ fontSize: 10, fontWeight: 800, letterSpacing: "0.08em", color: decision.color,
+                  textTransform: "uppercase", marginBottom: 6 }}>Executive Decision</div>
+                <div style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: 17,
+                  color: "#0F172A", lineHeight: 1.3, marginBottom: 8 }}>
+                  {decision.title}
+                </div>
+                <div style={{ fontSize: 13, color: "#64748B", lineHeight: 1.7 }}>{decision.body}</div>
+                {r.recommended_service && (
+                  <div style={{ marginTop: 10, display: "flex", gap: 8, flexWrap: "wrap" }}>
+                    <span style={{ fontSize: 12, color: "#64748B" }}>Recommended action:</span>
+                    <span style={{ fontSize: 12, fontWeight: 700, color: "#7C3AED" }}>{safeStr(r.recommended_service)}</span>
+                  </div>
+                )}
+              </div>
+            </div>
+          </div>
+
+          {/* KPI Cards */}
+          <div className="cr2-section cr2-animated cr2-animated-d1">
+            <div className="cr2-section-title"><span className="icon">◈</span> Key Performance Indicators</div>
+            <div className="cr2-kpi-grid">
+              {r.priority_rank != null && (
+                <div className="cr2-kpi">
+                  <div className="cr2-kpi-label">Priorit? Rank</div>
+                  <div className="cr2-kpi-value" style={{ color: "#16A34A" }}>#{fmtInt(r.priority_rank as number)}</div>
+                  <div className="cr2-kpi-sub">global ranking</div>
+                </div>
+              )}
+              {r.raw_score != null && (
+                {/* Recommended Service */}
+          {r.recommended_service && (
+            <div style={{
+              borderRadius: 16, padding: "22px 26px", marginBottom: 16,
+              background: "linear-gradient(135deg, #F5F3FF, #EEF2FF)",
+              border: "1.5px solid rgba(124,58,237,0.2)",
+            }}>
+              <div style={{ fontSize: 10, fontWeight: 800, letterSpacing: "0.08em",
+                color: "#7C3AED", textTransform: "uppercase", marginBottom: 8 }}>Recommended Service</div>
+              <div style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: 22,
+                color: "#0F172A", marginBottom: 10 }}>{safeStr(r.recommended_service)}</div>
+              <div style={{ fontSize: 13, color: "#64748B", lineHeight: 1.7 }}>
+                Based on the company's {label ? `${label} label` : "profile"}{r.cluster_label ? `, ${safeStr(r.cluster_label)} cluster` : ""},
+                score of {scoreDisp}/100{nbSignals != null ? `, and ${nbSignals} detected signals` : ""}.
+                This service aligns best with their current maturity and needs profile.
+              </div>
+            </div>
+          )}
+
+          {/* Action matrix */}
+          <div className="cr2-section">
+            <div className="cr2-section-title"><span className="icon">→</span> Commercial Action Plan</div>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill,minmax(220px,1fr))", gap: 12 }}>
+              {[
+                {
+                  icon: "🎯", title: "Immediate Outreach",
+                  desc: "Initiate first contact via email or LinkedIn.",
+                  recommended: label === "HOT",
+                  action: () => {},
+                  btnLabel: "Prepare Message",
+                },
+                {
+                  icon: "📋", title: "Prepare Pitch",
+                  desc: "Build a tailored pitch deck based on signals.",
+                  recommended: label === "WARM" || label === "HOT",
+                  action: () => navigate("/tasks"),
+                  btnLabel: "Create Task",
+                },
+                {
+                  icon: "🔖", title: "Add to Watchlist",
+                  desc: "Monitor this company for future opportunities.",
+                  recommended: label === "COLD",
+                  action: () => navigate("/watchlist"),
+                  btnLabel: "Go to Watchlist",
+                },
+                {
+                  icon: "✅", title: "Create Follow-up Task",
+                  desc: "Schedule a follow-up in your task manager.",
+                  recommended: true,
+                  action: () => navigate("/tasks"),
+                  btnLabel: "Go to Tasks",
+                },
+                {
+                  icon: "👥", title: "Manager Validation",
+                  desc: "Request manager review for high-value targets.",
+                  recommended: label === "HOT",
+                  action: () => navigate("/team"),
+                  btnLabel: "Go to Team",
+                },
+                {
+                  icon: "📊", title: "View Full Pipeline",
+                  desc: "Monitor discovery progress and history.",
+                  recommended: false,
+                  action: () => navigate("/pipeline-monitor"),
+                  btnLabel: "Pipeline Monitor",
+                },
+              ].map(a => (
+                <div key={a.title} style={{
+                  padding: "16px 18px", borderRadius: 14, border: "1px solid",
+                  borderColor: a.recommended ? "rgba(98,84,232,0.25)" : "rgba(15,23,42,0.08)",
+                  background: a.recommended ? "#F5F3FF" : "#FAFBFF",
+                  display: "flex", flexDirection: "column",
+                }}>
+                  <div style={{ fontSize: 22, marginBottom: 8 }}>{a.icon}</div>
+                  <div style={{ fontWeight: 800, fontSize: 14, color: "#0F172A", marginBottom: 4 }}>{a.title}</div>
+                  {a.recommended && (
+                    <div style={{ fontSize: 10, fontWeight: 700, color: "#6254E8",
+                      letterSpacing: "0.07em", marginBottom: 6, textTransform: "uppercase" }}>Recommended</div>
+                  )}
+                  <div style={{ fontSize: 12, color: "#64748B", lineHeight: 1.6, flex: 1, marginBottom: 12 }}>{a.desc}</div>
+                  <button onClick={a.action} style={{
+                    padding: "8px 14px", borderRadius: 9, border: "1px solid",
+                    borderColor: a.recommended ? "rgba(98,84,232,0.3)" : "rgba(15,23,42,0.12)",
+                    background: a.recommended ? "#6254E8" : "#fff",
+                    color: a.recommended ? "#fff" : "#64748B",
+                    cursor: "pointer", fontWeight: 700, fontSize: 12, fontFamily: "inherit",
+                    transition: "all 0.15s",
+                  }}>
+                    {a.btnLabel}
+                  </button>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* ── Footer ── */}
+      <div style={{ textAlign: "center", padding: "24px 0 8px", color: "#94A3B8", fontSize: 11, fontFamily: "monospace" }}>
+        {r.name} · Company Intelligence Report · Confoline Sales Platform
+        {r.computed_at && ` · ${fmtDate(r.computed_at as string)}`}
+      </div>
+    </div>
+  );
+}

@@ -1,0 +1,60 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\malt_979069457_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T16:26:51.591057+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/malt-979069457",
+      "scraped_at": "2026-03-31T16:26:51.320705+00:00",
+      "match_score": 60,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "MALT",
+      "siren": "979069457",
+      "siret": "97906945700013",
+      "vat_number": "FR77979069457",
+      "naf_code": null,
+      "legal_form": "SAS, société par actions simplifiée",
+      "capital_raw": "2 000,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "VAL DE L'ORGE, 97119 VIEUX-HABITANTS",
+      "code_postal": "97119",
+      "ville": "VIEUX-HABITANTS",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Travaux d'installation électrique dans tous locaux",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "Au moins 1 salarié",
+      "min": 1,
+      "max": 1,
+      "label": "TPE"
+    },
+    "dirigeants": [
+      {
+        "nom": "Metura Loélia",
+        "titre": "Président",
+        "age": 25,
+        "naissance": "06/2024",
+        "is_pdg": false,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "regex_fallback",
+      "annees_disponibles": [],
+      "historique": {},
+      "derniere_annee": null,
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 33.1
+}

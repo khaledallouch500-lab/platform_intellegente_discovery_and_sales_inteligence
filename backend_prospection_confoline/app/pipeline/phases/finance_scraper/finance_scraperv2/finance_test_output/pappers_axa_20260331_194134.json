@@ -1,0 +1,51 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\gie_axa_333491066_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T17:41:34.374011+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/gie-axa-333491066",
+      "scraped_at": "2026-03-31T17:41:33.451405+00:00",
+      "match_score": 65,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "GIE AXA",
+      "siren": "333491066",
+      "siret": "33349106600028",
+      "vat_number": "FR78333491066",
+      "naf_code": "9500N",
+      "legal_form": "GIE, groupement d'intérêt économique",
+      "capital_raw": "70.22"
+    },
+    "localisation": {
+      "adresse_raw": "23 AVENUE MATIGNON, 75008 PARIS",
+      "code_postal": "75008",
+      "ville": "PARIS",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Conseil pour les affaires et autres conseils de gestion",
+      "naf_code": "9500N",
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "Entre 1 000 et 1 999 salariés",
+      "min": 999,
+      "max": 999,
+      "label": "ETI"
+    },
+    "dirigeants": [],
+    "finances": {
+      "source": "regex_fallback",
+      "annees_disponibles": [],
+      "historique": {},
+      "derniere_annee": null,
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 40.2
+}

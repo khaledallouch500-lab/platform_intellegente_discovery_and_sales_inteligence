@@ -1,0 +1,59 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hokodo_co_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hokodo_co__contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hokodo_co__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hokodo_co__services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hokodo_co__clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hokodo_co__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hokodo_co__technology.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://www.hokodo.co/fr/nous-contacter",
+        "team": "https://www.hokodo.co/fr/carrieres",
+        "services": "https://www.hokodo.co/fr/produits-pharmaceutiques",
+        "clients": "https://www.hokodo.co/fr/compte-client",
+        "about": "https://www.hokodo.co/fr/qui-nous-sommes",
+        "technology": "https://www.hokodo.co/fr/integrations"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.hokodo.co/fr/nous-contacter",
+            "text": "Nous contacter",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.hokodo.co/fr/carrieres",
+            "text": "Nous rejoindre",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.hokodo.co/fr/produits-pharmaceutiques",
+            "text": "Produits pharmaceutiques",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.hokodo.co/fr/compte-client",
+            "text": "Compte client",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.hokodo.co/fr/qui-nous-sommes",
+            "text": "Qui nous sommes",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://www.hokodo.co/fr/integrations",
+            "text": "Options d'intégration",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_hokodo_co_.html"
+}

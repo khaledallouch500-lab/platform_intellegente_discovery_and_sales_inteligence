@@ -1,0 +1,623 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/gie-veolia-placements-829275056",
+    "scraped_at": "2026-03-31T17:51:55.240520+00:00",
+    "match_score": 65,
+    "match_detail": "nom partiel +25 | code postal exact (93300) +40",
+    "match_level": "⚠️ Moyen"
+  },
+  "identite": {
+    "company_name_raw": "GIE VEOLIA PLACEMENTS",
+    "main_bloc_pairs": {
+      "Adresse ": "30 RUE MADELEINE VIONNET, 93300 AUBERVILLIERS",
+      "Activité ": "Autres activités de soutien aux entreprises n.c.a.",
+      "Effectif ": "0 salarié",
+      "Création ": "21/04/2017",
+      "Dirigeants ": "BUSTARRET Catherine"
+    },
+    "siren_raw": "829 275 056",
+    "siret_raw": "829 275 056 00010",
+    "vat_raw": "FR26829275056",
+    "capital_raw": "82.99",
+    "legal_form_raw": "GIE, groupement d'intérêt économique",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "30 RUE MADELEINE VIONNET, 93300 AUBERVILLIERS",
+    "activite_raw": "Autres activités de soutien aux entreprises n.c.a."
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "BUSTARRET Catherine",
+        "(Basset)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Administrateur",
+        "56 ans - 02/1970",
+        "Depuis le 28/09/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/catherine_basset_1970-02\"> BUSTARRET Catherine <span class=\"personne-nom-usage\"> (Basset) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 56 ans - 02/1970 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 28/09/2023 </span><div class=\"notification\"><a class=\"short-label"
+    },
+    {
+      "parts_raw": [
+        "VEOLIA ENERGIE INTERNATIONAL",
+        "Membre",
+        "SIREN :",
+        "433539566",
+        "Depuis le 03/12/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"veolia-energie-international-433539566\"> VEOLIA ENERGIE INTERNATIONAL </a></div><span class=\"qualite\"> Membre </span><div class=\"age-siren\"><span>SIREN : <a href=\"veolia-energie-international-433539566\">433539566</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 03/12/2020 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"mar"
+    },
+    {
+      "parts_raw": [
+        "RINALDI Emmanuelle",
+        "(Soule)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Contrôleur des comptes",
+        "62 ans - 11/1963",
+        "Depuis le 06/06/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/emmanuelle_soule_1963-11\"> RINALDI Emmanuelle <span class=\"personne-nom-usage\"> (Soule) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Contrôleur des comptes </span><div class=\"age-siren\"><span> 62 ans - 11/1963 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 06/06/2019 </span><div class=\"notification\"><a class=\"short"
+    },
+    {
+      "parts_raw": [
+        "Sueur Hubert",
+        "Administrateur",
+        "57 ans - 09/1968",
+        "Depuis le 28/04/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/hubert_sueur_1968-09\"> Sueur Hubert </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 57 ans - 09/1968 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 28/04/2017 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div "
+    },
+    {
+      "parts_raw": [
+        "PILLARD Isabelle",
+        "(Lanery)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Contrôleur de gestion",
+        "62 ans - 06/1963",
+        "Depuis le 28/04/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/isabelle_lanery_1963-06\"> PILLARD Isabelle <span class=\"personne-nom-usage\"> (Lanery) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Contrôleur de gestion </span><div class=\"age-siren\"><span> 62 ans - 06/1963 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 28/04/2017 </span><div class=\"notification\"><a class=\"short-la"
+    },
+    {
+      "parts_raw": [
+        "VEOLIA ENVIRONNEMENT-VE",
+        "Membre",
+        "SIREN :",
+        "403210032",
+        "Depuis le 28/04/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"veolia-environnement-ve-403210032\"> VEOLIA ENVIRONNEMENT-VE </a></div><span class=\"qualite\"> Membre </span><div class=\"age-siren\"><span>SIREN : <a href=\"veolia-environnement-ve-403210032\">403210032</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 28/04/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px;"
+    },
+    {
+      "parts_raw": [
+        "DE La Croix Baudouin",
+        "Ancien administrateur",
+        "47 ans - 04/1978",
+        "Du 06/06/2019 au 15/06/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/baudouin_de la croix_1978-04\"> DE La Croix Baudouin </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 47 ans - 04/1978 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/06/2019 au 15/06/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1"
+    },
+    {
+      "parts_raw": [
+        "VEOLIA ENVIRONNEMENT FINANCE",
+        "Ancien membre",
+        "SIREN :",
+        "525355475",
+        "Du 28/04/2017 au 03/12/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"veolia-environnement-finance-525355475\"> VEOLIA ENVIRONNEMENT FINANCE </a></div><span class=\"qualite\"> Ancien membre </span><div class=\"age-siren\"><span>SIREN : <a href=\"veolia-environnement-finance-525355475\">525355475</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 28/04/2017 au 03/12/2020 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"fa"
+    },
+    {
+      "parts_raw": [
+        "THABUIS Claire",
+        "(BECHAUX)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien administrateur",
+        "50 ans - 12/1975",
+        "Du 28/04/2017 au 06/06/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/claire_bechaux_1975-12\"> THABUIS Claire <span class=\"personne-nom-usage\"> (BECHAUX) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 50 ans - 12/1975 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 28/04/2017 au 06/06/2019 </span><div class=\"notification\"><a cla"
+    },
+    {
+      "parts_raw": [
+        "CROUILBOIS Véronique",
+        "(DEVINCK)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien contrôleur des comptes",
+        "52 ans - 12/1973",
+        "Du 28/04/2017 au 06/06/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/veronique_devinck_1973-12\"> CROUILBOIS Véronique <span class=\"personne-nom-usage\"> (DEVINCK) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien contrôleur des comptes </span><div class=\"age-siren\"><span> 52 ans - 12/1973 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 28/04/2017 au 06/06/2019 </span><div class=\"not"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\nEBITDA - EBE (€)",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "Résultat net\nPerformance",
+      "Résultat net (€)\n68,2M",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n-39,8K",
+      "EBITDA)\n-18,7K"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n1,05Mds",
+      "fonds propres (%)\n6,5"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n742M",
+      "endettement (Gearing)\n0,7"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "GIE VEOLIA PLACEMENTS"
+      },
+      {
+        "year": "2026",
+        "context": "Création :"
+      },
+      {
+        "year": "2017",
+        "context": "Dirigeants :"
+      },
+      {
+        "year": "2017",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2017",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2098",
+        "context": "Date de clôture d'exercice comptable :"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2017",
+        "context": "Etablissements de l'entreprise GIE VEOLIA PLACEMENTS"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2023",
+        "context": "Suivre"
+      },
+      {
+        "year": "2020",
+        "context": "Suivre"
+      },
+      {
+        "year": "2019",
+        "context": "Suivre"
+      },
+      {
+        "year": "2017",
+        "context": "Suivre"
+      },
+      {
+        "year": "2017",
+        "context": "Suivre"
+      },
+      {
+        "year": "2017",
+        "context": "Suivre"
+      },
+      {
+        "year": "2019",
+        "context": "Suivre"
+      },
+      {
+        "year": "2017",
+        "context": "Suivre"
+      },
+      {
+        "year": "2017",
+        "context": "Suivre"
+      },
+      {
+        "year": "2017",
+        "context": "Suivre"
+      },
+      {
+        "year": "2024",
+        "context": "Document inconnu"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "30 RUE MADELEINE VIONNET, 93300 AUBERVILLIERS"
+        ],
+        [
+          "Activité :",
+          "Autres activités de soutien aux entreprises n.c.a."
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2026)"
+        ],
+        [
+          "Création :",
+          "21/04/2017"
+        ],
+        [
+          "Dirigeants :",
+          "BUSTARRET Catherine,VEOLIA ENERGIE INTERNATIONAL,RINALDI Emmanuelle,Sueur Hubert,PILLARD Isabelle,VEOLIA ENVIRONNEMENT-VE"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "829 275 056"
+        ],
+        [
+          "SIRET (siège) :",
+          "829 275 056 00010"
+        ],
+        [
+          "Forme juridique :",
+          "GIE, groupement d'intérêt économique"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR26829275056"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de BOBIGNY , le 26/04/2017 )"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 26/04/2017)"
+        ],
+        [
+          "Numéro RCS :",
+          "829 275 056 R.C.S. Bobigny"
+        ],
+        [
+          "Capital social :",
+          "Inconnu"
+        ]
+      ],
+      "row_count": 8
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Autres activités de soutien aux entreprises n.c.a."
+        ],
+        [
+          "Code NAF ou APE :",
+          "82.99Z(Autres activités de soutien aux entreprises n.c.a.)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités administratives et autres activités de soutien aux entreprises"
+        ],
+        [
+          "Forme d'exercice :",
+          "Libérale non réglementée"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que GIE VEOLIA PLACEMENTS applique soit différente.:",
+          "Prestataires de services du secteur tertiaire - IDCC 2098"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "-39,8K",
+          "-38,8K",
+          "-28K",
+          "-29,1K"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "-39,8K",
+          "-38,8K",
+          "-28K",
+          "-29,1K"
+        ],
+        [
+          "Résultat net (€)",
+          "68,2M",
+          "51,7M",
+          "9,34M",
+          "3,49M"
+        ],
+        [
+          "Gestion BFR",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "BFR (€)",
+          "-27,5K",
+          "-38,7K",
+          "-50,2K",
+          "-27,2K"
+        ],
+        [
+          "BFR exploitation (€)",
+          "-27,5K",
+          "-38,7K",
+          "-50,2K",
+          "-27,2K"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "253",
+          "364",
+          "655",
+          "341"
+        ],
+        [
+          "Autonomie financière",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "68,2M",
+          "51,7M",
+          "9,34M",
+          "3,49M"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "-27,1K",
+          "-38,7K",
+          "-50,2K",
+          "-27,2K"
+        ],
+        [
+          "Couverture du BFR",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "Trésorerie (€)",
+          "407",
+          "0",
+          "24",
+          ""
+        ],
+        [
+          "Dettes financières (€)",
+          "742M",
+          "645M",
+          "1,62Mds",
+          "1,16Mds"
+        ],
+        [
+          "Capacité de remboursement",
+          "10,9",
+          "12,5",
+          "173",
+          "332"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "0,7",
+          "0,6",
+          "173",
+          "332"
+        ],
+        [
+          "Autonomie financière (%)",
+          "58,7",
+          "61,6",
+          "0,6",
+          "0,3"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "-18,7K",
+          "-16,6K",
+          "-57,8K",
+          "-39,8K"
+        ],
+        [
+          "Solvabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "742M",
+          "645M",
+          "1,62Mds",
+          "1,16Mds"
+        ],
+        [
+          "Liquidité générale",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Couverture des dettes",
+          "2,4",
+          "2,6",
+          "1",
+          "1"
+        ],
+        [
+          "Fonds propres (€)",
+          "1,05Mds",
+          "1,04Mds",
+          "9,34M",
+          "3,49M"
+        ],
+        [
+          "Rentabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "6,5",
+          "5",
+          "100",
+          "100"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "3,8",
+          "3,1",
+          "0,6",
+          "0,3"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "-39,8K",
+          "-38,8K",
+          "-28K",
+          "-29,1K"
+        ]
+      ],
+      "row_count": 28
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "30 RUE MADELEINE VIONNET93300 AUBERVILLIERS"
+        ]
+      ],
+      "row_count": 5
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\nEBITDA - EBE (€)\n-39,8K\n-38,8K\n-28K\n-29,1K\nRésultat d'exploitation (€)\n-39,8K\n-38,8K\n-28K\n-29,1K\nRésultat net (€)\n68,2M\n51,7M\n9,34M\n3,49M\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n-27,5K\n-38,7K\n-50,2K\n-27,2K\nBFR exploitation (€)\n-27,5K\n-38,7K\n-50,2K\n-27,2K\nDélai de paiement fournisseurs (j)\n253\n364\n655\n341\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n68,2M\n51,7M\n9,34M\n3,49M\nFonds de roulement net global (€)\n-27,1K\n-38,7K\n-50,2K\n-27,2K\nCouverture du BFR\n1\n1\n1\n1\nTrésorerie (€)\n407\n0\n24\nDettes financières (€)\n742M\n645M\n1,62Mds\n1,16Mds\nCapacité de remboursement\n10,9\n12,5\n173\n332\nRatio d'endettement (Gearing)\n0,7\n0,6\n173\n332\nAutonomie financière (%)\n58,7\n61,6\n0,6\n0,3\nTaux de levier (DFN/EBITDA)\n-18,7K\n-16,6K\n-57,8K\n-39,8K\nSolvabilité\n2024\n2023\n2022\n2021\nÉtat des dettes à 1 an au plus (€)\n742M\n645M\n1,62Mds\n1,16Mds\nLiquidité générale\n0\n0\n0\n0\nCouverture des dettes\n2,4\n2,6\n1\n1\nFonds propres (€)\n1,05Mds\n1,04Mds\n9,34M\n3,49M\nRentabilité\n2024\n2023\n2022\n2021\nRentabilité sur fonds propres (%)\n6,5\n5\n100\n100\nRentabilité économique (%)\n3,8\n3,1\n0,6\n0,3\nValeur ajoutée (€)\n-39,8K\n-38,8K\n-28K\n-29,1K"
+    ],
+    "id_finances": "Finances de GIE VEOLIA PLACEMENTS\nChiffre d'affaires\nRésultat net\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\nEBITDA - EBE (€)\n-39,8K\n-38,8K\n-28K\n-29,1K\nRésultat d'exploitation (€)\n-39,8K\n-38,8K\n-28K\n-29,1K\nRésultat net (€)\n68,2M\n51,7M\n9,34M\n3,49M\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n-27,5K\n-38,7K\n-50,2K\n-27,2K\nBFR exploitation (€)\n-27,5K\n-38,7K\n-50,2K\n-27,2K\nDélai de paiement fournisseurs (j)\n253\n364\n655\n341\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n68,2M\n51,7M\n9,34M\n3,49M\nFonds de roulement net global (€)\n-27,1K\n-38,7K\n-50,2K\n-27,2K\nCouverture du BFR\n1\n1\n1\n1\nTrésorerie (€)\n407\n0\n24\nDettes financières (€)\n742M\n645M\n1,62Mds\n1,16Mds\nCapacité de remboursement\n10,9\n12,5\n173\n332\nRatio d'endettement (Gearing)\n0,7\n0,6\n173\n332\nAutonomie financière (%)\n58,7\n61,6\n0,6\n0,3\nTaux de levier (DFN/EBITDA)\n-18,7K\n-16,6K\n-57,8K\n-39,8K\nSolvabilité\n2024\n2023\n2022\n2021\nÉtat des dettes à 1 an au plus (€)\n742M\n645M\n1,62Mds\n1,16Mds\nLiquidité générale\n0\n0\n0\n0\nCouverture des dettes\n2,4\n2,6\n1\n1\nFonds propres (€)\n1,05Mds\n1,04Mds\n9,34M\n3,49M\nRentabilité\n2024\n2023\n2022\n2021\nRentabilité sur fonds propres (%)\n6,5\n5\n100\n100\nRentabilité économique (%)\n3,8\n3,1\n0,6\n0,3\nValeur ajoutée (€)\n-39,8K\n-38,8K\n-28K\n-29,1K"
+  },
+  "full_text_length": 13135,
+  "full_text_preview": "Société GIE VEOLIA PLACEMENTS : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nGIE VEOLIA PLACEMENTS\n829 275 056\n·\nActive\nAdresse :\n30 RUE MADELEINE VIONNET, 93300 AUBERVILLIERS\nActivité :\nAutres activités de soutien aux entreprises n.c.a.\nEffectif :\n0 salarié\n(donnée 2026)\nCréation :\n21/04/2017\nDirigeants :\nBUSTARRET Catherine\n,\nVEOLIA ENERGIE INTERNATIONAL\n,\nRINALDI Emmanuelle\n,\nSueur Hubert\n,\nPILLARD Isabelle\n,\nVEOLIA ENVIRONNEMENT-VE\nSuivre cette entreprise\nVoir les statuts\nVoir les comptes\nInformations juridiques de GIE VEOLIA PLACEMENTS\nSIREN :\n829 275 056\nSIRET (siège) :\n829 275 056 00010\nForme juridique :\nGIE, groupement d'intérêt économique\nNuméro de TVA :\nFR26829275056\nInscripti"
+}

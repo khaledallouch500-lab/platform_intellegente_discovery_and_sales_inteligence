@@ -1,0 +1,55 @@
+[
+    {
+        "company_id": null,
+        "company_name": "ASM (All Soft Multimédia)",
+        "website_url": "https://www.asm-tunisie.com",
+        "logo_url": "https://asm-tunisie.com/wp-content/uploads/2023/07/logo-asm-2020.png",
+        "linkedin_url": null,
+        "email": "contact@asm.com.tn",
+        "phone": "+216 92 022 808",
+        "address": null,
+        "region": "MENA",
+        "country": "Tunisie",
+        "services": [
+            "ingénierie logicielle",
+            "création de sites Web",
+            "systèmes de points de vente",
+            "Comptable et expert comptable",
+            "Société de service et négoce",
+            "Industrie de béton",
+            "Abattage industriels",
+            "Cabinet médical",
+            "Gestion des RDVs",
+            "Gestion des fiches patients"
+        ],
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": "2007",
+        "company_size": "4500",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Web 2.0 (Ajax, HTML, RSS, etc.)",
+            "PHP/MySQL",
+            "CMS : WordPress, Joomla, Typo3, Typolight",
+            "MS Sharepoint",
+            "ASP.Net",
+            "Framework JQuerey, Laravel, Symfony, extJS, Zend Framework",
+            "J2EE (hibernate, struts, spring, JSF)",
+            "J2ME (applications mobiles)",
+            "iPhone Objectif-C",
+            "dotNet C#",
+            "Oracle",
+            "SQL Server",
+            "DB2",
+            "MySQL",
+            "Postgres"
+        ]
+    }
+]

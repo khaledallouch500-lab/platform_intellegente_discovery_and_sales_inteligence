@@ -1,0 +1,85 @@
+{
+    "email": "hello@celaton.com",
+    "phone": "+44 (0) 7823 422 254",
+    "linkedin_url": "https://www.linkedin.com/company/100064",
+    "logo_url": "https://celaton.com/images/logo/AdvT/Celaton-AdvT-Logo.svg",
+    "_source_page": "welcome",
+    "company_name": "CELATON",
+    "address": null,
+    "country": null,
+    "founded_year": null,
+    "company_size": null,
+    "services": [
+        "Business Process Automation Solution",
+        "Digital Transformation Journey",
+        "Business Process Automation",
+        "Intelligent Document Processing"
+    ],
+    "clients": [
+        "ASOS",
+        "Currys",
+        "Capgemini",
+        "Kuoni",
+        "Virgin Trains",
+        "Zenith Hygiene Group",
+        "Blue Prism",
+        "CGI",
+        "Crawford IT",
+        "JifJaf",
+        "Symphony"
+    ],
+    "technologies": [
+        "Robotic Process Automation (RPA)",
+        "cognitive computing",
+        "ISO/IEC 27001"
+    ],
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_celaton_com_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_celaton_com__contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_celaton_com__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_celaton_com__partners.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_celaton_com__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_celaton_com__services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_celaton_com__technology.md"
+    ],
+    "scored_navigation": {
+        "contact": {
+            "url": "https://celaton.com/contactus",
+            "text": "Contact",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://celaton.com/careers",
+            "text": "Careers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "partners": {
+            "url": "https://celaton.com/partners",
+            "text": "Partners",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://celaton.com/company/contactus",
+            "text": "Contact Us",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://celaton.com/platform/instream",
+            "text": "inSTREAM™ Business Process Automation Solution",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://celaton.com/iso27001",
+            "text": "ISO 27001",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.celaton.com"
+}

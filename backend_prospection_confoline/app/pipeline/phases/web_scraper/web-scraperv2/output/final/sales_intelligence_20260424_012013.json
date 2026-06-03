@@ -1,0 +1,58 @@
+[
+    {
+        "company_id": "8e2f8c62-c201-43f1-a8f7-2f1198cbf054",
+        "company_name": "Asm-tunisie",
+        "website_url": "https://www.asm-tunisie.com",
+        "logo_url": "https://asm-tunisie.com/wp-content/uploads/2023/07/logo-asm-2020.png",
+        "linkedin_url": "https://www.linkedin.com/company/asm-tunisie",
+        "email": "contact@asm.com.tn",
+        "phone": "+216 92 022 808",
+        "address": "Av.de la liberté Im. El Itkan 3 ème étage Bur. 11 - Sfax",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Société de service / négoce",
+            "Start Your Journey to Better Business",
+            "ingénierie logicielle",
+            "création de sites Web",
+            "développement d'applications mobile",
+            "systèmes de points de vente",
+            "DUX – Logiciel ERP",
+            "Pro Paie – Gestion de paie",
+            "PRO-IMMO – Logiciel Immobilisations",
+            "PRO Déclaration Achat En Suspension"
+        ],
+        "partners": [
+            "All Soft Multimédia"
+        ],
+        "clients": [
+            "2500+ trusted clients"
+        ],
+        "team_members": null,
+        "founded_year": 2007,
+        "company_size": "4500",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "logiciels de gestion",
+            "Web 2.0 (Ajax, HTML, RSS, etc.)",
+            "PHP/MySQL",
+            "MS Sharepoint",
+            "ASP.Net",
+            "J2EE (hibernate, struts, spring, JSF)",
+            "J2ME (applications mobiles)",
+            "iPhone Objectif-C",
+            "dotNet C#",
+            "Oracle",
+            "SQL Server",
+            "DB2",
+            "MySQL",
+            "Postgres"
+        ]
+    }
+]

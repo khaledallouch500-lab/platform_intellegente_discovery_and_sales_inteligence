@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;0,9..40,900&display=swap');
+
+html, body, #root { height: 100%; }
+body { margin: 0; background: #F4F5F9; }
+* { box-sizing: border-box; }
+
+a { text-decoration: none; }
+
+:root {
+  font-family: 'DM Sans', Inter, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*::-webkit-scrollbar { width: 6px; height: 6px; }
+*::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.15); border-radius: 999px; }
+*::-webkit-scrollbar-thumb:hover { background: rgba(0,0,0,0.25); }

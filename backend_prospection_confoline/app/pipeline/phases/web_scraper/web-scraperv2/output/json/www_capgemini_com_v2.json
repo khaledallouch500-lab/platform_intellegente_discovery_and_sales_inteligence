@@ -1,0 +1,50 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_capgemini_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_capgemini_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_capgemini_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_capgemini_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_capgemini_com_clients.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://www.capgemini.com/contact-us",
+        "about": "https://www.capgemini.com/about-us",
+        "team": "https://www.capgemini.com/careers",
+        "services": "https://www.capgemini.com/services",
+        "clients": "https://www.capgemini.com/insights/hot-topics/marketing-for-customer-experience"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.capgemini.com/contact-us",
+            "text": "Contact us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.capgemini.com/about-us",
+            "text": "About us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.capgemini.com/careers",
+            "text": "Careers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.capgemini.com/services",
+            "text": "Services",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.capgemini.com/insights/hot-topics/marketing-for-customer-experience",
+            "text": "Marketing for customer experience",
+            "score": 1.0,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_capgemini_com.html"
+}

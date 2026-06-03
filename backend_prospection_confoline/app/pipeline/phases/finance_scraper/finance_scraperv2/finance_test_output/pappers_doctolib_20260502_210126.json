@@ -1,0 +1,182 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\doctolib_794598813_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-05-02T20:01:26.737437+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/doctolib-794598813",
+      "scraped_at": "2026-05-02T20:01:26.336508+00:00",
+      "match_score": 100,
+      "match_level": "✅ Excellent"
+    },
+    "identite": {
+      "company_name": "DOCTOLIB",
+      "siren": "794598813",
+      "siret": "79459881300077",
+      "vat_number": "FR14794598813",
+      "naf_code": "9500B",
+      "legal_form": "SAS, société par actions simplifiée",
+      "capital_raw": "201 304,25 €"
+    },
+    "localisation": {
+      "adresse_raw": "54 QUAI CHARLES PASQUA, 92300 LEVALLOIS-PERRET",
+      "code_postal": "92300",
+      "ville": "LEVALLOIS-PERRET",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Programmation informatique",
+      "naf_code": "9500B",
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "Entre 1 000 et 1 999 salariés",
+      "min": 999,
+      "max": 999,
+      "label": "ETI"
+    },
+    "dirigeants": [
+      {
+        "nom": "Niox-Chateau Stanislas",
+        "titre": "Président",
+        "age": 39,
+        "naissance": "10/2013",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "MONDOCTEUR",
+        "titre": "Président",
+        "age": null,
+        "naissance": "7901",
+        "is_pdg": false,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "html_table",
+      "annees_disponibles": [
+        "2024",
+        "2023",
+        "2022",
+        "2021"
+      ],
+      "historique": {
+        "2024": {
+          "ca": {
+            "value": 253000000,
+            "unit": "EUR",
+            "raw": "253M"
+          },
+          "ebitda": {
+            "value": -62900000,
+            "unit": "EUR",
+            "raw": "-62,9M"
+          },
+          "dettes_financieres": {
+            "value": 104000000,
+            "unit": "EUR",
+            "raw": "104M"
+          },
+          "capitaux_propres": {
+            "value": 146000000,
+            "unit": "EUR",
+            "raw": "146M"
+          },
+          "effectif": {
+            "value": 1720,
+            "unit": "EUR",
+            "raw": "1,72K"
+          }
+        },
+        "2023": {
+          "ca": {
+            "value": 216000000,
+            "unit": "EUR",
+            "raw": "216M"
+          },
+          "ebitda": {
+            "value": -97200000,
+            "unit": "EUR",
+            "raw": "-97,2M"
+          },
+          "dettes_financieres": {
+            "value": 107000000,
+            "unit": "EUR",
+            "raw": "107M"
+          },
+          "capitaux_propres": {
+            "value": 291000000,
+            "unit": "EUR",
+            "raw": "291M"
+          },
+          "effectif": {
+            "value": 1700,
+            "unit": "EUR",
+            "raw": "1,7K"
+          }
+        },
+        "2022": {
+          "ca": {
+            "value": 189000000,
+            "unit": "EUR",
+            "raw": "189M"
+          },
+          "ebitda": {
+            "value": -118000000,
+            "unit": "EUR",
+            "raw": "-118M"
+          },
+          "dettes_financieres": {
+            "value": 109000000,
+            "unit": "EUR",
+            "raw": "109M"
+          },
+          "capitaux_propres": {
+            "value": 206000000,
+            "unit": "EUR",
+            "raw": "206M"
+          },
+          "effectif": {
+            "value": 0,
+            "unit": "EUR",
+            "raw": "0"
+          }
+        },
+        "2021": {
+          "ca": {
+            "value": 164000000,
+            "unit": "EUR",
+            "raw": "164M"
+          },
+          "ebitda": {
+            "value": -44600000,
+            "unit": "EUR",
+            "raw": "-44,6M"
+          },
+          "dettes_financieres": {
+            "value": 40000000,
+            "unit": "EUR",
+            "raw": "40M"
+          },
+          "capitaux_propres": {
+            "value": 170000000,
+            "unit": "EUR",
+            "raw": "170M"
+          },
+          "effectif": {
+            "value": 0,
+            "unit": "EUR",
+            "raw": "0"
+          }
+        }
+      },
+      "derniere_annee": "2024",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 15.3
+}

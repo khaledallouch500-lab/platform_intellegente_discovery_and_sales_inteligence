@@ -1,0 +1,51 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\lvmh_908836505_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T17:08:06.934365+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/lvmh-908836505",
+      "scraped_at": "2026-03-31T17:08:06.344557+00:00",
+      "match_score": 60,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "LVMH",
+      "siren": "908836505",
+      "siret": "90883650500036",
+      "vat_number": "FR62908836505",
+      "naf_code": null,
+      "legal_form": "SCI, société civile immobilière",
+      "capital_raw": "2 000,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "35 RUE DES SABLONS, 95310 SAINT-OUEN-L'AUMONE",
+      "code_postal": "95310",
+      "ville": "SAINT-OUEN-L",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Location de terrains et d'autres biens immobiliers",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "0 salarié",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [],
+    "finances": {
+      "source": "regex_fallback",
+      "annees_disponibles": [],
+      "historique": {},
+      "derniere_annee": null,
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 37.0
+}

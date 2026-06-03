@@ -1,0 +1,355 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/bollore-logistics-saga-guadeloupe-508605292",
+    "scraped_at": "2026-03-31T17:23:49.056303+00:00",
+    "match_score": 3,
+    "match_detail": "mots communs +3",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "BOLLORE LOGISTICS SAGA GUADELOUPE",
+    "main_bloc_pairs": {
+      "Adresse ": "ZONE FRANCHE CEE - BATIMENT C, ZONE INDUSTRIELLE DE JARRY, 97122 BAIE-MAHAULT",
+      "Activité ": "Affrètement et organisation des transports",
+      "Effectif ": "0 salarié",
+      "Création ": "10/10/2008",
+      "Dirigeants ": "Guillaumin Michel"
+    },
+    "siren_raw": "508 605 292",
+    "siret_raw": "508 605 292 00061",
+    "vat_raw": "FR68508605292",
+    "capital_raw": "200 000,00 €",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "ZONE FRANCHE CEE - BATIMENT C, ZONE INDUSTRIELLE DE JARRY, 97122 BAIE-MAHAULT",
+    "activite_raw": "Affrètement et organisation des transports"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Guillaumin Michel",
+        "Président",
+        "70 ans - 05/1955",
+        "Depuis le 01/01/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/michel_guillaumin_1955-05\"> Guillaumin Michel </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span> 70 ans - 05/1955 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/01/2016 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a>"
+    },
+    {
+      "parts_raw": [
+        "CISANE",
+        "Commissaire aux comptes suppléant",
+        "SIREN :",
+        "398478750",
+        "Depuis le 31/12/2015",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"cisane-398478750\"> CISANE </a></div><span class=\"qualite\"> Commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"cisane-398478750\">398478750</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 31/12/2015 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><"
+    },
+    {
+      "parts_raw": [
+        "SALAUN Fanch",
+        "Directeur général délégué",
+        "43 ans - 05/1982",
+        "Depuis le 24/01/2014",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/fanch_salaun_1982-05\"> SALAUN Fanch </a></div><span class=\"qualite\"> Directeur général délégué </span><div class=\"age-siren\"><span> 43 ans - 05/1982 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 24/01/2014 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</spa"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "CA) représenté par MOULIN (Frédéric)\nBodacc B n°20170068, annonce n°2237",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "BOLLORE LOGISTICS SAGA GUADELOUPE"
+      },
+      {
+        "year": "2016",
+        "context": "Adresse :"
+      },
+      {
+        "year": "2016",
+        "context": "Création :"
+      },
+      {
+        "year": "2008",
+        "context": "Dirigeants :"
+      },
+      {
+        "year": "2016",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2016",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2016",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2016",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2015",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2016",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2013",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2016",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2013",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2016",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2013",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2016",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2008",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2013",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2016",
+        "context": "Suivre"
+      },
+      {
+        "year": "2015",
+        "context": "Suivre"
+      },
+      {
+        "year": "2014",
+        "context": "Suivre"
+      },
+      {
+        "year": "2016",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2016",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2016",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2016",
+        "context": "AA"
+      },
+      {
+        "year": "2014",
+        "context": "AA"
+      },
+      {
+        "year": "2014",
+        "context": "06"
+      },
+      {
+        "year": "2013",
+        "context": "AA"
+      },
+      {
+        "year": "2013",
+        "context": "AB"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "ZONE FRANCHE CEE - BATIMENT C, ZONE INDUSTRIELLE DE JARRY, 97122 BAIE-MAHAULT"
+        ],
+        [
+          "Activité :",
+          "Affrètement et organisation des transports"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2016)"
+        ],
+        [
+          "Création :",
+          "10/10/2008"
+        ],
+        [
+          "Dirigeants :",
+          "Guillaumin Michel,SALAUN Fanch"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "508 605 292"
+        ],
+        [
+          "SIRET (siège) :",
+          "508 605 292 00061"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR68508605292"
+        ],
+        [
+          "Inscription au RCS :",
+          "RADIÉ(du greffe de POINTE-A-PITRE, le 29/11/2016)"
+        ],
+        [
+          "Inscription au RNE :",
+          "RADIÉ(le 29/11/2016)"
+        ],
+        [
+          "Numéro RCS :",
+          "508 605 292 R.C.S. Pointe-a-pitre"
+        ],
+        [
+          "Capital social :",
+          "200 000,00 €"
+        ]
+      ],
+      "row_count": 8
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Code NAF ou APE :",
+          "52.29B(Affrètement et organisation des transports)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Entreposage et services auxiliaires des transports"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que BOLLORE LOGISTICS SAGA GUADELOUPE applique soit différente.:",
+          "Transports routiers et activités auxiliaires du transport - IDCC 16"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31 Décembre"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "ZONE FRANCHE CEE - BATIMENT CZONE INDUSTRIELLE DE JARRY97122 BAIE-MAHAULT"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de BOLLORE LOGISTICS SAGA GUADELOUPE\nAucune information financière disponible."
+  },
+  "full_text_length": 19423,
+  "full_text_preview": "Société BOLLORE LOGISTICS SAGA GUADELOUPE : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos différentes solutions selon vos besoins\nDécouvrez les autres services Pappers\nFormalités d’entreprise\nAnnonces légales, création d'entreprise, registres dématérialisés\nPappers Services\nL'actualité institutionnelle\nTextes de lois, amendements, questions et députés\nPappers Politique\nVotre\nveille juridique\nConsultez la jurisprudence et activez une veille personnalisée\nPappers Justice\nToute la donnée immobilière\nProspectez et détecter des opportunités immobilières\nPappers Immobilier\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nBOLLORE LOGISTICS SAGA GUADELOUPE\n508 605 292\n·\nRadiée depuis le 29/11/2016\nAdresse :\nZONE FRANCHE CEE - BATIMENT C, Z"
+}

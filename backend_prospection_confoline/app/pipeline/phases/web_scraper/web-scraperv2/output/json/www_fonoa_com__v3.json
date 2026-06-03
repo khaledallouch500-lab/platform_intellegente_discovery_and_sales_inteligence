@@ -1,0 +1,82 @@
+{
+    "company_name": "Fonoa",
+    "services": [
+        "AI: Tax intelligence 2.0",
+        "Tax Tech Maturity Assessment",
+        "Indirect tax filing process",
+        "Data quality and availability for tax and finance operations"
+    ],
+    "clients": [
+        "Booking.com Transport",
+        "Coda",
+        "Wellhub",
+        "Apaleo",
+        "Limehome",
+        "Remote",
+        "Zoom",
+        "Uber",
+        "Too good to go",
+        "Teachable",
+        "Squarespace",
+        "Rentalcars.com",
+        "Rappi",
+        "Netflix",
+        "Nebius"
+    ],
+    "technologies": [
+        "API-first integration",
+        "modular, API-driven approach",
+        "API"
+    ],
+    "founded_year": null,
+    "company_size": null,
+    "linkedin_url": "https://www.linkedin.com/company/fonoa",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "logo_url": null,
+    "address": null,
+    "country": null,
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_fonoa_com_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_fonoa_com__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_fonoa_com__clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_fonoa_com__technology.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_fonoa_com__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_fonoa_com__services.md"
+    ],
+    "scored_navigation": {
+        "about": {
+            "url": "https://www.fonoa.com/company/contact-get-a-demo",
+            "text": "Get your demo",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.fonoa.com/resources/customer-stories",
+            "text": "Customer Stories See how global companies use Fonoa to grow and simplify tax compliance.",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://www.fonoa.com/resources/tax-tech-maturity-assessment",
+            "text": "Tax Maturity Assessment Find out where you fall on the tax maturity curve.",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.fonoa.com/solutions/topics/low-touch-global-tax-compliance",
+            "text": "**Low-touch global tax compliance** Run leaner teams by automating filings, validations and reporting at scale.",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.fonoa.com/solutions/topics/global-tax-automation",
+            "text": "**Global tax automation across all transactions** Stop juggling tax tools - automate everything in one platform for total control.",
+            "score": 1.0,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.fonoa.com"
+}

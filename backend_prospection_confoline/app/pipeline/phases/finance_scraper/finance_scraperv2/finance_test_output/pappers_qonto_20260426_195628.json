@@ -1,0 +1,117 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\qonto_819489626_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-04-26T18:56:28.092855+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/qonto-819489626",
+      "scraped_at": "2026-04-26T18:56:27.426172+00:00",
+      "match_score": 60,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "QONTO",
+      "siren": "819489626",
+      "siret": "81948962600047",
+      "vat_number": "FR10819489626",
+      "naf_code": "9500O",
+      "legal_form": "SA à conseil d'administration (s.a.i.)",
+      "capital_raw": "301 024,39 €"
+    },
+    "localisation": {
+      "adresse_raw": "18 RUE DE NAVARIN, 75009 PARIS",
+      "code_postal": "75009",
+      "ville": "PARIS",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Autres intermédiations monétaires",
+      "naf_code": "9500O",
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "Entre 500 et 999 salariés",
+      "min": 999,
+      "max": 999,
+      "label": "ETI"
+    },
+    "dirigeants": [
+      {
+        "nom": "Beaufret Jean-Pascal",
+        "titre": "Président du conseil d'administration",
+        "age": 75,
+        "naissance": "05/2018",
+        "is_pdg": true,
+        "is_dg": false
+      },
+      {
+        "nom": "Prot Alexandre",
+        "titre": "Directeur général, Administrateur",
+        "age": 43,
+        "naissance": "04/2016",
+        "is_pdg": false,
+        "is_dg": true
+      },
+      {
+        "nom": "Anavi Steve",
+        "titre": "Directeur général délégué, Administrateur",
+        "age": 43,
+        "naissance": "04/2016",
+        "is_pdg": false,
+        "is_dg": true
+      },
+      {
+        "nom": "REGATE",
+        "titre": "Président",
+        "age": null,
+        "naissance": "8775",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "REGATE PDP",
+        "titre": "Président",
+        "age": null,
+        "naissance": "9487",
+        "is_pdg": false,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "html_table",
+      "annees_disponibles": [
+        "2017"
+      ],
+      "historique": {
+        "2017": {
+          "ca": {
+            "value": 124000,
+            "unit": "EUR",
+            "raw": "124K"
+          },
+          "ebitda": {
+            "value": -2320000,
+            "unit": "EUR",
+            "raw": "-2,32M"
+          },
+          "dettes_financieres": {
+            "value": 363000,
+            "unit": "EUR",
+            "raw": "363K"
+          },
+          "capitaux_propres": {
+            "value": 9630000,
+            "unit": "EUR",
+            "raw": "9,63M"
+          }
+        }
+      },
+      "derniere_annee": "2017",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 21.3
+}

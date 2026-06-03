@@ -1,0 +1,167 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\hubspot_france_844620971_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-05-01T18:20:55.429965+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/hubspot-france-844620971",
+      "scraped_at": "2026-05-01T18:20:54.993374+00:00",
+      "match_score": 100,
+      "match_level": "✅ Excellent"
+    },
+    "identite": {
+      "company_name": "HUBSPOT FRANCE",
+      "siren": "844620971",
+      "siret": "84462097100045",
+      "vat_number": "FR19844620971",
+      "naf_code": null,
+      "legal_form": "SAS, société par actions simplifiée",
+      "capital_raw": "475 000,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "91 BOULEVARD HAUSSMANN, 75008 PARIS",
+      "code_postal": "75008",
+      "ville": "PARIS",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Édition de logiciels système et de réseau",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "Entre 100 et 199 salariés",
+      "min": 199,
+      "max": 199,
+      "label": "ME"
+    },
+    "dirigeants": [
+      {
+        "nom": "Fisher Erika",
+        "titre": "Directeur général",
+        "age": 41,
+        "naissance": "05/2025",
+        "is_pdg": false,
+        "is_dg": true
+      },
+      {
+        "nom": "Bueker Kathryn",
+        "titre": "Président",
+        "age": 55,
+        "naissance": "12/2018",
+        "is_pdg": false,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "html_table",
+      "annees_disponibles": [
+        "2024",
+        "2023",
+        "2022",
+        "2021"
+      ],
+      "historique": {
+        "2024": {
+          "ca": {
+            "value": 81500000,
+            "unit": "EUR",
+            "raw": "81,5M"
+          },
+          "ebitda": {
+            "value": 2460000,
+            "unit": "EUR",
+            "raw": "2,46M"
+          },
+          "dettes_financieres": {
+            "value": -6.3,
+            "unit": "EUR",
+            "raw": "-6,3"
+          },
+          "capitaux_propres": {
+            "value": 4210000,
+            "unit": "EUR",
+            "raw": "4,21M"
+          }
+        },
+        "2023": {
+          "ca": {
+            "value": 63800000,
+            "unit": "EUR",
+            "raw": "63,8M"
+          },
+          "ebitda": {
+            "value": 2010000.0,
+            "unit": "EUR",
+            "raw": "2,01M"
+          },
+          "dettes_financieres": {
+            "value": -7.8,
+            "unit": "EUR",
+            "raw": "-7,8"
+          },
+          "capitaux_propres": {
+            "value": 2920000,
+            "unit": "EUR",
+            "raw": "2,92M"
+          }
+        },
+        "2022": {
+          "ca": {
+            "value": 43100000,
+            "unit": "EUR",
+            "raw": "43,1M"
+          },
+          "ebitda": {
+            "value": 1210000,
+            "unit": "EUR",
+            "raw": "1,21M"
+          },
+          "dettes_financieres": {
+            "value": -5.1,
+            "unit": "EUR",
+            "raw": "-5,1"
+          },
+          "capitaux_propres": {
+            "value": 1670000,
+            "unit": "EUR",
+            "raw": "1,67M"
+          }
+        },
+        "2021": {
+          "ca": {
+            "value": 22000000,
+            "unit": "EUR",
+            "raw": "22M"
+          },
+          "ebitda": {
+            "value": 645000,
+            "unit": "EUR",
+            "raw": "645K"
+          },
+          "dettes_financieres": {
+            "value": -5.6,
+            "unit": "EUR",
+            "raw": "-5,6"
+          },
+          "capitaux_propres": {
+            "value": 1070000,
+            "unit": "EUR",
+            "raw": "1,07M"
+          },
+          "effectif": {
+            "value": 95,
+            "unit": "EUR",
+            "raw": "95"
+          }
+        }
+      },
+      "derniere_annee": "2024",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 17.7
+}

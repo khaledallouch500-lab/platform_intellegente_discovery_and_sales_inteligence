@@ -1,0 +1,29 @@
+{
+  "source": "yahoo",
+  "data": {
+    "exchange": "NIM",
+    "shortname": "Nasdaq-100 Notional Net Return ",
+    "quoteType": "INDEX",
+    "symbol": "^NDXNNEE5",
+    "index": "quotes",
+    "score": 20001.0,
+    "typeDisp": "index",
+    "longname": "Nasdaq-100 Notional Net Return",
+    "exchDisp": "NASDAQ GIDS",
+    "isYahooFinance": true,
+    "longName": "Nasdaq-100 Notional Net Return",
+    "shortName": "Nasdaq-100 Notional Net Return ",
+    "currency": "EUR",
+    "regularMarketPrice": 2126.9307,
+    "fiftyTwoWeekHigh": 2126.9307,
+    "fiftyTwoWeekLow": 2126.9307,
+    "_match_score": 0.54,
+    "_match_method": "domain",
+    "_match_level": "moyen",
+    "_domain": "notion.so",
+    "_website_url": "https://www.notion.so",
+    "_cached_at": 1777787386.4526482
+  },
+  "error": null,
+  "_elapsed_s": 4.2
+}

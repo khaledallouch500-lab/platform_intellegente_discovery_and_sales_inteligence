@@ -1,0 +1,674 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/loreal-france-511490856",
+    "scraped_at": "2026-03-31T17:13:04.125446+00:00",
+    "match_score": 40,
+    "match_detail": "code postal exact (92110) +40",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "L'OREAL FRANCE",
+    "main_bloc_pairs": {
+      "Adresse ": "41 RUE MARTRE, 92110 CLICHY",
+      "Activité ": "Autres activités de soutien aux entreprises n.c.a.",
+      "Effectif ": "0 salarié",
+      "Création ": "26/03/2009",
+      "Dirigeant ": "L'OREAL"
+    },
+    "siren_raw": "511 490 856",
+    "siret_raw": "511 490 856 00016",
+    "vat_raw": "FR92511490856",
+    "capital_raw": "13 100,00 €",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "41 RUE MARTRE, 92110 CLICHY",
+    "activite_raw": "Autres activités de soutien aux entreprises n.c.a."
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "L'OREAL",
+        "Autre",
+        "SIREN :",
+        "632012100",
+        "Depuis le 31/12/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"loreal-632012100\"> L'OREAL </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"loreal-632012100\">632012100</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 31/12/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div "
+    },
+    {
+      "parts_raw": [
+        "DELOITTE & ASSOCIES",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "572028041",
+        "Depuis le 16/07/2012",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"deloitte-associes-572028041\"> DELOITTE &amp; ASSOCIES </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"deloitte-associes-572028041\">572028041</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 16/07/2012 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"mar"
+    },
+    {
+      "parts_raw": [
+        "ARMAND Loïc",
+        "Ancien président",
+        "74 ans - 12/1951",
+        "Du 16/07/2012 au 31/12/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/loic_armand_1951-12\"> ARMAND Loïc </a></div><span class=\"qualite\"> Ancien président </span><div class=\"age-siren\"><span> 74 ans - 12/1951 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 16/07/2012 au 31/12/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</"
+    },
+    {
+      "parts_raw": [
+        "BEAS",
+        "Ancien commissaire aux comptes suppléant",
+        "SIREN :",
+        "315172445",
+        "Du 16/07/2012 au 07/09/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"beas-315172445\"> BEAS </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"beas-315172445\">315172445</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 16/07/2012 au 07/09/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-t"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n330K",
+      "CA (%)\n1,3",
+      "CA)\n-1,7",
+      "CA)\n-1,6",
+      "CA)\n-0,1",
+      "CA (j)\n0",
+      "CA (%)\n1,2",
+      "CA (%)\n3,5"
+    ],
+    "resultat_lines": [
+      "Résultat net\nPerformance",
+      "Résultat net (€)\n4,06K",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n9,68K",
+      "EBITDA (%)\n2,9",
+      "EBITDA)\n-2,1"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n18,5K",
+      "fonds propres (%)\n22"
+    ],
+    "dettes_lines": [
+      "endettement (Gearing)\n-1,1"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "L'OREAL FRANCE"
+      },
+      {
+        "year": "2019",
+        "context": "Adresse :"
+      },
+      {
+        "year": "2019",
+        "context": "Création :"
+      },
+      {
+        "year": "2009",
+        "context": "Dirigeant :"
+      },
+      {
+        "year": "2019",
+        "context": "Voir 2 observations du greffe"
+      },
+      {
+        "year": "2019",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2098",
+        "context": "Date de clôture d'exercice comptable :"
+      },
+      {
+        "year": "2009",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2019",
+        "context": "Finances de L'OREAL FRANCE"
+      },
+      {
+        "year": "2017",
+        "context": "2016"
+      },
+      {
+        "year": "2015",
+        "context": "Chiffre d'affaires (€)"
+      },
+      {
+        "year": "2017",
+        "context": "2016"
+      },
+      {
+        "year": "2015",
+        "context": "Taux de croissance du CA (%)"
+      },
+      {
+        "year": "2017",
+        "context": "2016"
+      },
+      {
+        "year": "2015",
+        "context": "BFR (€)"
+      },
+      {
+        "year": "2017",
+        "context": "2016"
+      },
+      {
+        "year": "2015",
+        "context": "Capacité d'autofinancement (€)"
+      },
+      {
+        "year": "2017",
+        "context": "2016"
+      },
+      {
+        "year": "2015",
+        "context": "État des dettes à 1 an au plus (€)"
+      },
+      {
+        "year": "2017",
+        "context": "2016"
+      },
+      {
+        "year": "2015",
+        "context": "Marge nette (%)"
+      },
+      {
+        "year": "2017",
+        "context": "2016"
+      },
+      {
+        "year": "2015",
+        "context": "Salaires / CA (%)"
+      },
+      {
+        "year": "2012",
+        "context": "Depuis le 31/12/2018"
+      },
+      {
+        "year": "2028",
+        "context": "Depuis le 16/07/2012"
+      },
+      {
+        "year": "2012",
+        "context": "Suivre"
+      },
+      {
+        "year": "2012",
+        "context": "Suivre"
+      },
+      {
+        "year": "2018",
+        "context": "Décision(s) de l'associé unique"
+      },
+      {
+        "year": "2017",
+        "context": "Extrait de procès-verbal"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "41 RUE MARTRE, 92110 CLICHY"
+        ],
+        [
+          "Activité :",
+          "Autres activités de soutien aux entreprises n.c.a."
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2019)"
+        ],
+        [
+          "Création :",
+          "26/03/2009"
+        ],
+        [
+          "Dirigeant :",
+          "L'OREAL"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "511 490 856"
+        ],
+        [
+          "SIRET (siège) :",
+          "511 490 856 00016"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR92511490856"
+        ],
+        [
+          "Inscription au RCS :",
+          "RADIÉ(du greffe de NANTERRE, le 04/02/2019)"
+        ],
+        [
+          "",
+          "Voir 2 observations du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "RADIÉ(le 04/02/2019)"
+        ],
+        [
+          "Numéro RCS :",
+          "511 490 856 R.C.S. Nanterre"
+        ],
+        [
+          "Capital social :",
+          "13 100,00 €"
+        ]
+      ],
+      "row_count": 9
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Code NAF ou APE :",
+          "82.99Z(Autres activités de soutien aux entreprises n.c.a.)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités administratives et autres activités de soutien aux entreprises"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que L'OREAL FRANCE applique soit différente.:",
+          "Prestataires de services du secteur tertiaire - IDCC 2098"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31 Décembre"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2017",
+          "2016",
+          "2015"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "330K",
+          "326K",
+          "311K"
+        ],
+        [
+          "Marge brute (€)",
+          "330K",
+          "326K",
+          "311K"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "9,68K",
+          "8,9K",
+          "12,3K"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "9,68K",
+          "8,9K",
+          "12,3K"
+        ],
+        [
+          "Résultat net (€)",
+          "4,06K",
+          "3,57K",
+          "5,79K"
+        ],
+        [
+          "Croissance",
+          "2017",
+          "2016",
+          "2015"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "1,3",
+          "4,6",
+          ""
+        ],
+        [
+          "Taux de marge brute (%)",
+          "100",
+          "100",
+          "100"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "2,9",
+          "2,7",
+          "3,9"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "2,9",
+          "2,7",
+          "3,9"
+        ],
+        [
+          "Gestion BFR",
+          "2017",
+          "2016",
+          "2015"
+        ],
+        [
+          "BFR (€)",
+          "-1,49K",
+          "4,01K",
+          "8,59K"
+        ],
+        [
+          "BFR exploitation (€)",
+          "-1,43K",
+          "1,41K",
+          "10,2K"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-53",
+          "2,6K",
+          "-1,66K"
+        ],
+        [
+          "BFR (j de CA)",
+          "-1,7",
+          "4,5",
+          "10"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "-1,6",
+          "1,6",
+          "12"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-0,1",
+          "2,9",
+          "-2"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "0",
+          "3,2",
+          "18,1"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "1,6",
+          "1,7",
+          "6,4"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Autonomie financière",
+          "2017",
+          "2016",
+          "2015"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "4,06K",
+          "3,57K",
+          "5,79K"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "1,2",
+          "1,1",
+          "1,9"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "18,5K",
+          "18K",
+          "36,6K"
+        ],
+        [
+          "Couverture du BFR",
+          "-12,4",
+          "4,5",
+          "4,3"
+        ],
+        [
+          "Trésorerie (€)",
+          "20K",
+          "14K",
+          "28K"
+        ],
+        [
+          "Capacité de remboursement",
+          "-4,9",
+          "-3,9",
+          "-4,8"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "-1,1",
+          "-0,8",
+          "-0,8"
+        ],
+        [
+          "Autonomie financière (%)",
+          "88,2",
+          "90,4",
+          "78,2"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "-2,1",
+          "-1,6",
+          "-2,3"
+        ],
+        [
+          "Solvabilité",
+          "2017",
+          "2016",
+          "2015"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "0",
+          "1,91K",
+          ""
+        ],
+        [
+          "Liquidité générale",
+          "",
+          "10,4",
+          ""
+        ],
+        [
+          "Couverture des dettes",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Fonds propres (€)",
+          "18,5K",
+          "18K",
+          "36,6K"
+        ],
+        [
+          "Rentabilité",
+          "2017",
+          "2016",
+          "2015"
+        ],
+        [
+          "Marge nette (%)",
+          "1,2",
+          "1,1",
+          "1,9"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "22",
+          "19,9",
+          "15,8"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "19,4",
+          "18",
+          "12,4"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "11,6K",
+          "10,5K",
+          "13,4K"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "3,5",
+          "3,2",
+          "4,3"
+        ],
+        [
+          "Structure d'activité",
+          "2017",
+          "2016",
+          "2015"
+        ],
+        [
+          "Salaires / CA (%)",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "1,94K",
+          "1,56K",
+          "1,14K"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "0",
+          "0",
+          ""
+        ]
+      ],
+      "row_count": 46
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "41 RUE MARTRE92110 CLICHY"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nPerformance\n2017\n2016\n2015\nChiffre d'affaires (€)\n330K\n326K\n311K\nMarge brute (€)\n330K\n326K\n311K\nEBITDA - EBE (€)\n9,68K\n8,9K\n12,3K\nRésultat d'exploitation (€)\n9,68K\n8,9K\n12,3K\nRésultat net (€)\n4,06K\n3,57K\n5,79K\nCroissance\n2017\n2016\n2015\nTaux de croissance du CA (%)\n1,3\n4,6\nTaux de marge brute (%)\n100\n100\n100\nTaux de marge d'EBITDA (%)\n2,9\n2,7\n3,9\nTaux de marge opérationnelle (%)\n2,9\n2,7\n3,9\nGestion BFR\n2017\n2016\n2015\nBFR (€)\n-1,49K\n4,01K\n8,59K\nBFR exploitation (€)\n-1,43K\n1,41K\n10,2K\nBFR hors exploitation (€)\n-53\n2,6K\n-1,66K\nBFR (j de CA)\n-1,7\n4,5\n10\nBFR exploitation (j de CA)\n-1,6\n1,6\n12\nBFR hors exploitation (j de CA)\n-0,1\n2,9\n-2\nDélai de paiement clients (j)\n0\n3,2\n18,1\nDélai de paiement fournisseurs (j)\n1,6\n1,7\n6,4\nRatio des stocks / CA (j)\n0\n0\n0\nAutonomie financière\n2017\n2016\n2015\nCapacité d'autofinancement (€)\n4,06K\n3,57K\n5,79K\nCapacité d'autofinancement / CA (%)\n1,2\n1,1\n1,9\nFonds de roulement net global (€)\n18,5K\n18K\n36,6K\nCouverture du BFR\n-12,4\n4,5\n4,3\nTrésorerie (€)\n20K\n14K\n28K\nCapacité de remboursement\n-4,9\n-3,9\n-4,8\nRatio d'endettement (Gearing)\n-1,1\n-0,8\n-0,8\nAutonomie financière (%)\n88,2\n90,4\n78,2\nTaux de levier (DFN/EBITDA)\n-2,1\n-1,6\n-2,3\nSolvabilité\n2017\n2016\n2015\nÉtat des dettes à 1 an au plus (€)\n0\n1,91K\nLiquidité générale\n10,4\nCouverture des dettes\n0\n0\n0\nFonds propres (€)\n18,5K\n18K\n36,6K\nRentabilité\n2017\n2016\n2015\nMarge nette (%)\n1,2\n1,1\n1,9\nRentabilité sur fonds propres (%)\n22\n19,9\n15,8\nRentabilité économique (%)\n19,4\n18\n12,4\nValeur ajoutée (€)\n11,6K\n10,5K\n13,4K\nValeur ajoutée / CA (%)\n3,5\n3,2\n4,3\nStructure d'activité\n2017\n2016\n2015\nSalaires / CA (%)\n0\n0\n0\nImpôts et taxes (€)\n1,94K\n1,56K\n1,14K\nChiffre d'affaires à l'export (€)\n0\n0"
+    ],
+    "id_finances": "Finances de L'OREAL FRANCE\nChiffre d'affaires\nRésultat net\nPerformance\n2017\n2016\n2015\nChiffre d'affaires (€)\n330K\n326K\n311K\nMarge brute (€)\n330K\n326K\n311K\nEBITDA - EBE (€)\n9,68K\n8,9K\n12,3K\nRésultat d'exploitation (€)\n9,68K\n8,9K\n12,3K\nRésultat net (€)\n4,06K\n3,57K\n5,79K\nCroissance\n2017\n2016\n2015\nTaux de croissance du CA (%)\n1,3\n4,6\nTaux de marge brute (%)\n100\n100\n100\nTaux de marge d'EBITDA (%)\n2,9\n2,7\n3,9\nTaux de marge opérationnelle (%)\n2,9\n2,7\n3,9\nGestion BFR\n2017\n2016\n2015\nBFR (€)\n-1,49K\n4,01K\n8,59K\nBFR exploitation (€)\n-1,43K\n1,41K\n10,2K\nBFR hors exploitation (€)\n-53\n2,6K\n-1,66K\nBFR (j de CA)\n-1,7\n4,5\n10\nBFR exploitation (j de CA)\n-1,6\n1,6\n12\nBFR hors exploitation (j de CA)\n-0,1\n2,9\n-2\nDélai de paiement clients (j)\n0\n3,2\n18,1\nDélai de paiement fournisseurs (j)\n1,6\n1,7\n6,4\nRatio des stocks / CA (j)\n0\n0\n0\nAutonomie financière\n2017\n2016\n2015\nCapacité d'autofinancement (€)\n4,06K\n3,57K\n5,79K\nCapacité d'autofinancement / CA (%)\n1,2\n1,1\n1,9\nFonds de roulement net global (€)\n18,5K\n18K\n36,6K\nCouverture du BFR\n-12,4\n4,5\n4,3\nTrésorerie (€)\n20K\n14K\n28K\nCapacité de remboursement\n-4,9\n-3,9\n-4,8\nRatio d'endettement (Gearing)\n-1,1\n-0,8\n-0,8\nAutonomie financière (%)\n88,2\n90,4\n78,2\nTaux de levier (DFN/EBITDA)\n-2,1\n-1,6\n-2,3\nSolvabilité\n2017\n2016\n2015\nÉtat des dettes à 1 an au plus (€)\n0\n1,91K\nLiquidité générale\n10,4\nCouverture des dettes\n0\n0\n0\nFonds propres (€)\n18,5K\n18K\n36,6K\nRentabilité\n2017\n2016\n2015\nMarge nette (%)\n1,2\n1,1\n1,9\nRentabilité sur fonds propres (%)\n22\n19,9\n15,8\nRentabilité économique (%)\n19,4\n18\n12,4\nValeur ajoutée (€)\n11,6K\n10,5K\n13,4K\nValeur ajoutée / CA (%)\n3,5\n3,2\n4,3\nStructure d'activité\n2017\n2016\n2015\nSalaires / CA (%)\n0\n0\n0\nImpôts et taxes (€)\n1,94K\n1,56K\n1,14K\nChiffre d'affaires à l'export (€)\n0\n0"
+  },
+  "full_text_length": 13148,
+  "full_text_preview": "Société L'OREAL FRANCE : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nL'OREAL FRANCE\n511 490 856\n·\nRadiée depuis le 04/02/2019\nAdresse :\n41 RUE MARTRE, 92110 CLICHY\nActivité :\nAutres activités de soutien aux entreprises n.c.a.\nEffectif :\n0 salarié\n(donnée 2019)\nCréation :\n26/03/2009\nDirigeant :\nL'OREAL\nSuivre cette entreprise\nVoir les statuts\nVoir les comptes\nSolvabilité\nInformations juridiques de L'OREAL FRANCE\nSIREN :\n511 490 856\nSIRET (siège) :\n511 490 856 00016\nForme juridique :\nSAS, société par actions simplifiée\nNuméro de TVA :\nFR92511490856\nInscription au RCS :\nRADIÉ\n(du greffe de NANTERRE, le 04/02/2019)\nVoir 2 observations du greffe\nInscription au RNE :\nRADIÉ\n(le 04/02/2019)\nNu"
+}

@@ -1,0 +1,111 @@
+{
+    "_source_page": "welcome",
+    "company_name": "Hardis Group",
+    "email": null,
+    "phone": "+33612345678",
+    "linkedin_url": null,
+    "logo_url": null,
+    "address": null,
+    "country": "France",
+    "founded_year": null,
+    "company_size": 800,
+    "services": [
+        "Cookies nécessaires",
+        "Cookies statistiques",
+        "Cookies tiers",
+        "Tech for good",
+        "Consulting",
+        "Digital Transformation",
+        "Intelligence artificielle",
+        "Data",
+        "Digital & Cloud",
+        "Cybersécurité",
+        "Warehouse Management",
+        "Order Management",
+        "Control tower",
+        "In Store",
+        "TMS"
+    ],
+    "technologies": [
+        "Facebook",
+        "Linkedin",
+        "Salesforce",
+        "Youtube",
+        "Microsoft 365",
+        "Azure",
+        "Exchange Online",
+        "Teams",
+        "SharePoint",
+        "Entra ID",
+        "Intune",
+        "Defender",
+        "Copilot Studio",
+        "Power Platform",
+        "IA"
+    ],
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hardis-group_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hardis-group_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hardis-group_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hardis-group_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hardis-group_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hardis-group_com_technology.md"
+    ],
+    "clients": [
+        "Gérer",
+        "Vision Retour Vision",
+        "Terraform",
+        "Ansible",
+        "DevOps",
+        "Extranet",
+        "Politique de",
+        "Hardis Tech Services",
+        "Gold Partner UiPath",
+        "ActualitésArticle de blogUse",
+        "Actualités Conseil FUSION",
+        "Visitez le",
+        "M€ CA 2023 5",
+        "Good Energy",
+        "Strong Results Partenaire",
+        "Gagnez en efficacité et",
+        "Gérer le consentement aux",
+        "Notre",
+        "Vous pouvez",
+        "Sélectionnez une"
+    ],
+    "region": "Europe",
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.hardis-group.com/contact",
+            "text": "Contactez-nous",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.hardis-group.com/vision/?f_post_type=news",
+            "text": "Actualités",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.hardis-group.com/job-offers/?keyword",
+            "text": "Nos offres d’emploi",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.hardis-group.com/tech/hardis-tech-services",
+            "text": "Hardis Tech Services",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://www.hardis-group.com/tech/hardis-supply-chain",
+            "text": "Hardis Supply Chain",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.hardis-group.com"
+}

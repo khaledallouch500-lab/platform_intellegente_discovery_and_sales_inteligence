@@ -1,0 +1,98 @@
+{
+    "company_name": "CALLIGO",
+    "services": [
+        "Cloud Solutions",
+        "Managed Cloud Services",
+        "Disaster Recovery as a Service",
+        "Backup as a Service",
+        "Network Penetration Testing",
+        "Managed Detection and Response",
+        "Cloud Migration",
+        "Cloud Strategy",
+        "Managed Security Services",
+        "User & Device Security",
+        "Cloud Security",
+        "Security Consultancy Services",
+        "Cybersecurity Risk Assessment",
+        "Privacy & AI Governance",
+        "Outsourced Data Protection Officer"
+    ],
+    "clients": [
+        "T-Mobile",
+        "Microsoft",
+        "Costco",
+        "Amazon",
+        "Starbucks",
+        "Mayhew",
+        "Eviivo",
+        "Impero",
+        "The Medical Specialist Group (MSG) UK",
+        "Planning Center",
+        "The Government of Jersey",
+        "Renewal Foodbank: Enhancing Impact Visibility through Data Visualization",
+        "Red Classic – Optimized Logistics Operations",
+        "USAF Air Mobility Command",
+        "T-Mobile Device Sales"
+    ],
+    "technologies": [
+        "Azure",
+        "Machine Learning",
+        "Snowflake",
+        "Tableau",
+        "Microsoft",
+        "AWS",
+        "Google",
+        "Microsoft Azure"
+    ],
+    "founded_year": null,
+    "company_size": null,
+    "_source_page": "welcome",
+    "email": null,
+    "phone": "+44 330 124 2090",
+    "linkedin_url": null,
+    "logo_url": null,
+    "address": null,
+    "country": null,
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_calligo_io_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_calligo_io__contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_calligo_io__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_calligo_io__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_calligo_io__services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_calligo_io__clients.md"
+    ],
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.calligo.io/our-locations",
+            "text": "Our locations",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.calligo.io/about-us",
+            "text": "About",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.calligo.io/careers",
+            "text": "Careers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.calligo.io/services",
+            "text": "Services",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.calligo.io/client-success",
+            "text": "Client Success",
+            "score": 1.08,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.calligo.io"
+}

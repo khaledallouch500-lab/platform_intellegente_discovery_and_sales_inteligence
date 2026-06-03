@@ -1,0 +1,60 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\renault_504782129_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T17:46:59.338742+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/renault-504782129",
+      "scraped_at": "2026-03-31T17:46:58.853210+00:00",
+      "match_score": 60,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "RENAULT",
+      "siren": "504782129",
+      "siret": "50478212900010",
+      "vat_number": "FR53504782129",
+      "naf_code": null,
+      "legal_form": "SCI, société civile immobilière",
+      "capital_raw": "500,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "Faye-d'Anjou, LA GUEPIERE, 49380 BELLEVIGNE-EN-LAYON",
+      "code_postal": "49380",
+      "ville": "BELLEVIGNE-EN-LAYON",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Location de terrains et d'autres biens immobiliers",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "0 salarié",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [
+      {
+        "nom": "Renault Sebastien",
+        "titre": "Gérant et associé indéfiniment responsable",
+        "age": null,
+        "naissance": "04/1980",
+        "is_pdg": false,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "regex_fallback",
+      "annees_disponibles": [],
+      "historique": {},
+      "derniere_annee": null,
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 96.7
+}

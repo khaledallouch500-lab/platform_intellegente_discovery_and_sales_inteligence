@@ -1,0 +1,50 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bcg_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bcg_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bcg_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bcg_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bcg_com_clients.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "about": "https://www.bcg.com/about/overview",
+        "team": "https://www.bcg.com/industries/financial-institutions/asset-management",
+        "services": "https://www.bcg.com/industries/energy/renewables-low-carbon-solutions",
+        "clients": "https://www.bcg.com/industries/principal-investors-private-equity/portfolio-acceleration",
+        "contact": "https://www.bcg.com/offices/default"
+    },
+    "scored_navigation": {
+        "about": {
+            "url": "https://www.bcg.com/about/overview",
+            "text": "About",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.bcg.com/industries/financial-institutions/asset-management",
+            "text": "Asset Management",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.bcg.com/industries/energy/renewables-low-carbon-solutions",
+            "text": "Renewables and Low-Carbon Solutions",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.bcg.com/industries/principal-investors-private-equity/portfolio-acceleration",
+            "text": "Portfolio Acceleration",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://www.bcg.com/offices/default",
+            "text": "Offices",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_bcg_com.html"
+}

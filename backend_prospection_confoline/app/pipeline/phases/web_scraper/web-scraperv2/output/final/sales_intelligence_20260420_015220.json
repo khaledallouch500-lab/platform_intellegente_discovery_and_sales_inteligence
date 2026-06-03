@@ -1,0 +1,28 @@
+[
+    {
+        "company_id": "a4a5c5ec-cc4a-4b94-ab39-3ab38b5d77bd",
+        "company_name": null,
+        "website_url": "https://www.devoteam.com",
+        "logo_url": "https://www.devoteam.com/wp-content/themes/lsac-devoteam/assets/images/logo-white.svg",
+        "linkedin_url": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": null,
+        "country": null,
+        "services": null,
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": null
+    }
+]

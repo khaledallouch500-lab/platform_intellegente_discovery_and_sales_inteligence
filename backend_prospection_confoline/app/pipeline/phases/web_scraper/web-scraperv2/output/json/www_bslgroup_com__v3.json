@@ -1,0 +1,77 @@
+{
+    "company_name": "BSLGROUP",
+    "services": [
+        "AI & automation",
+        "CX management",
+        "Monitoring and compliance",
+        "Workforce management"
+    ],
+    "clients": [
+        "Reed Wellbeing",
+        "Leeds Building Society",
+        "Experian"
+    ],
+    "technologies": [
+        "Conversational AI solutions",
+        "Agentic AI",
+        "Real-time interaction guidance",
+        "Proactive engagement",
+        "CCaaS solutions",
+        "Compliant call recording software",
+        "Communications governance & archiving",
+        "Interview recording",
+        "Calabrio Workforce Management (WFM)",
+        "Interaction analytics"
+    ],
+    "founded_year": null,
+    "company_size": null,
+    "linkedin_url": "https://www.linkedin.com/company/business-systems-uk-ltd",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "logo_url": null,
+    "address": null,
+    "country": null,
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bslgroup_com_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bslgroup_com__contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bslgroup_com__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bslgroup_com__services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bslgroup_com__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bslgroup_com__clients.md"
+    ],
+    "scored_navigation": {
+        "contact": {
+            "url": "https://bslgroup.com/5-ways-proactive-ai-can-reduce-manual-workload-in-contact-centres",
+            "text": "",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://bslgroup.com/about-us",
+            "text": "About us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://bslgroup.com/solutions",
+            "text": "Solutions",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://bslgroup.com/solutions/cx-management-solutions",
+            "text": "",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://bslgroup.com/case-studies/experian-drive-business-change-and-customer-retention-with-analytics",
+            "text": "Read the case study",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.bslgroup.com"
+}

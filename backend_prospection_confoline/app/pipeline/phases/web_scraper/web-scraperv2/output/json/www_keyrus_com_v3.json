@@ -1,0 +1,76 @@
+{
+    "company_name": "KEYRUS",
+    "services": [
+        "Data advisory & consulting",
+        "Data & analytics solutions",
+        "Artificial Intelligence (AI)",
+        "Enterprise Performance Management (EPM)",
+        "Digital & multi-experience"
+    ],
+    "clients": [
+        "decoration",
+        "Alteryx"
+    ],
+    "technologies": [
+        "Alteryx",
+        "Axon Technologies",
+        "Dassault Systèmes",
+        "Dataiku",
+        "Denodo",
+        "Google",
+        "IBM",
+        "Informatica",
+        "Liferay",
+        "Microsoft",
+        "Omniflow",
+        "OneCloud",
+        "OneSignal",
+        "Qlik",
+        "Salesforce"
+    ],
+    "founded_year": null,
+    "company_size": null,
+    "phone": "+212 5 22 987234",
+    "linkedin_url": "https://www.linkedin.com/company/keyrus",
+    "address": "37 Boulevard Abdelatif Benkadour 3éme étage Casablanca",
+    "_source_page": "welcome",
+    "email": null,
+    "linkedin": null,
+    "logo_url": null,
+    "country": "Tunisie",
+    "scored_navigation": {
+        "contact": {
+            "url": "https://keyrus.com/mea/en/contact-us",
+            "text": "Contact Us",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://keyrus.com/mea/en/about-us",
+            "text": "About us",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://keyrus.com/mea/en/services",
+            "text": "Services",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://keyrus.com/mea/en/playbook/predict-customer-churn",
+            "text": "Explore the playbook",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "partners": {
+            "url": "https://keyrus.com/mea/en/partners",
+            "text": "Partners",
+            "score": 1.0,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.keyrus.com",
+    "region": "MENA"
+}

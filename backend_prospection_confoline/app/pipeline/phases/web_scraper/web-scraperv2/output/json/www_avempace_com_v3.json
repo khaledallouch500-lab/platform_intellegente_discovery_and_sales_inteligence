@@ -1,0 +1,66 @@
+{
+    "company_name": "AVEMPACE",
+    "services": [
+        "Admisión",
+        "Matrícula",
+        "Becas",
+        "Certificados",
+        "Impresos – Solicitudes",
+        "Pruebas libres (POT)",
+        "Pago seguro",
+        "Contacto",
+        "Justificantes",
+        "Atención a familias",
+        "Calendario de actividades",
+        "Libros de texto",
+        "SIGAD",
+        "TOK – APP",
+        "Web de gestión"
+    ],
+    "clients": null,
+    "technologies": null,
+    "founded_year": null,
+    "company_size": null,
+    "email": "avempace@avempace.com",
+    "logo_url": "https://avempace.com/wp-content/uploads/2021/01/logo-brit.png",
+    "_source_page": "welcome",
+    "phone": null,
+    "linkedin": null,
+    "address": null,
+    "country": "France",
+    "scored_navigation": {
+        "contact": {
+            "url": "https://avempace.com/ubicacion-y-contacto",
+            "text": "Ubicación y contacto",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://avempace.com/proyecto-educativo",
+            "text": "Presentación – Proyecto Educativo",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://avempace.com/organigrama",
+            "text": "Organigrama",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://avempace.com/proyectos",
+            "text": "Proyectos y programas",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://avempace.com/admision",
+            "text": "Admisión",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.avempace.com",
+    "region": "Europe"
+}

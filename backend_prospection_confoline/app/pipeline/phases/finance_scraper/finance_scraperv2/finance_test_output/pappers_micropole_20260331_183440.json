@@ -1,0 +1,51 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\micropole_482798451_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T16:34:40.897447+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/micropole-482798451",
+      "scraped_at": "2026-03-31T16:34:40.641280+00:00",
+      "match_score": 60,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "MICROPOLE",
+      "siren": "482798451",
+      "siret": "48279845100019",
+      "vat_number": "FR95482798451",
+      "naf_code": null,
+      "legal_form": "Association déclarée",
+      "capital_raw": null
+    },
+    "localisation": {
+      "adresse_raw": "91 RUE DE BUCAREST, 13300 SALON-DE-PROVENCE",
+      "code_postal": "13300",
+      "ville": "SALON-DE-PROVENCE",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Adresse :",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "0 salarié",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [],
+    "finances": {
+      "source": "regex_fallback",
+      "annees_disponibles": [],
+      "historique": {},
+      "derniere_annee": null,
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 42.8
+}

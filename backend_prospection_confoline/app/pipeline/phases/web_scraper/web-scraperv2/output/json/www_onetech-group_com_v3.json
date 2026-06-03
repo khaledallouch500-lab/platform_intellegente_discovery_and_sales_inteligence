@@ -1,0 +1,76 @@
+{
+    "company_name": "OneTech Group",
+    "services": [
+        "Tailor-made manufacturing solutions",
+        "Plastic Injection & Moulding",
+        "Cables manufacturing",
+        "Design & Development",
+        "Electronics Manufacturing Services",
+        "Wire harnesses",
+        "Assembly Services",
+        "Printed circuit boards",
+        "Electronic manufacturing services",
+        "Wire & harness",
+        "Plastics injection & moulding",
+        "Cables",
+        "ICT",
+        "end-to-end solutions",
+        "printed circuit boards (PCBs)"
+    ],
+    "clients": null,
+    "technologies": [
+        "Component placement accuracy: 30–50µm",
+        "Full traceability at each production step",
+        "In-line AOI (2D & 3D) and SPI inspection",
+        "SMT packages, exotic components, and LED binning management",
+        "Electronic Design / PCB / PCBA",
+        "Embedded Software Design",
+        "Mechanical Design",
+        "Wiring & Cable Design"
+    ],
+    "founded_year": null,
+    "company_size": "700",
+    "email": "Contact.onetech@onetech-group.com",
+    "phone": "+216 39 140 000",
+    "linkedin_url": "https://www.linkedin.com/company/onetech-group/?viewAsMember=true",
+    "logo_url": "https://onetech-group.com/wp-content/uploads/2025/02/logo-onetech-org.png",
+    "address": "rue des Entrepreneurs Z.I. Charguia II - 2035 Tunis - Tunis",
+    "country": "Tunisia",
+    "_source_page": "welcome",
+    "linkedin": null,
+    "scored_navigation": {
+        "contact": {
+            "url": "https://onetech-group.com/contact-us",
+            "text": "Contact",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://onetech-group.com/about-us",
+            "text": "Ingenuity for a better industry Discover how ONETECH can transform your business by improving efficiency, reducing costs and creating value. Discover",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://onetech-group.com/electronics-manufacturing-services-ems",
+            "text": "• Electronics Manufacturing Services",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://onetech-group.com/design-development",
+            "text": "Where precision meets innovation From design to execution, we shape smarter technologies that optimize your industrial future. Discover",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://onetech-group.com/category/corporate",
+            "text": "Corporate",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.onetech-group.com",
+    "region": "MENA"
+}

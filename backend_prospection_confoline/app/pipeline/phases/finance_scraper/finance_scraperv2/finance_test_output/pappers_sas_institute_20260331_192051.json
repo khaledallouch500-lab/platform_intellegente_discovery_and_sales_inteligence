@@ -1,0 +1,164 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\sas_institute_327957106_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T17:20:51.371125+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/sas-institute-327957106",
+      "scraped_at": "2026-03-31T17:20:50.547161+00:00",
+      "match_score": 60,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "SAS INSTITUTE",
+      "siren": "327957106",
+      "siret": "32795710600039",
+      "vat_number": "FR39327957106",
+      "naf_code": "4900Z",
+      "legal_form": "SAS, société par actions simplifiée",
+      "capital_raw": "8 242 928,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "DOMAINE DE GREGY, 77166 EVRY-GREGY-SUR-YERRE",
+      "code_postal": "77166",
+      "ville": "EVRY-GREGY-SUR-YERRE",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Édition de logiciels applicatifs",
+      "naf_code": "4900Z",
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "Entre 200 et 249 salariés",
+      "min": 249,
+      "max": 249,
+      "label": "ME"
+    },
+    "dirigeants": [
+      {
+        "nom": "Otto Catherine",
+        "titre": "Président",
+        "age": 50,
+        "naissance": "06/2025",
+        "is_pdg": false,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "html_table",
+      "annees_disponibles": [
+        "2024",
+        "2023",
+        "2022",
+        "2021"
+      ],
+      "historique": {
+        "2024": {
+          "ca": {
+            "value": 83400000,
+            "unit": "EUR",
+            "raw": "83,4M"
+          },
+          "ebitda": {
+            "value": 5880000,
+            "unit": "EUR",
+            "raw": "5,88M"
+          },
+          "dettes_financieres": {
+            "value": 78000,
+            "unit": "EUR",
+            "raw": "78K"
+          },
+          "capitaux_propres": {
+            "value": 26500000,
+            "unit": "EUR",
+            "raw": "26,5M"
+          }
+        },
+        "2023": {
+          "ca": {
+            "value": 39400000,
+            "unit": "EUR",
+            "raw": "39,4M"
+          },
+          "ebitda": {
+            "value": 984000,
+            "unit": "EUR",
+            "raw": "984K"
+          },
+          "dettes_financieres": {
+            "value": 9250,
+            "unit": "EUR",
+            "raw": "9,25K"
+          },
+          "capitaux_propres": {
+            "value": 24500000,
+            "unit": "EUR",
+            "raw": "24,5M"
+          },
+          "effectif": {
+            "value": 242,
+            "unit": "EUR",
+            "raw": "242"
+          }
+        },
+        "2022": {
+          "ca": {
+            "value": 84200000,
+            "unit": "EUR",
+            "raw": "84,2M"
+          },
+          "ebitda": {
+            "value": 5540000,
+            "unit": "EUR",
+            "raw": "5,54M"
+          },
+          "dettes_financieres": {
+            "value": 13900000,
+            "unit": "EUR",
+            "raw": "13,9M"
+          },
+          "capitaux_propres": {
+            "value": 23600000,
+            "unit": "EUR",
+            "raw": "23,6M"
+          }
+        },
+        "2021": {
+          "ca": {
+            "value": 77100000,
+            "unit": "EUR",
+            "raw": "77,1M"
+          },
+          "ebitda": {
+            "value": 7060000,
+            "unit": "EUR",
+            "raw": "7,06M"
+          },
+          "dettes_financieres": {
+            "value": 9250,
+            "unit": "EUR",
+            "raw": "9,25K"
+          },
+          "capitaux_propres": {
+            "value": 19400000,
+            "unit": "EUR",
+            "raw": "19,4M"
+          },
+          "effectif": {
+            "value": 242,
+            "unit": "EUR",
+            "raw": "242"
+          }
+        }
+      },
+      "derniere_annee": "2024",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 67.1
+}

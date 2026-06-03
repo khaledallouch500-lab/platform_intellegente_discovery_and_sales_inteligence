@@ -1,0 +1,76 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\natixis_interepargne_692012669_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T17:50:35.990454+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/natixis-interepargne-692012669",
+      "scraped_at": "2026-03-31T17:50:35.003046+00:00",
+      "match_score": 65,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "NATIXIS INTEREPARGNE",
+      "siren": "692012669",
+      "siret": "69201266900218",
+      "vat_number": "FR78692012669",
+      "naf_code": "9500K",
+      "legal_form": "SA à conseil d'administration (s.a.i.)",
+      "capital_raw": "8 890 784,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "59 AVENUE PIERRE MENDES FRANCE, 75013 PARIS",
+      "code_postal": "75013",
+      "ville": "PARIS",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Autres intermédiations monétaires",
+      "naf_code": "9500K",
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "Entre 500 et 999 salariés",
+      "min": 999,
+      "max": 999,
+      "label": "ETI"
+    },
+    "dirigeants": [
+      {
+        "nom": "Cleris Damien",
+        "titre": "Directeur général",
+        "age": 48,
+        "naissance": "06/2023",
+        "is_pdg": false,
+        "is_dg": true
+      },
+      {
+        "nom": "Eglizeau Christophe",
+        "titre": "Président du conseil d'administration",
+        "age": 58,
+        "naissance": "12/2017",
+        "is_pdg": true,
+        "is_dg": false
+      },
+      {
+        "nom": "Dorchies Dominique",
+        "titre": "Directeur général délégué",
+        "age": 60,
+        "naissance": "10/2017",
+        "is_pdg": false,
+        "is_dg": true
+      }
+    ],
+    "finances": {
+      "source": "regex_fallback",
+      "annees_disponibles": [],
+      "historique": {},
+      "derniere_annee": null,
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 47.9
+}

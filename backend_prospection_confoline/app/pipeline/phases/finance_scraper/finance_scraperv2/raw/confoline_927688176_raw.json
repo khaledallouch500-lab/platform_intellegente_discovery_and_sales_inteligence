@@ -1,0 +1,281 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/confoline-927688176",
+    "scraped_at": "2026-03-31T17:08:36.169908+00:00",
+    "match_score": 100,
+    "match_detail": "nom exact +40 | code postal exact (92110) +40",
+    "match_level": "✅ Excellent"
+  },
+  "identite": {
+    "company_name_raw": "CONFOLINE",
+    "main_bloc_pairs": {
+      "Adresse ": "6 RUE DES BATELIERS, 92110 CLICHY",
+      "Activité ": "Programmation informatique",
+      "Effectif ": "0 salarié",
+      "Création ": "15/04/2024",
+      "Dirigeant ": "Frikha Rania"
+    },
+    "siren_raw": "927 688 176",
+    "siret_raw": "927 688 176 00019",
+    "vat_raw": "FR01927688176",
+    "capital_raw": "5 000,00 €",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "6 RUE DES BATELIERS, 92110 CLICHY",
+    "activite_raw": "Programmation informatique"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Frikha Rania",
+        "Président",
+        "35 ans - 07/1990",
+        "Depuis le 19/04/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/rania_frikha_1990-07\"> Frikha Rania </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span> 35 ans - 07/1990 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 19/04/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div class"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "CONFOLINE"
+      },
+      {
+        "year": "2026",
+        "context": "Création :"
+      },
+      {
+        "year": "2024",
+        "context": "Dirigeant :"
+      },
+      {
+        "year": "2024",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2024",
+        "context": "Domiciliation :"
+      },
+      {
+        "year": "2024",
+        "context": "Suivre"
+      },
+      {
+        "year": "2024",
+        "context": "Copie des statuts"
+      },
+      {
+        "year": "2024",
+        "context": "Certificat du dépositaire des fonds correspondant aux souscriptions avec en annexe la liste des sous"
+      },
+      {
+        "year": "2024",
+        "context": "Rechercher dans les documents"
+      },
+      {
+        "year": "2024",
+        "context": "RCS de Nanterre"
+      },
+      {
+        "year": "2024",
+        "context": "Cartographie de CONFOLINE"
+      },
+      {
+        "year": "2024",
+        "context": "Nature"
+      },
+      {
+        "year": "2024",
+        "context": "Nature"
+      },
+      {
+        "year": "2024",
+        "context": "Nature"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "6 RUE DES BATELIERS, 92110 CLICHY"
+        ],
+        [
+          "Activité :",
+          "Programmation informatique"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2026)"
+        ],
+        [
+          "Création :",
+          "15/04/2024"
+        ],
+        [
+          "Dirigeant :",
+          "Frikha Rania"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "927 688 176"
+        ],
+        [
+          "SIRET (siège) :",
+          "927 688 176 00019"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR01927688176"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de NANTERRE , le 19/04/2024 )"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT"
+        ],
+        [
+          "Numéro RCS :",
+          "927 688 176 R.C.S. Nanterre"
+        ],
+        [
+          "Capital social :",
+          "5 000,00 €"
+        ]
+      ],
+      "row_count": 8
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "La programmation informatique, en ce compris la spécification, la conception, le développement, la programmation, l'intégration, le test, la maintenance, l'exploitation et la commercialisation de programmes...Voir plus"
+        ],
+        [
+          "Code NAF ou APE :",
+          "62.01Z(Programmation informatique)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Programmation, conseil et autres activités informatiques"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que CONFOLINE applique soit différente.:",
+          "Bureaux d'études techniques et sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "30/06/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "6 RUE DES BATELIERS92110 CLICHY"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de CONFOLINE\nAucune information financière disponible."
+  },
+  "full_text_length": 8547,
+  "full_text_preview": "Société CONFOLINE : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nCONFOLINE\n927 688 176\n·\nActive\nAdresse :\n6 RUE DES BATELIERS, 92110 CLICHY\nActivité :\nProgrammation informatique\nEffectif :\n0 salarié\n(donnée 2026)\nCréation :\n15/04/2024\nDirigeant :\nFrikha Rania\nSuivre cette entreprise\nVoir les statuts\nSolvabilité\nInformations juridiques de CONFOLINE\nSIREN :\n927 688 176\nSIRET (siège) :\n927 688 176 00019\nForme juridique :\nSAS, société par actions simplifiée\nNuméro de TVA :\nFR01927688176\nInscription au RCS :\nINSCRIT\n(au greffe de NANTERRE , le 19/04/2024 )\nInscription au RNE :\nINSCRIT\nNuméro RCS :\n927 688 176 R.C.S. Nanterre\nCapital social :\n5 000,00 €\nAvis situation SIRENE\nExtrait INPI\nExtr"
+}

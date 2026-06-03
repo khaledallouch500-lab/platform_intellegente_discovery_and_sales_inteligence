@@ -1,0 +1,45 @@
+[
+    {
+        "company_id": "9db96b23-76b1-4d05-8865-99c76da4aa2a",
+        "company_name": "Tunisia Information Technology",
+        "website_url": "https://www.tnit.tn",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/tnit-tunisia-information-technology",
+        "email": "contact@tnit.tn",
+        "phone": "+33 (0)1 84 20 15 03",
+        "address": "Appt 31. Bloc A, Immeuble Le Palace, Centre Urbain Nord, Tunis 1083, Tunisie.",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Infogérance",
+            "Conseil & Audit",
+            "Sécurité",
+            "Solutions IT & Cloud",
+            "A l’aide d’une équipe d’experts"
+        ],
+        "partners": [
+            "ESET"
+        ],
+        "clients": [
+            "ABC Informatik",
+            "Faciliteam",
+            "Control Energy",
+            "Sema Tunisie",
+            "SME Tunisie",
+            "Goodwill"
+        ],
+        "team_members": null,
+        "founded_year": 2015,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Pas de technologie spécifique mentionnée"
+        ]
+    }
+]

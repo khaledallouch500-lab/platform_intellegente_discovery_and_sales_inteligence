@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hubspot_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hubspot_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hubspot_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hubspot_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hubspot_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_hubspot_com_contact.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "about": "https://www.hubspot.com/our-story?hubs_content=www.hubspot.com/&hubs_content-cta=nav-utility-about",
+        "team": "https://www.hubspot.com/careers?hubs_content=www.hubspot.com/&hubs_content-cta=nav-utility-careers",
+        "services": "https://www.hubspot.com/products/service?hubs_content=www.hubspot.com/&hubs_content-cta=nav-software-service",
+        "clients": "https://www.hubspot.com/use-case/drive-customer-satisfaction?hubs_content=www.hubspot.com/&hubs_content-cta=nav-solutions-retention",
+        "contact": "https://www.hubspot.com/products/cms/web-hosting?hubs_content=www.hubspot.com/&hubs_content-cta=free-web-hosting"
+    },
+    "scored_navigation": {
+        "about": {
+            "url": "https://www.hubspot.com/our-story?hubs_content=www.hubspot.com/&hubs_content-cta=nav-utility-about",
+            "text": "About Us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.hubspot.com/careers?hubs_content=www.hubspot.com/&hubs_content-cta=nav-utility-careers",
+            "text": "Careers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.hubspot.com/products/service?hubs_content=www.hubspot.com/&hubs_content-cta=nav-software-service",
+            "text": "Free and premium plans",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.hubspot.com/use-case/drive-customer-satisfaction?hubs_content=www.hubspot.com/&hubs_content-cta=nav-solutions-retention",
+            "text": "Drive retention",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://www.hubspot.com/products/cms/web-hosting?hubs_content=www.hubspot.com/&hubs_content-cta=free-web-hosting",
+            "text": "Free Web Hosting",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_hubspot_com.html"
+}

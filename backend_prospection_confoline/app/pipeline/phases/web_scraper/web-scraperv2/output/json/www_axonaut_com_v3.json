@@ -1,0 +1,111 @@
+{
+    "company_name": "AXONAUT",
+    "services": [
+        "Gestion commerciale",
+        "Devis",
+        "Factures",
+        "Gestion des dépenses & achats",
+        "Facture électronique",
+        "Trésorerie",
+        "Compte Pro & Cartes",
+        "Notes de frais",
+        "Factures récurrentes & abonnements",
+        "Comptabilité",
+        "Ressources Humaines",
+        "Ticketing (SAV)",
+        "Bons de commande",
+        "Gestion de projet",
+        "Gestion des stocks"
+    ],
+    "clients": [
+        "Tarifs Avis Clients Ressources",
+        "Youtube Formation Affiliation /",
+        "Téléchargez notre",
+        "Tarifs Fonctionnalités Facturation",
+        "Affiliation L'équipe",
+        "Nous n’avons jamais",
+        "JAMAIS",
+        "Tarif",
+        "Essayer Le",
+        "Stripe, GoCardless",
+        "Ajout",
+        "Tenue de compte Réception",
+        "Cartes Mastercard",
+        "Résultat",
+        "Bénéficiez",
+        "Enquête",
+        "Accès gratuit à vos",
+        "Offrez une expérience",
+        "Votre espace",
+        "Ipad"
+    ],
+    "technologies": [
+        "Stripe",
+        "GoCardless",
+        "Paypal",
+        "Wildix",
+        "Zapier",
+        "Hiboutik",
+        "Prestashop",
+        "MangoPay",
+        "WooCommerce",
+        "Shippingbo",
+        "Ringover",
+        "Avance Immédiate (URSSAF)",
+        "LinkedIn",
+        "Gmail",
+        "Outlook"
+    ],
+    "founded_year": null,
+    "company_size": "5",
+    "logo_url": "https://axonaut.com/content/uploaded_images/_e04c-ca62-113b-af2a-fb34/axonaut-logopng.webp",
+    "_source_page": "welcome",
+    "email": "support@axonaut.com",
+    "phone": null,
+    "linkedin_url": null,
+    "address": null,
+    "country": "France",
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_axonaut_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_axonaut_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_axonaut_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_axonaut_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_axonaut_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_axonaut_com_technology.md"
+    ],
+    "region": "Europe",
+    "scored_navigation": {
+        "services": {
+            "url": "https://axonaut.com/integration",
+            "text": "Solutions connectées & partenaires",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://axonaut.com/espace-client",
+            "text": "Portail client",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://axonaut.com/content/prix",
+            "text": "Tarifs",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://axonaut.com/content/logiciel-gestion-rh",
+            "text": "Ressources Humaines",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://axonaut.com/content/logiciel-gestion-ticket",
+            "text": "Ticketing (SAV)",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.axonaut.com"
+}

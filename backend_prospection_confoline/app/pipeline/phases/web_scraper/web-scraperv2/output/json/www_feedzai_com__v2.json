@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_feedzai_com_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_feedzai_com__contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_feedzai_com__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_feedzai_com__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_feedzai_com__clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_feedzai_com__services.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://www.feedzai.com/contact-us",
+        "about": "https://www.feedzai.com/about-us",
+        "team": "https://www.feedzai.com/leadership",
+        "clients": "https://www.feedzai.com/customer-stories",
+        "services": "https://www.feedzai.com/solutions/ai"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.feedzai.com/contact-us",
+            "text": "Contact Us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.feedzai.com/about-us",
+            "text": "Our Story",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.feedzai.com/leadership",
+            "text": "Leadership",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.feedzai.com/customer-stories",
+            "text": "Customer Stories",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.feedzai.com/solutions/ai",
+            "text": "AI",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_feedzai_com_.html"
+}

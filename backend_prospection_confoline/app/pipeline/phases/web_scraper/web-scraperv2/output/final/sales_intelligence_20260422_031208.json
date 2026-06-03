@@ -1,0 +1,183 @@
+[
+    {
+        "company_id": "e6d4bd87-daa4-402e-b3b7-d8dd3875d644",
+        "company_name": "Vermeg",
+        "website_url": "https://www.vermeg.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/vermeg",
+        "email": "communication@vermeg.com",
+        "phone": "+216 71 160 600",
+        "address": "10 Avenue de l'Arche Courbevoie, 92400 Paris",
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Collateral Management",
+            "Post Trade Cash & Securities Settlement & asset Servicing",
+            "Market Infrastructure",
+            "Banks & Asset Servicers",
+            "Buy-Side Institutions",
+            "Capital Markets",
+            "Insurance",
+            "Core Solutions",
+            "Digital Solutions"
+        ],
+        "partners": null,
+        "clients": [
+            "Processing",
+            "KYC requirements to contract issuance",
+            "Colline",
+            "Megara",
+            "Optimizer",
+            "Soliam",
+            "Solife",
+            "Digital Commercial Agreement",
+            "Group Insurance Member Enrolment",
+            "Individual Health & Protection Insurance",
+            "Individual Life Insurance",
+            "Money For Life",
+            "Xchanger",
+            "Client Data Collector"
+        ],
+        "team_members": null,
+        "founded_year": 2025,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Megara",
+            "Colline",
+            "Optimizer",
+            "Soliam",
+            "Solife",
+            "Digital Commercial Agreement",
+            "Group Insurance Member Enrolment",
+            "Individual Health & Protection Insurance",
+            "Money For Life",
+            "Xchanger",
+            "Client Data Collector",
+            "Individual Life Insurance"
+        ]
+    },
+    {
+        "company_id": "b02d0ad2-85b5-40b1-87ea-cdda77f4627a",
+        "company_name": "SatoriPop",
+        "website_url": "https://www.satoripop.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/satoripop",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Featured",
+            "Retail",
+            "Insurance",
+            "Hospitality",
+            "AI & Advanced Technologies",
+            "Data Management & ETL",
+            "Custom Software Development",
+            "App Management & Support",
+            "Consulting & Strategy",
+            "Microsoft Cloud Licensing (CSP)",
+            "Microsoft Infrastructure Products",
+            "Next Steps",
+            "Discovery Session",
+            "Optimization Plan",
+            "Implementation & Handover",
+            "Convergence",
+            "RetailOps",
+            "InsureFlow",
+            "Bridge",
+            "ClickBooks",
+            "AvidCRM",
+            "DocFlow",
+            "Agentic AI & Autonomous Workflows",
+            "ETL & Data Integration",
+            "End-to-End Project Delivery",
+            "DevOps & CI/CD Automation",
+            "Managed Application & Support Services",
+            "Microsoft 365 (Business, Enterprise, Education)",
+            "Data Architecture & Infrastructure",
+            "Business Intelligence & Dashboards",
+            "Legacy & Platform Modernization",
+            "UX/UI Design & Optimization",
+            "E-commerce & Marketplace Solutions",
+            "Systems & Product Integration",
+            "Cloud & Infrastructure Consulting",
+            "Security, Backup & Incident Management",
+            "Azure Licensing & Cost Optimization",
+            "Digital Transformation Advisory",
+            "Industry-Specific Consulting",
+            "Staff Augmentation"
+        ],
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Agentic AI",
+            "ETL & Data Integration",
+            "End-to-End Project Delivery",
+            "DevOps & CI/CD Automation",
+            "Managed Application & Support Services",
+            "Generative AI & Virtual Assistants",
+            "AI & Machine Learning Solutions",
+            "Machine Learning",
+            "Generative AI",
+            "Virtual Assistants",
+            "Microsoft Cloud",
+            "Azure",
+            "Windows Server",
+            "SQL Server",
+            "Exchange"
+        ]
+    },
+    {
+        "company_id": "8e9cc1c0-cea7-4a94-af2b-4ae60c85a5f7",
+        "company_name": "Banque Internationale Arabe de Tunisie (BIAT)",
+        "website_url": "https://www.biat.com.tn",
+        "logo_url": "https://www.biat.com.tn/sites/default/files/logobiat_0_0.png",
+        "linkedin_url": "https://www.linkedin.com/company/biat",
+        "email": "cmybiatcorporate@biat.com.tn",
+        "phone": "+216 71 861 000",
+        "address": "Avenue Hedi Chaker, 1000 Tunis",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Relation Presse",
+            "La BIAT s'engage",
+            "Banque de détail",
+            "La banque de financement et d'investissement",
+            "MyBIAT Corporate"
+        ],
+        "partners": null,
+        "clients": [
+            "Meubles Int"
+        ],
+        "team_members": null,
+        "founded_year": 1964,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": null
+    }
+]

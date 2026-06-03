@@ -1,0 +1,164 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\freshworks_sas_842815581_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-05-03T05:18:32.047650+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/freshworks-sas-842815581",
+      "scraped_at": "2026-05-03T05:18:31.829953+00:00",
+      "match_score": 100,
+      "match_level": "✅ Excellent"
+    },
+    "identite": {
+      "company_name": "FRESHWORKS SAS",
+      "siren": "842815581",
+      "siret": "84281558100041",
+      "vat_number": "FR38842815581",
+      "naf_code": null,
+      "legal_form": "SAS, société par actions simplifiée",
+      "capital_raw": "100 000,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "32 AVENUE DE L'OPERA, 75002 PARIS",
+      "code_postal": "75002",
+      "ville": "PARIS",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Programmation informatique",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "Entre 20 et 49 salariés",
+      "min": 49,
+      "max": 49,
+      "label": "PE"
+    },
+    "dirigeants": [
+      {
+        "nom": "Freshworks Inc.",
+        "titre": "Président",
+        "age": null,
+        "naissance": "10/2018",
+        "is_pdg": false,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "html_table",
+      "annees_disponibles": [
+        "2024",
+        "2023",
+        "2022",
+        "2021"
+      ],
+      "historique": {
+        "2024": {
+          "ca": {
+            "value": 7660000,
+            "unit": "EUR",
+            "raw": "7,66M"
+          },
+          "ebitda": {
+            "value": -376000,
+            "unit": "EUR",
+            "raw": "-376K"
+          },
+          "dettes_financieres": {
+            "value": -1.1,
+            "unit": "EUR",
+            "raw": "-1,1"
+          },
+          "capitaux_propres": {
+            "value": 1610000,
+            "unit": "EUR",
+            "raw": "1,61M"
+          }
+        },
+        "2023": {
+          "ca": {
+            "value": 5740000,
+            "unit": "EUR",
+            "raw": "5,74M"
+          },
+          "ebitda": {
+            "value": -687000,
+            "unit": "EUR",
+            "raw": "-687K"
+          },
+          "dettes_financieres": {
+            "value": -1,
+            "unit": "EUR",
+            "raw": "-1"
+          },
+          "capitaux_propres": {
+            "value": 1200000,
+            "unit": "EUR",
+            "raw": "1,2M"
+          }
+        },
+        "2022": {
+          "ca": {
+            "value": 6300000,
+            "unit": "EUR",
+            "raw": "6,3M"
+          },
+          "ebitda": {
+            "value": -1060000,
+            "unit": "EUR",
+            "raw": "-1,06M"
+          },
+          "dettes_financieres": {
+            "value": -1,
+            "unit": "EUR",
+            "raw": "-1"
+          },
+          "capitaux_propres": {
+            "value": 871000,
+            "unit": "EUR",
+            "raw": "871K"
+          },
+          "effectif": {
+            "value": 0,
+            "unit": "EUR",
+            "raw": "0"
+          }
+        },
+        "2021": {
+          "ca": {
+            "value": 3550000,
+            "unit": "EUR",
+            "raw": "3,55M"
+          },
+          "ebitda": {
+            "value": -1940000,
+            "unit": "EUR",
+            "raw": "-1,94M"
+          },
+          "dettes_financieres": {
+            "value": -1.2,
+            "unit": "EUR",
+            "raw": "-1,2"
+          },
+          "capitaux_propres": {
+            "value": 533000,
+            "unit": "EUR",
+            "raw": "533K"
+          },
+          "effectif": {
+            "value": 10,
+            "unit": "EUR",
+            "raw": "10"
+          }
+        }
+      },
+      "derniere_annee": "2024",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 13.8
+}

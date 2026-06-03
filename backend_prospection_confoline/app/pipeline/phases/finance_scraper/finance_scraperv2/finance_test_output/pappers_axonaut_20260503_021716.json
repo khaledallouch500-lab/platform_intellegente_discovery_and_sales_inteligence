@@ -1,0 +1,154 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\axonaut_by_cdp_900794033_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-05-03T01:17:16.267880+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/axonaut-by-cdp-900794033",
+      "scraped_at": "2026-05-03T01:17:15.768783+00:00",
+      "match_score": 65,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "AXONAUT BY CDP",
+      "siren": "900794033",
+      "siret": "90079403300028",
+      "vat_number": "FR38900794033",
+      "naf_code": null,
+      "legal_form": "SASU, société par actions simplifiée unipersonnelle",
+      "capital_raw": "10 000,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "33 AVENUE ARISTIDE BRIAND, 35000 RENNES",
+      "code_postal": "35000",
+      "ville": "RENNES",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Gestion de fonds",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "0 salarié",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [
+      {
+        "nom": "CDP",
+        "titre": "Président",
+        "age": null,
+        "naissance": "8410",
+        "is_pdg": false,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "html_table",
+      "annees_disponibles": [
+        "2024",
+        "2023",
+        "2022",
+        "2021"
+      ],
+      "historique": {
+        "2024": {
+          "ebitda": {
+            "value": -33100,
+            "unit": "EUR",
+            "raw": "-33,1K"
+          },
+          "ca": {
+            "value": -31500,
+            "unit": "EUR",
+            "raw": "-31,5K"
+          },
+          "dettes_financieres": {
+            "value": 0,
+            "unit": "EUR",
+            "raw": "0"
+          },
+          "capitaux_propres": {
+            "value": 1930000,
+            "unit": "EUR",
+            "raw": "1,93M"
+          }
+        },
+        "2023": {
+          "ebitda": {
+            "value": -65800,
+            "unit": "EUR",
+            "raw": "-65,8K"
+          },
+          "ca": {
+            "value": -65800,
+            "unit": "EUR",
+            "raw": "-65,8K"
+          },
+          "dettes_financieres": {
+            "value": -0.1,
+            "unit": "EUR",
+            "raw": "-0,1"
+          },
+          "capitaux_propres": {
+            "value": 1960000,
+            "unit": "EUR",
+            "raw": "1,96M"
+          }
+        },
+        "2022": {
+          "ebitda": {
+            "value": -9450,
+            "unit": "EUR",
+            "raw": "-9,45K"
+          },
+          "ca": {
+            "value": -4730,
+            "unit": "EUR",
+            "raw": "-4,73K"
+          },
+          "dettes_financieres": {
+            "value": 0,
+            "unit": "EUR",
+            "raw": "0"
+          },
+          "capitaux_propres": {
+            "value": 1010000,
+            "unit": "EUR",
+            "raw": "1,01M"
+          }
+        },
+        "2021": {
+          "ebitda": {
+            "value": -12100,
+            "unit": "EUR",
+            "raw": "-12,1K"
+          },
+          "ca": {
+            "value": -10200,
+            "unit": "EUR",
+            "raw": "-10,2K"
+          },
+          "dettes_financieres": {
+            "value": 607000,
+            "unit": "EUR",
+            "raw": "607K"
+          },
+          "capitaux_propres": {
+            "value": 595000,
+            "unit": "EUR",
+            "raw": "595K"
+          }
+        }
+      },
+      "derniere_annee": "2024",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 16.6
+}

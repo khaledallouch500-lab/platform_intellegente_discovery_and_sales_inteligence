@@ -1,0 +1,101 @@
+{
+    "company_name": "Confoline",
+    "services": [
+        "Streamline operations",
+        "Managed Services",
+        "Business Value Assessment",
+        "Intelligent Discovery & Sales Intelligence Platform",
+        "Platform Administration CMS – Observability Assessment",
+        "Observability",
+        "intelligent automation",
+        "AI",
+        "IT Service Management",
+        "Application Delivery Management",
+        "Cybersecurity"
+    ],
+    "clients": [
+        "Ooredoo Group",
+        "MTN Group",
+        "Carrefour",
+        "Vodafone Group",
+        "Zitouna Bank",
+        "Micron",
+        "Djezzy",
+        "Baobab Group",
+        "gallery7",
+        "gallery6",
+        "gallery5",
+        "gallery1",
+        "gallery2",
+        "gallery3",
+        "gallery4"
+    ],
+    "technologies": [
+        "Serverless",
+        "Cloud Monitoring",
+        "Network monitoring",
+        "Kubernetes",
+        "DevOps",
+        "Hybrid Observability",
+        "Log Management & Tracing"
+    ],
+    "founded_year": 2019,
+    "company_size": 50,
+    "linkedin_url": "https://www.linkedin.com/company/confoline",
+    "logo_url": "https://www.confoline.com/images/confoline-logo.png",
+    "address": "6 Rue des Ba",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "country": "France",
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_confoline_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_confoline_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_confoline_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_confoline_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_confoline_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_confoline_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_confoline_com_partners.md"
+    ],
+    "region": "Europe",
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.confoline.com/locations",
+            "text": "Locations",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.confoline.com/company",
+            "text": "View all stories",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.confoline.com/career",
+            "text": "Career",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.confoline.com/services",
+            "text": "Services",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.confoline.com/customers",
+            "text": "Customers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "partners": {
+            "url": "https://www.confoline.com/partners",
+            "text": "Partners",
+            "score": 1.08,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.confoline.com"
+}

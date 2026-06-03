@@ -1,0 +1,51 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\wattamate_811452796_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T16:26:18.494682+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/wattamate-811452796",
+      "scraped_at": "2026-03-31T16:26:18.227020+00:00",
+      "match_score": 60,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "WATTAMATE",
+      "siren": "811452796",
+      "siret": "81145279600014",
+      "vat_number": "FR34811452796",
+      "naf_code": null,
+      "legal_form": "SAS, société par actions simplifiée",
+      "capital_raw": "1 000,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "5 CHE DE LA COMBE OLLAGNIER, 38640 CLAIX",
+      "code_postal": "38640",
+      "ville": "CLAIX",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Portails Internet",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "0 salarié",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [],
+    "finances": {
+      "source": "regex_fallback",
+      "annees_disponibles": [],
+      "historique": {},
+      "derniere_annee": null,
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 23.8
+}

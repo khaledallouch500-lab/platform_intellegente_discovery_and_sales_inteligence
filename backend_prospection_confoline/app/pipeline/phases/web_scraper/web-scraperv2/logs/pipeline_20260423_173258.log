@@ -1,0 +1,153 @@
+2026-04-23 17:32:58,997 [INFO] Initialisation du scorer LLM (Ollama)...
+2026-04-23 17:32:58,997 [INFO] Scorer LLM prêt — modèle : llama3.1:8b
+2026-04-23 17:32:58,997 [INFO] Pipeline démarré (Stratégie B) — 1 URL(s)
+2026-04-23 17:32:58,997 [INFO]   HTML welcome → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html
+2026-04-23 17:32:58,998 [INFO]   Markdown     → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md
+2026-04-23 17:32:58,998 [INFO]   JSON final   → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\final
+2026-04-23 17:32:58,998 [INFO] [1/1] https://www.cdiscount.com
+2026-04-23 17:32:58,998 [INFO] 
+2026-04-23 17:32:58,998 [INFO] ============================================================
+2026-04-23 17:32:58,998 [INFO] TRAITEMENT : https://www.cdiscount.com
+2026-04-23 17:32:58,999 [INFO] ============================================================
+2026-04-23 17:32:58,999 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-23 17:32:58,999 [INFO] Scrapper 1 → https://www.cdiscount.com
+2026-04-23 17:32:59,118 [INFO]   Crawl4AI : https://www.cdiscount.com
+2026-04-23 17:33:12,384 [INFO]   Contenu valide (crawl4ai)
+2026-04-23 17:33:12,385 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_cdiscount_com.md
+2026-04-23 17:33:12,385 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_cdiscount_com.md  [méthode: crawl4ai]
+2026-04-23 17:33:12,386 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-23 17:33:25,740 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_cdiscount_com.html
+2026-04-23 17:33:25,953 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-23 17:33:25,988 [INFO]   LLM scorer — 145 liens à classifier (modèle: llama3.1:8b)
+2026-04-23 17:33:25,989 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/service/cdiscount-zen/v-13418-13418.html
+2026-04-23 17:33:25,990 [INFO]   [regex] [services] (score=1.03) https://www.cdiscount.com/produits-reconditionnes/v-141-1.html
+2026-04-23 17:33:25,990 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/telephonie/telephone-mobile/apple-iphone-14-128gb-midnight-reconditionne-e/f-14404-rcdapp0038253exe.html?idOffre=4293312787
+2026-04-23 17:33:25,990 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/electromenager/petits-appareils-de-cuisson/friteuse-sans-huile-ninja-foodi-af200eu-capaci/f-1102002-aaapp19708.html?idOffre=4271816779
+2026-04-23 17:33:25,990 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/maison/cuisson/tefal-ingenio-emotion-batterie-de-cuisine-13-piece/f-1178901-tefl897ds04.html?idOffre=4266568797
+2026-04-23 17:33:25,990 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/le-sport/mobilite-urbaine/trottinette-electrique-ausom-l1-moteur-a-pic-110/f-1214801-aaarv12644.html?idOffre=4226423351
+2026-04-23 17:33:25,991 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/jardin/outillage-de-jardin/tondeuse-thermique-autotractee-ms132-42-42cm/f-1632601-sch4046664081920.html?idOffre=641024588
+2026-04-23 17:33:25,991 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/electromenager/aspirateurs-nettoyeurs/vactechpro-aspirateur-balai-sans-fil-35kpa-aspirat/f-1101410-aaapo22658.html?idOffre=4248448810
+2026-04-23 17:33:25,992 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/maison/achat-meuble-literie/matelas-140x190-en-mousse-30/f-1175520-aaaqw86852.html?idOffre=4246168795
+2026-04-23 17:33:25,992 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/electromenager/aspirateurs-nettoyeurs/aspirateur-sans-sac-philips-fc9330-09-serie-30/f-1101423-phi1748451663854.html?idOffre=4234746329
+2026-04-23 17:33:25,992 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/high-tech/televiseurs/tv-led-hd-continental-edison-32-81-cm-2xh/f-10626-celed32hd25b6.html?idOffre=4233312630
+2026-04-23 17:33:25,992 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/informatique/tablettes-tactiles-ebooks/tablette-tactile-samsung-galaxy-tab-a9-128go-wifi/f-10798-smx210nzaeeub.html?idOffre=4263720946
+2026-04-23 17:33:25,993 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/electromenager/four-cuisson/table-de-cuisson-induction-oceanic-3-foyers-l60-x/f-110230101-oceati3z7b.html?idOffre=3867280383
+2026-04-23 17:33:25,993 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/telephonie/accessoires-portable-gsm/apple-airpods-4/f-14420-airpods4.html?idOffre=4114586780
+2026-04-23 17:33:25,993 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/jardin/barbecue-plancha/cooking-box-barbecue-a-charbon-mike-115x66x106-c/f-1631901-coo3451571031165.html?idOffre=1250091121
+2026-04-23 17:33:25,994 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/high-tech/recepteurs-tnt-satellite/xiaomi-mi-tv-box-s-3nd-gen/f-1067208-aabho12953.html?idOffre=4307794087
+2026-04-23 17:33:25,994 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/electromenager/aspirateurs-nettoyeurs/dreame-l10s-ultra-gen-2-robot-aspirateur-laveur/f-1101409-dre6976233677033.html?idOffre=4151944421
+2026-04-23 17:33:25,994 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/jeux-pc-video-console/nintendo-switch/console-nintendo-switch-2-bleu-clair-rouge-cla/f-10328-ninsw2noire.html?idOffre=4211947745
+2026-04-23 17:33:25,994 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/jardin/outillage-de-jardin/tondeuse-filaire-bosch-easyrotak-32-205-moteur/f-1632601-bos1732751149282.html?idOffre=4199164828
+2026-04-23 17:33:25,994 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/jeux-pc-video-console/nintendo-switch/pokemon-pokopia-jeu-nintendo-switch-2/f-10328-ninns2pokopia.html?idOffre=4279776089
+2026-04-23 17:33:25,995 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/jeux-pc-video-console/ps5/crimson-desert-day-one-edition-jeu-ps5/f-1035002-4020628551230.html?idOffre=4267253582
+2026-04-23 17:33:25,995 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/informatique/gaming/manette-sans-fil-dualsense-r-edition-limitee-00/f-1071403-ps5ds007.html?idOffre=4312227736
+2026-04-23 17:33:25,996 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/electromenager/aspirateurs-nettoyeurs/proscenic-aspirateur-laveur-f10-ultra-sec-humid/f-1101406-aaasc90125.html?idOffre=4242870047
+2026-04-23 17:33:25,996 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/bricolage/nettoyage/aspirateur-eau-et-poussieres-1000w-wd2-plus-2-v-15/f-1660206-kar4054278874579.html?idOffre=1739695852
+2026-04-23 17:33:25,997 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/electromenager/le-fait-maison/machine-a-boissons-glacees-et-granitees-ninja-sl/f-1106104-aaape16494.html?idOffre=4213342840
+2026-04-23 17:33:25,998 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/jardin/outillage-de-jardin/debroussailleuse-thermique-2-en-1-bch3300pb-32-6cm/f-1632603-kit4046664040347.html?idOffre=151115446
+2026-04-23 17:33:26,000 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/electromenager/aspirateurs-nettoyeurs/nettoyeur-detacheur-bissell-spotclean-pro-1558n/f-1101402-bis0011120238679.html?idOffre=1739697972
+2026-04-23 17:33:26,001 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/bricolage/nettoyage/nettoyeur-haute-pression-electrique-scheppach/f-1660201-sch4014915237013.html?idOffre=3262757562
+2026-04-23 17:33:26,002 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/informatique/ordinateurs-pc-portables/pc-portable-chromebook-lenovo-ideapad-slim-3-14m86/f-10709-82xj0047fr.html?idOffre=4179646305
+2026-04-23 17:33:26,003 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/electromenager/petits-appareils-de-cuisson/micro-ondes-posable-hotpoint-mwha101w-blanc/f-1102001-aaang98467.html?idOffre=4267436176
+2026-04-23 17:33:26,004 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/pret-a-porter/bebe-puericulture/bebeconfort-haze-poussette-3-en-1-assise-transfor/f-1131735-bbc3220660344802.html?idOffre=2825942412
+2026-04-23 17:33:26,005 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/jardin/piscine/robot-aspirateur-bestway-quartz-rechargeable/f-163180201-bes6941607393123.html?idOffre=4184608394
+2026-04-23 17:33:26,006 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/jardin/mobilier-de-jardin/table-a-manger-de-jardin-queen-effet-rotin-anthr/f-1631603-ven8009271014725.html?idOffre=247262926
+2026-04-23 17:33:26,006 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/electromenager/four-cuisson/table-de-cuisson-vitroceramique-oceanic-4-foye/f-110230102-oceatv4z60b2.html?idOffre=4185418751
+2026-04-23 17:33:26,007 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/jardin/outillage-de-jardin/scheppach-motoculteur-electrique-mte460-1500w-la/f-1632607-sch4046664090977.html?idOffre=538437832
+2026-04-23 17:33:26,008 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/informatique/ecrans-informatiques/ecran-pc-gamer-acer-24-5-fhd-200hz-dall/f-10732-ace4711474383327.html?idOffre=4219486449
+2026-04-23 17:33:26,009 [INFO]   [regex] [technology] (score=1.00) https://www.cdiscount.com/high-tech/casques-baladeur-hifi/shokz-casque-a-conduction-osseuse-openrun-pro-2-ec/f-1065420-sho1737988726978.html?idOffre=4304791641
+2026-04-23 17:33:26,011 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/maison/fauteuil-pouf-poire/chaises-catherina-scandinave-bois-noir-lot-de/f-117200302-auc3663700002452.html?idOffre=4248240380
+2026-04-23 17:33:26,011 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/juniors/jeux-de-construction/lego-jurassic-world-76968-exclu-cdiscount-les-foss/f-12083-lego76968.html?idOffre=4218445248
+2026-04-23 17:33:26,012 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/electromenager/petit-dejeuner-cafe/cafetiere-a-dosette-philips-senseo-hd6553-81/f-1101727-sen8710103822677.html?idOffre=1913184750
+2026-04-23 17:33:26,013 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/maison/cuisson/tefal-ingenio-emotion-on-set-22-pieces-poeles-et/f-1178902-aaaou14052.html?idOffre=4266590726
+2026-04-23 17:33:26,014 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/electromenager/machines-a-boissons-carafes-filtrantes/machine-a-glacons-oceanic-oceamag03-120-w/f-1107804-oceamag03.html?idOffre=3484351806
+2026-04-23 17:33:26,015 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/auto/pieces-auto/varta-batterie-auto-e11-droite-12v-74ah-680a/f-133900901-ae11blue.html?idOffre=324246752
+2026-04-23 17:33:26,016 [INFO]   [skip] domaine différent : https://clients.cdiscount.com/frequentlyaskedquestions.html?userinput=Quelles%20pr%C3%A9cautions%20prendre%20sur%20internet%20?
+2026-04-23 17:33:26,017 [INFO]   [skip] domaine différent : https://reprise.cdiscount.com
+2026-04-23 17:33:26,017 [INFO]   [regex] [technology] (score=1.00) https://www.cdiscount.com/high-tech/televiseurs/videoprojecteurs/l-1062603.html
+2026-04-23 17:33:26,018 [INFO]   [regex] [services] (score=1.00) https://www.cdiscount.com/au-quotidien/coffret-cadeau/l-12727.html
+2026-04-23 17:33:26,018 [INFO]   [regex] [technology] (score=1.00) https://www.cdiscount.com/high-tech/m/continental-edison/v-1061110-1061110.html
+2026-04-23 17:33:26,020 [INFO]   [regex] [technology] (score=1.03) https://www.cdiscount.com/high-tech/r-casque+jbl.html
+2026-04-23 17:33:26,021 [INFO]   [regex] [technology] (score=1.00) https://www.cdiscount.com/high-tech/televiseurs/tv-connectees/l-1062618.html
+2026-04-23 17:33:26,022 [INFO]   [skip] domaine différent : https://order.cdiscount.com/Account/LoginLight.html?referrer=https%3A%2F%2Fclients.cdiscount.com%2Forder%2Forderstracking.html
+2026-04-23 17:33:26,022 [INFO]   [skip] domaine différent : https://marketplace.cdiscount.com/?utm_source=cdiscount&utm_medium=footer&utm_campaign=cdiscountfooter
+2026-04-23 17:33:26,023 [INFO]   [skip] domaine différent : https://clients.cdiscount.com/frequentlyaskedquestions.html?userinput=Comment%2520contacter%2520Cdiscount%2520%3F
+2026-04-23 17:33:26,023 [INFO]   [regex] [services] (score=1.08) https://www.cdiscount.com/rappels-de-produits.html
+2026-04-23 17:33:26,024 [INFO]   [regex] [clients] (score=1.00) https://www.cdiscount.com/n-359160/pagesaurlfixe/referencement-et-classement.html
+2026-04-23 17:33:26,025 [INFO]   [regex] [technology] (score=1.00) https://www.cdiscount.com/corner/temps-forts/cyber-monday/v-1415202-1415202.html
+2026-04-23 17:33:26,026 [INFO]   [skip] domaine différent : https://www.lacabaneajouerdecdiscount.com
+2026-04-23 17:33:26,027 [INFO]   [skip] domaine différent : https://sejour.cdiscount.com
+2026-04-23 17:33:26,027 [INFO]   [skip] domaine différent : https://sejour.cdiscount.com/v/sejour-tout-compris
+2026-04-23 17:33:26,028 [INFO]   [skip] domaine différent : https://sejour.cdiscount.com/serp?s_c.de=af.tn
+2026-04-23 17:33:26,028 [INFO]   [skip] domaine différent : https://tickets.cdiscount.com/fr/edito?page=parc-disneyland-paris.htm
+2026-04-23 17:33:26,029 [INFO]   51 classifiés par regex, 84 envoyés à Ollama
+2026-04-23 17:34:27,068 [INFO]   [llm]   [services] https://www.cdiscount.com/corner/op/operation/operation-plein-air/v-141210809-141210809.html
+2026-04-23 17:34:27,069 [INFO]   [llm]   [clients] https://www.cdiscount.com/voyages/v-145-0.html
+2026-04-23 17:34:27,069 [INFO]   [llm]   [services] https://www.cdiscount.com/cdiscount-mobile/v-164-0.html
+2026-04-23 17:34:27,069 [INFO]   [llm]   [contact] https://www.cdiscount.com/banque-et-assurances/carte-cdiscount/comment-souscrire/v-1970101-1970101.html
+2026-04-23 17:34:27,070 [INFO]   [llm]   [about] https://www.cdiscount.com/cdav
+2026-04-23 17:34:27,070 [INFO]   [llm]   [technology] https://www.cdiscount.com/electromenager/aspirateurs-nettoyeurs/robot-nettoyeur-de-vitres-yw610-nettoyez-vos-fen/f-1101420-lie1698305120192.html?idOffre=2968015645
+2026-04-23 17:34:27,070 [INFO]   [llm]   [services] https://www.cdiscount.com/electromenager/refrigerateur-congelateur/refrigerateur-combine-candy-cct3l517es-class/f-1100309-cancct3l517es.html?idOffre=2702046834
+2026-04-23 17:34:27,070 [INFO]   [llm]   [contact] https://www.cdiscount.com/payment/paymentinfo.html?_ga=2.11208948.1361504491.1613986778-945901463.1580129625&_gac=1.57102680.1612963168.Cj0KCQiApY6BBhCsARIsAOI_GjZQJZm-JtR6rfN5Dck1TXuvQhcl8YjDfUnT1afuIAtY198CKSlBGDQaAhlIEALw_wcB
+2026-04-23 17:34:27,070 [INFO]   [llm]   [about] https://www.cdiscount.com/nos-engagements-rse.html
+2026-04-23 17:34:27,071 [INFO]   [llm]   [contact] https://www.cdiscount.com/shipping/shippinginfo.html?shippingpartnerorigin=ft
+2026-04-23 17:34:27,071 [INFO]   [llm]   [services] https://www.cdiscount.com/informatique/tablettes-tactiles-ebooks/l-10798.html
+2026-04-23 17:34:27,071 [INFO]   [llm]   [clients] https://www.cdiscount.com/jeux-pc-video-console/ps5/console-ps5/l-1035001.html
+2026-04-23 17:34:27,071 [INFO]   [llm]   [services] https://www.cdiscount.com/arts-loisirs/v-161-0.html
+2026-04-23 17:34:27,071 [INFO]   [llm]   [services] https://www.cdiscount.com/dvd/v-104-0.html
+2026-04-23 17:34:27,072 [INFO]   [llm]   [partners] https://www.cdiscount.com/telephonie/telephone-mobile/apple/accessoires-iphone/airpods/l-14404310516.html
+2026-04-23 17:34:27,072 [INFO]   [llm]   [clients] https://www.cdiscount.com/juniors/lego/v-12028-12028.html
+2026-04-23 17:34:27,072 [INFO]   [llm]   [services] https://www.cdiscount.com/bricolage/climatisation/climatiseur/climatiseur-mobile/l-166130102.html
+2026-04-23 17:34:27,072 [INFO]   [llm]   [technology] https://www.cdiscount.com/telephonie/objets-connectes/montre-connectee/l-1447109.html
+2026-04-23 17:34:27,073 [INFO]   [llm]   [about] https://www.cdiscount.com/maison/fauteuil-pouf-poire/tabourets/chaises/l-117200302.html
+2026-04-23 17:34:27,073 [INFO]   [llm]   [partners] https://www.cdiscount.com/telephonie/r-iphone+16.html
+2026-04-23 17:34:27,073 [INFO]   [llm]   [technology] https://www.cdiscount.com/electromenager/aspirateurs-nettoyeurs/aspirateurs-robots/l-1101409.html
+2026-04-23 17:34:27,073 [INFO]   [llm]   [services] https://www.cdiscount.com/bricolage/climatisation/ventilateur/l-1661302.html
+2026-04-23 17:34:27,074 [INFO]   [llm]   [clients] https://www.cdiscount.com/juniors/jeux-et-jouets-par-type/playmobil/v-1200602-1200602.html
+2026-04-23 17:34:27,074 [INFO]   [llm]   [clients] https://www.cdiscount.com/jeux-pc-video-console/nintendo-switch/console-nintendo-switch-2/l-1032810.html
+2026-04-23 17:34:27,074 [INFO]   [llm]   [services] https://www.cdiscount.com/electromenager/lavage-sechage/achat-lave-linge/l-1100104.html
+2026-04-23 17:34:27,074 [INFO]   [llm]   [services] https://www.cdiscount.com/informatique/ordinateurs-pc-portables/pc-portables/l-1070992.html
+2026-04-23 17:34:27,075 [INFO]   [llm]   [services] https://www.cdiscount.com/electromenager/refrigerateur-congelateur/achat-refrigerateur/l-1100309.html
+2026-04-23 17:34:27,075 [INFO]   [llm]   [services] https://www.cdiscount.com/informatique/gaming/pc-et-portables/portables-gaming/l-107140102.html
+2026-04-23 17:35:23,140 [INFO]   [llm]   [services] https://www.cdiscount.com/informatique/ecrans-informatiques/v-10732-10732.html
+2026-04-23 17:35:23,140 [INFO]   [llm]   [services] https://www.cdiscount.com/electromenager/lave-vaisselle/l-11025.html
+2026-04-23 17:35:23,141 [INFO]   [llm]   [team] https://www.cdiscount.com/maison/achat-meuble-literie/matelas/matelas-160x200/l-117552014.html
+2026-04-23 17:35:23,141 [INFO]   [llm]   [technology] https://www.cdiscount.com/electromenager/r-air+fryer.html
+2026-04-23 17:35:23,141 [INFO]   [llm]   [services] https://www.cdiscount.com/informatique/r-pc+portable+17+pouces.html
+2026-04-23 17:35:23,141 [INFO]   [llm]   [partners] https://www.cdiscount.com/jeux-pc-video-console/xbox-series-x/console-xbox-series-x/l-1035201.html
+2026-04-23 17:35:23,141 [INFO]   [llm]   [clients] https://www.cdiscount.com/jardin/piscine/piscine/piscine-hors-sol/l-163180101.html
+2026-04-23 17:35:23,141 [INFO]   [llm]   [about] https://www.cdiscount.com/telephonie/telephone-mobile/samsung/samsung-galaxy-s/samsung-galaxy-s25/l-14404266004.html
+2026-04-23 17:35:23,142 [INFO]   [llm]   [clients] https://www.cdiscount.com/maison/canape-canapes/l-11701.html
+2026-04-23 17:35:23,142 [INFO]   [llm]   [clients] https://www.cdiscount.com/jardin/spa/spa-gonflable/l-1633002.html
+2026-04-23 17:35:23,142 [INFO]   [llm]   [team] https://www.cdiscount.com/pret-a-porter/bebe-puericulture/chambres-literie-bebe/literie/matelas/l-11317381803.html
+2026-04-23 17:35:23,142 [INFO]   [llm]   [technology] https://www.cdiscount.com/informatique/tablettes-tactiles-ebooks/apple-ipad/l-1079811.html
+2026-04-23 17:35:23,142 [INFO]   [llm]   [services] https://www.cdiscount.com/electromenager/r-air+fryer+ninja.html
+2026-04-23 17:35:23,142 [INFO]   [llm]   [services] https://www.cdiscount.com/electromenager/petit-dejeuner-cafe/machine-a-expresso-broyeur-a-cafe-integre/l-1101720.html
+2026-04-23 17:35:23,142 [INFO]   [llm]   [team] https://www.cdiscount.com/maison/linge-maison/couettes-et-oreillers/couettes/couette-ete/l-11762120210.html
+2026-04-23 17:35:23,142 [INFO]   [llm]   [technology] https://www.cdiscount.com/electromenager/aspirateurs-nettoyeurs/aspirateurs-balais/l-1101410.html
+2026-04-23 17:35:23,142 [INFO]   [llm]   [about] https://www.cdiscount.com/telephonie/iphones-reconditionnes/l-14476.html
+2026-04-23 17:35:23,142 [INFO]   [llm]   [services] https://www.cdiscount.com/electromenager/r-lave+linge+frontal+10+kg.html
+2026-04-23 17:35:23,142 [INFO]   [llm]   [about] https://www.cdiscount.com/telephonie/telephone-mobile/smartphones-reconditionnes/v-1440432-1440432.html
+2026-04-23 17:35:23,142 [INFO]   [llm]   [contact] https://www.cdiscount.com/shipping/shippinginfo.html?shippingPartnerOrigin=FP
+2026-04-23 17:35:23,143 [INFO]   [llm]   [contact] https://www.cdiscount.com/payment/paymentinfo.html
+2026-04-23 17:35:23,143 [INFO]   [llm]   [about] https://www.cdiscount.com/n-256576/cdactu/qui-sommes-nous.html
+2026-04-23 17:35:23,143 [INFO]   [llm]   [about] https://www.cdiscount.com/n-420274/pagesaurlfixe/accessibilite-numerique.html
+2026-04-23 17:35:23,143 [INFO]   [llm]   [contact] https://www.cdiscount.com/n-367217/pagesaurlfixe/ecopart.html
+2026-04-23 17:35:23,143 [INFO]   [llm]   [about] https://www.cdiscount.com/n-429993/pagesaurlfixe-arbo/rapport-de-transparence-dsa.html
+2026-04-23 17:35:23,143 [INFO]   [llm]   [partners] https://www.cdiscount.com/marques.html
+2026-04-23 17:35:23,143 [INFO]   [llm]   [partners] https://www.cdiscount.com/licences-1.html
+2026-04-23 17:35:23,143 [INFO]   [llm]   [clients] https://www.cdiscount.com/voyages/dernieres-minutes/v-14529-14529.html
+2026-04-23 17:35:23,143 [INFO]   [llm]   [services] https://www.cdiscount.com/cdiscount-billetterie.html
+2026-04-23 17:35:29,339 [INFO]   [llm]   [contact] https://www.cdiscount.com/plan-du-site-navigation.html
+2026-04-23 17:35:29,340 [INFO]   [llm]   [contact] https://www.cdiscount.com/plan-du-site-recherche.html
+2026-04-23 17:35:29,341 [INFO]   9 pages sélectionnées (contact=2, autres=7) : ['contact', 'contact', 'about', 'about', 'team', 'team', 'services', 'services', 'clients']
+2026-04-23 17:35:29,341 [INFO]   9 pages sélectionnées :
+2026-04-23 17:35:29,341 [INFO]     [services] score=1.03  https://www.cdiscount.com/produits-reconditionnes/v-141-1.html
+2026-04-23 17:35:29,341 [INFO]     [clients] score=1.0  https://www.cdiscount.com/n-359160/pagesaurlfixe/referencement-et-classement.html
+2026-04-23 17:35:29,341 [INFO]     [contact] score=0.92  https://www.cdiscount.com/banque-et-assurances/carte-cdiscount/comment-souscrire/v-1970101-1970101.html
+2026-04-23 17:35:29,342 [INFO]     [about] score=0.92  https://www.cdiscount.com/cdav
+2026-04-23 17:35:29,342 [INFO]     [team] score=0.92  https://www.cdiscount.com/maison/achat-meuble-literie/matelas/matelas-160x200/l-117552014.html
+2026-04-23 17:35:29,342 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-04-23 17:35:29,342 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-04-23 17:35:29,342 [INFO]   [services] https://www.cdiscount.com/produits-reconditionnes/v-141-1.html
+2026-04-23 17:35:29,572 [INFO]     Crawl4AI : https://www.cdiscount.com/produits-reconditionnes/v-141-1.html

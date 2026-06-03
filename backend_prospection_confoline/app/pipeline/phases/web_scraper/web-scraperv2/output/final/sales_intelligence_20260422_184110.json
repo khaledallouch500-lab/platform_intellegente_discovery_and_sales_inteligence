@@ -1,0 +1,71 @@
+[
+    {
+        "company_id": "c9c862cb-8686-404e-8998-571572b8ed65",
+        "company_name": "Site en construction",
+        "website_url": "https://www.novatek.com.tn",
+        "logo_url": "https://www.novatek.com.tn/__ovh/common/img/logo-white.png",
+        "linkedin_url": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": null,
+        "services": null,
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": null
+    },
+    {
+        "company_id": "7c877e26-78f3-4716-ab06-923a4f4d9168",
+        "company_name": "Expensya",
+        "website_url": "https://www.expensya.com",
+        "logo_url": null,
+        "linkedin_url": null,
+        "email": "info.france@medius.com",
+        "phone": null,
+        "address": "33 Rue du Louvre,   75002 Paris",
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Gestion des dépenses",
+            "Cartes de paiement",
+            "Intégrations",
+            "Politiques de dépenses",
+            "Multi-devises et multi-pays",
+            "Archivage légal",
+            "Analytics"
+        ],
+        "partners": [
+            "Medius"
+        ],
+        "clients": [
+            "Rimowa",
+            "OVHcloud",
+            "Le Crédit Agricole"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": "Non disponible",
+            "chiffre_affaire": {
+                "how_much": "Non disponible",
+                "year": "Non disponible"
+            }
+        },
+        "technologies": [
+            "Machine Learning",
+            "OCR+"
+        ]
+    }
+]

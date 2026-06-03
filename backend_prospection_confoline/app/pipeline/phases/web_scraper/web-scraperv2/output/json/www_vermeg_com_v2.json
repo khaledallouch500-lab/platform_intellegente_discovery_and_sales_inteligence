@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_vermeg_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_vermeg_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_vermeg_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_vermeg_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_vermeg_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_vermeg_com_clients.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://www.vermeg.com/contact-us",
+        "about": "https://www.vermeg.com/about-us",
+        "team": "https://www.vermeg.com/careers",
+        "services": "https://www.vermeg.com/banks-asset-servicers",
+        "clients": "https://www.vermeg.com/our-resources/case-studies"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.vermeg.com/contact-us",
+            "text": "",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.vermeg.com/about-us",
+            "text": "About us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.vermeg.com/careers",
+            "text": "Careers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.vermeg.com/banks-asset-servicers",
+            "text": "",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.vermeg.com/our-resources/case-studies",
+            "text": "Case Studies",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_vermeg_com.html"
+}

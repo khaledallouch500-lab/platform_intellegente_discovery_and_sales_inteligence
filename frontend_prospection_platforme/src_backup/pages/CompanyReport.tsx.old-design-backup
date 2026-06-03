@@ -1,0 +1,1112 @@
+// @ts-nocheck
+﻿/**
+ * CompanyReport.tsx
+ * Design fidèle à discovery_v3.html
+ * Route : /company/:id/report  ou  /company/report?name=Salesforce
+ */
+
+import React from "react";
+import { useNavigate, useParams, useLocation } from "react-router-dom";
+import { pipelineService } from "../services/pipeline.service";
+import type { CompanyReport as TCompanyReport } from "../services/pipeline.service";
+
+// ── Helpers ──────────────────────────────────────────────────────────────────
+
+function labelClass(label?: string) {
+  if (label === "HOT")  return "tag-red";
+  if (label === "WARM") return "tag-amber";
+  return "tag-neutral";
+}
+
+function pulseColor(label?: string) {
+  if (label === "HOT")  return "#F55B5B";
+  if (label === "WARM") return "#F5A623";
+  return "#4D5470";
+}
+
+function scoreColor(label?: string) {
+  if (label === "HOT")  return "#F55B5B";
+  if (label === "WARM") return "#F5A623";
+  return "#9AA3BE";
+}
+
+function initials(name?: string) {
+  if (!name) return "?";
+  return name.split(" ").map(w => w[0]).join("").toUpperCase().slice(0, 2);
+}
+
+function fmtScore(v?: number | string | null) {
+  if (v === null || v === undefined) return "—";
+  const n = typeof v === "string" ? parseFloat(v) : v;
+  return isNaN(n) ? "—" : n.toFixed(1);
+}
+
+function dimPct(value?: number, max?: number) {
+  if (!value || !max) return 0;
+  return Math.min(100, (value / max) * 100);
+}
+
+// ── Styles injectés une seule fois ───────────────────────────────────────────
+
+const CSS = `
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Figtree:wght@400;500;600;700&display=swap');
+
+.cr-root {
+  --bg:          #080A10;
+  --bg-1:        #0D1018;
+  --bg-2:        #121620;
+  --bg-3:        #181E2C;
+  --bg-4:        #1F2638;
+  --border:      rgba(255,255,255,0.06);
+  --border-md:   rgba(255,255,255,0.10);
+  --border-hi:   rgba(255,255,255,0.16);
+  --text:        #F0F1F6;
+  --text-2:      #9AA3BE;
+  --text-3:      #4D5470;
+  --blue:        #5B8EF7;
+  --blue-dim:    rgba(91,142,247,0.12);
+  --blue-glow:   rgba(91,142,247,0.25);
+  --violet:      #9B6EF5;
+  --violet-dim:  rgba(155,110,245,0.12);
+  --green:       #3DD68C;
+  --green-dim:   rgba(61,214,140,0.12);
+  --amber:       #F5A623;
+  --amber-dim:   rgba(245,166,35,0.12);
+  --red:         #F55B5B;
+  --red-dim:     rgba(245,91,91,0.12);
+  --teal:        #2DD4BF;
+  --teal-dim:    rgba(45,212,191,0.12);
+  --mono: 'JetBrains Mono', monospace;
+  --sans: 'Figtree', system-ui, sans-serif;
+  --display: 'Syne', system-ui, sans-serif;
+  --r-sm: 6px; --r-md: 10px; --r-lg: 14px; --r-xl: 20px; --r-full: 9999px;
+  font-family: var(--sans);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.55;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.cr-root *, .cr-root *::before, .cr-root *::after { box-sizing: border-box; }
+.cr-root ::-webkit-scrollbar { width:4px; }
+.cr-root ::-webkit-scrollbar-thumb { background:rgba(255,255,255,0.10); border-radius:2px; }
+
+@keyframes cr-fadeUp { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
+@keyframes cr-pulse { 0%,100%{opacity:1;transform:scale(1);}50%{opacity:0.4;transform:scale(1.4);} }
+@keyframes cr-barFill { from { width:0; } }
+
+/* Topbar */
+.cr-topbar {
+  position:sticky; top:0; z-index:200;
+  height:54px;
+  background:rgba(8,10,16,0.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border);
+  display:flex; align-items:center;
+  padding:0 20px; gap:12px;
+}
+.cr-brand { font-family:var(--display); font-weight:800; font-size:15px; color:#fff; letter-spacing:-0.3px; white-space:nowrap; }
+.cr-brand span { color:var(--blue); }
+.cr-sep { width:1px; height:18px; background:var(--border-md); }
+.cr-crumb { font-size:12px; color:var(--text-2); display:flex; align-items:center; gap:5px; cursor:pointer; }
+.cr-crumb:hover { color:var(--text); }
+.cr-right { margin-left:auto; display:flex; align-items:center; gap:10px; }
+
+/* Tags */
+.cr-tag {
+  font-family:var(--mono); font-size:10px; font-weight:600;
+  padding:3px 8px; border-radius:var(--r-full); border:1px solid; letter-spacing:0.04em;
+}
+.tag-amber { background:var(--amber-dim); color:var(--amber); border-color:rgba(245,166,35,0.25); }
+.tag-red   { background:var(--red-dim);   color:var(--red);   border-color:rgba(245,91,91,0.25); }
+.tag-green { background:var(--green-dim); color:var(--green); border-color:rgba(61,214,140,0.25); }
+.tag-blue  { background:var(--blue-dim);  color:var(--blue);  border-color:rgba(91,142,247,0.25); }
+.tag-violet{ background:var(--violet-dim);color:var(--violet);border-color:rgba(155,110,245,0.25); }
+.tag-teal  { background:var(--teal-dim);  color:var(--teal);  border-color:rgba(45,212,191,0.25); }
+.tag-neutral{ background:var(--bg-3);     color:var(--text-2); border-color:var(--border-md); }
+
+/* Body */
+.cr-body { display:flex; flex:1; min-height:0; }
+
+/* Sidebar */
+.cr-sidebar {
+  width:230px; flex-shrink:0;
+  background:var(--bg-1); border-right:1px solid var(--border);
+  position:sticky; top:54px; height:calc(100vh - 54px);
+  display:flex; flex-direction:column; padding:16px 0; overflow-y:auto;
+}
+.cr-sb-label {
+  font-family:var(--mono); font-size:10px; font-weight:600;
+  letter-spacing:0.10em; text-transform:uppercase;
+  color:var(--text-3); padding:0 16px 8px; margin-top:4px;
+}
+.cr-nav-item {
+  display:flex; align-items:center; gap:9px; padding:8px 16px;
+  font-size:13px; color:var(--text-2); cursor:pointer;
+  transition:all 0.15s ease; border-left:2px solid transparent;
+  margin-bottom:1px; user-select:none;
+}
+.cr-nav-item:hover { background:var(--bg-2); color:var(--text); }
+.cr-nav-item.cr-active { background:linear-gradient(90deg,var(--blue-dim),transparent); color:var(--blue); border-left-color:var(--blue); }
+.cr-ni-icon { font-size:12px; width:14px; text-align:center; flex-shrink:0; }
+.cr-sb-divider { height:1px; background:var(--border); margin:12px 0; }
+.cr-sb-action { display:flex; align-items:center; gap:8px; padding:7px 16px; font-size:12px; color:var(--text-3); cursor:pointer; transition:all 0.15s ease; }
+.cr-sb-action:hover { background:var(--bg-2); color:var(--text-2); }
+.cr-sb-spacer { flex:1; }
+.cr-score-card {
+  margin:12px 10px 0; padding:14px; position:relative; overflow:hidden;
+  background:linear-gradient(135deg,var(--bg-3),var(--bg-2));
+  border:1px solid var(--border-md); border-radius:var(--r-lg);
+}
+.cr-score-card::before { content:''; position:absolute; top:-30px; right:-30px; width:80px; height:80px; border-radius:50%; background:radial-gradient(circle,var(--amber-dim),transparent 70%); }
+.cr-ssc-label { font-family:var(--mono); font-size:9px; font-weight:600; color:var(--text-3); letter-spacing:0.1em; text-transform:uppercase; margin-bottom:6px; }
+.cr-ssc-company { font-family:var(--display); font-size:14px; font-weight:700; color:var(--text); }
+.cr-ssc-meta { font-size:11px; color:var(--text-2); margin-top:2px; }
+.cr-ssc-score { font-family:var(--mono); font-size:36px; font-weight:600; margin-top:8px; line-height:1; }
+.cr-ssc-cf { font-family:var(--mono); font-size:10px; color:var(--text-3); margin-top:3px; }
+
+/* Main */
+.cr-main { flex:1; overflow-y:auto; display:flex; flex-direction:column; }
+
+/* Company header */
+.cr-co-header {
+  padding:24px 28px 0;
+  background:linear-gradient(180deg,var(--bg-1) 0%,transparent 100%);
+  border-bottom:1px solid var(--border);
+  position:sticky; top:0; z-index:10;
+  backdrop-filter:blur(8px);
+}
+.cr-co-inner { display:flex; align-items:flex-start; justify-content:space-between; gap:20px; padding-bottom:16px; }
+.cr-co-left { display:flex; align-items:flex-start; gap:16px; }
+.cr-co-logo {
+  width:54px; height:54px; border-radius:var(--r-md);
+  background:var(--blue-dim); border:1px solid rgba(91,142,247,0.3);
+  display:flex; align-items:center; justify-content:center;
+  font-family:var(--mono); font-size:15px; font-weight:600; color:var(--blue);
+  flex-shrink:0; box-shadow:0 0 24px var(--blue-glow);
+}
+.cr-co-name { font-family:var(--display); font-size:22px; font-weight:800; color:var(--text); line-height:1.2; letter-spacing:-0.4px; }
+.cr-co-sub  { font-size:12px; color:var(--text-2); margin-top:4px; }
+.cr-co-tags { display:flex; flex-wrap:wrap; gap:5px; margin-top:10px; }
+.cr-co-right { display:flex; flex-direction:column; align-items:flex-end; gap:6px; flex-shrink:0; }
+.cr-score-hero { display:flex; align-items:baseline; gap:2px; }
+.cr-score-num { font-family:var(--mono); font-size:60px; font-weight:600; line-height:1; text-shadow:0 0 40px rgba(245,166,35,0.4); }
+.cr-score-denom { font-family:var(--mono); font-size:22px; color:var(--text-3); }
+.cr-score-cf { font-size:11px; color:var(--green); font-family:var(--mono); }
+.cr-score-status { display:flex; align-items:center; gap:6px; }
+.cr-pulse-dot { width:7px; height:7px; border-radius:50%; animation:cr-pulse 2s infinite; }
+
+/* Tabs */
+.cr-tabs-nav { display:flex; gap:0; padding:0 28px; overflow-x:auto; }
+.cr-tab-btn {
+  padding:11px 16px; font-size:13px; font-weight:500; color:var(--text-2);
+  background:none; border:none; cursor:pointer; border-bottom:2px solid transparent;
+  transition:all 0.15s ease; white-space:nowrap; font-family:var(--sans);
+}
+.cr-tab-btn:hover { color:var(--text); }
+.cr-tab-btn.cr-active { color:var(--text); border-bottom-color:var(--blue); }
+
+/* Content */
+.cr-content { padding:24px 28px; }
+.cr-page { display:none; }
+.cr-page.cr-active { display:block; animation:cr-fadeUp 0.3s ease; }
+
+/* Cards */
+.cr-card {
+  background:var(--bg-1); border:1px solid var(--border);
+  border-radius:var(--r-lg); padding:18px; margin-bottom:16px;
+}
+.cr-card:hover { border-color:var(--border-md); }
+.cr-card-title {
+  font-family:var(--display); font-size:13px; font-weight:700; color:var(--text);
+  margin-bottom:14px; display:flex; align-items:center; gap:8px; letter-spacing:-0.1px;
+}
+
+/* Service card */
+.cr-service-card {
+  background:linear-gradient(135deg,rgba(91,142,247,0.1),rgba(155,110,245,0.06));
+  border:1px solid rgba(91,142,247,0.25); border-radius:var(--r-lg);
+  padding:20px 22px; margin-bottom:16px; display:flex; align-items:flex-start; gap:16px;
+}
+.cr-service-icon { font-size:22px; flex-shrink:0; margin-top:2px; }
+.cr-service-name { font-family:var(--display); font-size:18px; font-weight:800; color:var(--text); letter-spacing:-0.3px; margin-bottom:6px; }
+.cr-service-why { font-size:12px; color:var(--text-2); line-height:1.6; }
+
+/* KPI */
+.cr-kpi-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-bottom:16px; }
+.cr-kpi { background:var(--bg-2); border:1px solid var(--border); border-radius:var(--r-lg); padding:14px; transition:border-color 0.15s; }
+.cr-kpi:hover { border-color:var(--border-md); }
+.cr-kpi-label { font-family:var(--mono); font-size:9px; font-weight:600; color:var(--text-3); letter-spacing:0.08em; text-transform:uppercase; margin-bottom:8px; }
+.cr-kpi-value { font-family:var(--mono); font-size:20px; font-weight:600; color:var(--text); line-height:1; }
+.cr-kpi-denom { font-family:var(--mono); font-size:12px; color:var(--text-3); }
+.cr-kpi-sub { font-size:11px; color:var(--text-2); margin-top:5px; }
+.cr-kpi-bar { height:3px; border-radius:2px; margin-top:8px; background:var(--bg-4); overflow:hidden; }
+.cr-kpi-bar-fill { height:100%; border-radius:2px; animation:cr-barFill 0.8s ease both; }
+
+/* Grids */
+.cr-g2 { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; }
+.cr-g3 { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+
+/* Score layout */
+.cr-score-layout { display:grid; grid-template-columns:1fr 300px; gap:16px; }
+
+/* Dim rows */
+.cr-dim-row {
+  display:flex; align-items:center; gap:12px; padding:12px 0;
+  border-bottom:1px solid var(--border); cursor:pointer;
+  transition:background 0.15s ease; border-radius:var(--r-sm);
+}
+.cr-dim-row:last-child { border-bottom:none; }
+.cr-dim-row:hover { background:var(--bg-2); padding-left:8px; }
+.cr-dim-label { font-size:12px; font-weight:700; width:130px; flex-shrink:0; }
+.cr-dim-bar-wrap { flex:1; height:6px; background:var(--bg-4); border-radius:3px; overflow:hidden; }
+.cr-dim-fill { height:100%; border-radius:3px; transition:width 0.8s ease; }
+.cr-dim-score { font-family:var(--mono); font-size:12px; font-weight:600; color:var(--text); width:55px; text-align:right; flex-shrink:0; }
+.cr-dim-expand { color:var(--text-3); font-size:10px; flex-shrink:0; transition:transform 0.2s; }
+.cr-dim-row.cr-open .cr-dim-expand { transform:rotate(90deg); }
+
+.cr-dim-detail {
+  display:none; padding:14px 0;
+  border-bottom:1px solid var(--border);
+  animation:cr-fadeUp 0.2s ease;
+}
+.cr-dim-detail.cr-open { display:block; }
+
+/* Detail table */
+.cr-crit-table { width:100%; border-collapse:collapse; font-size:12px; }
+.cr-crit-table th { font-family:var(--mono); font-size:9px; font-weight:600; color:var(--text-3); letter-spacing:0.10em; text-transform:uppercase; padding:8px 10px 5px; text-align:left; border-bottom:1px solid var(--border); }
+.cr-crit-table td { padding:8px 10px; color:var(--text-2); border-bottom:1px solid var(--border); vertical-align:top; line-height:1.5; }
+.cr-crit-table tr:last-child td { border-bottom:none; background:var(--bg-2); color:var(--text); font-weight:600; }
+.cr-crit-pts { font-family:var(--mono); font-size:13px; font-weight:700; color:var(--green); text-align:right; }
+
+/* Formula box */
+.cr-formula-box {
+  background:var(--bg-3); border:1px solid var(--border-md);
+  border-radius:var(--r-md); padding:14px 16px; margin-bottom:16px;
+  font-family:var(--mono); font-size:12px; color:var(--text-2); line-height:2;
+}
+.cr-fval { color:var(--amber); font-weight:600; }
+.cr-fop  { color:var(--text-3); }
+.cr-ftotal { color:var(--green); font-weight:700; font-size:14px; }
+
+/* Info grid */
+.cr-info-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:0; }
+.cr-info-row { padding:10px 0; border-bottom:1px solid var(--border); display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+.cr-info-row:last-child { border-bottom:none; }
+.cr-info-label { font-family:var(--mono); font-size:9px; font-weight:600; color:var(--text-3); letter-spacing:0.08em; text-transform:uppercase; }
+.cr-info-val { font-size:12px; color:var(--text); font-weight:500; text-align:right; }
+.cr-info-link { color:var(--blue); text-decoration:none; font-size:12px; }
+.cr-info-link:hover { text-decoration:underline; }
+
+/* Signals */
+.cr-sig-card {
+  background:var(--bg-2); border:1px solid var(--border);
+  border-left:4px solid var(--text-3); border-radius:var(--r-lg);
+  margin-bottom:10px; overflow:hidden;
+}
+.cr-sig-main { display:flex; align-items:flex-start; justify-content:space-between; gap:12px; flex-wrap:wrap; padding:16px 18px 10px; }
+.cr-sig-title { font-size:13px; font-weight:600; color:var(--text); margin-bottom:6px; }
+.cr-sig-meta  { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+.cr-sig-cat   { font-family:var(--mono); font-size:9px; font-weight:600; color:var(--text-3); letter-spacing:0.06em; text-transform:uppercase; }
+
+/* NLP */
+.cr-nlp-block {
+  background:var(--violet-dim); border:1px solid rgba(155,110,245,0.2);
+  border-left:3px solid var(--violet); border-radius:var(--r-md);
+  padding:14px 16px; margin-top:14px;
+}
+.cr-nlp-label { font-family:var(--mono); font-size:9px; font-weight:700; color:#CEB2FF; letter-spacing:0.12em; text-transform:uppercase; margin-bottom:7px; }
+
+/* Actions */
+.cr-cluster-hero {
+  background:linear-gradient(135deg,var(--blue-dim),rgba(91,142,247,0.05));
+  border:1px solid rgba(91,142,247,0.25); border-radius:var(--r-lg);
+  padding:22px; display:flex; align-items:center; gap:20px; margin-bottom:16px;
+}
+.cr-ch-num { font-family:var(--mono); font-size:48px; font-weight:600; color:var(--blue); line-height:1; text-shadow:0 0 30px var(--blue-glow); }
+.cr-ch-title { font-family:var(--display); font-size:17px; font-weight:800; color:var(--text); letter-spacing:-0.3px; }
+.cr-ch-sub { font-size:12px; color:var(--text-2); margin-top:4px; }
+
+.cr-action-card {
+  background:var(--bg-2); border:1px solid var(--border);
+  border-radius:var(--r-lg); padding:16px 18px;
+  display:flex; align-items:flex-start; gap:14px; margin-bottom:10px;
+  transition:all 0.15s ease; cursor:pointer;
+}
+.cr-action-card:hover { border-color:var(--border-md); transform:translateX(3px); }
+.cr-action-num {
+  width:30px; height:30px; border-radius:50%; flex-shrink:0;
+  display:flex; align-items:center; justify-content:center;
+  font-family:var(--mono); font-weight:600; font-size:13px;
+}
+.cr-an-blue   { background:var(--blue-dim);  color:var(--blue);  border:1px solid rgba(91,142,247,0.3); }
+.cr-an-violet { background:var(--violet-dim);color:var(--violet);border:1px solid rgba(155,110,245,0.3); }
+.cr-an-amber  { background:var(--amber-dim); color:var(--amber); border:1px solid rgba(245,166,35,0.3); }
+.cr-an-red    { background:var(--red-dim);   color:var(--red);   border:1px solid rgba(245,91,91,0.3); }
+.cr-action-title { font-size:13px; font-weight:700; color:var(--text); margin-bottom:5px; }
+.cr-action-ctx   { font-size:12px; color:var(--text-2); line-height:1.55; }
+.cr-action-why   { font-size:11px; color:var(--text-3); margin-top:4px; font-style:italic; }
+
+/* Flag chips */
+.cr-flag-chips { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:16px; }
+.cr-flag-chip { font-family:var(--mono); font-size:9px; font-weight:700; padding:4px 9px; border-radius:var(--r-full); border:1px solid; letter-spacing:0.05em; }
+.cr-flag-ok   { background:var(--green-dim); color:#A0F0C0; border-color:rgba(61,214,140,0.25); }
+.cr-flag-warn { background:var(--amber-dim); color:#FFD080; border-color:rgba(245,166,35,0.25); }
+.cr-flag-err  { background:var(--red-dim);   color:#FF9999; border-color:rgba(245,91,91,0.25); }
+
+/* Pitch */
+.cr-pitch {
+  background:linear-gradient(135deg,rgba(91,142,247,0.08),rgba(91,142,247,0.04));
+  border:1px solid rgba(91,142,247,0.18); border-left:3px solid var(--blue);
+  border-radius:var(--r-md); padding:16px 18px; margin-bottom:16px;
+}
+.cr-pitch-label { font-family:var(--mono); font-size:9px; font-weight:700; color:var(--blue); letter-spacing:0.12em; text-transform:uppercase; margin-bottom:8px; }
+.cr-pitch-text  { font-size:13px; color:var(--text); line-height:1.65; }
+
+/* CTA row */
+.cr-cta-row { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
+.cr-cta-btn {
+  padding:9px 16px; background:var(--bg-3); border:1px solid var(--border-md);
+  border-radius:var(--r-md); color:#93B8FC; font-size:12px; font-weight:600;
+  cursor:pointer; transition:all 0.15s ease; font-family:var(--sans);
+}
+.cr-cta-btn:hover { background:var(--blue-dim); border-color:rgba(91,142,247,0.35); }
+
+/* Alert */
+.cr-alert-amber {
+  background:var(--amber-dim); border:1px solid rgba(245,166,35,0.2);
+  border-left:3px solid var(--amber); border-radius:var(--r-md);
+  padding:10px 14px; font-size:11px; color:#FFD080; margin-top:10px; line-height:1.6;
+}
+
+/* Chips */
+.cr-chips { display:flex; flex-wrap:wrap; gap:7px; }
+.cr-chip {
+  display:flex; align-items:center; gap:5px; padding:4px 9px;
+  border-radius:var(--r-full); font-size:11px; font-weight:500; border:1px solid;
+}
+.cr-chip .cr-cdot { width:5px; height:5px; border-radius:50%; flex-shrink:0; }
+.cr-chip-red    { background:var(--red-dim);    color:#FF9999; border-color:rgba(245,91,91,0.2); }    .cr-chip-red .cr-cdot    { background:var(--red); }
+.cr-chip-amber  { background:var(--amber-dim);  color:#FFD080; border-color:rgba(245,166,35,0.2); }   .cr-chip-amber .cr-cdot  { background:var(--amber); }
+.cr-chip-green  { background:var(--green-dim);  color:#A0F0C0; border-color:rgba(61,214,140,0.2); }   .cr-chip-green .cr-cdot  { background:var(--green); }
+.cr-chip-blue   { background:var(--blue-dim);   color:#93B8FC; border-color:rgba(91,142,247,0.2); }   .cr-chip-blue .cr-cdot   { background:var(--blue); }
+.cr-chip-violet { background:var(--violet-dim); color:#CEB2FF; border-color:rgba(155,110,245,0.2); }  .cr-chip-violet .cr-cdot { background:var(--violet); }
+.cr-chip-teal   { background:var(--teal-dim);   color:#99F6F0; border-color:rgba(45,212,191,0.2); }   .cr-chip-teal .cr-cdot   { background:var(--teal); }
+.cr-chip-neutral{ background:var(--bg-3);       color:var(--text-2); border-color:var(--border-md); } .cr-chip-neutral .cr-cdot{ background:var(--text-3); }
+
+/* Loading / error */
+.cr-center { display:flex; align-items:center; justify-content:center; min-height:60vh; flex-direction:column; gap:16px; }
+.cr-spinner {
+  width:36px; height:36px; border:2px solid var(--border-md); border-top-color:var(--blue);
+  border-radius:50%; animation:cr-spin 0.7s linear infinite;
+}
+@keyframes cr-spin { to { transform:rotate(360deg); } }
+
+@media(max-width:1100px){ .cr-kpi-grid{grid-template-columns:repeat(2,1fr);} .cr-sidebar{width:190px;} }
+@media(max-width:860px) { .cr-score-layout{grid-template-columns:1fr;} .cr-g3{grid-template-columns:repeat(2,1fr);} }
+`;
+
+// ── Dim bar component ─────────────────────────────────────────────────────────
+
+function DimRow({
+  label, color, value, maxVal, pct, detail,
+}: {
+  label: string; color: string; value: string; maxVal: string;
+  pct: number; detail: React.ReactNode;
+}) {
+  const [open, setOpen] = React.useState(false);
+  return (
+    <>
+      <div
+        className={`cr-dim-row${open ? " cr-open" : ""}`}
+        onClick={() => setOpen(o => !o)}
+      >
+        <div className="cr-dim-label" style={{ color }}>{label}</div>
+        <div className="cr-dim-bar-wrap">
+          <div
+            className="cr-dim-fill"
+            style={{ width: `${pct}%`, background: color }}
+          />
+        </div>
+        <div className="cr-dim-score">{value}/{maxVal}</div>
+        <div className="cr-dim-expand">▶</div>
+      </div>
+      {open && (
+        <div className="cr-dim-detail cr-open">{detail}</div>
+      )}
+    </>
+  );
+}
+
+// ── Main component ────────────────────────────────────────────────────────────
+
+export default function CompanyReport() {
+  const navigate = useNavigate();
+  const { id: paramId } = useParams<{ id: string }>();
+  const { search } = useLocation();
+  const qp = new URLSearchParams(search);
+  const qName = qp.get("name") ?? "";
+
+  const [report, setReport]   = React.useState<TCompanyReport | null>(null);
+  const [loading, setLoading] = React.useState(true);
+  const [error, setError]     = React.useState<string | null>(null);
+  const [page, setPage]       = React.useState("overview");
+
+  React.useEffect(() => {
+    let cancelled = false;
+    setLoading(true); setError(null);
+    const load = async () => {
+      try {
+        let data: TCompanyReport | null = null;
+        if (paramId) {
+          data = await pipelineService.getCompanyReport(paramId);
+        } else if (qName) {
+          const status = await pipelineService.getStatus(qName);
+          if (status.status === "found" && status.company?.company_id) {
+            try { data = await pipelineService.getCompanyReport(status.company.company_id); }
+            catch { data = status.company; }
+          } else {
+            const found = await pipelineService.findCompanyByName(qName);
+            if (found?.company_id) data = await pipelineService.getCompanyReport(found.company_id);
+            else data = found;
+          }
+        }
+        if (!cancelled) {
+          setReport(data);
+          if (!data) setError("Rapport introuvable.");
+        }
+      } catch (e: unknown) {
+        if (!cancelled) setError(e instanceof Error ? e.message : "Erreur lors du chargement.");
+      } finally {
+        if (!cancelled) setLoading(false);
+      }
+    };
+    load();
+    return () => { cancelled = true; };
+  }, [paramId, qName]);
+
+  // inject CSS once
+  React.useEffect(() => {
+    const id = "cr-style";
+    if (!document.getElementById(id)) {
+      const s = document.createElement("style");
+      s.id = id; s.textContent = CSS;
+      document.head.appendChild(s);
+    }
+  }, []);
+
+  if (loading) return (
+    <div className="cr-root">
+      <div className="cr-center">
+        <div className="cr-spinner" />
+        <div style={{ color: "var(--text-2)", fontFamily: "var(--mono)", fontSize: 12 }}>Chargement du rapport…</div>
+      </div>
+    </div>
+  );
+
+  if (error || !report) return (
+    <div className="cr-root">
+      <div className="cr-center">
+        <div style={{ fontSize: 32 }}>⚠</div>
+        <div style={{ color: "var(--text-2)" }}>{error ?? "Rapport introuvable."}</div>
+        <button className="cr-cta-btn" onClick={() => navigate(-1)}>← Retour</button>
+      </div>
+    </div>
+  );
+
+  const r = report;
+  const score = typeof r.final_score === "string" ? parseFloat(r.final_score as string) : (r.final_score ?? 0);
+  const cf = r.confidence_factor ?? 0;
+  const scoreDisplay = isNaN(score) ? 0 : Math.round(score);
+
+  const dims = [
+    { key: "d1", label: "D1 · ICP Fit",     color: "#5B8EF7", value: r.d1_score ?? 0, max: 30 },
+    { key: "d2", label: "D2 · Need",         color: "#9B6EF5", value: r.d2_score ?? 0, max: 25 },
+    { key: "d3", label: "D3 · Capacity",     color: "#3DD68C", value: r.d3_score ?? 0, max: 20 },
+    { key: "d4", label: "D4 · Timing",       color: "#F5A623", value: r.d4_score ?? 0, max: 15 },
+    { key: "d5", label: "D5 · Tech Stack",   color: "#2DD4BF", value: r.d5_score ?? 0, max: 10 },
+  ];
+
+  const navItems = [
+    { id: "overview",  icon: "⌂", label: "Vue d'ensemble" },
+    { id: "score",     icon: "◎", label: "Score & justification" },
+    { id: "info",      icon: "◉", label: "Informations" },
+    { id: "signals",   icon: "⚡", label: "Signaux NLP" },
+    { id: "actions",   icon: "→", label: "Actions & pitch" },
+  ];
+
+  return (
+    <div className="cr-root">
+      {/* ── Topbar ── */}
+      <header className="cr-topbar">
+        <div className="cr-brand">Confoline<span>·</span>Discovery</div>
+        <div className="cr-sep" />
+        <nav className="cr-crumb" onClick={() => navigate(-1)}>
+          <span>Prospects</span>
+          <span style={{ color: "var(--text-3)" }}>›</span>
+          <span style={{ color: "var(--text)" }}>{r.name}</span>
+        </nav>
+        <div className="cr-right">
+          <span className={`cr-tag ${labelClass(r.label)}`}>{r.label} · {scoreDisplay}/100</span>
+          {r.recommended_service && <span className="cr-tag tag-neutral">{r.recommended_service}</span>}
+          <div
+            style={{
+              width: 30, height: 30, borderRadius: "50%",
+              background: "var(--blue-dim)", border: "1px solid var(--blue)",
+              display: "flex", alignItems: "center", justifyContent: "center",
+              fontFamily: "var(--mono)", fontSize: 10, fontWeight: 600, color: "var(--blue)",
+              cursor: "pointer"
+            }}
+            onClick={() => navigate(-1)}
+          >←</div>
+        </div>
+      </header>
+
+      <div className="cr-body">
+        {/* ── Sidebar ── */}
+        <aside className="cr-sidebar">
+          <div className="cr-sb-label">Navigation</div>
+          {navItems.map(n => (
+            <div
+              key={n.id}
+              className={`cr-nav-item${page === n.id ? " cr-active" : ""}`}
+              onClick={() => setPage(n.id)}
+            >
+              <span className="cr-ni-icon">{n.icon}</span>
+              {n.label}
+            </div>
+          ))}
+
+          <div className="cr-sb-divider" />
+          <div className="cr-sb-label">Pipeline</div>
+          <div className="cr-sb-action"><span>↗</span>Exporter PDF</div>
+          <div className="cr-sb-action" onClick={() => navigate(-1)}><span>←</span>Retour Prospects</div>
+          <div className="cr-sb-action" onClick={() => navigate("/new-discovery")}><span>↺</span>Relancer pipeline</div>
+
+          <div className="cr-sb-spacer" />
+
+          <div className="cr-score-card">
+            <div className="cr-ssc-label">Score Final</div>
+            <div className="cr-ssc-company">{r.name}</div>
+            <div className="cr-ssc-meta">{r.label} · {r.recommended_service ?? "—"}</div>
+            <div className="cr-ssc-score" style={{ color: scoreColor(r.label) }}>{scoreDisplay}</div>
+            <div className="cr-ssc-cf">CF {cf.toFixed(2)} · {r.cluster_label ?? "—"}</div>
+          </div>
+        </aside>
+
+        {/* ── Main ── */}
+        <main className="cr-main">
+          {/* Company header */}
+          <div className="cr-co-header">
+            <div className="cr-co-inner">
+              <div className="cr-co-left">
+                <div className="cr-co-logo">{initials(r.name)}</div>
+                <div>
+                  <div className="cr-co-name">{r.name}</div>
+                  <div className="cr-co-sub">
+                    {[r.city, r.country, r.sector].filter(Boolean).join(" · ")}
+                    {r.website ? ` · ${r.website.replace("https://","").replace("http://","").split("/")[0]}` : ""}
+                  </div>
+                  <div className="cr-co-tags">
+                    <span className={`cr-tag ${labelClass(r.label)}`}>{r.label}</span>
+                    {r.sector && <span className="cr-tag tag-neutral">{r.sector}</span>}
+                    {r.employee_bucket && <span className="cr-tag tag-neutral">{r.employee_bucket.replace("gt",">").replace("lt","<")} emp.</span>}
+                    {r.cluster_label && <span className="cr-tag tag-violet">{r.cluster_label}</span>}
+                    {r.priority_rank !== undefined && <span className="cr-tag tag-blue">Rang #{r.priority_rank}</span>}
+                    {cf > 0 && <span className="cr-tag tag-teal">CF {cf.toFixed(2)}</span>}
+                  </div>
+                </div>
+              </div>
+              <div className="cr-co-right">
+                <div className="cr-score-hero">
+                  <span className="cr-score-num" style={{ color: scoreColor(r.label) }}>{scoreDisplay}</span>
+                  <span className="cr-score-denom">/100</span>
+                </div>
+                <div className="cr-score-cf">CF {cf.toFixed(2)} · {cf >= 0.7 ? "fiabilité élevée" : cf >= 0.5 ? "fiabilité moyenne" : "données partielles"}</div>
+                <div className="cr-score-status">
+                  <span className="cr-pulse-dot" style={{ background: pulseColor(r.label) }} />
+                  <span style={{ fontFamily: "var(--mono)", fontSize: 10, fontWeight: 700, color: pulseColor(r.label), letterSpacing: "0.1em" }}>{r.label ?? "COLD"}</span>
+                </div>
+              </div>
+            </div>
+            <nav className="cr-tabs-nav">
+              {navItems.map(n => (
+                <button
+                  key={n.id}
+                  className={`cr-tab-btn${page === n.id ? " cr-active" : ""}`}
+                  onClick={() => setPage(n.id)}
+                >{n.label}</button>
+              ))}
+            </nav>
+          </div>
+
+          {/* ── Content ── */}
+          <div className="cr-content">
+
+            {/* ▌ PAGE — VUE D'ENSEMBLE ▌ */}
+            {page === "overview" && (
+              <div className="cr-page cr-active">
+                {/* Service card */}
+                <div className="cr-service-card">
+                  <div className="cr-service-icon">🛠️</div>
+                  <div>
+                    <div style={{ fontFamily: "var(--mono)", fontSize: 9, fontWeight: 700, color: "var(--text-3)", letterSpacing: "0.12em", textTransform: "uppercase", marginBottom: 5 }}>Service Confoline recommandé</div>
+                    <div className="cr-service-name">{r.recommended_service ?? "—"}</div>
+                    <div className="cr-service-why">
+                      Basé sur l'analyse des {r.nb_signals_total ?? 0} signaux détectés, cluster {r.cluster_label ?? "—"}, rang de priorité #{r.priority_rank ?? "—"}.
+                      {r.nb_negatif ? ` ${r.nb_negatif} signal(s) négatif(s) détecté(s).` : ""}
+                    </div>
+                  </div>
+                </div>
+
+                {/* KPI grid */}
+                <div className="cr-kpi-grid">
+                  <div className="cr-kpi">
+                    <div className="cr-kpi-label">Score Final</div>
+                    <div className="cr-kpi-value" style={{ color: scoreColor(r.label) }}>{scoreDisplay}<span className="cr-kpi-denom">/100</span></div>
+                    <div className="cr-kpi-sub">Score brut: {fmtScore(r.raw_score)}</div>
+                    <div className="cr-kpi-bar"><div className="cr-kpi-bar-fill" style={{ width: `${scoreDisplay}%`, background: scoreColor(r.label) }} /></div>
+                  </div>
+                  <div className="cr-kpi">
+                    <div className="cr-kpi-label">Confiance</div>
+                    <div className="cr-kpi-value" style={{ color: "var(--green)" }}>{(cf * 100).toFixed(0)}<span className="cr-kpi-denom">%</span></div>
+                    <div className="cr-kpi-sub">{cf >= 0.7 ? "Élevée" : cf >= 0.5 ? "Moyenne" : "Faible"}</div>
+                    <div className="cr-kpi-bar"><div className="cr-kpi-bar-fill" style={{ width: `${cf * 100}%`, background: "var(--green)" }} /></div>
+                  </div>
+                  <div className="cr-kpi">
+                    <div className="cr-kpi-label">Signaux NLP</div>
+                    <div className="cr-kpi-value">{r.nb_signals_total ?? 0}</div>
+                    <div className="cr-kpi-sub">{r.nb_negatif ?? 0} négatif(s)</div>
+                    <div className="cr-kpi-bar"><div className="cr-kpi-bar-fill" style={{ width: `${Math.min(100, (r.nb_signals_total ?? 0) * 15)}%`, background: "var(--violet)" }} /></div>
+                  </div>
+                  <div className="cr-kpi">
+                    <div className="cr-kpi-label">Crise penalty</div>
+                    <div className="cr-kpi-value" style={{ color: (r.crisis_penalty ?? 0) < 0 ? "var(--red)" : "var(--text)" }}>
+                      {r.crisis_penalty ?? 0}
+                    </div>
+                    <div className="cr-kpi-sub">Pénalité appliquée</div>
+                    <div className="cr-kpi-bar"><div className="cr-kpi-bar-fill" style={{ width: `${Math.abs(r.crisis_penalty ?? 0)}%`, background: "var(--red)" }} /></div>
+                  </div>
+                </div>
+
+                {/* Score + dimensions */}
+                <div className="cr-score-layout">
+                  <div className="cr-card">
+                    <div className="cr-card-title">▸ Dimensions ICP — Vue rapide</div>
+                    {dims.map(d => (
+                      <div key={d.key} style={{ display: "flex", alignItems: "center", gap: 10, padding: "8px 0", borderBottom: "1px solid var(--border)" }}>
+                        <div style={{ fontSize: 11, fontWeight: 700, color: d.color, width: 120, flexShrink: 0 }}>{d.label}</div>
+                        <div style={{ flex: 1, height: 5, background: "var(--bg-4)", borderRadius: 3, overflow: "hidden" }}>
+                          <div style={{ width: `${dimPct(d.value, d.max)}%`, height: "100%", background: d.color, borderRadius: 3, transition: "width 0.8s ease" }} />
+                        </div>
+                        <div style={{ fontFamily: "var(--mono)", fontSize: 11, fontWeight: 600, color: "var(--text)", width: 50, textAlign: "right", flexShrink: 0 }}>
+                          {fmtScore(d.value)}/{d.max}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+
+                  <div>
+                    {/* Classification */}
+                    <div className="cr-card" style={{ marginBottom: 12 }}>
+                      <div style={{ fontFamily: "var(--mono)", fontSize: 10, color: "var(--text-3)", letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: 8 }}>Classification</div>
+                      <div style={{ fontFamily: "var(--mono)", fontSize: 32, fontWeight: 700, color: pulseColor(r.label) }}>{r.label}</div>
+                      <div style={{ fontSize: 11, color: "var(--text-3)", marginTop: 6, lineHeight: 1.7 }}>HOT ≥ 75<br/>WARM 45–74<br/>COLD &lt; 45</div>
+                      {r.label === "WARM" && <div style={{ fontSize: 11, color: "var(--amber)", fontWeight: 600, marginTop: 4 }}>Score HOT à {75 - scoreDisplay} pts</div>}
+                    </div>
+
+                    {/* Formule */}
+                    <div className="cr-formula-box">
+                      {/* FinalScore = (D1+D2+D3+D4+D5 − penalty) × CF */}
+                      <div>
+                        <span className="cr-fop">(</span>
+                        D1 <span className="cr-fval">{fmtScore(r.d1_score)}</span>
+                        <span className="cr-fop"> + </span>
+                        D2 <span className="cr-fval">{fmtScore(r.d2_score)}</span>
+                        <span className="cr-fop"> + </span>
+                        D3 <span className="cr-fval">{fmtScore(r.d3_score)}</span>
+                      </div>
+                      <div>
+                        <span className="cr-fop">+ </span>
+                        D4 <span className="cr-fval">{fmtScore(r.d4_score)}</span>
+                        <span className="cr-fop"> + </span>
+                        D5 <span className="cr-fval">{fmtScore(r.d5_score)}</span>
+                        {(r.crisis_penalty ?? 0) !== 0 && (
+                          <><span className="cr-fop"> − </span><span className="cr-fval">{Math.abs(r.crisis_penalty ?? 0)}</span><span className="cr-fop"> pénalité</span></>
+                        )}
+                        <span className="cr-fop">)</span>
+                        <span className="cr-fop"> × </span>
+                        CF <span className="cr-fval">{cf.toFixed(2)}</span>
+                      </div>
+                      <div><span className="cr-fop">Brut:</span> <span className="cr-fval">{fmtScore(r.raw_score)}</span> → <span className="cr-ftotal">Final: {scoreDisplay}</span></div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Liens */}
+                {(r.website || r.linkedin_url) && (
+                  <div className="cr-card">
+                    <div className="cr-card-title">◈ Liens</div>
+                    <div className="cr-chips">
+                      {r.website && <a href={r.website} target="_blank" rel="noreferrer" className="cr-chip cr-chip-blue"><span className="cr-cdot" />🌐 Site web</a>}
+                      {r.linkedin_url && <a href={r.linkedin_url} target="_blank" rel="noreferrer" className="cr-chip cr-chip-blue"><span className="cr-cdot" />LinkedIn</a>}
+                    </div>
+                  </div>
+                )}
+              </div>
+            )}
+
+            {/* ▌ PAGE — SCORE & JUSTIFICATION ▌ */}
+            {page === "score" && (
+              <div className="cr-page cr-active">
+                <div className="cr-card">
+                  <div className="cr-card-title">▸ Détail par dimension — cliquez pour voir la justification</div>
+                  {dims.map(d => (
+                    <DimRow
+                      key={d.key}
+                      label={d.label}
+                      color={d.color}
+                      value={fmtScore(d.value)}
+                      maxVal={String(d.max)}
+                      pct={dimPct(d.value, d.max)}
+                      detail={
+                        <div style={{ padding: "0 8px" }}>
+                          <table className="cr-crit-table">
+                            <thead><tr><th>Critère</th><th>Valeur</th><th>Points</th></tr></thead>
+                            <tbody>
+                              {d.key === "d1" && r.d1_breakdown && Object.entries(r.d1_breakdown as Record<string, number>)
+                                .filter(([k]) => k !== "total")
+                                .map(([k, v]) => (
+                                  <tr key={k}>
+                                    <td style={{ color: "var(--text)" }}>{k.replace(/_/g, " ")}</td>
+                                    <td>{String(v)}</td>
+                                    <td className="cr-crit-pts">{fmtScore(v as number)}</td>
+                                  </tr>
+                                ))
+                              }
+                              {d.key === "d2" && r.d2_breakdown && Object.entries(r.d2_breakdown as Record<string, number>)
+                                .filter(([k]) => k !== "total")
+                                .map(([k, v]) => (
+                                  <tr key={k}>
+                                    <td style={{ color: "var(--text)" }}>{k.replace(/_/g, " ")}</td>
+                                    <td>{String(v)}</td>
+                                    <td className="cr-crit-pts">{fmtScore(v as number)}</td>
+                                  </tr>
+                                ))
+                              }
+                              {d.key === "d3" && r.d3_breakdown && Object.entries(r.d3_breakdown as Record<string, number>)
+                                .filter(([k]) => k !== "total")
+                                .map(([k, v]) => (
+                                  <tr key={k}>
+                                    <td style={{ color: "var(--text)" }}>{k.replace(/_/g, " ")}</td>
+                                    <td>{String(v)}</td>
+                                    <td className="cr-crit-pts">{fmtScore(v as number)}</td>
+                                  </tr>
+                                ))
+                              }
+                              {d.key === "d4" && r.d4_breakdown && Object.entries(r.d4_breakdown as Record<string, number | unknown>)
+                                .filter(([k]) => k !== "total" && k !== "signaux")
+                                .map(([k, v]) => (
+                                  <tr key={k}>
+                                    <td style={{ color: "var(--text)" }}>{k.replace(/_/g, " ")}</td>
+                                    <td>{String(v)}</td>
+                                    <td className="cr-crit-pts">{fmtScore(v as number)}</td>
+                                  </tr>
+                                ))
+                              }
+                              {d.key === "d5" && r.d5_breakdown && Object.entries(r.d5_breakdown as Record<string, number | boolean | string>)
+                                .filter(([k]) => !["total","actif","raison_inactif"].includes(k))
+                                .map(([k, v]) => (
+                                  <tr key={k}>
+                                    <td style={{ color: "var(--text)" }}>{k.replace(/_/g, " ")}</td>
+                                    <td>{String(v)}</td>
+                                    <td className="cr-crit-pts">{String(v)}</td>
+                                  </tr>
+                                ))
+                              }
+                              <tr>
+                                <td colSpan={2}>Sous-total {d.label}</td>
+                                <td className="cr-crit-pts">{fmtScore(d.value)}/{d.max}</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </div>
+                      }
+                    />
+                  ))}
+                </div>
+
+                {/* Crise */}
+                {r.crisis_detail && (
+                  <div className="cr-card">
+                    <div className="cr-card-title">⚠ Pénalité de crise</div>
+                    <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+                      {Object.entries(r.crisis_detail as Record<string, unknown>).map(([k, v]) => (
+                        <div key={k} style={{ background: "var(--bg-2)", border: "1px solid var(--border)", borderRadius: "var(--r-md)", padding: "10px 14px", minWidth: 120 }}>
+                          <div style={{ fontFamily: "var(--mono)", fontSize: 9, color: "var(--text-3)", letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: 4 }}>{k.replace(/_/g, " ")}</div>
+                          <div style={{ fontFamily: "var(--mono)", fontSize: 14, fontWeight: 600, color: "var(--text)" }}>{String(v)}</div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                {/* Confiance */}
+                {r.confidence_detail && (
+                  <div className="cr-card">
+                    <div className="cr-card-title">◈ Facteur de confiance</div>
+                    <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+                      {Object.entries(r.confidence_detail as Record<string, unknown>).map(([k, v]) => (
+                        <div key={k} style={{ background: "var(--bg-2)", border: "1px solid var(--border)", borderRadius: "var(--r-md)", padding: "10px 14px", minWidth: 120 }}>
+                          <div style={{ fontFamily: "var(--mono)", fontSize: 9, color: "var(--text-3)", letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: 4 }}>{k.replace(/_/g, " ")}</div>
+                          <div style={{ fontFamily: "var(--mono)", fontSize: 14, fontWeight: 600, color: "var(--green)" }}>{typeof v === "number" ? v.toFixed(2) : String(v)}</div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+              </div>
+            )}
+
+            {/* ▌ PAGE — INFORMATIONS ▌ */}
+            {page === "info" && (
+              <div className="cr-page cr-active">
+                <div className="cr-g2">
+                  <div className="cr-card">
+                    <div className="cr-card-title">◉ Identité</div>
+                    <div className="cr-info-grid">
+                      <div className="cr-info-row"><span className="cr-info-label">Nom</span><span className="cr-info-val">{r.name ?? "—"}</span></div>
+                      <div className="cr-info-row"><span className="cr-info-label">SIREN</span><span className="cr-info-val">{r.siren ?? "—"}</span></div>
+                      <div className="cr-info-row"><span className="cr-info-label">Forme juridique</span><span className="cr-info-val">{r.legal_form ?? "—"}</span></div>
+                      <div className="cr-info-row"><span className="cr-info-label">Fondée</span><span className="cr-info-val">{r.founded_year ?? "—"}</span></div>
+                      <div className="cr-info-row"><span className="cr-info-label">Capital</span><span className="cr-info-val">{r.capital ? `${r.capital.toLocaleString()} €` : "—"}</span></div>
+                      <div className="cr-info-row"><span className="cr-info-label">Secteur</span><span className="cr-info-val">{r.sector ?? "—"}</span></div>
+                      <div className="cr-info-row"><span className="cr-info-label">Industrie</span><span className="cr-info-val">{r.industry ?? "—"}</span></div>
+                      <div className="cr-info-row"><span className="cr-info-label">Employés</span><span className="cr-info-val">{r.employee_bucket ?? "—"}</span></div>
+                    </div>
+                  </div>
+                  <div className="cr-card">
+                    <div className="cr-card-title">📍 Contact</div>
+                    <div className="cr-info-grid">
+                      <div className="cr-info-row"><span className="cr-info-label">Pays</span><span className="cr-info-val">{r.country ?? "—"}</span></div>
+                      <div className="cr-info-row"><span className="cr-info-label">Région</span><span className="cr-info-val">{r.region ?? "—"}</span></div>
+                      <div className="cr-info-row"><span className="cr-info-label">Ville</span><span className="cr-info-val">{r.city ?? "—"}</span></div>
+                      <div className="cr-info-row"><span className="cr-info-label">CP</span><span className="cr-info-val">{r.postal_code ?? "—"}</span></div>
+                      <div className="cr-info-row"><span className="cr-info-label">Email</span><span className="cr-info-val">{r.email ? <a href={`mailto:${r.email}`} className="cr-info-link">{r.email}</a> : "—"}</span></div>
+                      <div className="cr-info-row"><span className="cr-info-label">Téléphone</span><span className="cr-info-val">{r.phone ?? "—"}</span></div>
+                      <div className="cr-info-row"><span className="cr-info-label">Site web</span><span className="cr-info-val">{r.website ? <a href={r.website} target="_blank" rel="noreferrer" className="cr-info-link">Visiter ↗</a> : "—"}</span></div>
+                      <div className="cr-info-row"><span className="cr-info-label">LinkedIn</span><span className="cr-info-val">{r.linkedin_url ? <a href={r.linkedin_url} target="_blank" rel="noreferrer" className="cr-info-link">Profil ↗</a> : "—"}</span></div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Technologies */}
+                {r.top_technologies && (r.top_technologies as string[]).length > 0 && (
+                  <div className="cr-card">
+                    <div className="cr-card-title">⚙ Technologies détectées</div>
+                    <div className="cr-chips">
+                      {(r.top_technologies as string[]).map((t, i) => (
+                        <span key={i} className="cr-chip cr-chip-teal"><span className="cr-cdot" />{t}</span>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                {/* Financials */}
+                {r.financials_summary && (
+                  <div className="cr-card">
+                    <div className="cr-card-title">€ Données financières</div>
+                    <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+                      {Object.entries(r.financials_summary as Record<string, unknown>).filter(([,v]) => v !== null).map(([k, v]) => (
+                        <div key={k} style={{ background: "var(--bg-2)", border: "1px solid var(--border)", borderRadius: "var(--r-md)", padding: "10px 14px", minWidth: 130 }}>
+                          <div style={{ fontFamily: "var(--mono)", fontSize: 9, color: "var(--text-3)", letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: 4 }}>{k.replace(/_/g, " ")}</div>
+                          <div style={{ fontFamily: "var(--mono)", fontSize: 14, fontWeight: 600, color: "var(--text)" }}>{String(v)}</div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+              </div>
+            )}
+
+            {/* ▌ PAGE — SIGNAUX NLP ▌ */}
+            {page === "signals" && (
+              <div className="cr-page cr-active">
+                {/* KPI signaux */}
+                <div style={{ display: "grid", gridTemplateColumns: "repeat(3,1fr)", gap: 10, marginBottom: 16 }}>
+                  <div className="cr-kpi">
+                    <div className="cr-kpi-label">Total signaux</div>
+                    <div className="cr-kpi-value">{r.nb_signals_total ?? 0}</div>
+                    <div className="cr-kpi-sub">{r.nb_negatif ?? 0} négatifs</div>
+                  </div>
+                  <div className="cr-kpi">
+                    <div className="cr-kpi-label">Top signal</div>
+                    <div className="cr-kpi-value" style={{ fontSize: 14 }}>{r.top_signal_type ?? "—"}</div>
+                  </div>
+                  <div className="cr-kpi">
+                    <div className="cr-kpi-label">Dernier signal</div>
+                    <div className="cr-kpi-value" style={{ fontSize: 14 }}>
+                      {r.latest_signal_date ? new Date(r.latest_signal_date).toLocaleDateString("fr") : "—"}
+                    </div>
+                  </div>
+                </div>
+
+                {/* D4 signaux */}
+                {r.d4_breakdown && (r.d4_breakdown as { signaux?: { type: string; score: number; date?: string }[] }).signaux?.length ? (
+                  <div className="cr-card">
+                    <div className="cr-card-title">⚡ Signaux D4 — Timing</div>
+                    {(r.d4_breakdown as { signaux: { type: string; score: number; date?: string }[] }).signaux.map((s, i) => (
+                      <div key={i} className="cr-sig-card" style={{ borderLeftColor: "var(--amber)" }}>
+                        <div className="cr-sig-main">
+                          <div>
+                            <div className="cr-sig-title">{s.type.replace(/_/g, " ")}</div>
+                            <div className="cr-sig-meta">
+                              <span className="cr-sig-cat">D4 · Timing</span>
+                              <span style={{ fontFamily: "var(--mono)", fontSize: 10, color: "var(--amber)" }}>score: {s.score.toFixed(2)}</span>
+                              {s.date && <span style={{ fontSize: 10, color: "var(--text-3)" }}>{s.date}</span>}
+                            </div>
+                          </div>
+                          <span className="cr-tag tag-amber">D4 +{s.score.toFixed(0)}pts</span>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                ) : (
+                  <div className="cr-card">
+                    <div className="cr-card-title">⚡ Signaux NLP</div>
+                    <div style={{ color: "var(--text-3)", fontSize: 13, padding: "20px 0", textAlign: "center" }}>
+                      Aucun signal détecté pour cette entreprise.<br/>
+                      <span style={{ fontSize: 11 }}>Relancer le pipeline NLP pour enrichir l'analyse.</span>
+                    </div>
+                  </div>
+                )}
+
+                {/* Top keywords */}
+                {r.top_keywords && (r.top_keywords as string[]).length > 0 && (
+                  <div className="cr-card">
+                    <div className="cr-card-title">◈ Mots-clés détectés</div>
+                    <div className="cr-chips">
+                      {(r.top_keywords as string[]).map((k, i) => (
+                        <span key={i} className="cr-chip cr-chip-violet"><span className="cr-cdot" />{k}</span>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                {/* NLP bloc */}
+                <div className="cr-nlp-block">
+                  <div className="cr-nlp-label">NLP Reviews — Analyse sentiments</div>
+                  {r.reviews_summary ? (
+                    <div style={{ display: "flex", gap: 16, flexWrap: "wrap" }}>
+                      {Object.entries(r.reviews_summary as Record<string, unknown>).filter(([,v]) => v !== null).map(([k, v]) => (
+                        <div key={k}>
+                          <div style={{ fontFamily: "var(--mono)", fontSize: 9, color: "#CEB2FF", textTransform: "uppercase", letterSpacing: "0.1em" }}>{k.replace(/_/g, " ")}</div>
+                          <div style={{ fontFamily: "var(--mono)", fontSize: 16, fontWeight: 600, color: "#fff" }}>{String(v)}</div>
+                        </div>
+                      ))}
+                    </div>
+                  ) : (
+                    <div style={{ color: "#CEB2FF", fontSize: 12 }}>Aucune donnée reviews disponible.</div>
+                  )}
+                </div>
+              </div>
+            )}
+
+            {/* ▌ PAGE — ACTIONS & PITCH ▌ */}
+            {page === "actions" && (
+              <div className="cr-page cr-active">
+                {/* Cluster hero */}
+                <div className="cr-cluster-hero">
+                  <div className="cr-ch-num">#{r.priority_rank ?? "—"}</div>
+                  <div>
+                    <div className="cr-ch-title">{r.cluster_label ?? "—"}</div>
+                    <div className="cr-ch-sub">Rang de priorité · {r.recommended_service ?? "—"} · Score {scoreDisplay}/100</div>
+                  </div>
+                  <div style={{ marginLeft: "auto" }}>
+                    <span className={`cr-tag ${labelClass(r.label)}`} style={{ fontSize: 13, padding: "6px 14px" }}>{r.label}</span>
+                  </div>
+                </div>
+
+                {/* Actions */}
+                <div className="cr-card-title" style={{ fontFamily: "var(--display)", fontSize: 13, fontWeight: 700, marginBottom: 10 }}>
+                  <span style={{ opacity: 0.7, marginRight: 8 }}>◈</span>Actions recommandées
+                </div>
+
+                <div className="cr-action-card">
+                  <div className="cr-action-num cr-an-blue">1</div>
+                  <div>
+                    <div className="cr-action-title">Approche directe — {r.recommended_service}</div>
+                    <div className="cr-action-ctx">
+                      Score {scoreDisplay}/100 · Cluster {r.cluster_label}. {r.nb_signals_total ? `${r.nb_signals_total} signal(s) actif(s).` : "Aucun signal détecté — enrichir les données."}
+                    </div>
+                    <div className="cr-action-why">Source : Score final {scoreDisplay} · CF {cf.toFixed(2)} · Rang #{r.priority_rank}</div>
+                  </div>
+                </div>
+
+                {(r.d4_score ?? 0) === 0 && (
+                  <div className="cr-action-card">
+                    <div className="cr-action-num cr-an-amber">2</div>
+                    <div>
+                      <div className="cr-action-title">Enrichir les signaux Timing — D4 = 0</div>
+                      <div className="cr-action-ctx">Aucun signal de timing détecté. Relancer le pipeline NLP avec une veille sur les mots-clés sectoriels pour {r.name}.</div>
+                      <div className="cr-action-why">Source : D4 = 0/{(r.d4_breakdown as { total?: number })?.total ?? 15} pts</div>
+                    </div>
+                  </div>
+                )}
+
+                {(r.d5_score ?? 0) === 0 && (
+                  <div className="cr-action-card">
+                    <div className="cr-action-num cr-an-violet">3</div>
+                    <div>
+                      <div className="cr-action-title">Stack technologique absent — D5 = 0</div>
+                      <div className="cr-action-ctx">Aucune technologie détectée. Enrichir avec le scraper tech_stack pour identifier les opportunités d'intégration.</div>
+                      <div className="cr-action-why">Source : D5 = 0/10 · tech_stack absent</div>
+                    </div>
+                  </div>
+                )}
+
+                {/* Flags qualité */}
+                <div className="cr-card-title" style={{ fontFamily: "var(--display)", fontSize: 13, fontWeight: 700, margin: "20px 0 10px" }}>
+                  <span style={{ opacity: 0.7, marginRight: 8 }}>◈</span>Flags qualité données
+                </div>
+                <div className="cr-flag-chips">
+                  {cf >= 0.7 ? <span className="cr-flag-chip cr-flag-ok">CF_HIGH · {cf.toFixed(2)}</span> : <span className="cr-flag-chip cr-flag-warn">CF_LOW · {cf.toFixed(2)}</span>}
+                  {r.d1_score && r.d1_score > 0 ? <span className="cr-flag-chip cr-flag-ok">D1_OK · {fmtScore(r.d1_score)}/30</span> : <span className="cr-flag-chip cr-flag-err">D1_MISSING</span>}
+                  {r.d3_score && r.d3_score > 0 ? <span className="cr-flag-chip cr-flag-ok">D3_OK · {fmtScore(r.d3_score)}/20</span> : <span className="cr-flag-chip cr-flag-warn">D3_NO_FINANCE</span>}
+                  {r.nb_signals_total && r.nb_signals_total > 0 ? <span className="cr-flag-chip cr-flag-ok">NLP_SIGNALS · {r.nb_signals_total}</span> : <span className="cr-flag-chip cr-flag-warn">NLP_EMPTY</span>}
+                  {r.reviews_summary && (r.reviews_summary as { total_avis?: number }).total_avis ? <span className="cr-flag-chip cr-flag-ok">REVIEWS_OK · {(r.reviews_summary as { total_avis: number }).total_avis}</span> : <span className="cr-flag-chip cr-flag-warn">NO_REVIEWS</span>}
+                </div>
+
+                {/* Pitch */}
+                <div className="cr-pitch">
+                  <div className="cr-pitch-label">✉ Pitch Consultant — Personnalisé</div>
+                  <div className="cr-pitch-text">
+                    Bonjour,<br /><br />
+                    En analysant {r.name}, j'ai identifié une opportunité de collaboration autour de <strong>{r.recommended_service}</strong>.<br /><br />
+                    {r.nb_signals_total && r.nb_signals_total > 0
+                      ? `Avec ${r.nb_signals_total} signal(s) actif(s) détecté(s) et un score de ${scoreDisplay}/100 (${r.label}), votre profil correspond précisément à notre cible ICP.`
+                      : `Votre profil dans le cluster ${r.cluster_label} correspond à notre cible ICP pour ${r.recommended_service}.`
+                    }<br /><br />
+                    Seriez-vous disponible 20 minutes pour explorer comment nous pouvons adresser vos besoins spécifiques ?
+                  </div>
+                </div>
+
+                {/* CTA */}
+                <div className="cr-cta-row">
+                  <button className="cr-cta-btn">Générer rapport PDF ↗</button>
+                  <button className="cr-cta-btn">Exporter vers CRM ↗</button>
+                  <button className="cr-cta-btn" onClick={() => navigate("/new-discovery")}>Relancer pipeline ↺</button>
+                  <button className="cr-cta-btn">Lancer veille news ↗</button>
+                  <button className="cr-cta-btn" onClick={() => navigate(-1)}>← Retour Prospects</button>
+                </div>
+              </div>
+            )}
+
+          </div>
+        </main>
+      </div>
+    </div>
+  );
+}

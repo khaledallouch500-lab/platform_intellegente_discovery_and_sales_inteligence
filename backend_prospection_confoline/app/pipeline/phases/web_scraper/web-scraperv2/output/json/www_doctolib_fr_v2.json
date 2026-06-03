@@ -1,0 +1,47 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_doctolib_fr.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_doctolib_fr_clients.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "services": "https://www.doctolib.fr/skills",
+        "contact": "https://www.doctolib.fr/directory/y",
+        "about": "https://www.doctolib.fr/psychologue",
+        "team": "https://www.doctolib.fr/infirmier",
+        "clients": "https://www.doctolib.fr/sante"
+    },
+    "scored_navigation": {
+        "services": {
+            "url": "https://www.doctolib.fr/skills",
+            "text": "Toutes les expertises",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://www.doctolib.fr/directory/y",
+            "text": "y",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.doctolib.fr/psychologue",
+            "text": "Psychologue",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.doctolib.fr/infirmier",
+            "text": "Infirmier",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.doctolib.fr/sante",
+            "text": "Tout sur votre santé",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_doctolib_fr.html"
+}

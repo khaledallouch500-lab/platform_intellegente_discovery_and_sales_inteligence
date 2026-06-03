@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Theodo",
+    "country": "France",
+    "cas": "ESN agile — startup tech parisienne",
+    "source": "pappers",
+    "score": null,
+    "resultat": "❌ erreur",
+    "error": "ImportError: No module named 'pappers_processing'"
+  },
+  {
+    "name": "Octo Technology",
+    "country": "France",
+    "cas": "Cabinet conseil IT — filiale Accenture",
+    "source": "pappers",
+    "score": null,
+    "resultat": "❌ erreur",
+    "error": "ImportError: No module named 'pappers_processing'"
+  },
+  {
+    "name": "Ippon Technologies",
+    "country": "France",
+    "cas": "ESN Java / cloud",
+    "source": "pappers",
+    "score": null,
+    "resultat": "❌ erreur",
+    "error": "ImportError: No module named 'pappers_processing'"
+  },
+  {
+    "name": "Xebia",
+    "country": "France",
+    "cas": "Cabinet conseil DevOps / cloud",
+    "source": "pappers",
+    "score": null,
+    "resultat": "❌ erreur",
+    "error": "ImportError: No module named 'pappers_processing'"
+  },
+  {
+    "name": "Ekino",
+    "country": "France",
+    "cas": "Agence digitale / conseil tech",
+    "source": "pappers",
+    "score": null,
+    "resultat": "❌ erreur",
+    "error": "ImportError: No module named 'pappers_processing'"
+  },
+  {
+    "name": "Wattamate",
+    "country": "France",
+    "cas": "Startup SaaS B2B — petit effectif",
+    "source": "pappers",
+    "score": null,
+    "resultat": "❌ erreur",
+    "error": "ImportError: No module named 'pappers_processing'"
+  },
+  {
+    "name": "Malt",
+    "country": "France",
+    "cas": "Plateforme freelance — scale-up FR",
+    "source": "pappers",
+    "score": null,
+    "resultat": "❌ erreur",
+    "error": "ImportError: No module named 'pappers_processing'"
+  },
+  {
+    "name": "Invivoo",
+    "country": "France",
+    "cas": "ESN finance / trading",
+    "source": "pappers",
+    "score": null,
+    "resultat": "❌ erreur",
+    "error": "ImportError: No module named 'pappers_processing'"
+  },
+  {
+    "name": "Sword Group",
+    "country": "France",
+    "cas": "ESN cotée — transformation digitale",
+    "source": "pappers",
+    "score": null,
+    "resultat": "❌ erreur",
+    "error": "ImportError: No module named 'pappers_processing'"
+  },
+  {
+    "name": "Wavestone",
+    "country": "France",
+    "cas": "Cabinet conseil stratégie & IT coté",
+    "source": "pappers",
+    "score": null,
+    "resultat": "❌ erreur",
+    "error": "ImportError: No module named 'pappers_processing'"
+  },
+  {
+    "name": "Devoteam",
+    "country": "France",
+    "cas": "ESN cloud / cybersécurité cotée",
+    "source": "pappers",
+    "score": null,
+    "resultat": "❌ erreur",
+    "error": "ImportError: No module named 'pappers_processing'"
+  },
+  {
+    "name": "Alten",
+    "country": "France",
+    "cas": "Grande ESN cotée — ingénierie & IT",
+    "source": "pappers",
+    "score": null,
+    "resultat": "❌ erreur",
+    "error": "ImportError: No module named 'pappers_processing'"
+  },
+  {
+    "name": "Aubay",
+    "country": "France",
+    "cas": "ESN cotée — secteur banque assurance",
+    "source": "pappers",
+    "score": null,
+    "resultat": "❌ erreur",
+    "error": "ImportError: No module named 'pappers_processing'"
+  },
+  {
+    "name": "Hardis Group",
+    "country": "France",
+    "cas": "ESN province — logistique & retail",
+    "source": "pappers",
+    "score": null,
+    "resultat": "❌ erreur",
+    "error": "ImportError: No module named 'pappers_processing'"
+  },
+  {
+    "name": "Infeeny",
+    "country": "France",
+    "cas": "ESN Microsoft — filiale Econocom",
+    "source": "pappers",
+    "score": null,
+    "resultat": "❌ erreur",
+    "error": "ImportError: No module named 'pappers_processing'"
+  },
+  {
+    "name": "Micropole",
+    "country": "France",
+    "cas": "Cabinet conseil data & BI coté",
+    "source": "pappers",
+    "score": null,
+    "resultat": "❌ erreur",
+    "error": "ImportError: No module named 'pappers_processing'"
+  },
+  {
+    "name": "Extia",
+    "country": "France",
+    "cas": "ESN à taille humaine — bien notée",
+    "source": "pappers",
+    "score": null,
+    "resultat": "❌ erreur",
+    "error": "ImportError: No module named 'pappers_processing'"
+  },
+  {
+    "name": "Coexya",
+    "country": "France",
+    "cas": "ESN région — industrie & santé",
+    "source": "pappers",
+    "score": null,
+    "resultat": "❌ erreur",
+    "error": "ImportError: No module named 'pappers_processing'"
+  },
+  {
+    "name": "Néosoft",
+    "country": "France",
+    "cas": "ESN cotée — digital & data",
+    "source": "pappers",
+    "score": null,
+    "resultat": "❌ erreur",
+    "error": "ImportError: No module named 'pappers_processing'"
+  },
+  {
+    "name": "Scaleway",
+    "country": "France",
+    "cas": "Cloud provider FR — filiale Iliad",
+    "source": "pappers",
+    "score": null,
+    "resultat": "❌ erreur",
+    "error": "ImportError: No module named 'pappers_processing'"
+  }
+]

@@ -1,0 +1,94 @@
+{
+    "company_name": "Freshworks",
+    "services": [
+        "AI-first IT and customer service software",
+        "IT Service Management",
+        "Customer Service",
+        "Agentic AI",
+        "Pricing",
+        "Customer support",
+        "Product support",
+        "IT Asset Management",
+        "IT Operations Management",
+        "Enterprise Service Management",
+        "Omnichannel",
+        "AI",
+        "IT Service",
+        "AI Assist",
+        "ITSM"
+    ],
+    "clients": [
+        "74,000+ businesses worldwide",
+        "Arul Arogyanathan",
+        "Wanessa Borba",
+        "Romel Dababneh",
+        "Linda Petit",
+        "Zebb Seabrook",
+        "McLaren Formula 1 Team",
+        "Carrefour",
+        "Seagate",
+        "AG Barr",
+        "Alterra Mountain Company",
+        "Amerisure",
+        "Aramex",
+        "Big Bus Tours",
+        "Trainline"
+    ],
+    "technologies": [
+        "Freddy AI",
+        "Freshservice",
+        "AWS"
+    ],
+    "founded_year": null,
+    "company_size": 0,
+    "email": "sales@freshworks.com",
+    "linkedin_url": "https://linkedin.com/company/freshworks-inc",
+    "_source_page": "welcome",
+    "phone": "+1 855 747 6767",
+    "logo_url": null,
+    "address": "32 Avenue de l'Opéra, 2nd Floor75002 Paris, France",
+    "country": "France",
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_freshworks_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_freshworks_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_freshworks_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_freshworks_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_freshworks_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_freshworks_com_about.md"
+    ],
+    "region": "Europe",
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.freshworks.com/contact",
+            "text": "Contact Sales",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.freshworks.com/freshservice",
+            "text": "Learn more",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.freshworks.com/customers",
+            "text": "View all customer stories",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.freshworks.com/freshservice/business-teams",
+            "text": "Freshservice for Business Teams",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.freshworks.com/customers/stories/taylormade",
+            "text": "Read the story",
+            "score": 1.0,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.freshworks.com"
+}

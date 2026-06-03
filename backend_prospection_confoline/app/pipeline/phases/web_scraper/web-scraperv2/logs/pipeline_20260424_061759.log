@@ -1,0 +1,1030 @@
+2026-04-24 06:17:59,631 [INFO] Initialisation du scorer LLM (Ollama)...
+2026-04-24 06:17:59,631 [INFO] Scorer LLM prêt — modèle : llama3.1:8b
+2026-04-24 06:17:59,631 [INFO] Pipeline démarré (Stratégie B) — 10 URL(s)
+2026-04-24 06:17:59,631 [INFO]   HTML welcome → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html
+2026-04-24 06:17:59,631 [INFO]   Markdown     → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md
+2026-04-24 06:17:59,631 [INFO]   JSON final   → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\final
+2026-04-24 06:17:59,631 [INFO] [1/10] https://www.telnet.tn
+2026-04-24 06:17:59,631 [INFO] 
+2026-04-24 06:17:59,631 [INFO] ============================================================
+2026-04-24 06:17:59,631 [INFO] TRAITEMENT : https://www.telnet.tn
+2026-04-24 06:17:59,631 [INFO] ============================================================
+2026-04-24 06:17:59,632 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 06:17:59,632 [INFO] Scrapper 1 → https://www.telnet.tn
+2026-04-24 06:17:59,663 [WARNING]   Domaine inexistant : https://www.telnet.tn
+2026-04-24 06:17:59,663 [ERROR]   ÉCHEC scraping : Scraper1 échec total sur https://www.telnet.tn
+2026-04-24 06:17:59,665 [ERROR] Traceback (most recent call last):
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 788, in process_company
+    md_paths, metadata = await scrape_all(url, logger)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 482, in scrape_all
+    raise RuntimeError(f"Scraper1 échec total sur {url}")
+RuntimeError: Scraper1 échec total sur https://www.telnet.tn
+
+2026-04-24 06:17:59,665 [ERROR]   ❌ ÉCHEC : https://www.telnet.tn
+2026-04-24 06:17:59,667 [INFO] [2/10] https://tn.devoteam.com
+2026-04-24 06:17:59,667 [INFO]   Pause anti-ban : 4.4s
+2026-04-24 06:18:04,054 [INFO] 
+2026-04-24 06:18:04,054 [INFO] ============================================================
+2026-04-24 06:18:04,054 [INFO] TRAITEMENT : https://tn.devoteam.com
+2026-04-24 06:18:04,054 [INFO] ============================================================
+2026-04-24 06:18:04,054 [INFO]   [url] normalisé → https://www.tn.devoteam.com
+2026-04-24 06:18:04,054 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 06:18:04,055 [INFO] Scrapper 1 → https://www.tn.devoteam.com
+2026-04-24 06:18:04,136 [WARNING]   Domaine inexistant : https://www.tn.devoteam.com
+2026-04-24 06:18:04,136 [ERROR]   ÉCHEC scraping : Scraper1 échec total sur https://www.tn.devoteam.com
+2026-04-24 06:18:04,137 [ERROR] Traceback (most recent call last):
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 788, in process_company
+    md_paths, metadata = await scrape_all(url, logger)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 482, in scrape_all
+    raise RuntimeError(f"Scraper1 échec total sur {url}")
+RuntimeError: Scraper1 échec total sur https://www.tn.devoteam.com
+
+2026-04-24 06:18:04,137 [ERROR]   ❌ ÉCHEC : https://tn.devoteam.com
+2026-04-24 06:18:04,137 [INFO] [3/10] https://cynoia.com
+2026-04-24 06:18:04,137 [INFO]   Pause anti-ban : 2.1s
+2026-04-24 06:18:06,263 [INFO] 
+2026-04-24 06:18:06,263 [INFO] ============================================================
+2026-04-24 06:18:06,263 [INFO] TRAITEMENT : https://cynoia.com
+2026-04-24 06:18:06,263 [INFO] ============================================================
+2026-04-24 06:18:06,263 [INFO]   [url] normalisé → https://www.cynoia.com
+2026-04-24 06:18:06,263 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 06:18:06,263 [INFO] Scrapper 1 → https://www.cynoia.com
+2026-04-24 06:18:06,324 [INFO]   Crawl4AI : https://www.cynoia.com
+2026-04-24 06:18:19,845 [INFO]   Contenu valide (crawl4ai)
+2026-04-24 06:18:19,846 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_cynoia_com.md
+2026-04-24 06:18:19,847 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_cynoia_com.md  [méthode: crawl4ai]
+2026-04-24 06:18:19,847 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-24 06:18:31,960 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_cynoia_com.html
+2026-04-24 06:18:32,263 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-24 06:18:32,300 [INFO]   LLM scorer — 65 liens à classifier (modèle: llama3.1:8b)
+2026-04-24 06:18:32,300 [INFO]   [regex] [contact] (score=1.08) https://cynoia.com/contact
+2026-04-24 06:18:32,301 [INFO]   [regex] [partners] (score=1.03) https://cynoia.com/cynoia-impact/partners
+2026-04-24 06:18:32,301 [INFO]   [regex] [about] (score=1.08) https://cynoia.com/about-us
+2026-04-24 06:18:32,301 [INFO]   [skip] article/news : https://cynoia.com/blog
+2026-04-24 06:18:32,301 [INFO]   [regex] [team] (score=1.00) https://cynoia.com/platform/features/screen-sharing-participant-management
+2026-04-24 06:18:32,301 [INFO]   [regex] [about] (score=1.00) https://cynoia.com/platform/features/customizable-organization-permissions
+2026-04-24 06:18:32,301 [INFO]   [regex] [services] (score=1.03) https://cynoia.com/solutions/ngos
+2026-04-24 06:18:32,301 [INFO]   [regex] [about] (score=1.03) https://cynoia.com/solutions/small-business-owners
+2026-04-24 06:18:32,301 [INFO]   [regex] [services] (score=1.03) https://cynoia.com/solutions/educational-institutions
+2026-04-24 06:18:32,301 [INFO]   [regex] [team] (score=1.03) https://cynoia.com/solutions/marketing-teams
+2026-04-24 06:18:32,301 [INFO]   [regex] [services] (score=1.03) https://cynoia.com/solutions/event-planners
+2026-04-24 06:18:32,302 [INFO]   [regex] [services] (score=1.03) https://cynoia.com/solutions/content-creators
+2026-04-24 06:18:32,302 [INFO]   [regex] [team] (score=1.03) https://cynoia.com/solutions/remote-teams
+2026-04-24 06:18:32,302 [INFO]   [regex] [services] (score=1.03) https://cynoia.com/solutions/startups
+2026-04-24 06:18:32,302 [INFO]   [regex] [services] (score=1.03) https://cynoia.com/solutions/designers
+2026-04-24 06:18:32,302 [INFO]   [regex] [team] (score=1.03) https://cynoia.com/solutions/operations-teams
+2026-04-24 06:18:32,302 [INFO]   [regex] [team] (score=1.03) https://cynoia.com/solutions/hospitality-teams
+2026-04-24 06:18:32,302 [INFO]   [regex] [team] (score=1.03) https://cynoia.com/solutions/construction-teams
+2026-04-24 06:18:32,302 [INFO]   [regex] [services] (score=1.03) https://cynoia.com/solutions/community-groups
+2026-04-24 06:18:32,302 [INFO]   [regex] [services] (score=1.03) https://cynoia.com/solutions/volunteer-organizations
+2026-04-24 06:18:32,302 [INFO]   [regex] [services] (score=1.03) https://cynoia.com/solutions/churches-faith-groups
+2026-04-24 06:18:32,302 [INFO]   [regex] [team] (score=1.03) https://cynoia.com/solutions/freelance-teams
+2026-04-24 06:18:32,302 [INFO]   [regex] [services] (score=1.03) https://cynoia.com/solutions/local-government
+2026-04-24 06:18:32,302 [INFO]   [regex] [services] (score=1.08) https://cynoia.com/solutions
+2026-04-24 06:18:32,302 [INFO]   23 classifiés par regex, 41 envoyés à Ollama
+2026-04-24 06:19:25,894 [INFO]   [llm]   [services] https://cynoia.com/pricing
+2026-04-24 06:19:25,894 [INFO]   [llm]   [technology] https://cynoia.com/ai
+2026-04-24 06:19:25,894 [INFO]   [llm]   [services] https://cynoia.com/platform
+2026-04-24 06:19:25,894 [INFO]   [llm]   [team] https://cynoia.com/platform/projects
+2026-04-24 06:19:25,894 [INFO]   [llm]   [services] https://cynoia.com/platform/features
+2026-04-24 06:19:25,894 [INFO]   [llm]   [services] https://cynoia.com/platform/features/task-clarity
+2026-04-24 06:19:25,894 [INFO]   [llm]   [technology] https://cynoia.com/security
+2026-04-24 06:19:25,894 [INFO]   [llm]   [services] https://cynoia.com/platform/features/instant-messaging
+2026-04-24 06:19:25,894 [INFO]   [llm]   [clients] https://cynoia.com/platform/calendar
+2026-04-24 06:19:25,894 [INFO]   [llm]   [services] https://cynoia.com/platform/features/automation-workflows
+2026-04-24 06:19:25,894 [INFO]   [llm]   [about] https://cynoia.com/policies/ai-policy
+2026-04-24 06:19:25,894 [INFO]   [llm]   [services] https://cynoia.com/platform/chat
+2026-04-24 06:19:25,894 [INFO]   [llm]   [services] https://cynoia.com/platform/notes
+2026-04-24 06:19:25,895 [INFO]   [llm]   [services] https://cynoia.com/platform/video-calls
+2026-04-24 06:19:25,895 [INFO]   [llm]   [services] https://cynoia.com/platform/files
+2026-04-24 06:19:25,895 [INFO]   [llm]   [partners] https://cynoia.com/cynoia-impact
+2026-04-24 06:19:25,895 [INFO]   [llm]   [partners] https://cynoia.com/cynoia-impact/startups
+2026-04-24 06:19:25,895 [INFO]   [llm]   [partners] https://cynoia.com/cynoia-impact/ngos
+2026-04-24 06:19:25,895 [INFO]   [llm]   [about] https://cynoia.com/cynoia-impact/education
+2026-04-24 06:19:25,895 [INFO]   [llm]   [services] https://cynoia.com/platform/features/high-quality-video-audio
+2026-04-24 06:19:25,895 [INFO]   [llm]   [services] https://cynoia.com/platform/features/instant-scheduled-meetings
+2026-04-24 06:19:25,895 [INFO]   [llm]   [services] https://cynoia.com/platform/features/smart-scheduling
+2026-04-24 06:19:25,895 [INFO]   [llm]   [clients] https://cynoia.com/platform/features/multiple-calendars-coordination
+2026-04-24 06:19:25,895 [INFO]   [llm]   [technology] https://cynoia.com/platform/features/google-calendar-integration
+2026-04-24 06:19:25,895 [INFO]   [llm]   [services] https://cynoia.com/platform/features/organized-channels
+2026-04-24 06:19:25,895 [INFO]   [llm]   [services] https://cynoia.com/platform/features/integrated-file-sharing
+2026-04-24 06:19:25,895 [INFO]   [llm]   [services] https://cynoia.com/platform/features/public-sharing
+2026-04-24 06:19:25,895 [INFO]   [llm]   [services] https://cynoia.com/platform/features/integrated-file-access
+2026-04-24 06:19:25,895 [INFO]   [llm]   [services] https://cynoia.com/platform/features/integrated-screen-recording
+2026-04-24 06:19:25,895 [INFO]   [llm]   [services] https://cynoia.com/platform/features/real-time-collaborative-editing
+2026-04-24 06:19:25,895 [INFO]   [llm]   [services] https://cynoia.com/platform/features/note-organization-rich-editor
+2026-04-24 06:19:25,895 [INFO]   [llm]   [services] https://cynoia.com/platform/features/voice-to-text-capture
+2026-04-24 06:19:25,895 [INFO]   [llm]   [services] https://cynoia.com/platform/features/budget-tracking
+2026-04-24 06:19:25,895 [INFO]   [llm]   [clients] https://cynoia.com/platform/features/gantt-view
+2026-04-24 06:19:25,895 [INFO]   [llm]   [clients] https://cynoia.com/platform/features/time-tracking
+2026-04-24 06:19:25,895 [INFO]   [llm]   [clients] https://cynoia.com/platform/features/project-import
+2026-04-24 06:19:25,895 [INFO]   [llm]   [partners] https://cynoia.com/platform/features/sprints
+2026-04-24 06:19:29,645 [INFO]   [llm]   [services] https://cynoia.com/compare/cynoia-vs-google-workspace
+2026-04-24 06:19:29,645 [INFO]   9 pages sélectionnées (contact=1, autres=8) : ['contact', 'about', 'about', 'team', 'team', 'services', 'services', 'clients', 'clients']
+2026-04-24 06:19:29,645 [INFO]   9 pages sélectionnées :
+2026-04-24 06:19:29,645 [INFO]     [contact] score=1.08  https://cynoia.com/contact
+2026-04-24 06:19:29,645 [INFO]     [about] score=1.08  https://cynoia.com/about-us
+2026-04-24 06:19:29,645 [INFO]     [team] score=1.03  https://cynoia.com/solutions/marketing-teams
+2026-04-24 06:19:29,645 [INFO]     [services] score=1.03  https://cynoia.com/solutions/ngos
+2026-04-24 06:19:29,645 [INFO]     [clients] score=0.92  https://cynoia.com/platform/calendar
+2026-04-24 06:19:29,645 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-04-24 06:19:29,645 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-04-24 06:19:29,645 [INFO]   [contact] https://cynoia.com/contact
+2026-04-24 06:19:29,769 [INFO]     Crawl4AI contact (networkidle) : https://cynoia.com/contact
+2026-04-24 06:20:15,795 [INFO]     Pause 4.6s
+2026-04-24 06:20:20,370 [INFO]   [about] https://cynoia.com/about-us
+2026-04-24 06:20:20,372 [INFO]     Crawl4AI : https://cynoia.com/about-us
+2026-04-24 06:20:32,226 [INFO]     Contenu valide (valid)
+2026-04-24 06:20:32,226 [INFO]     Pause 2.9s
+2026-04-24 06:20:35,151 [INFO]   [team] https://cynoia.com/solutions/marketing-teams
+2026-04-24 06:20:35,152 [INFO]     Crawl4AI : https://cynoia.com/solutions/marketing-teams
+2026-04-24 06:20:47,174 [INFO]     Contenu valide (valid)
+2026-04-24 06:20:47,174 [INFO]     Pause 2.2s
+2026-04-24 06:20:49,396 [INFO]   [services] https://cynoia.com/solutions/ngos
+2026-04-24 06:20:49,405 [INFO]     Crawl4AI : https://cynoia.com/solutions/ngos
+2026-04-24 06:21:01,848 [INFO]     Contenu valide (valid)
+2026-04-24 06:21:01,848 [INFO]     Pause 2.8s
+2026-04-24 06:21:04,681 [INFO]   [clients] https://cynoia.com/platform/calendar
+2026-04-24 06:21:04,686 [INFO]     Crawl4AI : https://cynoia.com/platform/calendar
+2026-04-24 06:21:17,010 [INFO]     Contenu valide (valid)
+2026-04-24 06:21:17,010 [INFO]     Pause 2.6s
+2026-04-24 06:21:19,661 [INFO]   4/5 pages scrapees
+2026-04-24 06:21:19,662 [INFO]   [debug] secondary_pages keys: ['contact', 'about', 'team', 'services', 'clients']
+2026-04-24 06:21:19,663 [INFO]   [debug] internal_urls keys: ['contact', 'about', 'team', 'services', 'clients']
+2026-04-24 06:21:19,663 [INFO]   OK : 4/5 pages scrapées
+2026-04-24 06:21:19,665 [INFO]   Sauvegardé : www_cynoia_com_about.md
+2026-04-24 06:21:19,667 [INFO]   Sauvegardé : www_cynoia_com_team.md
+2026-04-24 06:21:19,671 [INFO]   Sauvegardé : www_cynoia_com_services.md
+2026-04-24 06:21:19,672 [INFO]   Sauvegardé : www_cynoia_com_clients.md
+2026-04-24 06:21:19,672 [INFO]   Scraping terminé : 5 fichier(s) markdown
+2026-04-24 06:21:19,673 [INFO] EXTRACTION — Phase unique (regex + Ollama + validation)
+2026-04-24 06:21:19,673 [INFO]   [extract] Page [welcome] : www_cynoia_com.md
+2026-04-24 06:21:19,723 [INFO]     [regex] email=None | phone=None
+2026-04-24 06:21:19,723 [INFO]     [Ollama] appel sur 28178 chars...
+2026-04-24 06:21:42,114 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:21:42,115 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:21:42,115 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'Traduction en plus de 20 langues' absent → supprimé
+2026-04-24 06:21:42,116 [INFO]     [extract] company_name=None | services=2 | clients=1
+2026-04-24 06:21:42,116 [INFO]   [extract] Page [about] : www_cynoia_com_about.md
+2026-04-24 06:21:42,152 [INFO]     [regex] email=None | phone=None
+2026-04-24 06:21:42,152 [INFO]     [Ollama] appel sur 8676 chars...
+2026-04-24 06:22:13,803 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:22:13,803 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:22:13,804 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'solution tout-en-un qui comprend et répond réellement aux besoins uniques des équipes africaines' absent → supprimé
+2026-04-24 06:22:13,804 [WARNING]   [validate] HALLUCINATION détectée — champ 'country' : 'Tunisia' absent du markdown → null
+2026-04-24 06:22:13,804 [INFO]     [extract] company_name=Cynoia | services=2 | clients=0
+2026-04-24 06:22:13,804 [INFO]   [extract] Page [team] : www_cynoia_com_team.md
+2026-04-24 06:22:13,890 [INFO]     [regex] email=None | phone=None
+2026-04-24 06:22:13,890 [INFO]     [Ollama] appel sur 12086 chars...
+2026-04-24 06:22:34,788 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:22:34,789 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:22:34,790 [INFO]     [extract] company_name=None | services=5 | clients=0
+2026-04-24 06:22:34,790 [INFO]   [extract] Page [services] : www_cynoia_com_services.md
+2026-04-24 06:22:34,868 [INFO]     [regex] email=None | phone=None
+2026-04-24 06:22:34,868 [INFO]     [Ollama] appel sur 12195 chars...
+2026-04-24 06:22:55,596 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:22:55,596 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:22:55,597 [INFO]     [extract] company_name=None | services=6 | clients=0
+2026-04-24 06:22:55,597 [INFO]   [extract] Page [clients] : www_cynoia_com_clients.md
+2026-04-24 06:22:55,751 [INFO]     [regex] email=None | phone=None
+2026-04-24 06:22:55,751 [INFO]     [Ollama] appel sur 15557 chars...
+2026-04-24 06:23:20,937 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:23:20,938 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:23:20,938 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'créer, gérer et partager des événements' absent → supprimé
+2026-04-24 06:23:20,938 [INFO]     [extract] company_name=None | services=4 | clients=0
+2026-04-24 06:23:20,939 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-04-24 06:23:20,940 [INFO]   Extraction OK : company_name=Cynoia
+2026-04-24 06:23:20,940 [WARNING]   [post-processing] champs vides : ['email', 'phone', 'address']
+2026-04-24 06:23:20,940 [INFO]   ✅ SUCCÈS : https://cynoia.com
+2026-04-24 06:23:20,941 [INFO] [4/10] https://www.linedata.com
+2026-04-24 06:23:20,941 [INFO]   Pause anti-ban : 3.1s
+2026-04-24 06:23:24,027 [INFO] 
+2026-04-24 06:23:24,027 [INFO] ============================================================
+2026-04-24 06:23:24,027 [INFO] TRAITEMENT : https://www.linedata.com
+2026-04-24 06:23:24,027 [INFO] ============================================================
+2026-04-24 06:23:24,028 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 06:23:24,028 [INFO] Scrapper 1 → https://www.linedata.com
+2026-04-24 06:23:24,098 [INFO]   Crawl4AI : https://www.linedata.com
+2026-04-24 06:23:36,308 [INFO]   Contenu valide (crawl4ai)
+2026-04-24 06:23:36,310 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_linedata_com.md
+2026-04-24 06:23:36,311 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_linedata_com.md  [méthode: crawl4ai]
+2026-04-24 06:23:36,311 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-24 06:23:48,600 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_linedata_com.html
+2026-04-24 06:23:48,791 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-24 06:23:48,836 [INFO]   LLM scorer — 73 liens à classifier (modèle: llama3.1:8b)
+2026-04-24 06:23:48,836 [INFO]   [regex] [about] (score=1.03) https://www.linedata.com/why-linedata/about-linedata
+2026-04-24 06:23:48,836 [INFO]   [regex] [contact] (score=1.08) https://www.linedata.com/our-locations
+2026-04-24 06:23:48,836 [INFO]   [regex] [about] (score=1.03) https://www.linedata.com/why-linedata/ethical-company
+2026-04-24 06:23:48,836 [INFO]   [regex] [technology] (score=1.03) https://www.linedata.com/why-linedata/innovating-intersection-tech-and-humanity
+2026-04-24 06:23:48,836 [INFO]   [regex] [team] (score=1.08) https://www.linedata.com/careers-Linedata
+2026-04-24 06:23:48,836 [INFO]   [regex] [team] (score=1.08) https://www.linedata.com/asset-management-technology-linedata-amp-software-data-analytics-and-services
+2026-04-24 06:23:48,837 [INFO]   [regex] [team] (score=1.08) https://www.linedata.com/portfolio-management-system-software-alternative-managers-linedata-global-hedge
+2026-04-24 06:23:48,837 [INFO]   [regex] [team] (score=1.03) https://www.linedata.com/asset-managers/linedata-risk-management
+2026-04-24 06:23:48,837 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-services/linedata-navquest-digitize-and-automate-your-fund-oversight-greater
+2026-04-24 06:23:48,837 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-services/linedata-fund-accounting-software-clarity-perform-your-very-best
+2026-04-24 06:23:48,837 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-servicers/global-transfer-agency-systems
+2026-04-24 06:23:48,837 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-managers/benefit-predictive-intelligence-and-operational-expertise-portfolio-operations
+2026-04-24 06:23:48,837 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-servicers/gain-deeper-financial-insights-unstructured-data
+2026-04-24 06:23:48,837 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-managers/supercharge-your-operations-generative-ai-solutions-fund-managers-and-private
+2026-04-24 06:23:48,837 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-managers/advisory-services-development-and-digital-transformation-consulting-and
+2026-04-24 06:23:48,837 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-managers/middle-and-back-office-services-outsourcing-solutions
+2026-04-24 06:23:48,837 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-managers/investment-data-analytics-services-and-solutions-front-office-operations
+2026-04-24 06:23:48,837 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-managers/linedata-technology-services-it-managed-services-provider
+2026-04-24 06:23:48,837 [INFO]   [regex] [services] (score=1.08) https://www.linedata.com/enabling-your-fund-services-business-growth-and-transformation
+2026-04-24 06:23:48,837 [INFO]   [regex] [services] (score=1.08) https://www.linedata.com/linedata-admin-edge-global-platform-solution-fund-administration
+2026-04-24 06:23:48,837 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-servicers/fund-oversight-platform-linedata-navquest-nav-oversight-solution
+2026-04-24 06:23:48,837 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-servicers/cash-monitoring-system-cash-flow-monitoring-aifmd-and-ucits-v-compliance
+2026-04-24 06:23:48,837 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-servicers/intelligent-automation-investment-operations-linedata-optima
+2026-04-24 06:23:48,837 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/lenders-and-lessors/business-process-service
+2026-04-24 06:23:48,838 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/lenders-and-lessors/outsourced-spreading
+2026-04-24 06:23:48,838 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/lenders-and-lessors/professional-and-hosting-services
+2026-04-24 06:23:48,838 [INFO]   [regex] [services] (score=1.08) https://www.linedata.com/globalservices
+2026-04-24 06:23:48,838 [INFO]   [regex] [team] (score=1.03) https://www.linedata.com/services/linedata-cognitive-investment-data-management-service
+2026-04-24 06:23:48,838 [INFO]   [regex] [services] (score=1.08) https://www.linedata.com/outsourced-corporate-accounting-services-investment-firms-and-managers
+2026-04-24 06:23:48,838 [INFO]   [regex] [team] (score=1.08) https://www.linedata.com/linedata-expense-management-solution
+2026-04-24 06:23:48,838 [INFO]   [regex] [services] (score=1.08) https://www.linedata.com/outsourced-financial-statements-preparation-and-reporting-investment-managers
+2026-04-24 06:23:48,838 [INFO]   [regex] [services] (score=1.08) https://www.linedata.com/outsourced-fund-accounting-and-nav-operations-support-investment-managers
+2026-04-24 06:23:48,838 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/services/linedata-reconciliation-solution-hedge-funds-private-credit-private-debt-and-private
+2026-04-24 06:23:48,838 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/services/linedata-protect-hedge-fund-cybersecurity-solution-private-equity-cybersecurity
+2026-04-24 06:23:48,838 [INFO]   [regex] [team] (score=1.03) https://www.linedata.com/newsroom/thought-leadership
+2026-04-24 06:23:48,838 [INFO]   [skip] article/news : https://www.linedata.com/blog
+2026-04-24 06:23:48,838 [INFO]   [regex] [contact] (score=1.08) https://www.linedata.com/contact
+2026-04-24 06:23:48,838 [INFO]   [regex] [services] (score=1.08) https://www.linedata.com/our-services-enable-growth-for-Asia-Pacific-fund-managers
+2026-04-24 06:23:48,838 [INFO]   [regex] [technology] (score=1.08) https://www.linedata.com/linedata-tunis-unveiled-fintech-startups-selected-moove-linedata?_gl=1*1s4md74*_up*MQ..*_ga*MTU1NzMxMzU0Ny4xNzY4MzgzMDk1*_ga_S3PMLJMWFG*czE3NjgzODMwOTUkbzEkZzAkdDE3NjgzODMwOTUkajYwJGwwJGgw
+2026-04-24 06:23:48,838 [INFO]   [regex] [team] (score=1.08) https://www.linedata.com/linedata-analytics-team-develops-custom-generative-ai-solution-one-our-clients
+2026-04-24 06:23:48,838 [INFO]   [regex] [clients] (score=1.08) https://www.linedata.com/listen-now-ibor-edge-mastering-portfolio-data-complex-world
+2026-04-24 06:23:48,838 [INFO]   [regex] [technology] (score=1.08) https://www.linedata.com/listen-now-cybersecurity-threats-and-best-practices-alternative-investment-funds
+2026-04-24 06:23:48,838 [INFO]   [regex] [team] (score=1.08) https://www.linedata.com/linedata-global-asset-management-survey-2023-key-findings-report
+2026-04-24 06:23:48,838 [INFO]   [regex] [services] (score=1.08) https://www.linedata.com/linedata-amplifies-global-services-partnership-broadridges-nyfix-drive-t1-readiness-across-emea-and
+2026-04-24 06:23:48,839 [INFO]   [regex] [team] (score=1.08) https://www.linedata.com/reimagining-integration-how-context-unlocks-productivity-asset-management
+2026-04-24 06:23:48,839 [INFO]   [regex] [services] (score=1.08) https://www.linedata.com/linedata-wins-two-titles-2025-hfm-asia-services-awards
+2026-04-24 06:23:48,839 [INFO]   [regex] [team] (score=1.08) https://www.linedata.com/how-ai-revolutionizing-data-management-investment-management-insights-linedatas-jamil-jiva
+2026-04-24 06:23:48,839 [INFO]   46 classifiés par regex, 26 envoyés à Ollama
+2026-04-24 06:24:18,319 [INFO]   [llm]   [about] https://www.linedata.com/investor-relations/corporate-governance
+2026-04-24 06:24:18,319 [INFO]   [llm]   [about] https://www.linedata.com/why-linedata/corporate-responsibility
+2026-04-24 06:24:18,319 [INFO]   [llm]   [team] https://www.linedata.com/job-offers
+2026-04-24 06:24:18,320 [INFO]   [llm]   [services] https://www.linedata.com/oms-suite-powered-amp
+2026-04-24 06:24:18,320 [INFO]   [llm]   [services] https://www.linedata.com/asset-managers/pre-and-post-trade-investment-compliance-software-tailored-asset-managers-mancos
+2026-04-24 06:24:18,320 [INFO]   [llm]   [clients] https://www.linedata.com/linedata-lending-leasing
+2026-04-24 06:24:18,320 [INFO]   [llm]   [clients] https://www.linedata.com/lenders-and-lessors/automotive-finance-software
+2026-04-24 06:24:18,320 [INFO]   [llm]   [clients] https://www.linedata.com/lenders-and-lessors/commercial-lending
+2026-04-24 06:24:18,320 [INFO]   [llm]   [clients] https://www.linedata.com/lenders-and-lessors/consumer-finance
+2026-04-24 06:24:18,320 [INFO]   [llm]   [clients] https://www.linedata.com/lenders-and-lessors/equipment-finance
+2026-04-24 06:24:18,320 [INFO]   [llm]   [clients] https://www.linedata.com/lenders-and-lessors/syndicated-lending
+2026-04-24 06:24:18,320 [INFO]   [llm]   [technology] https://www.linedata.com/lenders-and-lessors/digitalization
+2026-04-24 06:24:18,320 [INFO]   [llm]   [partners] https://www.linedata.com/lenders-and-lessors/marketplace
+2026-04-24 06:24:18,320 [INFO]   [llm]   [about] https://www.linedata.com/newsroom/news-press
+2026-04-24 06:24:18,320 [INFO]   [llm]   [about] https://www.linedata.com/newsroom/events
+2026-04-24 06:24:18,321 [INFO]   [llm]   [services] https://www.linedata.com/node/3559
+2026-04-24 06:24:18,321 [INFO]   [llm]   [services] https://www.linedata.com/private-markets
+2026-04-24 06:24:18,321 [INFO]   [llm]   [about] https://www.linedata.com/what-we-do
+2026-04-24 06:24:18,321 [INFO]   [llm]   [about] https://www.linedata.com/everyday-ai-linedata-innovation-action?_gl=1*1pi00a5*_up*MQ..*_ga*MTk5MjgzNDM5OC4xNzY2NDE0MjAz*_ga_S3PMLJMWFG*czE3NjY0MTQyMDMkbzEkZzEkdDE3NjY0MTQyMjgkajM1JGwwJGgw
+2026-04-24 06:24:18,321 [INFO]   [llm]   [technology] https://www.linedata.com/digital-assistant-ai-module
+2026-04-24 06:24:18,321 [INFO]   [llm]   [about] https://www.linedata.com/forget-acronyms-what-actually-works
+2026-04-24 06:24:18,321 [INFO]   [llm]   [about] https://www.linedata.com/linedata-labs
+2026-04-24 06:24:18,321 [INFO]   9 pages sélectionnées (contact=2, autres=7) : ['contact', 'contact', 'about', 'about', 'team', 'team', 'services', 'services', 'clients']
+2026-04-24 06:24:18,321 [INFO]   9 pages sélectionnées :
+2026-04-24 06:24:18,322 [INFO]     [contact] score=1.08  https://www.linedata.com/our-locations
+2026-04-24 06:24:18,322 [INFO]     [team] score=1.08  https://www.linedata.com/careers-Linedata
+2026-04-24 06:24:18,322 [INFO]     [clients] score=1.08  https://www.linedata.com/listen-now-ibor-edge-mastering-portfolio-data-complex-world
+2026-04-24 06:24:18,322 [INFO]     [about] score=1.03  https://www.linedata.com/why-linedata/about-linedata
+2026-04-24 06:24:18,322 [INFO]     [services] score=1.03  https://www.linedata.com/asset-services/linedata-navquest-digitize-and-automate-your-fund-oversight-greater
+2026-04-24 06:24:18,322 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-04-24 06:24:18,322 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-04-24 06:24:18,322 [INFO]   [contact] https://www.linedata.com/our-locations
+2026-04-24 06:24:18,323 [INFO]     Crawl4AI contact (networkidle) : https://www.linedata.com/our-locations
+2026-04-24 06:24:26,694 [INFO]     Contenu valide (nav_dump)
+2026-04-24 06:24:26,695 [INFO]     Pause 3.1s
+2026-04-24 06:24:29,808 [INFO]   [team] https://www.linedata.com/careers-Linedata
+2026-04-24 06:24:29,817 [INFO]     Crawl4AI : https://www.linedata.com/careers-Linedata
+2026-04-24 06:24:42,811 [INFO]     Contenu valide (nav_dump)
+2026-04-24 06:24:42,811 [INFO]     Pause 2.1s
+2026-04-24 06:24:44,920 [INFO]   [clients] https://www.linedata.com/listen-now-ibor-edge-mastering-portfolio-data-complex-world
+2026-04-24 06:24:44,930 [INFO]     Crawl4AI : https://www.linedata.com/listen-now-ibor-edge-mastering-portfolio-data-complex-world
+2026-04-24 06:24:57,429 [INFO]     Contenu valide (nav_dump)
+2026-04-24 06:24:57,430 [INFO]     Pause 3.0s
+2026-04-24 06:25:00,450 [INFO]   [about] https://www.linedata.com/why-linedata/about-linedata
+2026-04-24 06:25:00,451 [INFO]     Crawl4AI : https://www.linedata.com/why-linedata/about-linedata
+2026-04-24 06:25:12,934 [INFO]     Contenu valide (nav_dump)
+2026-04-24 06:25:12,934 [INFO]     Pause 4.3s
+2026-04-24 06:25:17,203 [INFO]   [services] https://www.linedata.com/asset-services/linedata-navquest-digitize-and-automate-your-fund-oversight-greater
+2026-04-24 06:25:17,213 [INFO]     Crawl4AI : https://www.linedata.com/asset-services/linedata-navquest-digitize-and-automate-your-fund-oversight-greater
+2026-04-24 06:25:29,544 [INFO]     Contenu valide (nav_dump)
+2026-04-24 06:25:29,544 [INFO]     Pause 4.0s
+2026-04-24 06:25:33,608 [INFO]   5/5 pages scrapees
+2026-04-24 06:25:33,608 [INFO]   [debug] secondary_pages keys: ['contact', 'team', 'clients', 'about', 'services']
+2026-04-24 06:25:33,608 [INFO]   [debug] internal_urls keys: ['contact', 'team', 'clients', 'about', 'services']
+2026-04-24 06:25:33,609 [INFO]   OK : 5/5 pages scrapées
+2026-04-24 06:25:33,611 [INFO]   Sauvegardé : www_linedata_com_contact.md
+2026-04-24 06:25:33,613 [INFO]   Sauvegardé : www_linedata_com_team.md
+2026-04-24 06:25:33,614 [INFO]   Sauvegardé : www_linedata_com_clients.md
+2026-04-24 06:25:33,616 [INFO]   Sauvegardé : www_linedata_com_about.md
+2026-04-24 06:25:33,617 [INFO]   Sauvegardé : www_linedata_com_services.md
+2026-04-24 06:25:33,617 [INFO]   Scraping terminé : 6 fichier(s) markdown
+2026-04-24 06:25:33,618 [INFO] EXTRACTION — Phase unique (regex + Ollama + validation)
+2026-04-24 06:25:33,618 [INFO]   [extract] Page [welcome] : www_linedata_com.md
+2026-04-24 06:25:33,681 [INFO]     [regex] email=None | phone=None
+2026-04-24 06:25:33,682 [INFO]     [Ollama] appel sur 23920 chars...
+2026-04-24 06:25:53,843 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'founded_year', 'technologies', 'company_size']
+2026-04-24 06:25:53,843 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:25:53,844 [INFO]     [extract] company_name=None | services=7 | clients=0
+2026-04-24 06:25:53,844 [INFO]   [extract] Page [contact] : www_linedata_com_contact.md
+2026-04-24 06:25:53,875 [INFO]     [regex] email=getinfo@linedata.com | phone=+1 212 485 8580
+2026-04-24 06:25:53,875 [INFO]     [Ollama] appel sur 15226 chars...
+2026-04-24 06:26:10,426 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:26:10,426 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:26:10,427 [WARNING]   [validate] HALLUCINATION détectée — champ 'address' : '27 rue d’Orléans 92 200 Neuilly-sur-Seine France, +33 1 73 43 70 10' absent du markdown → null
+2026-04-24 06:26:10,427 [INFO]     [extract] company_name=None | services=4 | clients=0
+2026-04-24 06:26:10,427 [INFO]   [extract] Page [team] : www_linedata_com_team.md
+2026-04-24 06:26:10,521 [INFO]     [regex] email=None | phone=None
+2026-04-24 06:26:10,521 [INFO]     [Ollama] appel sur 18060 chars...
+2026-04-24 06:26:29,475 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:26:29,475 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:26:29,476 [INFO]     [extract] company_name=None | services=6 | clients=0
+2026-04-24 06:26:29,476 [INFO]   [extract] Page [clients] : www_linedata_com_clients.md
+2026-04-24 06:26:29,545 [INFO]     [regex] email=dataprotectionofficer@se.linedata.com | phone=None
+2026-04-24 06:26:29,546 [INFO]     [Ollama] appel sur 19265 chars...
+2026-04-24 06:26:49,335 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:26:49,335 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:26:49,337 [INFO]     [extract] company_name=None | services=6 | clients=0
+2026-04-24 06:26:49,337 [INFO]   [extract] Page [about] : www_linedata_com_about.md
+2026-04-24 06:26:49,410 [INFO]     [regex] email=None | phone=None
+2026-04-24 06:26:49,410 [INFO]     [Ollama] appel sur 29856 chars...
+2026-04-24 06:27:07,355 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'founded_year', 'technologies', 'company_size']
+2026-04-24 06:27:07,355 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:27:07,356 [INFO]     [extract] company_name=None | services=3 | clients=0
+2026-04-24 06:27:07,356 [INFO]   [extract] Page [services] : www_linedata_com_services.md
+2026-04-24 06:27:07,442 [INFO]     [regex] email=None | phone=None
+2026-04-24 06:27:07,442 [INFO]     [Ollama] appel sur 17877 chars...
+2026-04-24 06:28:18,528 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'founded_year', 'technologies', 'company_size']
+2026-04-24 06:28:18,528 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:28:18,528 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'fund accounting software Clarity' absent → supprimé
+2026-04-24 06:28:18,528 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'portfolio management system software alternative managers Linedata Global Hedge' absent → supprimé
+2026-04-24 06:28:18,529 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'OMS suite powered AMP' absent → supprimé
+2026-04-24 06:28:18,529 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'pre-and-post-trade investment compliance software tailored asset managers Mancos' absent → supprimé
+2026-04-24 06:28:18,529 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'Linedata Risk Management' absent → supprimé
+2026-04-24 06:28:18,529 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'benefit predictive intelligence and operational expertise portfolio operations' absent → supprimé
+2026-04-24 06:28:18,529 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'gain deeper financial insights unstructured data' absent → supprimé
+2026-04-24 06:28:18,529 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'supercharge your operations generative AI solutions fund managers and private' absent → supprimé
+2026-04-24 06:28:18,529 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'advisory services development and digital transformation consulting and' absent → supprimé
+2026-04-24 06:28:18,529 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'middle-and-back-office services outsourcing solutions' absent → supprimé
+2026-04-24 06:28:18,529 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'investment-data analytics services and solutions front office operations' absent → supprimé
+2026-04-24 06:28:18,529 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'Linedata Technology Services IT managed services provider' absent → supprimé
+2026-04-24 06:28:18,529 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'automotive finance software' absent → supprimé
+2026-04-24 06:28:18,530 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'commercial lending' absent → supprimé
+2026-04-24 06:28:18,530 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'consumer finance' absent → supprimé
+2026-04-24 06:28:18,530 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'equipment finance' absent → supprimé
+2026-04-24 06:28:18,530 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'syndicated lending' absent → supprimé
+2026-04-24 06:28:18,530 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'gain deeper financial insights unstructured data' absent → supprimé
+2026-04-24 06:28:18,530 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'business process service' absent → supprimé
+2026-04-24 06:28:18,530 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'outsourced spreading' absent → supprimé
+2026-04-24 06:28:18,531 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'professional and hosting services' absent → supprimé
+2026-04-24 06:28:18,531 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'investment-data analytics services and solutions front office operations' absent → supprimé
+2026-04-24 06:28:18,531 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'Linedata Cognitive Investment Data Management Service' absent → supprimé
+2026-04-24 06:28:18,531 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'middle-and-back-office services outsourcing solutions' absent → supprimé
+2026-04-24 06:28:18,531 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'outsourced corporate accounting services investment firms and managers' absent → supprimé
+2026-04-24 06:28:18,531 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'Linedata Expense Management Solution' absent → supprimé
+2026-04-24 06:28:18,531 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'outsourced financial statements preparation and reporting investment managers' absent → supprimé
+2026-04-24 06:28:18,531 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'outsourced fund accounting and nav operations support investment managers' absent → supprimé
+2026-04-24 06:28:18,531 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'Linedata Reconciliation Solution hedge funds private credit private debt and private' absent → supprimé
+2026-04-24 06:28:18,532 [WARNING]   [validate] HALLUCINATION détectée — 'technologies' item 'Java' absent → supprimé
+2026-04-24 06:28:18,532 [INFO]     [extract] company_name=None | services=7 | clients=0
+2026-04-24 06:28:18,532 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-04-24 06:28:18,532 [INFO]   [fallback] company_name depuis URL : LINEDATA
+2026-04-24 06:28:18,533 [INFO]   Extraction OK : company_name=LINEDATA
+2026-04-24 06:28:18,533 [WARNING]   [post-processing] champs vides : ['address']
+2026-04-24 06:28:18,533 [INFO]   ✅ SUCCÈS : https://www.linedata.com
+2026-04-24 06:28:18,534 [INFO] [5/10] https://www.avempace.com
+2026-04-24 06:28:18,534 [INFO]   Pause anti-ban : 3.0s
+2026-04-24 06:28:21,523 [INFO] 
+2026-04-24 06:28:21,524 [INFO] ============================================================
+2026-04-24 06:28:21,524 [INFO] TRAITEMENT : https://www.avempace.com
+2026-04-24 06:28:21,524 [INFO] ============================================================
+2026-04-24 06:28:21,525 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 06:28:21,525 [INFO] Scrapper 1 → https://www.avempace.com
+2026-04-24 06:28:21,644 [INFO]   Crawl4AI : https://www.avempace.com
+2026-04-24 06:28:37,732 [INFO]   Contenu valide (crawl4ai)
+2026-04-24 06:28:37,733 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_avempace_com.md
+2026-04-24 06:28:37,733 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_avempace_com.md  [méthode: crawl4ai]
+2026-04-24 06:28:37,733 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-24 06:28:53,864 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_avempace_com.html
+2026-04-24 06:28:54,055 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-24 06:28:54,099 [INFO]   LLM scorer — 68 liens à classifier (modèle: llama3.1:8b)
+2026-04-24 06:28:54,099 [INFO]   [regex] [contact] (score=1.08) https://avempace.com/ubicacion-y-contacto
+2026-04-24 06:28:54,099 [INFO]   [regex] [contact] (score=1.08) https://avempace.com/contacto
+2026-04-24 06:28:54,100 [INFO]   [regex] [technology] (score=1.08) https://avempace.com/observatorio-de-convivencia
+2026-04-24 06:28:54,100 [INFO]   [regex] [contact] (score=1.08) https://avempace.com/contacta
+2026-04-24 06:28:54,100 [INFO]   [skip] article/news : https://avempace.com/blog
+2026-04-24 06:28:54,100 [INFO]   4 classifiés par regex, 63 envoyés à Ollama
+2026-04-24 06:29:46,527 [INFO]   [llm]   [about] https://avempace.com/proyecto-educativo
+2026-04-24 06:29:46,527 [INFO]   [llm]   [about] https://avempace.com/historia
+2026-04-24 06:29:46,527 [INFO]   [llm]   [about] https://avempace.com/anuarios
+2026-04-24 06:29:46,528 [INFO]   [llm]   [about] https://avempace.com/premios
+2026-04-24 06:29:46,528 [INFO]   [llm]   [team] https://avempace.com/organigrama
+2026-04-24 06:29:46,528 [INFO]   [llm]   [contact] https://avempace.com/horario-del-centro
+2026-04-24 06:29:46,528 [INFO]   [llm]   [services] https://avempace.com/proyectos
+2026-04-24 06:29:46,528 [INFO]   [llm]   [about] https://avempace.com/secretaria
+2026-04-24 06:29:46,528 [INFO]   [llm]   [clients] https://avempace.com/admision
+2026-04-24 06:29:46,528 [INFO]   [llm]   [clients] https://avempace.com/matricula
+2026-04-24 06:29:46,528 [INFO]   [llm]   [clients] https://avempace.com/becas
+2026-04-24 06:29:46,528 [INFO]   [llm]   [services] https://avempace.com/certificados
+2026-04-24 06:29:46,528 [INFO]   [llm]   [technology] https://avempace.com/pruebas-libres-pot
+2026-04-24 06:29:46,528 [INFO]   [llm]   [team] https://avempace.com/justificantes
+2026-04-24 06:29:46,528 [INFO]   [llm]   [clients] https://avempace.com/atencion-a-familias
+2026-04-24 06:29:46,528 [INFO]   [llm]   [clients] https://avempace.com/calendario-de-actividades
+2026-04-24 06:29:46,528 [INFO]   [llm]   [services] https://avempace.com/libros-de-texto
+2026-04-24 06:29:46,528 [INFO]   [llm]   [technology] https://avempace.com/sigad
+2026-04-24 06:29:46,528 [INFO]   [llm]   [technology] https://avempace.com/tok-app
+2026-04-24 06:29:46,528 [INFO]   [llm]   [technology] https://avempace.com/web-de-gestion
+2026-04-24 06:29:46,528 [INFO]   [llm]   [partners] https://avempace.com/bolsa-de-trabajo
+2026-04-24 06:29:46,528 [INFO]   [llm]   [about] https://avempace.com/informaciones-utiles
+2026-04-24 06:29:46,528 [INFO]   [llm]   [services] https://avempace.com/eso
+2026-04-24 06:29:46,528 [INFO]   [llm]   [services] https://avempace.com/bachillerato
+2026-04-24 06:29:46,528 [INFO]   [llm]   [team] https://avempace.com/departamentos/clasicas
+2026-04-24 06:29:46,528 [INFO]   [llm]   [services] https://avempace.com/departamentos/dibujo
+2026-04-24 06:29:46,528 [INFO]   [llm]   [services] https://avempace.com/departamentos/economia
+2026-04-24 06:29:46,528 [INFO]   [llm]   [services] https://avempace.com/departamentos/educacion-fisica
+2026-04-24 06:29:46,528 [INFO]   [llm]   [services] https://avempace.com/departamentos/filosofia
+2026-04-24 06:29:46,528 [INFO]   [llm]   [services] https://avempace.com/departamentos/fisica-y-quimica
+2026-04-24 06:29:46,528 [INFO]   [llm]   [services] https://avempace.com/departamentos/frances
+2026-04-24 06:29:46,528 [INFO]   [llm]   [services] https://avempace.com/departamentos/geografia-e-historia
+2026-04-24 06:29:46,528 [INFO]   [llm]   [services] https://avempace.com/departamentos/ingles
+2026-04-24 06:29:46,528 [INFO]   [llm]   [services] https://avempace.com/departamentos/lengua-castellana-y-literatura
+2026-04-24 06:30:14,680 [INFO]   [llm]   [services] https://avempace.com/departamentos/musica
+2026-04-24 06:30:14,681 [INFO]   [llm]   [technology] https://avempace.com/departamentos/tecnologia
+2026-04-24 06:30:14,681 [INFO]   [llm]   [partners] https://avempace.com/departamentos-listado/religiones
+2026-04-24 06:30:14,681 [INFO]   [llm]   [clients] https://avempace.com/departamentos/servicios-socioculturales-y-a-la-comunidad
+2026-04-24 06:30:14,681 [INFO]   [llm]   [technology] https://avempace.com/innovacion-y-formacion
+2026-04-24 06:30:14,681 [INFO]   [llm]   [services] https://avempace.com/extraescolares
+2026-04-24 06:30:14,681 [INFO]   [llm]   [clients] https://avempace.com/plan-de-convivencia
+2026-04-24 06:30:14,681 [INFO]   [llm]   [about] https://avempace.com/plan-de-igualdad
+2026-04-24 06:30:14,681 [INFO]   [llm]   [team] https://avempace.com/equipo-de-convivencia
+2026-04-24 06:30:14,681 [INFO]   [llm]   [services] https://avempace.com/plan-de-accion-tutorial
+2026-04-24 06:30:14,681 [INFO]   [llm]   [about] https://avempace.com/conocete-mejor
+2026-04-24 06:30:14,681 [INFO]   [llm]   [services] https://avempace.com/tecnicas-de-estudio
+2026-04-24 06:30:14,681 [INFO]   [llm]   [about] https://avempace.com/orientacion-academica-y-profesional
+2026-04-24 06:30:14,681 [INFO]   [llm]   [contact] https://avempace.com/necesitas-hablar
+2026-04-24 06:30:14,681 [INFO]   [llm]   [clients] https://avempace.com/servicios-socioculturales-a-la-comunidad/certificado-de-las-jornadas-de-igualdad
+2026-04-24 06:30:14,681 [INFO]   [llm]   [contact] https://avempace.com/politica-de-privacidad
+2026-04-24 06:30:14,681 [INFO]   9 pages sélectionnées (contact=2, autres=7) : ['contact', 'contact', 'about', 'about', 'team', 'team', 'services', 'services', 'clients']
+2026-04-24 06:30:14,681 [INFO]   9 pages sélectionnées :
+2026-04-24 06:30:14,681 [INFO]     [contact] score=1.08  https://avempace.com/ubicacion-y-contacto
+2026-04-24 06:30:14,681 [INFO]     [about] score=0.92  https://avempace.com/proyecto-educativo
+2026-04-24 06:30:14,681 [INFO]     [team] score=0.92  https://avempace.com/organigrama
+2026-04-24 06:30:14,681 [INFO]     [services] score=0.92  https://avempace.com/proyectos
+2026-04-24 06:30:14,681 [INFO]     [clients] score=0.92  https://avempace.com/admision
+2026-04-24 06:30:14,681 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-04-24 06:30:14,682 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-04-24 06:30:14,682 [INFO]   [contact] https://avempace.com/ubicacion-y-contacto
+2026-04-24 06:30:14,687 [INFO]     Crawl4AI contact (networkidle) : https://avempace.com/ubicacion-y-contacto
+2026-04-24 06:30:26,709 [INFO]     Contenu valide (valid)
+2026-04-24 06:30:26,710 [INFO]     Pause 4.8s
+2026-04-24 06:30:31,539 [INFO]   [about] https://avempace.com/proyecto-educativo
+2026-04-24 06:30:31,546 [INFO]     Crawl4AI : https://avempace.com/proyecto-educativo
+2026-04-24 06:30:58,023 [INFO]     Contenu valide (valid)
+2026-04-24 06:30:58,023 [INFO]     Pause 2.4s
+2026-04-24 06:31:00,460 [INFO]   [team] https://avempace.com/organigrama
+2026-04-24 06:31:00,461 [INFO]     Crawl4AI : https://avempace.com/organigrama
+2026-04-24 06:31:16,660 [INFO]     Contenu valide (valid)
+2026-04-24 06:31:16,661 [INFO]     Pause 4.1s
+2026-04-24 06:31:20,807 [INFO]   [services] https://avempace.com/proyectos
+2026-04-24 06:31:20,809 [INFO]     Crawl4AI : https://avempace.com/proyectos
+2026-04-24 06:31:37,442 [INFO]     Contenu valide (valid)
+2026-04-24 06:31:37,442 [INFO]     Pause 4.5s
+2026-04-24 06:31:41,975 [INFO]   [clients] https://avempace.com/admision
+2026-04-24 06:31:41,976 [INFO]     Crawl4AI : https://avempace.com/admision
+2026-04-24 06:31:57,340 [INFO]     Contenu valide (valid)
+2026-04-24 06:31:57,341 [INFO]     Pause 3.0s
+2026-04-24 06:32:00,343 [INFO]   5/5 pages scrapees
+2026-04-24 06:32:00,343 [INFO]   [debug] secondary_pages keys: ['contact', 'about', 'team', 'services', 'clients']
+2026-04-24 06:32:00,344 [INFO]   [debug] internal_urls keys: ['contact', 'about', 'team', 'services', 'clients']
+2026-04-24 06:32:00,344 [INFO]   OK : 5/5 pages scrapées
+2026-04-24 06:32:00,347 [INFO]   Sauvegardé : www_avempace_com_contact.md
+2026-04-24 06:32:00,352 [INFO]   Sauvegardé : www_avempace_com_about.md
+2026-04-24 06:32:00,354 [INFO]   Sauvegardé : www_avempace_com_team.md
+2026-04-24 06:32:00,357 [INFO]   Sauvegardé : www_avempace_com_services.md
+2026-04-24 06:32:00,359 [INFO]   Sauvegardé : www_avempace_com_clients.md
+2026-04-24 06:32:00,359 [INFO]   Scraping terminé : 6 fichier(s) markdown
+2026-04-24 06:32:00,362 [INFO] EXTRACTION — Phase unique (regex + Ollama + validation)
+2026-04-24 06:32:00,363 [INFO]   [extract] Page [welcome] : www_avempace_com.md
+2026-04-24 06:32:00,537 [INFO]     [regex] email=avempace@avempace.com | phone=None
+2026-04-24 06:32:00,537 [INFO]     [Ollama] appel sur 57206 chars...
+2026-04-24 06:32:39,119 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:32:39,119 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:32:39,123 [INFO]     [extract] company_name=None | services=17 | clients=0
+2026-04-24 06:32:39,123 [INFO]   [extract] Page [contact] : www_avempace_com_contact.md
+2026-04-24 06:32:39,273 [INFO]     [regex] email=secretaria@avempace.com | phone=None
+2026-04-24 06:32:39,273 [INFO]     [Ollama] appel sur 52327 chars...
+2026-04-24 06:33:18,759 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:33:18,759 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:33:18,762 [INFO]     [extract] company_name=None | services=17 | clients=0
+2026-04-24 06:33:18,762 [INFO]   [extract] Page [about] : www_avempace_com_about.md
+2026-04-24 06:33:18,980 [INFO]     [regex] email=avempace@avempace.com | phone=None
+2026-04-24 06:33:18,980 [INFO]     [Ollama] appel sur 81646 chars...
+2026-04-24 06:33:42,820 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:33:42,820 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:33:42,822 [INFO]     [extract] company_name=None | services=7 | clients=0
+2026-04-24 06:33:42,822 [INFO]   [extract] Page [team] : www_avempace_com_team.md
+2026-04-24 06:33:42,964 [INFO]     [regex] email=avempace@avempace.com | phone=None
+2026-04-24 06:33:42,964 [INFO]     [Ollama] appel sur 52449 chars...
+2026-04-24 06:34:07,440 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:34:07,440 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:34:07,441 [INFO]     [extract] company_name=None | services=7 | clients=0
+2026-04-24 06:34:07,442 [INFO]   [extract] Page [services] : www_avempace_com_services.md
+2026-04-24 06:34:07,588 [INFO]     [regex] email=avempace@avempace.com | phone=None
+2026-04-24 06:34:07,588 [INFO]     [Ollama] appel sur 53260 chars...
+2026-04-24 06:34:32,449 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:34:32,450 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:34:32,453 [INFO]     [extract] company_name=None | services=7 | clients=0
+2026-04-24 06:34:32,453 [INFO]   [extract] Page [clients] : www_avempace_com_clients.md
+2026-04-24 06:34:32,694 [INFO]     [regex] email=avempace@avempace.com | phone=None
+2026-04-24 06:34:32,694 [INFO]     [Ollama] appel sur 50662 chars...
+2026-04-24 06:35:12,044 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:35:12,044 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:35:12,047 [INFO]     [extract] company_name=None | services=17 | clients=0
+2026-04-24 06:35:12,047 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-04-24 06:35:12,047 [INFO]   [fallback] company_name depuis URL : AVEMPACE
+2026-04-24 06:35:12,070 [INFO]   Extraction OK : company_name=AVEMPACE
+2026-04-24 06:35:12,070 [WARNING]   [post-processing] champs vides : ['phone', 'address', 'technologies']
+2026-04-24 06:35:12,070 [INFO]   ✅ SUCCÈS : https://www.avempace.com
+2026-04-24 06:35:12,071 [INFO] [6/10] https://b2m-it.com
+2026-04-24 06:35:12,071 [INFO]   Pause anti-ban : 4.8s
+2026-04-24 06:35:16,893 [INFO] 
+2026-04-24 06:35:16,894 [INFO] ============================================================
+2026-04-24 06:35:16,894 [INFO] TRAITEMENT : https://b2m-it.com
+2026-04-24 06:35:16,894 [INFO] ============================================================
+2026-04-24 06:35:16,896 [INFO]   [url] normalisé → https://www.b2m-it.com
+2026-04-24 06:35:16,896 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 06:35:16,896 [INFO] Scrapper 1 → https://www.b2m-it.com
+2026-04-24 06:35:16,967 [INFO]   Crawl4AI : https://www.b2m-it.com
+2026-04-24 06:35:32,460 [INFO]   Contenu valide (crawl4ai)
+2026-04-24 06:35:32,461 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_b2m-it_com.md
+2026-04-24 06:35:32,461 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_b2m-it_com.md  [méthode: crawl4ai]
+2026-04-24 06:35:32,461 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-24 06:35:47,811 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_b2m-it_com.html
+2026-04-24 06:35:48,044 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-24 06:35:48,077 [INFO]   LLM scorer — 30 liens à classifier (modèle: llama3.1:8b)
+2026-04-24 06:35:48,077 [INFO]   [regex] [contact] (score=1.08) https://b2m-it.com/contactez-nous
+2026-04-24 06:35:48,077 [INFO]   [regex] [services] (score=1.05) https://b2m-it.com
+2026-04-24 06:35:48,077 [INFO]   [regex] [team] (score=1.08) https://b2m-it.com/dms-dealer-management-system
+2026-04-24 06:35:48,078 [INFO]   [regex] [services] (score=1.08) https://b2m-it.com/solution-mobile
+2026-04-24 06:35:48,078 [INFO]   [regex] [technology] (score=1.08) https://b2m-it.com/infrastructure-et-securite
+2026-04-24 06:35:48,078 [INFO]   [regex] [services] (score=1.08) https://b2m-it.com/microsoft
+2026-04-24 06:35:48,079 [INFO]   [regex] [technology] (score=1.08) https://b2m-it.com/infrastructure
+2026-04-24 06:35:48,079 [INFO]   [regex] [technology] (score=1.08) https://b2m-it.com/securite-2
+2026-04-24 06:35:48,079 [INFO]   [regex] [services] (score=1.08) https://b2m-it.com/developpement-logiciel-et-outsourcing
+2026-04-24 06:35:48,079 [INFO]   [regex] [services] (score=1.08) https://b2m-it.com/solution-secteur-agriculture
+2026-04-24 06:35:48,079 [INFO]   [regex] [services] (score=1.08) https://b2m-it.com/solution-secteur-automotive
+2026-04-24 06:35:48,079 [INFO]   [regex] [services] (score=1.08) https://b2m-it.com/solution-industrie-secteur-industriel
+2026-04-24 06:35:48,079 [INFO]   [regex] [services] (score=1.08) https://b2m-it.com/solution-secteur-distribution
+2026-04-24 06:35:48,079 [INFO]   [regex] [services] (score=1.08) https://b2m-it.com/solution-secteur-btp-batiments-travaux-publics
+2026-04-24 06:35:48,079 [INFO]   [regex] [clients] (score=1.08) https://b2m-it.com/references
+2026-04-24 06:35:48,079 [INFO]   [regex] [team] (score=1.08) https://b2m-it.com/carrieres
+2026-04-24 06:35:48,080 [INFO]   [regex] [about] (score=1.08) https://b2m-it.com/presentation
+2026-04-24 06:35:48,080 [INFO]   [regex] [contact] (score=1.08) https://b2m-it.com/nouvelle-agence-b2m-a-nabeul
+2026-04-24 06:35:48,080 [INFO]   18 classifiés par regex, 12 envoyés à Ollama
+2026-04-24 06:36:03,259 [INFO]   [llm]   [services] https://b2m-it.com/ms-dynamics-365-business-central
+2026-04-24 06:36:03,259 [INFO]   [llm]   [services] https://b2m-it.com/sales-mobile
+2026-04-24 06:36:03,259 [INFO]   [llm]   [services] https://b2m-it.com/wms
+2026-04-24 06:36:03,259 [INFO]   [llm]   [services] https://b2m-it.com/business-analytics-2
+2026-04-24 06:36:03,259 [INFO]   [llm]   [technology] https://b2m-it.com/modern-workplace
+2026-04-24 06:36:03,259 [INFO]   [llm]   [about] https://b2m-it.com/notre-actualite
+2026-04-24 06:36:03,259 [INFO]   [llm]   [about] https://b2m-it.com/b2m-group
+2026-04-24 06:36:03,259 [INFO]   [llm]   [partners] https://b2m-it.com/nouveau-partenariat-avec-itbs
+2026-04-24 06:36:03,260 [INFO]   [llm]   [clients] https://b2m-it.com/2017/01
+2026-04-24 06:36:03,260 [INFO]   9 pages sélectionnées (contact=2, autres=7) : ['contact', 'contact', 'about', 'about', 'team', 'team', 'services', 'services', 'clients']
+2026-04-24 06:36:03,260 [INFO]   9 pages sélectionnées :
+2026-04-24 06:36:03,260 [INFO]     [contact] score=1.08  https://b2m-it.com/contactez-nous
+2026-04-24 06:36:03,260 [INFO]     [about] score=1.08  https://b2m-it.com/presentation
+2026-04-24 06:36:03,260 [INFO]     [team] score=1.08  https://b2m-it.com/dms-dealer-management-system
+2026-04-24 06:36:03,260 [INFO]     [services] score=1.08  https://b2m-it.com/solution-mobile
+2026-04-24 06:36:03,260 [INFO]     [clients] score=1.08  https://b2m-it.com/references
+2026-04-24 06:36:03,260 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-04-24 06:36:03,260 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-04-24 06:36:03,260 [INFO]   [contact] https://b2m-it.com/contactez-nous
+2026-04-24 06:36:03,273 [INFO]     Crawl4AI contact (networkidle) : https://b2m-it.com/contactez-nous
+2026-04-24 06:36:11,541 [INFO]     Contenu valide (valid)
+2026-04-24 06:36:11,541 [INFO]     Pause 2.9s
+2026-04-24 06:36:14,420 [INFO]   [about] https://b2m-it.com/presentation
+2026-04-24 06:36:14,428 [INFO]     Crawl4AI : https://b2m-it.com/presentation
+2026-04-24 06:36:28,187 [INFO]     Contenu valide (valid)
+2026-04-24 06:36:28,188 [INFO]     Pause 4.9s
+2026-04-24 06:36:33,138 [INFO]   [team] https://b2m-it.com/dms-dealer-management-system
+2026-04-24 06:36:33,144 [INFO]     Crawl4AI : https://b2m-it.com/dms-dealer-management-system
+2026-04-24 06:36:48,555 [INFO]     Contenu valide (valid)
+2026-04-24 06:36:48,556 [INFO]     Pause 3.6s
+2026-04-24 06:36:52,194 [INFO]   [services] https://b2m-it.com/solution-mobile
+2026-04-24 06:36:52,203 [INFO]     Crawl4AI : https://b2m-it.com/solution-mobile
+2026-04-24 06:37:07,074 [INFO]     Contenu valide (valid)
+2026-04-24 06:37:07,075 [INFO]     Pause 2.6s
+2026-04-24 06:37:09,656 [INFO]   [clients] https://b2m-it.com/references
+2026-04-24 06:37:09,666 [INFO]     Crawl4AI : https://b2m-it.com/references
+2026-04-24 06:37:32,931 [INFO]     Contenu valide (valid)
+2026-04-24 06:37:32,931 [INFO]     Pause 3.8s
+2026-04-24 06:37:36,728 [INFO]   5/5 pages scrapees
+2026-04-24 06:37:36,728 [INFO]   [debug] secondary_pages keys: ['contact', 'about', 'team', 'services', 'clients']
+2026-04-24 06:37:36,728 [INFO]   [debug] internal_urls keys: ['contact', 'about', 'team', 'services', 'clients']
+2026-04-24 06:37:36,728 [INFO]   OK : 5/5 pages scrapées
+2026-04-24 06:37:36,730 [INFO]   Sauvegardé : www_b2m-it_com_contact.md
+2026-04-24 06:37:36,731 [INFO]   Sauvegardé : www_b2m-it_com_about.md
+2026-04-24 06:37:36,736 [INFO]   Sauvegardé : www_b2m-it_com_team.md
+2026-04-24 06:37:36,740 [INFO]   Sauvegardé : www_b2m-it_com_services.md
+2026-04-24 06:37:36,743 [INFO]   Sauvegardé : www_b2m-it_com_clients.md
+2026-04-24 06:37:36,743 [INFO]   Scraping terminé : 6 fichier(s) markdown
+2026-04-24 06:37:36,744 [INFO] EXTRACTION — Phase unique (regex + Ollama + validation)
+2026-04-24 06:37:36,744 [INFO]   [extract] Page [welcome] : www_b2m-it_com.md
+2026-04-24 06:37:36,750 [INFO]     [regex] email=info@b2m-it.com | phone=None
+2026-04-24 06:37:36,750 [INFO]     [Ollama] appel sur 7255 chars...
+2026-04-24 06:38:01,947 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:38:01,947 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:38:01,948 [WARNING]   [validate] HALLUCINATION détectée — 'technologies' item 'Microsoft Dynamics 365 Business Central' absent → supprimé
+2026-04-24 06:38:01,948 [WARNING]   [validate] HALLUCINATION détectée — champ 'country' : 'Tunisia' absent du markdown → null
+2026-04-24 06:38:01,948 [INFO]     [extract] company_name=None | services=9 | clients=0
+2026-04-24 06:38:01,948 [INFO]   [extract] Page [contact] : www_b2m-it_com_contact.md
+2026-04-24 06:38:01,972 [INFO]     [regex] email=info@b2m-it.com | phone=+225 0767056038
+2026-04-24 06:38:01,973 [INFO]     [Ollama] appel sur 10471 chars...
+2026-04-24 06:38:33,591 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:38:33,591 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:38:33,592 [INFO]     [extract] company_name=None | services=10 | clients=0
+2026-04-24 06:38:33,593 [INFO]   [extract] Page [about] : www_b2m-it_com_about.md
+2026-04-24 06:38:33,619 [INFO]     [regex] email=info@b2m-it.com | phone=None
+2026-04-24 06:38:33,619 [INFO]     [Ollama] appel sur 7735 chars...
+2026-04-24 06:39:00,506 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:39:00,507 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:39:00,507 [WARNING]   [validate] HALLUCINATION détectée — champ 'country' : 'Tunisia' absent du markdown → null
+2026-04-24 06:39:00,507 [INFO]     [extract] company_name=None | services=9 | clients=0
+2026-04-24 06:39:00,507 [INFO]   [extract] Page [team] : www_b2m-it_com_team.md
+2026-04-24 06:39:00,532 [INFO]     [regex] email=info@b2m-it.com | phone=None
+2026-04-24 06:39:00,532 [INFO]     [Ollama] appel sur 7376 chars...
+2026-04-24 06:39:28,043 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:39:28,044 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:39:28,044 [WARNING]   [validate] HALLUCINATION détectée — 'technologies' item 'Microsoft Dynamics 365 Business Central' absent → supprimé
+2026-04-24 06:39:28,044 [WARNING]   [validate] HALLUCINATION détectée — champ 'country' : 'Tunisia' absent du markdown → null
+2026-04-24 06:39:28,044 [INFO]     [extract] company_name=None | services=7 | clients=0
+2026-04-24 06:39:28,044 [INFO]   [extract] Page [services] : www_b2m-it_com_services.md
+2026-04-24 06:39:28,068 [INFO]     [regex] email=info@b2m-it.com | phone=None
+2026-04-24 06:39:28,069 [INFO]     [Ollama] appel sur 5286 chars...
+2026-04-24 06:40:00,301 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:40:00,301 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:40:00,302 [WARNING]   [validate] HALLUCINATION détectée — champ 'country' : 'Tunisia' absent du markdown → null
+2026-04-24 06:40:00,302 [INFO]     [extract] company_name=None | services=13 | clients=0
+2026-04-24 06:40:00,302 [INFO]   [extract] Page [clients] : www_b2m-it_com_clients.md
+2026-04-24 06:40:00,329 [INFO]     [regex] email=info@b2m-it.com | phone=None
+2026-04-24 06:40:00,330 [INFO]     [Ollama] appel sur 4998 chars...
+2026-04-24 06:40:32,322 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:40:32,322 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:40:32,322 [WARNING]   [validate] HALLUCINATION détectée — champ 'country' : 'Tunisia' absent du markdown → null
+2026-04-24 06:40:32,323 [INFO]     [extract] company_name=None | services=15 | clients=4
+2026-04-24 06:40:32,323 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-04-24 06:40:32,323 [INFO]   [fallback] company_name depuis URL : B2M-IT
+2026-04-24 06:40:32,324 [INFO]   Extraction OK : company_name=B2M-IT
+2026-04-24 06:40:32,324 [WARNING]   [post-processing] champs vides : ['address']
+2026-04-24 06:40:32,324 [INFO]   ✅ SUCCÈS : https://b2m-it.com
+2026-04-24 06:40:32,324 [INFO] [7/10] https://www.cellnext.net
+2026-04-24 06:40:32,324 [INFO]   Pause anti-ban : 4.7s
+2026-04-24 06:40:37,006 [INFO] 
+2026-04-24 06:40:37,006 [INFO] ============================================================
+2026-04-24 06:40:37,006 [INFO] TRAITEMENT : https://www.cellnext.net
+2026-04-24 06:40:37,006 [INFO] ============================================================
+2026-04-24 06:40:37,006 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 06:40:37,007 [INFO] Scrapper 1 → https://www.cellnext.net
+2026-04-24 06:40:37,055 [WARNING]   Domaine inexistant : https://www.cellnext.net
+2026-04-24 06:40:37,055 [ERROR]   ÉCHEC scraping : Scraper1 échec total sur https://www.cellnext.net
+2026-04-24 06:40:37,067 [ERROR] Traceback (most recent call last):
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 788, in process_company
+    md_paths, metadata = await scrape_all(url, logger)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 482, in scrape_all
+    raise RuntimeError(f"Scraper1 échec total sur {url}")
+RuntimeError: Scraper1 échec total sur https://www.cellnext.net
+
+2026-04-24 06:40:37,067 [ERROR]   ❌ ÉCHEC : https://www.cellnext.net
+2026-04-24 06:40:37,068 [INFO] [8/10] https://www.esprit-ingenierie.com
+2026-04-24 06:40:37,068 [INFO]   Pause anti-ban : 3.5s
+2026-04-24 06:40:40,597 [INFO] 
+2026-04-24 06:40:40,600 [INFO] ============================================================
+2026-04-24 06:40:40,600 [INFO] TRAITEMENT : https://www.esprit-ingenierie.com
+2026-04-24 06:40:40,601 [INFO] ============================================================
+2026-04-24 06:40:40,601 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 06:40:40,601 [INFO] Scrapper 1 → https://www.esprit-ingenierie.com
+2026-04-24 06:40:40,644 [WARNING]   Domaine inexistant : https://www.esprit-ingenierie.com
+2026-04-24 06:40:40,644 [ERROR]   ÉCHEC scraping : Scraper1 échec total sur https://www.esprit-ingenierie.com
+2026-04-24 06:40:40,645 [ERROR] Traceback (most recent call last):
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 788, in process_company
+    md_paths, metadata = await scrape_all(url, logger)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 482, in scrape_all
+    raise RuntimeError(f"Scraper1 échec total sur {url}")
+RuntimeError: Scraper1 échec total sur https://www.esprit-ingenierie.com
+
+2026-04-24 06:40:40,646 [ERROR]   ❌ ÉCHEC : https://www.esprit-ingenierie.com
+2026-04-24 06:40:40,647 [INFO] [9/10] https://www.keyrus.com
+2026-04-24 06:40:40,648 [INFO]   Pause anti-ban : 3.8s
+2026-04-24 06:40:44,443 [INFO] 
+2026-04-24 06:40:44,443 [INFO] ============================================================
+2026-04-24 06:40:44,443 [INFO] TRAITEMENT : https://www.keyrus.com
+2026-04-24 06:40:44,443 [INFO] ============================================================
+2026-04-24 06:40:44,443 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 06:40:44,443 [INFO] Scrapper 1 → https://www.keyrus.com
+2026-04-24 06:40:44,585 [INFO]   Crawl4AI : https://www.keyrus.com
+2026-04-24 06:40:56,782 [INFO]   Contenu valide (crawl4ai)
+2026-04-24 06:40:56,783 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_keyrus_com.md
+2026-04-24 06:40:56,783 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_keyrus_com.md  [méthode: crawl4ai]
+2026-04-24 06:40:56,783 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-24 06:41:08,280 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_keyrus_com.html
+2026-04-24 06:41:08,492 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-24 06:41:08,516 [INFO]   LLM scorer — 18 liens à classifier (modèle: llama3.1:8b)
+2026-04-24 06:41:08,516 [INFO]   [regex] [services] (score=1.00) https://keyrus.com/mea/en/services
+2026-04-24 06:41:08,517 [INFO]   [regex] [partners] (score=1.00) https://keyrus.com/mea/en/partners
+2026-04-24 06:41:08,517 [INFO]   [regex] [about] (score=1.00) https://keyrus.com/mea/en/about-us
+2026-04-24 06:41:08,517 [INFO]   [regex] [about] (score=1.00) https://keyrus.com/mea/en/about-us/company-purpose
+2026-04-24 06:41:08,517 [INFO]   [regex] [about] (score=1.00) https://keyrus.com/mea/en/about-us/innovation-and-technologies
+2026-04-24 06:41:08,517 [INFO]   [regex] [about] (score=1.00) https://keyrus.com/mea/en/about-us/committed-keyrus
+2026-04-24 06:41:08,517 [INFO]   [regex] [about] (score=1.00) https://keyrus.com/mea/en/about-us/regulatory-compliance
+2026-04-24 06:41:08,517 [INFO]   [regex] [about] (score=1.00) https://keyrus.com/mea/en/about-us/investors
+2026-04-24 06:41:08,517 [INFO]   [regex] [about] (score=1.00) https://keyrus.com/mea/en/about-us/management
+2026-04-24 06:41:08,517 [INFO]   [regex] [about] (score=1.00) https://keyrus.com/mea/en/about-us/brands
+2026-04-24 06:41:08,517 [INFO]   [regex] [about] (score=1.00) https://keyrus.com/mea/en/about-us/locations
+2026-04-24 06:41:08,517 [INFO]   [regex] [contact] (score=1.00) https://keyrus.com/mea/en/contact-us
+2026-04-24 06:41:08,517 [INFO]   [regex] [clients] (score=1.00) https://keyrus.com/mea/en/playbook/predict-customer-churn
+2026-04-24 06:41:08,517 [INFO]   [regex] [about] (score=1.00) https://keyrus.com/mea/en/about-us/recherche-developpement
+2026-04-24 06:41:08,517 [INFO]   [regex] [about] (score=1.00) https://keyrus.com/mea/en/about-us/data-protection
+2026-04-24 06:41:08,517 [INFO]   15 classifiés par regex, 3 envoyés à Ollama
+2026-04-24 06:41:15,053 [INFO]   [llm]   [services] https://keyrus.com/mea/en/playbook
+2026-04-24 06:41:15,053 [INFO]   [llm]   [clients] https://keyrus.com/mea/en/insights
+2026-04-24 06:41:15,054 [INFO]   8 pages sélectionnées (contact=1, autres=7) : ['contact', 'about', 'about', 'services', 'services', 'clients', 'clients', 'partners']
+2026-04-24 06:41:15,054 [INFO]   8 pages sélectionnées :
+2026-04-24 06:41:15,054 [INFO]     [contact] score=1.0  https://keyrus.com/mea/en/contact-us
+2026-04-24 06:41:15,054 [INFO]     [about] score=1.0  https://keyrus.com/mea/en/about-us
+2026-04-24 06:41:15,054 [INFO]     [services] score=1.0  https://keyrus.com/mea/en/services
+2026-04-24 06:41:15,054 [INFO]     [clients] score=1.0  https://keyrus.com/mea/en/playbook/predict-customer-churn
+2026-04-24 06:41:15,054 [INFO]     [partners] score=1.0  https://keyrus.com/mea/en/partners
+2026-04-24 06:41:15,054 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-04-24 06:41:15,054 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-04-24 06:41:15,054 [INFO]   [contact] https://keyrus.com/mea/en/contact-us
+2026-04-24 06:41:15,058 [INFO]     Crawl4AI contact (networkidle) : https://keyrus.com/mea/en/contact-us
+2026-04-24 06:41:26,277 [INFO]     Contenu valide (valid)
+2026-04-24 06:41:26,277 [INFO]     Pause 3.5s
+2026-04-24 06:41:29,739 [INFO]   [about] https://keyrus.com/mea/en/about-us
+2026-04-24 06:41:29,748 [INFO]     Crawl4AI : https://keyrus.com/mea/en/about-us
+2026-04-24 06:41:41,825 [INFO]     Contenu valide (valid)
+2026-04-24 06:41:41,825 [INFO]     Pause 4.5s
+2026-04-24 06:41:46,338 [INFO]   [services] https://keyrus.com/mea/en/services
+2026-04-24 06:41:46,340 [INFO]     Crawl4AI : https://keyrus.com/mea/en/services
+2026-04-24 06:41:58,623 [INFO]     Contenu valide (valid)
+2026-04-24 06:41:58,623 [INFO]     Pause 4.6s
+2026-04-24 06:42:03,220 [INFO]   [clients] https://keyrus.com/mea/en/playbook/predict-customer-churn
+2026-04-24 06:42:03,221 [INFO]     Crawl4AI : https://keyrus.com/mea/en/playbook/predict-customer-churn
+2026-04-24 06:42:15,237 [INFO]     Contenu valide (valid)
+2026-04-24 06:42:15,237 [INFO]     Pause 3.2s
+2026-04-24 06:42:18,475 [INFO]   [partners] https://keyrus.com/mea/en/partners
+2026-04-24 06:42:18,484 [INFO]     Crawl4AI : https://keyrus.com/mea/en/partners
+2026-04-24 06:42:30,514 [INFO]     Contenu valide (valid)
+2026-04-24 06:42:30,514 [INFO]     Pause 4.3s
+2026-04-24 06:42:34,808 [INFO]   5/5 pages scrapees
+2026-04-24 06:42:34,808 [INFO]   [debug] secondary_pages keys: ['contact', 'about', 'services', 'clients', 'partners']
+2026-04-24 06:42:34,808 [INFO]   [debug] internal_urls keys: ['contact', 'about', 'services', 'clients', 'partners']
+2026-04-24 06:42:34,808 [INFO]   OK : 5/5 pages scrapées
+2026-04-24 06:42:34,809 [INFO]   Sauvegardé : www_keyrus_com_contact.md
+2026-04-24 06:42:34,809 [INFO]   Sauvegardé : www_keyrus_com_about.md
+2026-04-24 06:42:34,810 [INFO]   Sauvegardé : www_keyrus_com_services.md
+2026-04-24 06:42:34,811 [INFO]   Sauvegardé : www_keyrus_com_clients.md
+2026-04-24 06:42:34,812 [INFO]   Sauvegardé : www_keyrus_com_partners.md
+2026-04-24 06:42:34,812 [INFO]   Scraping terminé : 6 fichier(s) markdown
+2026-04-24 06:42:34,812 [INFO] EXTRACTION — Phase unique (regex + Ollama + validation)
+2026-04-24 06:42:34,813 [INFO]   [extract] Page [welcome] : www_keyrus_com.md
+2026-04-24 06:42:34,897 [INFO]     [regex] email=None | phone=+212 5 22 987234
+2026-04-24 06:42:34,897 [INFO]     [Ollama] appel sur 22293 chars...
+2026-04-24 06:42:56,482 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:42:56,482 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:42:56,483 [INFO]     [extract] company_name=None | services=5 | clients=0
+2026-04-24 06:42:56,483 [INFO]   [extract] Page [contact] : www_keyrus_com_contact.md
+2026-04-24 06:42:56,509 [INFO]     [regex] email=None | phone=+212 5 22 987234
+2026-04-24 06:42:56,509 [INFO]     [Ollama] appel sur 5320 chars...
+2026-04-24 06:43:13,979 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:43:13,979 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:43:13,980 [WARNING]   [validate] HALLUCINATION détectée — champ 'country' : 'Tunisia' absent du markdown → null
+2026-04-24 06:43:13,980 [INFO]     [extract] company_name=None | services=5 | clients=0
+2026-04-24 06:43:13,980 [INFO]   [extract] Page [about] : www_keyrus_com_about.md
+2026-04-24 06:43:14,017 [INFO]     [regex] email=None | phone=+212 5 22 987234
+2026-04-24 06:43:14,017 [INFO]     [Ollama] appel sur 5689 chars...
+2026-04-24 06:43:32,961 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:43:32,961 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:43:32,961 [INFO]     [extract] company_name=None | services=5 | clients=0
+2026-04-24 06:43:32,962 [INFO]   [extract] Page [services] : www_keyrus_com_services.md
+2026-04-24 06:43:33,011 [INFO]     [regex] email=None | phone=+212 5 22 987234
+2026-04-24 06:43:33,011 [INFO]     [Ollama] appel sur 12145 chars...
+2026-04-24 06:43:53,512 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:43:53,512 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:43:53,513 [INFO]     [extract] company_name=None | services=5 | clients=0
+2026-04-24 06:43:53,513 [INFO]   [extract] Page [clients] : www_keyrus_com_clients.md
+2026-04-24 06:43:53,553 [INFO]     [regex] email=None | phone=+212 5 22 987234
+2026-04-24 06:43:53,553 [INFO]     [Ollama] appel sur 9865 chars...
+2026-04-24 06:44:13,773 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:44:13,774 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:44:13,774 [INFO]     [extract] company_name=None | services=5 | clients=0
+2026-04-24 06:44:13,774 [INFO]   [extract] Page [partners] : www_keyrus_com_partners.md
+2026-04-24 06:44:13,812 [INFO]     [regex] email=None | phone=+212 5 22 987234
+2026-04-24 06:44:13,812 [INFO]     [Ollama] appel sur 4047 chars...
+2026-04-24 06:44:46,140 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:44:46,141 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:44:46,142 [INFO]     [extract] company_name=None | services=5 | clients=0
+2026-04-24 06:44:46,142 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-04-24 06:44:46,142 [INFO]   [fallback] company_name depuis URL : KEYRUS
+2026-04-24 06:44:46,230 [INFO]   [country] détecté via TLD/texte → Tunisie
+2026-04-24 06:44:46,231 [INFO]   Extraction OK : company_name=KEYRUS
+2026-04-24 06:44:46,232 [WARNING]   [post-processing] champs vides : ['email']
+2026-04-24 06:44:46,232 [INFO]   ✅ SUCCÈS : https://www.keyrus.com
+2026-04-24 06:44:46,232 [INFO] [10/10] https://talan.com
+2026-04-24 06:44:46,232 [INFO]   Pause anti-ban : 3.5s
+2026-04-24 06:44:49,698 [INFO] 
+2026-04-24 06:44:49,698 [INFO] ============================================================
+2026-04-24 06:44:49,698 [INFO] TRAITEMENT : https://talan.com
+2026-04-24 06:44:49,698 [INFO] ============================================================
+2026-04-24 06:44:49,698 [INFO]   [url] normalisé → https://www.talan.com
+2026-04-24 06:44:49,699 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 06:44:49,699 [INFO] Scrapper 1 → https://www.talan.com
+2026-04-24 06:44:49,799 [INFO]   Crawl4AI : https://www.talan.com
+2026-04-24 06:45:16,768 [INFO]   Contenu valide (crawl4ai)
+2026-04-24 06:45:16,769 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_talan_com.md
+2026-04-24 06:45:16,769 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_talan_com.md  [méthode: crawl4ai]
+2026-04-24 06:45:16,769 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-24 06:45:28,183 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_talan_com.html
+2026-04-24 06:45:28,349 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-24 06:45:28,372 [INFO]   LLM scorer — 85 liens à classifier (modèle: llama3.1:8b)
+2026-04-24 06:45:28,372 [INFO]   [regex] [contact] (score=1.00) https://www.talan.com/global/fr/contactez-nous-groupe
+2026-04-24 06:45:28,372 [INFO]   [regex] [about] (score=1.00) https://www.talan.com/global/fr/expertises/conseil/transformation-de-la-gouvernance-et-de-la-prise-de-decision
+2026-04-24 06:45:28,372 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/conseil/integrer-la-technologie-dans-votre-strategie
+2026-04-24 06:45:28,372 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/conseil/reinventez-votre-business-model
+2026-04-24 06:45:28,373 [INFO]   [regex] [about] (score=1.00) https://www.talan.com/global/fr/expertises/conseil/renforcez-la-resilience-et-lexcellence-operationnelle-de-votre-entreprise
+2026-04-24 06:45:28,373 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/conseil/excellence-et-innovation-dans-la-transformation-supply-chain-logistique
+2026-04-24 06:45:28,373 [INFO]   [regex] [about] (score=1.00) https://www.talan.com/global/fr/expertises/conseil/boostez-lexperience-collaborateur-dans-votre-entreprise
+2026-04-24 06:45:28,373 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/conseil/reinventer-lexperience-client-avec-talan
+2026-04-24 06:45:28,373 [INFO]   [regex] [about] (score=1.00) https://www.talan.com/global/fr/expertises/conseil/engagez-pleinement-votre-entreprise-dans-la-transition-bas-carbone-avec-talan
+2026-04-24 06:45:28,373 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/conseil/sadapter-aux-reglementations-et-aux-contraintes-geopolitiques
+2026-04-24 06:45:28,373 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/conseil/faconner-votre-transformation
+2026-04-24 06:45:28,373 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/data-et-ia/data-x-ia
+2026-04-24 06:45:28,373 [INFO]   [regex] [about] (score=1.00) https://www.talan.com/global/fr/expertises/data-et-ia/gouvernance-et-management-de-la-data
+2026-04-24 06:45:28,373 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/data-et-ia/strategie-data-et-architecture-associee
+2026-04-24 06:45:28,373 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/data-et-ia/democratisation-des-donnees-chez-talan
+2026-04-24 06:45:28,373 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/data-et-ia/go-green-data
+2026-04-24 06:45:28,373 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/data-et-ia/capter-la-richesse-de-vos-donnees
+2026-04-24 06:45:28,373 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/technologies/maximiser-votre-potentiel-avec-lia-generative
+2026-04-24 06:45:28,373 [INFO]   [regex] [about] (score=1.00) https://www.talan.com/global/fr/expertises/technologies/intelligent-automation-rpa-booster-lefficacite-de-votre-entreprise-avec-talan
+2026-04-24 06:45:28,373 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/technologies/cybersecurite
+2026-04-24 06:45:28,373 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/technologies/construire-votre-ecosysteme-cloud
+2026-04-24 06:45:28,373 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/technologies/accompagnement-la-strategie-et-mise-en-place-de-plateforme-crm
+2026-04-24 06:45:28,374 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/technologies/maximisez-votre-potentiel-avec-des-plateformes-sur-mesure
+2026-04-24 06:45:28,374 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/technologies/microsoft-x-talan
+2026-04-24 06:45:28,374 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/technologies/sap
+2026-04-24 06:45:28,374 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/technologies/oracle-x-talan
+2026-04-24 06:45:28,374 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/technologies/salesforce
+2026-04-24 06:45:28,374 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/technologies/activer-la-puissance-de-la-technologie
+2026-04-24 06:45:28,374 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/cultiver-la-positive-innovation/cultivez-la-positive-innovation-et-transformez-vos-defis-en-opportunites
+2026-04-24 06:45:28,374 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/la-methode-talan/un-continuum-de-services-au-coeur-de-votre-transformation
+2026-04-24 06:45:28,374 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/la-methode-talan/la-methode-talan-eclairer-les-decisions
+2026-04-24 06:45:28,374 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/la-methode-talan/la-methode-talan-mettre-la-data-au-service-du-changement
+2026-04-24 06:45:28,374 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/la-methode-talan/la-methode-talan-la-recherche-comme-levier-de-linnovation
+2026-04-24 06:45:28,374 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/expertises/la-methode-talan/la-methode-talan-mobiliser-des-experts-ingenieux-et-engages
+2026-04-24 06:45:28,374 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/crypto-et-blockchain-tendances-2026-dans-les-services-financiers
+2026-04-24 06:45:28,374 [INFO]   [regex] [about] (score=1.00) https://www.talan.com/global/fr/moderniser-les-systemes-dentreprise-du-cloud-aux-erp-nouvelle-generation
+2026-04-24 06:45:28,374 [INFO]   [regex] [about] (score=1.00) https://www.talan.com/global/fr/gouvernance-de-lia-transformer-la-conformite-en-levier-dinnovation
+2026-04-24 06:45:28,374 [INFO]   [regex] [about] (score=1.00) https://www.talan.com/global/fr/ai-adoption-program-enterprise
+2026-04-24 06:45:28,375 [INFO]   [regex] [technology] (score=1.00) https://www.talan.com/global/fr/smart-anonymization-accelerates-devops
+2026-04-24 06:45:28,375 [INFO]   [regex] [clients] (score=1.00) https://www.talan.com/global/fr/tous-nos-cas-clients
+2026-04-24 06:45:28,375 [INFO]   [regex] [about] (score=1.00) https://www.talan.com/global/fr/ia-agentique-multi-agents-ia-lintelligence-collaborative-qui-transforme-lentreprise
+2026-04-24 06:45:28,375 [INFO]   [regex] [about] (score=1.00) https://www.talan.com/global/fr/ia-agentique-les-agents-ia-lintelligence-artificielle-qui-revolutionne-la-performance-des-entreprises
+2026-04-24 06:45:28,375 [INFO]   [regex] [technology] (score=1.00) https://www.talan.com/global/fr/la-securite-en-phase-projet
+2026-04-24 06:45:28,375 [INFO]   [regex] [about] (score=1.00) https://www.talan.com/global/fr/qui-sommes-nous/notre-vision/propos-de-talan
+2026-04-24 06:45:28,375 [INFO]   [regex] [about] (score=1.00) https://www.talan.com/global/fr/qui-sommes-nous/notre-vision/engagement-rse
+2026-04-24 06:45:28,375 [INFO]   [regex] [about] (score=1.00) https://www.talan.com/global/fr/qui-sommes-nous/notre-vision/positive-innovation
+2026-04-24 06:45:28,375 [INFO]   [regex] [partners] (score=1.00) https://www.talan.com/global/fr/qui-sommes-nous/notre-organisation/lecosysteme-du-groupe-talan
+2026-04-24 06:45:28,375 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/bright-innovation-rejoint-talan-au-royaume-uni-pour-renforcer-les-expertises-en-conseil-en-strategie-marketing
+2026-04-24 06:45:28,376 [INFO]   [regex] [services] (score=1.00) https://www.talan.com/global/fr/offre-sap-erp-belgique-luxembourg
+2026-04-24 06:45:28,376 [INFO]   [regex] [partners] (score=1.00) https://www.talan.com/global/fr/talan-france-obtient-sa-certification-qualiopi
+2026-04-24 06:45:28,376 [INFO]   [skip] domaine différent : https://blog.talan.com/category/data
+2026-04-24 06:45:28,376 [INFO]   [skip] domaine différent : https://insum.talan.com/fr/ressources/blogue
+2026-04-24 06:45:28,376 [INFO]   [regex] [team] (score=1.00) https://www.talan.com/global/fr/nous-rejoindre/nos-offres-demploi
+2026-04-24 06:45:28,376 [INFO]   [regex] [team] (score=1.00) https://www.talan.com/global/fr/nous-rejoindre/votre-carriere
+2026-04-24 06:45:28,376 [INFO]   52 classifiés par regex, 31 envoyés à Ollama
+2026-04-24 06:46:09,791 [INFO]   [llm]   [clients] https://www.talan.com/americas/fr
+2026-04-24 06:46:09,791 [INFO]   [llm]   [services] https://www.talan.com/uk/en
+2026-04-24 06:46:09,791 [INFO]   [llm]   [clients] https://www.talan.com/france/fr
+2026-04-24 06:46:09,791 [INFO]   [llm]   [about] https://www.talan.com/global/en
+2026-04-24 06:46:09,791 [INFO]   [llm]   [about] https://www.talan.com/global/fr
+2026-04-24 06:46:09,791 [INFO]   [llm]   [about] https://www.talan.com/global/fr/qui-sommes-nous/notre-organisation/la-methode-talan-scaler-les-projets
+2026-04-24 06:46:09,791 [INFO]   [llm]   [services] https://www.talan.com/global/fr/nos-secteurs
+2026-04-24 06:46:09,791 [INFO]   [llm]   [about] https://www.talan.com/global/fr/lengagement-ne-se-decrete-pas-il-se-construit
+2026-04-24 06:46:09,791 [INFO]   [llm]   [about] https://www.talan.com/global/fr/talan-belgique-luxembourg-un-groupe-en-pleine-transformation
+2026-04-24 06:46:09,791 [INFO]   [llm]   [technology] https://www.talan.com/global/fr/face-la-copiabilite-generalisee-comment-rester-irremplacable
+2026-04-24 06:46:09,791 [INFO]   [llm]   [services] https://www.talan.com/global/fr/moderniser-son-coeur-sap-sans-rupture
+2026-04-24 06:46:09,792 [INFO]   [llm]   [about] https://www.talan.com/global/fr/transformation-digitale-en-belgique-luxembourg-ce-que-2026-nous-reserve
+2026-04-24 06:46:09,792 [INFO]   [llm]   [team] https://www.talan.com/global/fr/women-at-talan
+2026-04-24 06:46:09,792 [INFO]   [llm]   [about] https://www.talan.com/global/fr/nos-implantations
+2026-04-24 06:46:09,792 [INFO]   [llm]   [about] https://www.talan.com/global/fr/qui-sommes-nous/notre-organisation/organisation-du-groupe-talan
+2026-04-24 06:46:09,792 [INFO]   [llm]   [partners] https://www.talan.com/global/fr/tensquare-la-nouvelle-marque-dediee-au-conseil-en-strategie-du-groupe-talan
+2026-04-24 06:46:09,792 [INFO]   [llm]   [team] https://www.talan.com/global/fr/francois-soubien-nomme-ceo-de-talan-propulse-le-groupe-dans-une-nouvelle-phase-dacceleration
+2026-04-24 06:46:09,792 [INFO]   [llm]   [team] https://www.talan.com/global/fr/qui-sommes-nous/communautes-expertes/decouvrez-nos-experts
+2026-04-24 06:46:09,792 [INFO]   [llm]   [about] https://www.talan.com/global/fr/positive-innovation
+2026-04-24 06:46:09,792 [INFO]   [llm]   [about] https://www.talan.com/global/fr/nous-rejoindre/culture-et-valeurs
+2026-04-24 06:46:09,792 [INFO]   [llm]   [contact] https://www.talan.com/global/fr/nous-rejoindre/rejoignez-talan-une-communaute-desprits-curieux-1
+2026-04-24 06:46:09,792 [INFO]   [llm]   [technology] https://www.talan.com/global/fr/ethique-et-conformite
+2026-04-24 06:46:09,792 [INFO]   [llm]   [technology] https://www.talan.com/global/fr/accessibilite-numerique
+2026-04-24 06:46:09,792 [INFO]   9 pages sélectionnées (contact=2, autres=7) : ['contact', 'contact', 'about', 'about', 'team', 'team', 'services', 'services', 'clients']
+2026-04-24 06:46:09,792 [INFO]   9 pages sélectionnées :
+2026-04-24 06:46:09,792 [INFO]     [contact] score=1.0  https://www.talan.com/global/fr/contactez-nous-groupe
+2026-04-24 06:46:09,792 [INFO]     [about] score=1.0  https://www.talan.com/global/fr/expertises/conseil/transformation-de-la-gouvernance-et-de-la-prise-de-decision
+2026-04-24 06:46:09,792 [INFO]     [team] score=1.0  https://www.talan.com/global/fr/nous-rejoindre/nos-offres-demploi
+2026-04-24 06:46:09,792 [INFO]     [services] score=1.0  https://www.talan.com/global/fr/expertises/conseil/integrer-la-technologie-dans-votre-strategie
+2026-04-24 06:46:09,792 [INFO]     [clients] score=1.0  https://www.talan.com/global/fr/tous-nos-cas-clients
+2026-04-24 06:46:09,792 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-04-24 06:46:09,792 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-04-24 06:46:09,792 [INFO]   [contact] https://www.talan.com/global/fr/contactez-nous-groupe
+2026-04-24 06:46:09,795 [INFO]     Crawl4AI contact (networkidle) : https://www.talan.com/global/fr/contactez-nous-groupe
+2026-04-24 06:46:17,214 [INFO]     Contenu valide (valid)
+2026-04-24 06:46:17,214 [INFO]     Pause 2.9s
+2026-04-24 06:46:20,155 [INFO]   [about] https://www.talan.com/global/fr/expertises/conseil/transformation-de-la-gouvernance-et-de-la-prise-de-decision
+2026-04-24 06:46:20,165 [INFO]     Crawl4AI : https://www.talan.com/global/fr/expertises/conseil/transformation-de-la-gouvernance-et-de-la-prise-de-decision
+2026-04-24 06:46:31,830 [INFO]     Contenu valide (valid)
+2026-04-24 06:46:31,830 [INFO]     Pause 2.6s
+2026-04-24 06:46:34,434 [INFO]   [team] https://www.talan.com/global/fr/nous-rejoindre/nos-offres-demploi
+2026-04-24 06:46:34,436 [INFO]     Crawl4AI : https://www.talan.com/global/fr/nous-rejoindre/nos-offres-demploi
+2026-04-24 06:46:46,782 [INFO]     Contenu valide (valid)
+2026-04-24 06:46:46,782 [INFO]     Pause 2.8s
+2026-04-24 06:46:49,640 [INFO]   [services] https://www.talan.com/global/fr/expertises/conseil/integrer-la-technologie-dans-votre-strategie
+2026-04-24 06:46:49,642 [INFO]     Crawl4AI : https://www.talan.com/global/fr/expertises/conseil/integrer-la-technologie-dans-votre-strategie
+2026-04-24 06:47:01,414 [INFO]     Contenu valide (valid)
+2026-04-24 06:47:01,414 [INFO]     Pause 3.9s
+2026-04-24 06:47:05,331 [INFO]   [clients] https://www.talan.com/global/fr/tous-nos-cas-clients
+2026-04-24 06:47:05,339 [INFO]     Crawl4AI : https://www.talan.com/global/fr/tous-nos-cas-clients
+2026-04-24 06:47:16,772 [INFO]     Contenu valide (valid)
+2026-04-24 06:47:16,772 [INFO]     Pause 4.0s
+2026-04-24 06:47:20,825 [INFO]   5/5 pages scrapees
+2026-04-24 06:47:20,825 [INFO]   [debug] secondary_pages keys: ['contact', 'about', 'team', 'services', 'clients']
+2026-04-24 06:47:20,825 [INFO]   [debug] internal_urls keys: ['contact', 'about', 'team', 'services', 'clients']
+2026-04-24 06:47:20,825 [INFO]   OK : 5/5 pages scrapées
+2026-04-24 06:47:20,827 [INFO]   Sauvegardé : www_talan_com_contact.md
+2026-04-24 06:47:20,830 [INFO]   Sauvegardé : www_talan_com_about.md
+2026-04-24 06:47:20,831 [INFO]   Sauvegardé : www_talan_com_team.md
+2026-04-24 06:47:20,833 [INFO]   Sauvegardé : www_talan_com_services.md
+2026-04-24 06:47:20,835 [INFO]   Sauvegardé : www_talan_com_clients.md
+2026-04-24 06:47:20,836 [INFO]   Scraping terminé : 6 fichier(s) markdown
+2026-04-24 06:47:20,839 [INFO] EXTRACTION — Phase unique (regex + Ollama + validation)
+2026-04-24 06:47:20,839 [INFO]   [extract] Page [welcome] : www_talan_com.md
+2026-04-24 06:47:20,935 [INFO]     [regex] email=None | phone=None
+2026-04-24 06:47:20,935 [INFO]     [Ollama] appel sur 21833 chars...
+2026-04-24 06:47:55,780 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:47:55,780 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:47:55,782 [INFO]     [extract] company_name=Talan | services=4 | clients=0
+2026-04-24 06:47:55,782 [INFO]   [extract] Page [contact] : www_talan_com_contact.md
+2026-04-24 06:47:55,843 [INFO]     [regex] email=None | phone=None
+2026-04-24 06:47:55,843 [INFO]     [Ollama] appel sur 16557 chars...
+2026-04-24 06:49:18,524 [WARNING]   [Ollama] JSON invalide : Expecting value: line 1 column 1 (char 0) | réponse brute : ```
+{
+  "company_name": null,
+  "services": [
+    "Conseil",
+    "Réinventer la stratégie pour accélérer",
+    "Transformer votre gouvernance et votre prise de décision ",
+    "Intégrer la technologie
+2026-04-24 06:49:18,524 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:49:18,524 [INFO]     [extract] company_name=None | services=0 | clients=0
+2026-04-24 06:49:18,524 [INFO]   [extract] Page [about] : www_talan_com_about.md
+2026-04-24 06:49:18,608 [INFO]     [regex] email=None | phone=None
+2026-04-24 06:49:18,608 [INFO]     [Ollama] appel sur 24880 chars...
+2026-04-24 06:50:12,695 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:50:12,696 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:50:12,698 [INFO]     [extract] company_name=None | services=10 | clients=0
+2026-04-24 06:50:12,698 [INFO]   [extract] Page [team] : www_talan_com_team.md
+2026-04-24 06:50:12,765 [INFO]     [regex] email=None | phone=None
+2026-04-24 06:50:12,765 [INFO]     [Ollama] appel sur 19806 chars...
+2026-04-24 06:50:50,328 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:50:50,328 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:50:50,329 [INFO]     [extract] company_name=None | services=7 | clients=0
+2026-04-24 06:50:50,329 [INFO]   [extract] Page [services] : www_talan_com_services.md
+2026-04-24 06:50:50,405 [INFO]     [regex] email=None | phone=None
+2026-04-24 06:50:50,405 [INFO]     [Ollama] appel sur 25818 chars...
+2026-04-24 06:51:49,676 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:51:49,676 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:51:49,678 [INFO]     [extract] company_name=None | services=12 | clients=0
+2026-04-24 06:51:49,679 [INFO]   [extract] Page [clients] : www_talan_com_clients.md
+2026-04-24 06:51:49,743 [INFO]     [regex] email=None | phone=None
+2026-04-24 06:51:49,743 [INFO]     [Ollama] appel sur 19866 chars...
+2026-04-24 06:53:08,663 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'founded_year', 'technologies', 'company_size']
+2026-04-24 06:53:08,664 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:53:08,666 [INFO]     [extract] company_name=None | services=24 | clients=0
+2026-04-24 06:53:08,666 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-04-24 06:53:08,676 [INFO]   Extraction OK : company_name=Talan
+2026-04-24 06:53:08,676 [WARNING]   [post-processing] champs vides : ['email', 'phone', 'address']
+2026-04-24 06:53:08,676 [INFO]   ✅ SUCCÈS : https://talan.com
+2026-04-24 06:53:08,678 [INFO] Dataset final : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\final\sales_intelligence_20260424_065308.json
+2026-04-24 06:53:08,678 [INFO] 
+2026-04-24 06:53:08,678 [INFO] ============================================================
+2026-04-24 06:53:08,678 [INFO] PIPELINE TERMINÉ — Stratégie B
+2026-04-24 06:53:08,678 [INFO] Succès  : 6/10
+2026-04-24 06:53:08,678 [INFO] Échecs  : 4
+2026-04-24 06:53:08,678 [INFO] Skipped : 0
+2026-04-24 06:53:08,678 [INFO] HTML sauvegardés dans : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html
+2026-04-24 06:53:08,678 [INFO] ============================================================

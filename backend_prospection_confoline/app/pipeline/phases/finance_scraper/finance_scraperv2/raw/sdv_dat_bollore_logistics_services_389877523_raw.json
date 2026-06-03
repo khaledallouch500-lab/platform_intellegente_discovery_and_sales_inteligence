@@ -1,0 +1,323 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/sdv-dat-bollore-logistics-services-389877523",
+    "scraped_at": "2026-03-31T17:22:46.986485+00:00",
+    "match_score": 43,
+    "match_detail": "mots communs +3 | code postal exact (92800) +40",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "SDV-DAT BOLLORE LOGISTICS SERVICES",
+    "main_bloc_pairs": {
+      "Adresse ": "TOUR BOLLORE - 31 & 32, 31 QUAI DE DION BOUTON, 92800 PUTEAUX",
+      "Activité ": "Autres activités de soutien aux entreprises n.c.a.",
+      "Effectif ": "0 salarié",
+      "Création ": "31/12/1992",
+      "Dirigeant ": "BOLLORÉ LOGISTICS"
+    },
+    "siren_raw": "389 877 523",
+    "siret_raw": "389 877 523 00024",
+    "vat_raw": "FR82389877523",
+    "naf_raw": "9500U",
+    "capital_raw": "82.99",
+    "legal_form_raw": "Société en nom collectif",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "TOUR BOLLORE - 31 & 32, 31 QUAI DE DION BOUTON, 92800 PUTEAUX",
+    "activite_raw": "Autres activités de soutien aux entreprises n.c.a."
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "BOLLORÉ LOGISTICS",
+        "Associé unique",
+        "SIREN :",
+        "552088536",
+        "Depuis le 12/12/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"bollore-logistics-552088536\"> BOLLORÉ LOGISTICS </a></div><span class=\"qualite\"> Associé unique </span><div class=\"age-siren\"><span>SIREN : <a href=\"bollore-logistics-552088536\">552088536</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 12/12/2025 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-to"
+    },
+    {
+      "parts_raw": [
+        "CISANE",
+        "Commissaire aux comptes suppléant",
+        "SIREN :",
+        "398478750",
+        "Depuis le 12/12/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"cisane-398478750\"> CISANE </a></div><span class=\"qualite\"> Commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"cisane-398478750\">398478750</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 12/12/2025 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><"
+    },
+    {
+      "parts_raw": [
+        "CABINET CONSTANTIN",
+        "Commissaire aux comptes titulaire",
+        "Depuis le 27/12/2016"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"#\"> CABINET CONSTANTIN </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 27/12/2016 </span></span></li>"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "SDV-DAT BOLLORE LOGISTICS SERVICES"
+      },
+      {
+        "year": "2017",
+        "context": "Adresse :"
+      },
+      {
+        "year": "2016",
+        "context": "Création :"
+      },
+      {
+        "year": "2017",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2016",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2098",
+        "context": "Date de clôture d'exercice comptable :"
+      },
+      {
+        "year": "2016",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2016",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2016",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2014",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2016",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2088",
+        "context": "Depuis le 12/12/2025"
+      },
+      {
+        "year": "2025",
+        "context": "Suivre"
+      },
+      {
+        "year": "2016",
+        "context": "Actionnaires et bénéficiaires effectifs de SDV-DAT BOLLORE LOGISTICS SERVICES"
+      },
+      {
+        "year": "2016",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2016",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2016",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2016",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2015",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2015",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2014",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2014",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2014",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2014",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2012",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2012",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2010",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2009",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2008",
+        "context": "Document inconnu"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "TOUR BOLLORE - 31 & 32, 31 QUAI DE DION BOUTON, 92800 PUTEAUX"
+        ],
+        [
+          "Activité :",
+          "Autres activités de soutien aux entreprises n.c.a."
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2016)"
+        ],
+        [
+          "Création :",
+          "31/12/1992"
+        ],
+        [
+          "Dirigeant :",
+          "BOLLORÉ LOGISTICS"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "389 877 523"
+        ],
+        [
+          "SIRET (siège) :",
+          "389 877 523 00024"
+        ],
+        [
+          "Numéro LEI :",
+          "969500U5JDGG6VM6SY65"
+        ],
+        [
+          "Forme juridique :",
+          "Société en nom collectif"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR82389877523"
+        ],
+        [
+          "Inscription au RCS :",
+          "RADIÉ(du greffe de NANTERRE, le 10/01/2017)"
+        ],
+        [
+          "Inscription au RNE :",
+          "RADIÉ(le 31/12/2016)"
+        ],
+        [
+          "Numéro RCS :",
+          "389 877 523 R.C.S. Nanterre"
+        ],
+        [
+          "Capital social :",
+          "Inconnu"
+        ]
+      ],
+      "row_count": 9
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Code NAF ou APE :",
+          "82.99Z(Autres activités de soutien aux entreprises n.c.a.)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités administratives et autres activités de soutien aux entreprises"
+        ],
+        [
+          "Forme d'exercice :",
+          "Agent commercial"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que BOLLORE LOGISTICS SERVICES applique soit différente.:",
+          "Prestataires de services du secteur tertiaire - IDCC 2098"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31 Décembre"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "TOUR BOLLORE - 31 & 3231 QUAI DE DION BOUTON92800 PUTEAUX"
+        ]
+      ],
+      "row_count": 5
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de SDV-DAT BOLLORE LOGISTICS SERVICES\nAucune information financière disponible."
+  },
+  "full_text_length": 22278,
+  "full_text_preview": "Société SDV-DAT BOLLORE LOGISTICS SERVICES : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nSDV-DAT BOLLORE LOGISTICS SERVICES\n389 877 523\n·\nRadiée depuis le 10/01/2017\nAdresse :\nTOUR BOLLORE - 31 & 32, 31 QUAI DE DION BOUTON, 92800 PUTEAUX\nActivité :\nAutres activités de soutien aux entreprises n.c.a.\nEffectif :\n0 salarié\n(donnée 2016)\nCréation :\n31/12/1992\nDirigeant :\nBOLLORÉ LOGISTICS\nSuivre cette entreprise\nInformations juridiques de SDV-DAT BOLLORE LOGISTICS SERVICES\nSIREN :\n389 877 523\nSIRET (siège) :\n389 877 523 00024\nNuméro LEI :\n969500U5JDGG6VM6SY65\nForme juridique :\nSociété en nom collectif\nNuméro de TVA :\nFR82389877523\nInscription au RCS :\nRADIÉ\n(du greffe de NANTERRE, le 10/01/"
+}

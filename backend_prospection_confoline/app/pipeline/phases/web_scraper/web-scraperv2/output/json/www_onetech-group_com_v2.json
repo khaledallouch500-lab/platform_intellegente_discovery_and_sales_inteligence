@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_onetech-group_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_onetech-group_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_onetech-group_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_onetech-group_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_onetech-group_com_technology.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_onetech-group_com_team.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://onetech-group.com/contact-us",
+        "about": "https://onetech-group.com/about-us",
+        "services": "https://onetech-group.com/electronics-manufacturing-services-ems",
+        "technology": "https://onetech-group.com/design-development",
+        "team": "https://onetech-group.com/category/corporate"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://onetech-group.com/contact-us",
+            "text": "Contact",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://onetech-group.com/about-us",
+            "text": "Ingenuity for a better industry Discover how ONETECH can transform your business by improving efficiency, reducing costs and creating value. Discover",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://onetech-group.com/electronics-manufacturing-services-ems",
+            "text": "• Electronics Manufacturing Services",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://onetech-group.com/design-development",
+            "text": "Where precision meets innovation From design to execution, we shape smarter technologies that optimize your industrial future. Discover",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://onetech-group.com/category/corporate",
+            "text": "Corporate",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_onetech-group_com.html"
+}

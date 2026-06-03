@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Documentation Workflow — LinkedIn Scraper</title>
+  <style>
+    :root {
+      --bg: #07111f;
+      --bg2: #0b1728;
+      --card: rgba(16, 30, 52, 0.86);
+      --card2: rgba(13, 22, 38, 0.92);
+      --text: #e8f1ff;
+      --muted: #a9bbd4;
+      --blue: #2f9cff;
+      --purple: #b35cff;
+      --orange: #ff9f2f;
+      --green: #35d46d;
+      --cyan: #2fe6ff;
+      --red: #ff4d4d;
+      --yellow: #ffcc33;
+      --line: rgba(255,255,255,0.12);
+      --shadow: 0 18px 45px rgba(0,0,0,0.35);
+      --radius: 22px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Inter, Segoe UI, Arial, sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(47,156,255,0.22), transparent 32%),
+        radial-gradient(circle at top right, rgba(179,92,255,0.20), transparent 30%),
+        linear-gradient(180deg, #040914, var(--bg));
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .page {
+      max-width: 1180px;
+      margin: auto;
+      padding: 42px 22px 70px;
+    }
+
+    header {
+      text-align: center;
+      padding: 45px 26px;
+      border: 1px solid var(--line);
+      border-radius: 30px;
+      background: linear-gradient(135deg, rgba(18,38,68,0.95), rgba(7,13,28,0.92));
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: "";
+      position: absolute;
+      inset: -2px;
+      background: linear-gradient(90deg, transparent, rgba(47,156,255,0.25), rgba(179,92,255,0.25), transparent);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    header > * { position: relative; z-index: 1; }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 4rem);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .subtitle {
+      color: var(--cyan);
+      font-size: 1.35rem;
+      margin-top: 10px;
+      font-weight: 600;
+    }
+
+    .intro {
+      max-width: 920px;
+      margin: 24px auto 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .section {
+      margin-top: 34px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--card);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--line);
+      background: linear-gradient(90deg, rgba(47,156,255,0.16), transparent);
+    }
+
+    .num {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      color: white;
+      background: var(--blue);
+      box-shadow: 0 0 22px rgba(47,156,255,0.55);
+      flex: 0 0 auto;
+    }
+
+    .section-title h2 {
+      margin: 0;
+      font-size: 1.35rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .section-title span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.92rem;
+      text-transform: none;
+      letter-spacing: 0;
+      font-weight: 500;
+    }
+
+    .content { padding: 24px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    .grid-2 { grid-template-columns: repeat(2, 1fr); }
+
+    .mini-card {
+      padding: 18px;
+      border-radius: 18px;
+      background: var(--card2);
+      border: 1px solid var(--line);
+      min-height: 150px;
+    }
+
+    .mini-card h3 {
+      margin: 0 0 8px;
+      font-size: 1rem;
+      color: var(--text);
+    }
+
+    .mini-card p, .mini-card li {
+      color: var(--muted);
+      margin: 0;
+      font-size: 0.94rem;
+    }
+
+    ul {
+      padding-left: 19px;
+      margin: 10px 0 0;
+    }
+
+    .blue { --accent: var(--blue); }
+    .purple { --accent: var(--purple); }
+    .orange { --accent: var(--orange); }
+    .green { --accent: var(--green); }
+    .cyan { --accent: var(--cyan); }
+    .red { --accent: var(--red); }
+    .yellow { --accent: var(--yellow); }
+
+    .accent {
+      border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+      box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 16%, transparent);
+    }
+
+    .accent h3 { color: var(--accent); }
+
+    .flow {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      margin-top: 15px;
+    }
+
+    .flow .step {
+      padding: 12px 16px;
+      border-radius: 999px;
+      background: rgba(47,156,255,0.11);
+      border: 1px solid rgba(47,156,255,0.26);
+      color: #d8ecff;
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+
+    .arrow {
+      color: var(--cyan);
+      font-weight: 900;
+      font-size: 1.1rem;
+    }
+
+    .pipeline {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .phase {
+      display: grid;
+      grid-template-columns: 210px 1fr;
+      gap: 18px;
+      align-items: start;
+      padding: 18px;
+      border-radius: 18px;
+      background: rgba(0,0,0,0.16);
+      border: 1px solid var(--line);
+    }
+
+    .phase strong {
+      color: var(--accent);
+      font-size: 1.05rem;
+    }
+
+    .code {
+      background: #030812;
+      color: #cfe7ff;
+      border: 1px solid rgba(255,255,255,0.12);
+      padding: 18px;
+      border-radius: 16px;
+      overflow: auto;
+      font-family: Consolas, Monaco, monospace;
+      font-size: 0.88rem;
+      white-space: pre;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      overflow: hidden;
+      border-radius: 16px;
+      margin-top: 14px;
+    }
+
+    th, td {
+      padding: 13px 14px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: rgba(47,156,255,0.14);
+      color: white;
+    }
+
+    td { color: var(--muted); }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: white;
+      background: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .legend {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+
+    .legend-item {
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.04);
+      border-radius: 999px;
+      padding: 8px 13px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      margin-right: 8px;
+      background: var(--accent);
+    }
+
+    footer {
+      margin-top: 36px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 900px) {
+      .grid, .grid-3, .grid-2 { grid-template-columns: 1fr; }
+      .phase { grid-template-columns: 1fr; }
+      .arrow { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>LinkedIn Scraper — Workflow</h1>
+      <div class="subtitle">From Input to Structured Data</div>
+      <p class="intro">
+        Cette documentation décrit le fonctionnement complet du workflow présenté dans l’image : depuis l’entrée des données,
+        l’authentification LinkedIn, la navigation intelligente, le scraping multi-pages, le nettoyage, la validation,
+        la structuration finale, l’export, puis le monitoring.
+      </p>
+    </header>
+
+    <section class="section">
+      <div class="section-title">
+        <div class="num">0</div>
+        <div>
+          <h2>Vue d’ensemble <span>Comprendre le chemin global des données</span></h2>
+        </div>
+      </div>
+      <div class="content">
+        <p>
+          Le workflow est conçu comme une chaîne automatisée où chaque phase transforme progressivement une information brute
+          en données exploitables. L’utilisateur fournit une liste d’entreprises ou une requête API. Le système se connecte ensuite
+          à LinkedIn, recherche les pages entreprises, extrait plusieurs types d’informations, nettoie les résultats, les valide,
+          puis les enregistre dans des formats utilisables comme JSON, CSV, base de données ou webhook.
+        </p>
+
+        <div class="flow">
+          <div class="step">Input</div><div class="arrow">→</div>
+          <div class="step">Authentication</div><div class="arrow">→</div>
+          <div class="step">Navigation</div><div class="arrow">→</div>
+          <div class="step">Scraping</div><div class="arrow">→</div>
+          <div class="step">Processing</div><div class="arrow">→</div>
+          <div class="step">Structuring</div><div class="arrow">→</div>
+          <div class="step">Export</div><div class="arrow">→</div>
+          <div class="step">Monitoring</div>
+        </div>
+
+        <div class="legend">
+          <span class="legend-item blue"><span class="dot"></span>Flux principal</span>
+          <span class="legend-item green"><span class="dot"></span>Succès</span>
+          <span class="legend-item red"><span class="dot"></span>Échec / Retry</span>
+          <span class="legend-item cyan"><span class="dot"></span>Background / Session</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section blue">
+      <div class="section-title">
+        <div class="num">1</div>
+        <div>
+          <h2>Input <span>Point de départ du scraping</span></h2>
+        </div>
+      </div>
+      <div class="content grid">
+        <div class="mini-card accent">
+          <span class="badge">CSV</span>
+          <h3>Fichier CSV</h3>
+          <p>Contient une liste d’entreprises à traiter automatiquement : noms, domaines, URLs ou autres champs utiles.</p>
+        </div>
+        <div class="mini-card accent">
+          <span class="badge">Manuel</span>
+          <h3>Saisie manuelle</h3>
+          <p>L’utilisateur peut entrer directement un nom d’entreprise, une URL LinkedIn ou un site web.</p>
+        </div>
+        <div class="mini-card accent">
+          <span class="badge">API</span>
+          <h3>Requête externe</h3>
+          <p>Un autre système peut déclencher le scraping via une API, par exemple depuis un dashboard React ou un backend FastAPI.</p>
+        </div>
+        <div class="mini-card accent">
+          <span class="badge">Options</span>
+          <h3>Filtres</h3>
+          <p>Possibilité de filtrer par localisation, industrie, mots-clés, taille d’entreprise ou règles métier.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section blue">
+      <div class="section-title">
+        <div class="num">2</div>
+        <div>
+          <h2>Authentication <span>Accès sécurisé à LinkedIn</span></h2>
+        </div>
+      </div>
+      <div class="content">
+        <div class="pipeline">
+          <div class="phase accent">
+            <strong>Lancement Playwright</strong>
+            <p>Le système ouvre un navigateur automatisé. Playwright permet de contrôler les pages, cliquer, scroller, attendre les chargements et extraire le HTML.</p>
+          </div>
+          <div class="phase accent">
+            <strong>Session Store</strong>
+            <p>Les cookies et le stockage local sont sauvegardés pour réutiliser la session et éviter une connexion complète à chaque exécution.</p>
+          </div>
+          <div class="phase accent">
+            <strong>Login Automation</strong>
+            <p>Si aucune session valide n’existe, le système automatise la connexion avec email et mot de passe, puis vérifie que l’accès est réussi.</p>
+          </div>
+          <div class="phase accent">
+            <strong>Anti-bot Handling</strong>
+            <p>Le workflow ajoute des délais, une navigation plus humaine et des comportements prudents pour réduire les risques de blocage.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section blue">
+      <div class="section-title">
+        <div class="num">3</div>
+        <div>
+          <h2>Navigation Engine <span>Trouver et atteindre la bonne page entreprise</span></h2>
+        </div>
+      </div>
+      <div class="content grid-2">
+        <div class="mini-card accent">
+          <h3>Recherche entreprise</h3>
+          <p>Le moteur recherche l’entreprise sur LinkedIn à partir du nom, du domaine ou de l’URL fournie en entrée.</p>
+        </div>
+        <div class="mini-card accent">
+          <h3>Résolution du slug</h3>
+          <p>Le système identifie le format correct de l’URL entreprise, par exemple <code>linkedin.com/company/nom-entreprise</code>.</p>
+        </div>
+        <div class="mini-card accent">
+          <h3>Smart URL Builder</h3>
+          <p>Il construit les URLs nécessaires pour les pages About, Services, People ou autres sections disponibles.</p>
+        </div>
+        <div class="mini-card accent">
+          <h3>Retry / Failover</h3>
+          <p>Si la page n’est pas trouvée, l’URL est envoyée vers une file d’échec pour être journalisée et retentée plus tard.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section purple">
+      <div class="section-title">
+        <div class="num">4</div>
+        <div>
+          <h2>Scraping Core <span>Extraction multi-pages</span></h2>
+        </div>
+      </div>
+      <div class="content grid-3">
+        <div class="mini-card accent">
+          <h3>About Scraper</h3>
+          <ul>
+            <li>Description de l’entreprise</li>
+            <li>Industrie</li>
+            <li>Site web</li>
+            <li>Localisation</li>
+            <li>Taille de l’entreprise</li>
+            <li>Année de création</li>
+          </ul>
+        </div>
+        <div class="mini-card accent">
+          <h3>Services Scraper</h3>
+          <ul>
+            <li>Services et produits</li>
+            <li>Catégories</li>
+            <li>Suppression des doublons</li>
+            <li>Nettoyage du bruit UI</li>
+          </ul>
+        </div>
+        <div class="mini-card accent">
+          <h3>People Scraper</h3>
+          <ul>
+            <li>Employés visibles</li>
+            <li>Rôles disponibles</li>
+            <li>Compte approximatif</li>
+            <li>Profils limités selon accès</li>
+          </ul>
+        </div>
+      </div>
+      <div class="content" style="padding-top:0">
+        <div class="mini-card accent">
+          <h3>Pagination Handler</h3>
+          <p>
+            Certaines données sont réparties sur plusieurs pages ou chargées dynamiquement. Le pagination handler gère le scroll,
+            le bouton “next page”, le “load more” et les délais nécessaires au chargement complet.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section orange">
+      <div class="section-title">
+        <div class="num">5</div>
+        <div>
+          <h2>Data Processing Pipeline <span>Nettoyer, valider et enrichir</span></h2>
+        </div>
+      </div>
+      <div class="content">
+        <table>
+          <thead>
+            <tr>
+              <th>Étape</th>
+              <th>Rôle</th>
+              <th>Résultat attendu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Raw Data</strong></td>
+              <td>Récupération du HTML, du texte brut et des fragments extraits depuis LinkedIn.</td>
+              <td>Données non structurées, encore bruitées.</td>
+            </tr>
+            <tr>
+              <td><strong>Cleaning</strong></td>
+              <td>Suppression des cookies, banners GDPR, textes inutiles, doublons et éléments de navigation.</td>
+              <td>Texte plus propre et prêt à l’analyse.</td>
+            </tr>
+            <tr>
+              <td><strong>Validation</strong></td>
+              <td>Vérification des champs requis, des types de données et de la cohérence via Pydantic.</td>
+              <td>Données conformes au schéma métier.</td>
+            </tr>
+            <tr>
+              <td><strong>Enrichment</strong></td>
+              <td>Ajout d’informations calculées : entités NLP, tags, mapping industrie, détection localisation.</td>
+              <td>Données enrichies et plus utiles pour la prospection.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section yellow">
+      <div class="section-title">
+        <div class="num">6</div>
+        <div>
+          <h2>Structuring <span>Construire un objet unifié</span></h2>
+        </div>
+      </div>
+      <div class="content">
+        <p>
+          Après nettoyage et validation, toutes les informations sont regroupées dans un objet unique. Cet objet représente
+          une entreprise complète avec ses métadonnées, services, employés, localisation et date de scraping.
+        </p>
+        <div class="code">{
+  "company_name": "Acme Inc.",
+  "linkedin_url": "https://www.linkedin.com/company/acme",
+  "website": "https://acme.com",
+  "industry": "Software Development",
+  "location": "Paris, France",
+  "description": "...",
+  "services": ["Service A", "Service B"],
+  "employees": [
+    { "name": "John Doe", "role": "CTO" },
+    { "name": "Jane Smith", "role": "HR" }
+  ],
+  "scraped_at": "2024-05-28T12:30:00Z"
+}</div>
+      </div>
+    </section>
+
+    <section class="section green">
+      <div class="section-title">
+        <div class="num">7</div>
+        <div>
+          <h2>Export & Storage <span>Sauvegarder et utiliser les résultats</span></h2>
+        </div>
+      </div>
+      <div class="content grid">
+        <div class="mini-card accent">
+          <h3>JSON File</h3>
+          <p>Format idéal pour conserver la structure complète et réutiliser les données dans une API ou un backend.</p>
+        </div>
+        <div class="mini-card accent">
+          <h3>CSV File</h3>
+          <p>Format tabulaire compatible avec Excel, Google Sheets, Power BI ou outils CRM.</p>
+        </div>
+        <div class="mini-card accent">
+          <h3>Database</h3>
+          <p>Insertion dans PostgreSQL, Supabase ou autre base relationnelle pour recherche, filtrage et historique.</p>
+        </div>
+        <div class="mini-card accent">
+          <h3>API / Webhook</h3>
+          <p>Envoi automatique vers un système externe : dashboard, CRM, pipeline de prospection ou backend métier.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cyan">
+      <div class="section-title">
+        <div class="num">8</div>
+        <div>
+          <h2>Monitoring & Logging <span>Suivre tout le système</span></h2>
+        </div>
+      </div>
+      <div class="content grid">
+        <div class="mini-card accent">
+          <h3>Logs</h3>
+          <p>Chaque étape produit des logs INFO/ERROR pour faciliter le diagnostic en cas d’échec.</p>
+        </div>
+        <div class="mini-card accent">
+          <h3>Success Stats</h3>
+          <p>Mesure du nombre d’entreprises traitées, taux de réussite, temps moyen et données extraites.</p>
+        </div>
+        <div class="mini-card accent">
+          <h3>Failed URLs</h3>
+          <p>Les URLs problématiques sont stockées avec la cause d’erreur pour analyse et relance.</p>
+        </div>
+        <div class="mini-card accent">
+          <h3>Retry Queue</h3>
+          <p>Les tâches échouées peuvent être retentées automatiquement ou manuellement selon la stratégie choisie.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">
+        <div class="num">★</div>
+        <div>
+          <h2>Key Features <span>Fonctionnalités importantes du workflow</span></h2>
+        </div>
+      </div>
+      <div class="content grid-2">
+        <div class="mini-card">
+          <h3>Stealth Mode</h3>
+          <p>Réduit les risques de détection grâce à une navigation plus naturelle et des délais intelligents.</p>
+        </div>
+        <div class="mini-card">
+          <h3>Session Reuse</h3>
+          <p>Évite les connexions répétées et accélère les exécutions grâce à la réutilisation des cookies.</p>
+        </div>
+        <div class="mini-card">
+          <h3>Error Handling</h3>
+          <p>Le système ne s’arrête pas au premier échec : il journalise, isole et retente les cas problématiques.</p>
+        </div>
+        <div class="mini-card">
+          <h3>Scalable</h3>
+          <p>Architecture compatible avec l’exécution asynchrone, le multi-threading ou un système de workers.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">
+        <div class="num">⚙</div>
+        <div>
+          <h2>Tech Stack <span>Technologies représentées dans le workflow</span></h2>
+        </div>
+      </div>
+      <div class="content">
+        <table>
+          <thead>
+            <tr>
+              <th>Technologie</th>
+              <th>Utilisation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Python</td>
+              <td>Langage principal pour orchestrer le scraping, le traitement et l’export.</td>
+            </tr>
+            <tr>
+              <td>Playwright</td>
+              <td>Automatisation du navigateur, navigation LinkedIn, scroll, pagination et extraction HTML.</td>
+            </tr>
+            <tr>
+              <td>Pydantic</td>
+              <td>Validation des schémas, typage des champs et contrôle de cohérence.</td>
+            </tr>
+            <tr>
+              <td>Pandas</td>
+              <td>Manipulation tabulaire, export CSV, nettoyage et transformation des données.</td>
+            </tr>
+            <tr>
+              <td>AsyncIO</td>
+              <td>Exécution asynchrone pour rendre le scraping plus rapide et scalable.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      Documentation HTML générée à partir du workflow visuel “LinkedIn Scraper — From Input to Structured Data”.
+    </footer>
+  </div>
+</body>
+</html>

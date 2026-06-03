@@ -1,0 +1,76 @@
+{
+    "linkedin_url": "https://www.linkedin.com/company/cobalt_io",
+    "_source_page": "welcome",
+    "company_name": "COBALT",
+    "email": null,
+    "phone": null,
+    "logo_url": null,
+    "address": null,
+    "country": null,
+    "founded_year": null,
+    "company_size": null,
+    "services": [
+        "Pentest Services",
+        "Web Applications Pentest",
+        "API Pentest",
+        "AI & LLM Pentest",
+        "Internal Network Pentest",
+        "External Network Pentest",
+        "Application Security",
+        "Secure Code Review",
+        "Dynamic Application Security Testing",
+        "Network & Cloud Security",
+        "Cloud Pentest Service",
+        "Cloud Configuration Review",
+        "Attack Surface Management",
+        "InfoSec & SOC Services",
+        "Red Teaming"
+    ],
+    "technologies": [
+        "Artificial Intelligence",
+        "Proprietary exploit intelligence",
+        "Cobalt Platform",
+        "PTaaS"
+    ],
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cobalt_io_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cobalt_io__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cobalt_io__clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cobalt_io__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cobalt_io__services.md"
+    ],
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.cobalt.io/contact-us",
+            "text": "Contact Us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.cobalt.io/about",
+            "text": "About Us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.cobalt.io/customers-overview",
+            "text": "Case Studies",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.cobalt.io/services/attack-surface-monitoring",
+            "text": "Attack Surface Management",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.cobalt.io/solutions/ptaas",
+            "text": "PTaaS",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.cobalt.io"
+}

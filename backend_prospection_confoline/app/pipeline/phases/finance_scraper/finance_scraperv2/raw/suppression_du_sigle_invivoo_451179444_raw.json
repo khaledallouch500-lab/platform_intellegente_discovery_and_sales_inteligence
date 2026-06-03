@@ -1,0 +1,739 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/suppression-du-sigle-invivoo-451179444",
+    "scraped_at": "2026-03-31T16:27:36.706483+00:00",
+    "match_score": 25,
+    "match_detail": "nom partiel +25",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "SUPPRESSION DU SIGLE INVIVOO",
+    "main_bloc_pairs": {
+      "Adresse ": "100-101-TOUR FRANKLIN, 100 TERRASSE BOIELDIEU, 92800 PUTEAUX",
+      "Activité ": "Conseil en systèmes et logiciels informatiques",
+      "Effectif ": "Entre 200 et 249 salariés",
+      "Création ": "03/11/2003",
+      "Dirigeant ": "Morel Guillaume"
+    },
+    "siren_raw": "451 179 444",
+    "siret_raw": "451 179 444 00059",
+    "vat_raw": "FR53451179444",
+    "naf_raw": "5007D",
+    "capital_raw": "400 000,00 €",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Entre 200 et 249 salariés",
+    "adresse_raw": "100-101-TOUR FRANKLIN, 100 TERRASSE BOIELDIEU, 92800 PUTEAUX",
+    "activite_raw": "Conseil en systèmes et logiciels informatiques"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Morel Guillaume",
+        "Président",
+        "54 ans - 01/1972",
+        "Depuis le 03/06/2014",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/guillaume_morel_1972-01\"> Morel Guillaume </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span> 54 ans - 01/1972 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 03/06/2014 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div"
+    },
+    {
+      "parts_raw": [
+        "SCOREX - SOCIETE DE COMMISSARIAT, REVISION, EXPERTISE -",
+        "Commissaire aux comptes suppléant",
+        "SIREN :",
+        "334607736",
+        "Depuis le 03/06/2014",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"scorex-societe-de-commissariat-revision-expertise-334607736\"> SCOREX - SOCIETE DE COMMISSARIAT, REVISION, EXPERTISE - </a></div><span class=\"qualite\"> Commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"scorex-societe-de-commissariat-revision-expertise-334607736\">334607736</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 03/06/2014 </span><div class=\"n"
+    },
+    {
+      "parts_raw": [
+        "Devos Pierre",
+        "Commissaire aux comptes titulaire",
+        "66 ans - 12/1959",
+        "Depuis le 03/06/2014",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/pierre_devos_1959-12\"> Devos Pierre </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span> 66 ans - 12/1959 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 03/06/2014 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Sui"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n20,9M",
+      "CA (%)\n8,8",
+      "CA)\n8,3",
+      "CA)\n34,5",
+      "CA)\n-26,2",
+      "CA (j)\n0",
+      "CA (%)\n3",
+      "CA (%)\n86,2"
+    ],
+    "resultat_lines": [
+      "Résultat net\nEffectif",
+      "Résultat net (€)\n271K",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n465K",
+      "EBITDA (%)\n2,2",
+      "EBITDA)\n-0,4"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n1,55M",
+      "fonds propres (%)\n17,4"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n1,86M",
+      "endettement (Gearing)\n-0,1"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "SUPPRESSION DU SIGLE INVIVOO"
+      },
+      {
+        "year": "2022",
+        "context": "Création :"
+      },
+      {
+        "year": "2003",
+        "context": "Dirigeant :"
+      },
+      {
+        "year": "2003",
+        "context": "Voir 1 observation du greffe"
+      },
+      {
+        "year": "2003",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2019",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2020",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2022",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2019",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2020",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2010",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2019",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2009",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2010",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2006",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2009",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2003",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2006",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2023",
+        "context": "2022"
+      },
+      {
+        "year": "2021",
+        "context": "2020"
+      },
+      {
+        "year": "2023",
+        "context": "2022"
+      },
+      {
+        "year": "2021",
+        "context": "2020"
+      },
+      {
+        "year": "2023",
+        "context": "2022"
+      },
+      {
+        "year": "2021",
+        "context": "2020"
+      },
+      {
+        "year": "2023",
+        "context": "2022"
+      },
+      {
+        "year": "2021",
+        "context": "2020"
+      },
+      {
+        "year": "2023",
+        "context": "2022"
+      },
+      {
+        "year": "2021",
+        "context": "2020"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "100-101-TOUR FRANKLIN, 100 TERRASSE BOIELDIEU, 92800 PUTEAUX"
+        ],
+        [
+          "Activité :",
+          "Conseil en systèmes et logiciels informatiques"
+        ],
+        [
+          "Effectif :",
+          "Entre 200 et 249 salariés(donnée 2022)"
+        ],
+        [
+          "Création :",
+          "03/11/2003"
+        ],
+        [
+          "Dirigeant :",
+          "Morel Guillaume"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "451 179 444"
+        ],
+        [
+          "SIRET (siège) :",
+          "451 179 444 00059"
+        ],
+        [
+          "Numéro LEI :",
+          "9695007DLEKJYZPGU157"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR53451179444"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de NANTERRE , le 30/12/2003 )"
+        ],
+        [
+          "",
+          "Voir 1 observation du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 30/12/2003)"
+        ],
+        [
+          "Numéro RCS :",
+          "451 179 444 R.C.S. Nanterre"
+        ],
+        [
+          "Capital social :",
+          "400 000,00 €"
+        ]
+      ],
+      "row_count": 10
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Conseil en systèmes et logiciels informatiques"
+        ],
+        [
+          "Code NAF ou APE :",
+          "62.02A(Conseil en systèmes et logiciels informatiques)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Programmation, conseil et autres activités informatiques"
+        ],
+        [
+          "Forme d'exercice :",
+          "Libérale non réglementée"
+        ],
+        [
+          "Convention collective :",
+          "Bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "20,9M",
+          "19,2M",
+          "20M",
+          "20,2M"
+        ],
+        [
+          "Marge brute (€)",
+          "21,3M",
+          "19,8M",
+          "20M",
+          "20,3M"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "465K",
+          "372K",
+          "588K",
+          "331K"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "137K",
+          "43,5K",
+          "188K",
+          "44,5K"
+        ],
+        [
+          "Résultat net (€)",
+          "271K",
+          "109K",
+          "342K",
+          "395K"
+        ],
+        [
+          "Croissance",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "8,8",
+          "-4,2",
+          "-0,6",
+          "-7,8"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "102",
+          "103",
+          "100",
+          "101"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "2,2",
+          "1,9",
+          "2,9",
+          "1,6"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "0,7",
+          "0,2",
+          "0,9",
+          "0,2"
+        ],
+        [
+          "Gestion BFR",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "BFR (€)",
+          "474K",
+          "1,05M",
+          "280K",
+          "50,4K"
+        ],
+        [
+          "BFR exploitation (€)",
+          "1,97M",
+          "3,01M",
+          "2,76M",
+          "2,59M"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-1,5M",
+          "-1,97M",
+          "-2,48M",
+          "-2,54M"
+        ],
+        [
+          "BFR (j de CA)",
+          "8,3",
+          "19,9",
+          "5,1",
+          "0,9"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "34,5",
+          "57,3",
+          "50,3",
+          "46,9"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-26,2",
+          "-37,4",
+          "-45,2",
+          "-46"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "45,6",
+          "70,6",
+          "71,8",
+          "68,5"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "76,2",
+          "86,3",
+          "120",
+          "97,5"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Autonomie financière",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "628K",
+          "501K",
+          "750K",
+          "690K"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "3",
+          "2,6",
+          "3,7",
+          "3,4"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "2,52M",
+          "3,41M",
+          "4,16M",
+          "3,86M"
+        ],
+        [
+          "Couverture du BFR",
+          "5,3",
+          "3,3",
+          "14,9",
+          "76,5"
+        ],
+        [
+          "Trésorerie (€)",
+          "2,05M",
+          "2,36M",
+          "3,88M",
+          "3,81M"
+        ],
+        [
+          "Dettes financières (€)",
+          "1,86M",
+          "3,17M",
+          "3,6M",
+          "3,71M"
+        ],
+        [
+          "Capacité de remboursement",
+          "-0,3",
+          "1,6",
+          "-0,4",
+          "-0,1"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "-0,1",
+          "0,6",
+          "-0,2",
+          "-0,1"
+        ],
+        [
+          "Autonomie financière (%)",
+          "21,8",
+          "14,8",
+          "14,9",
+          "14"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "-0,4",
+          "2,2",
+          "-0,5",
+          "-0,3"
+        ],
+        [
+          "Solvabilité",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "4,55M",
+          "5,5M",
+          "5,69M",
+          "8,42M"
+        ],
+        [
+          "Liquidité générale",
+          "1,4",
+          "1,4",
+          "1,6",
+          "1,1"
+        ],
+        [
+          "Couverture des dettes",
+          "-4,8",
+          "1,3",
+          "-3,2",
+          "-14"
+        ],
+        [
+          "Fonds propres (€)",
+          "1,55M",
+          "1,28M",
+          "1,47M",
+          "1,43M"
+        ],
+        [
+          "Rentabilité",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "Marge nette (%)",
+          "1,3",
+          "0,6",
+          "1,7",
+          "2"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "17,4",
+          "8,5",
+          "23,2",
+          "27,6"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "3,8",
+          "1,3",
+          "3,5",
+          "3,9"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "18M",
+          "16,8M",
+          "16,4M",
+          "15,8M"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "86,2",
+          "87,3",
+          "82,1",
+          "78,3"
+        ],
+        [
+          "Structure d'activité",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "Effectif",
+          "",
+          "",
+          "207",
+          ""
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "17,3M",
+          "15,9M",
+          "15,4M",
+          "14,8M"
+        ],
+        [
+          "Salaires / CA (%)",
+          "82,9",
+          "82,8",
+          "77",
+          "73,4"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "442K",
+          "492K",
+          "426K",
+          "669K"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "0",
+          "0",
+          "0",
+          "99,5K"
+        ]
+      ],
+      "row_count": 49
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "100-101-TOUR FRANKLIN100 TERRASSE BOIELDIEU92800 PUTEAUX"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2023\n2022\n2021\n2020\nChiffre d'affaires (€)\n20,9M\n19,2M\n20M\n20,2M\nMarge brute (€)\n21,3M\n19,8M\n20M\n20,3M\nEBITDA - EBE (€)\n465K\n372K\n588K\n331K\nRésultat d'exploitation (€)\n137K\n43,5K\n188K\n44,5K\nRésultat net (€)\n271K\n109K\n342K\n395K\nCroissance\n2023\n2022\n2021\n2020\nTaux de croissance du CA (%)\n8,8\n-4,2\n-0,6\n-7,8\nTaux de marge brute (%)\n102\n103\n100\n101\nTaux de marge d'EBITDA (%)\n2,2\n1,9\n2,9\n1,6\nTaux de marge opérationnelle (%)\n0,7\n0,2\n0,9\n0,2\nGestion BFR\n2023\n2022\n2021\n2020\nBFR (€)\n474K\n1,05M\n280K\n50,4K\nBFR exploitation (€)\n1,97M\n3,01M\n2,76M\n2,59M\nBFR hors exploitation (€)\n-1,5M\n-1,97M\n-2,48M\n-2,54M\nBFR (j de CA)\n8,3\n19,9\n5,1\n0,9\nBFR exploitation (j de CA)\n34,5\n57,3\n50,3\n46,9\nBFR hors exploitation (j de CA)\n-26,2\n-37,4\n-45,2\n-46\nDélai de paiement clients (j)\n45,6\n70,6\n71,8\n68,5\nDélai de paiement fournisseurs (j)\n76,2\n86,3\n120\n97,5\nRatio des stocks / CA (j)\n0\n0\n0\n0\nAutonomie financière\n2023\n2022\n2021\n2020\nCapacité d'autofinancement (€)\n628K\n501K\n750K\n690K\nCapacité d'autofinancement / CA (%)\n3\n2,6\n3,7\n3,4\nFonds de roulement net global (€)\n2,52M\n3,41M\n4,16M\n3,86M\nCouverture du BFR\n5,3\n3,3\n14,9\n76,5\nTrésorerie (€)\n2,05M\n2,36M\n3,88M\n3,81M\nDettes financières (€)\n1,86M\n3,17M\n3,6M\n3,71M\nCapacité de remboursement\n-0,3\n1,6\n-0,4\n-0,1\nRatio d'endettement (Gearing)\n-0,1\n0,6\n-0,2\n-0,1\nAutonomie financière (%)\n21,8\n14,8\n14,9\n14\nTaux de levier (DFN/EBITDA)\n-0,4\n2,2\n-0,5\n-0,3\nSolvabilité\n2023\n2022\n2021\n2020\nÉtat des dettes à 1 an au plus (€)\n4,55M\n5,5M\n5,69M\n8,42M\nLiquidité générale\n1,4\n1,4\n1,6\n1,1\nCouverture des dettes\n-4,8\n1,3\n-3,2\n-14\nFonds propres (€)\n1,55M\n1,28M\n1,47M\n1,43M\nRentabilité\n2023\n2022\n2021\n2020\nMarge nette (%)\n1,3\n0,6\n1,7\n2\nRentabilité sur fonds propres (%)\n17,4\n8,5\n23,2\n27,6\nRentabilité économique (%)\n3,8\n1,3\n3,5\n3,9\nValeur ajoutée (€)\n18M\n16,8M\n16,4M\n15,8M\nValeur ajoutée / CA (%)\n86,2\n87,3\n82,1\n78,3\nStructure d'activité\n2023\n2022\n2021\n2020\nEffectif\n207\nSalaires et charges sociales (€)\n17,3M\n15,9M\n15,4M\n14,8M\nSalaires / CA (%)\n82,9\n82,8\n77\n73,4\nImpôts et taxes (€)\n442K\n492K\n426K\n669K\nChiffre d'affaires à l'export (€)\n0\n0\n0\n99,5K"
+    ],
+    "id_finances": "Finances de SUPPRESSION DU SIGLE INVIVOO\nChiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2023\n2022\n2021\n2020\nChiffre d'affaires (€)\n20,9M\n19,2M\n20M\n20,2M\nMarge brute (€)\n21,3M\n19,8M\n20M\n20,3M\nEBITDA - EBE (€)\n465K\n372K\n588K\n331K\nRésultat d'exploitation (€)\n137K\n43,5K\n188K\n44,5K\nRésultat net (€)\n271K\n109K\n342K\n395K\nCroissance\n2023\n2022\n2021\n2020\nTaux de croissance du CA (%)\n8,8\n-4,2\n-0,6\n-7,8\nTaux de marge brute (%)\n102\n103\n100\n101\nTaux de marge d'EBITDA (%)\n2,2\n1,9\n2,9\n1,6\nTaux de marge opérationnelle (%)\n0,7\n0,2\n0,9\n0,2\nGestion BFR\n2023\n2022\n2021\n2020\nBFR (€)\n474K\n1,05M\n280K\n50,4K\nBFR exploitation (€)\n1,97M\n3,01M\n2,76M\n2,59M\nBFR hors exploitation (€)\n-1,5M\n-1,97M\n-2,48M\n-2,54M\nBFR (j de CA)\n8,3\n19,9\n5,1\n0,9\nBFR exploitation (j de CA)\n34,5\n57,3\n50,3\n46,9\nBFR hors exploitation (j de CA)\n-26,2\n-37,4\n-45,2\n-46\nDélai de paiement clients (j)\n45,6\n70,6\n71,8\n68,5\nDélai de paiement fournisseurs (j)\n76,2\n86,3\n120\n97,5\nRatio des stocks / CA (j)\n0\n0\n0\n0\nAutonomie financière\n2023\n2022\n2021\n2020\nCapacité d'autofinancement (€)\n628K\n501K\n750K\n690K\nCapacité d'autofinancement / CA (%)\n3\n2,6\n3,7\n3,4\nFonds de roulement net global (€)\n2,52M\n3,41M\n4,16M\n3,86M\nCouverture du BFR\n5,3\n3,3\n14,9\n76,5\nTrésorerie (€)\n2,05M\n2,36M\n3,88M\n3,81M\nDettes financières (€)\n1,86M\n3,17M\n3,6M\n3,71M\nCapacité de remboursement\n-0,3\n1,6\n-0,4\n-0,1\nRatio d'endettement (Gearing)\n-0,1\n0,6\n-0,2\n-0,1\nAutonomie financière (%)\n21,8\n14,8\n14,9\n14\nTaux de levier (DFN/EBITDA)\n-0,4\n2,2\n-0,5\n-0,3\nSolvabilité\n2023\n2022\n2021\n2020\nÉtat des dettes à 1 an au plus (€)\n4,55M\n5,5M\n5,69M\n8,42M\nLiquidité générale\n1,4\n1,4\n1,6\n1,1\nCouverture des dettes\n-4,8\n1,3\n-3,2\n-14\nFonds propres (€)\n1,55M\n1,28M\n1,47M\n1,43M\nRentabilité\n2023\n2022\n2021\n2020\nMarge nette (%)\n1,3\n0,6\n1,7\n2\nRentabilité sur fonds propres (%)\n17,4\n8,5\n23,2\n27,6\nRentabilité économique (%)\n3,8\n1,3\n3,5\n3,9\nValeur ajoutée (€)\n18M\n16,8M\n16,4M\n15,8M\nValeur ajoutée / CA (%)\n86,2\n87,3\n82,1\n78,3\nStructure d'activité\n2023\n2022\n2021\n2020\nEffectif\n207\nSalaires et charges sociales (€)\n17,3M\n15,9M\n15,4M\n14,8M\nSalaires / CA (%)\n82,9\n82,8\n77\n73,4\nImpôts et taxes (€)\n442K\n492K\n426K\n669K\nChiffre d'affaires à l'export (€)\n0\n0\n0\n99,5K"
+  },
+  "full_text_length": 19506,
+  "full_text_preview": "Société SUPPRESSION DU SIGLE INVIVOO : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos différentes solutions selon vos besoins\nDécouvrez les autres services Pappers\nFormalités d’entreprise\nAnnonces légales, création d'entreprise, registres dématérialisés\nPappers Services\nL'actualité institutionnelle\nTextes de lois, amendements, questions et députés\nPappers Politique\nVotre\nveille juridique\nConsultez la jurisprudence et activez une veille personnalisée\nPappers Justice\nToute la donnée immobilière\nProspectez et détecter des opportunités immobilières\nPappers Immobilier\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nSUPPRESSION DU SIGLE INVIVOO\n451 179 444\n·\nActive\nAdresse :\n100-101-TOUR FRANKLIN, 100 TERRASSE BOIELDIEU, 92800 PUTEAUX\nAc"
+}

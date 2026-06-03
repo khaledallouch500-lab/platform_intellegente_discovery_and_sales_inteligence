@@ -1,0 +1,51 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\sdv_dat_bollore_logistics_services_389877523_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T17:23:51.822586+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/sdv-dat-bollore-logistics-services-389877523",
+      "scraped_at": "2026-03-31T17:22:46.986485+00:00",
+      "match_score": 43,
+      "match_level": "❌ Faible"
+    },
+    "identite": {
+      "company_name": "SDV-DAT BOLLORE LOGISTICS SERVICES",
+      "siren": "389877523",
+      "siret": "38987752300024",
+      "vat_number": "FR82389877523",
+      "naf_code": "9500U",
+      "legal_form": "Société en nom collectif",
+      "capital_raw": "82.99"
+    },
+    "localisation": {
+      "adresse_raw": "TOUR BOLLORE - 31 & 32, 31 QUAI DE DION BOUTON, 92800 PUTEAUX",
+      "code_postal": "92800",
+      "ville": "PUTEAUX",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Autres activités de soutien aux entreprises n.c.a.",
+      "naf_code": "9500U",
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "0 salarié",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [],
+    "finances": {
+      "source": "regex_fallback",
+      "annees_disponibles": [],
+      "historique": {},
+      "derniere_annee": null,
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 97.2
+}

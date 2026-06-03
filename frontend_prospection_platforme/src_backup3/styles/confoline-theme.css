@@ -1,0 +1,2683 @@
+/* ==========================================================
+   confoline-theme.css — Fichier CSS unifié
+   Fusion de: style.css + confoline-premium-theme.css
+              + styles inline de CompanyReport.tsx
+   Source unique, zéro doublon.
+   ========================================================== */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;0,9..40,900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap");
+
+/* -- Base (from style.css) ---------------------------------------- */
+html, body, #root { height: 100%; }
+body { margin: 0; background: #F4F5F9; }
+* { box-sizing: border-box; }
+
+a { text-decoration: none; }
+
+:root {
+  font-family: 'DM Sans', Inter, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*::-webkit-scrollbar { width: 6px; height: 6px; }
+*::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.15); border-radius: 999px; }
+*::-webkit-scrollbar-thumb:hover { background: rgba(0,0,0,0.25); }
+
+/* -- Theme (from confoline-premium-theme.css) --------------------- */
+
+:root {
+  --cf-bg: #F7F7FB;
+  --cf-surface: #FFFFFF;
+  --cf-surface-soft: #F5F3FF;
+  --cf-border: rgba(109,40,217,0.10);
+  --cf-border-strong: rgba(109,40,217,0.18);
+  --cf-violet-900: #2D0B6B;
+  --cf-violet-700: #4C1D95;
+  --cf-violet-600: #5B21B6;
+  --cf-violet-500: #6D28D9;
+  --cf-violet-400: #7C3AED;
+  --cf-text: #0F0A1E;
+  --cf-muted: #6B5F9E;
+  --cf-soft: #9B91C4;
+  --cf-shadow: 0 10px 30px rgba(109,40,217,0.08), 0 1px 2px rgba(15,10,30,0.04);
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 0 0, rgba(109,40,217,0.08), transparent 28%),
+    radial-gradient(circle at 100% 0, rgba(124,58,237,0.07), transparent 24%),
+    var(--cf-bg) !important;
+  color: var(--cf-text);
+  font-family: "Inter", "Plus Jakarta Sans", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+.mono,
+[data-mono="true"] {
+  font-family: "JetBrains Mono", monospace !important;
+}
+
+/* Premium scrollbar */
+*::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: rgba(109,40,217,0.22);
+  border-radius: 999px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: rgba(109,40,217,0.38);
+}
+
+/* Global page polish */
+main,
+.cf-page,
+.page,
+.MuiBox-root {
+  scrollbar-gutter: stable;
+}
+
+.MuiPaper-root,
+.MuiCard-root {
+  background-image: none !important;
+}
+
+/* Common premium cards for custom inline pages */
+.cf-card,
+.premium-card,
+.stat-card,
+.prospect-card,
+.report-card {
+  background: var(--cf-surface) !important;
+  border: 1px solid var(--cf-border) !important;
+  border-radius: 14px !important;
+  box-shadow: var(--cf-shadow) !important;
+}
+
+/* Buttons used outside MUI */
+button {
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+.btn-primary,
+button.btn-primary {
+  background: linear-gradient(135deg, var(--cf-violet-600), var(--cf-violet-400)) !important;
+  color: #fff !important;
+  border: 1px solid var(--cf-violet-600) !important;
+  border-radius: 10px !important;
+  box-shadow: 0 8px 20px rgba(109,40,217,0.22) !important;
+}
+
+.btn-primary:hover,
+button.btn-primary:hover {
+  box-shadow: 0 12px 28px rgba(109,40,217,0.34) !important;
+  transform: translateY(-1px);
+}
+
+.btn-ghost,
+button.btn-ghost {
+  background: #FFFFFF !important;
+  color: var(--cf-violet-600) !important;
+  border: 1px solid var(--cf-border-strong) !important;
+  border-radius: 10px !important;
+}
+
+/* Light violet badge system */
+.cf-badge,
+.badge,
+.score-badge {
+  border-radius: 999px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.02em !important;
+}
+
+/* Tables outside MUI */
+table {
+  border-collapse: collapse;
+}
+
+th {
+  color: var(--cf-soft) !important;
+  font-size: 11px !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  font-weight: 800 !important;
+}
+
+td {
+  color: #30284E !important;
+}
+
+/* Focus */
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(109,40,217,0.10);
+}
+
+/* Subtle entrance */
+@keyframes cfFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cf-fade-up {
+  animation: cfFadeUp 240ms cubic-bezier(0.4,0,0.2,1);
+}
+/* ==========================================================
+   UI PHASE 1.B — Premium navigation polish
+   Light + Deep Violet system
+   ========================================================== */
+
+.cf-sidebar-rail,
+.cf-sidebar-main {
+  background: rgba(255,255,255,0.94) !important;
+  border-color: rgba(109,40,217,0.10) !important;
+  box-shadow: 8px 0 30px rgba(109,40,217,0.05) !important;
+  backdrop-filter: blur(18px);
+}
+
+.cf-sidebar-main a,
+.cf-sidebar-main button,
+.cf-sidebar-main .MuiListItemButton-root,
+.cf-sidebar-rail a,
+.cf-sidebar-rail button,
+.cf-sidebar-rail .MuiListItemButton-root {
+  border-radius: 12px !important;
+  color: #6B5F9E !important;
+  font-weight: 700 !important;
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-sidebar-main a:hover,
+.cf-sidebar-main button:hover,
+.cf-sidebar-main .MuiListItemButton-root:hover,
+.cf-sidebar-rail a:hover,
+.cf-sidebar-rail button:hover,
+.cf-sidebar-rail .MuiListItemButton-root:hover {
+  background: #F5F3FF !important;
+  color: #5B21B6 !important;
+  transform: translateX(2px);
+}
+
+.cf-sidebar-main a.active,
+.cf-sidebar-main .active,
+.cf-sidebar-main .Mui-selected,
+.cf-sidebar-rail a.active,
+.cf-sidebar-rail .active,
+.cf-sidebar-rail .Mui-selected {
+  background: linear-gradient(90deg, rgba(109,40,217,0.12), rgba(109,40,217,0.03)) !important;
+  color: #4C1D95 !important;
+  border-left: 3px solid #6D28D9 !important;
+  box-shadow: inset 0 0 0 1px rgba(109,40,217,0.08) !important;
+}
+
+.cf-sidebar-main svg,
+.cf-sidebar-rail svg {
+  color: inherit !important;
+}
+
+.cf-topbar {
+  background: rgba(255,255,255,0.90) !important;
+  border-bottom: 1px solid rgba(109,40,217,0.10) !important;
+  box-shadow: 0 8px 28px rgba(109,40,217,0.06) !important;
+  backdrop-filter: blur(18px);
+}
+
+.cf-topbar input,
+.cf-topbar .MuiOutlinedInput-root,
+.cf-topbar [role="searchbox"] {
+  background: #FFFFFF !important;
+  border-radius: 12px !important;
+}
+
+.cf-topbar .MuiOutlinedInput-root {
+  box-shadow: 0 1px 2px rgba(15,10,30,0.04);
+}
+
+.cf-topbar .MuiOutlinedInput-root.Mui-focused {
+  box-shadow: 0 0 0 4px rgba(109,40,217,0.10), 0 8px 22px rgba(109,40,217,0.08) !important;
+}
+
+.cf-topbar button,
+.cf-topbar .MuiButton-root {
+  border-radius: 11px !important;
+}
+
+.cf-topbar .MuiButton-contained {
+  background: linear-gradient(135deg, #5B21B6, #7C3AED) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 10px 24px rgba(109,40,217,0.25) !important;
+}
+
+.cf-topbar .MuiButton-contained:hover {
+  box-shadow: 0 14px 34px rgba(109,40,217,0.35) !important;
+  transform: translateY(-1px);
+}
+
+.cf-topbar-user {
+  background: #F5F3FF !important;
+  border: 1px solid #DDD6FE !important;
+  border-radius: 999px !important;
+  padding: 4px 8px !important;
+}
+
+main,
+.main-content,
+.cf-main,
+.MuiContainer-root {
+  animation: cfFadeUp 240ms cubic-bezier(0.4,0,0.2,1);
+}
+
+.MuiDrawer-paper {
+  background: rgba(255,255,255,0.96) !important;
+  border-color: rgba(109,40,217,0.10) !important;
+}
+
+.MuiAppBar-root {
+  background: rgba(255,255,255,0.90) !important;
+  border-bottom: 1px solid rgba(109,40,217,0.10) !important;
+  box-shadow: 0 8px 28px rgba(109,40,217,0.06) !important;
+  backdrop-filter: blur(18px);
+}
+/* ==========================================================
+   UI PHASE 1.F SAFE — Dashboard readability polish
+   ========================================================== */
+
+.MuiCard-root {
+  border-color: rgba(109,40,217,0.10) !important;
+}
+
+.MuiCard-root:hover {
+  border-color: rgba(109,40,217,0.18) !important;
+}
+
+/* Dashboard cards become softer and more presentable */
+.MuiCard-root .MuiCardContent-root {
+  position: relative;
+}
+
+/* Make dashboard small chips more readable */
+.MuiChip-root {
+  max-width: 100%;
+}
+
+.MuiChip-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Improve action rows and list-like rows */
+.MuiCard-root [role="button"],
+.MuiCard-root button {
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+/* Make chart cards and side cards feel less flat */
+.recharts-wrapper {
+  filter: drop-shadow(0 8px 18px rgba(109,40,217,0.08));
+}
+
+/* Premium readable typography inside dashboard */
+.MuiTypography-root {
+  letter-spacing: -0.01em;
+}
+
+/* Stronger section titles */
+.MuiCard-root .MuiTypography-root:first-child {
+  text-wrap: balance;
+}
+
+/* Light violet table/list hover */
+.MuiCard-root .MuiStack-root:hover {
+  scrollbar-gutter: stable;
+}
+
+/* Small secondary text */
+.MuiCard-root .MuiTypography-root {
+  overflow-wrap: anywhere;
+}
+
+/* Keep buttons neat */
+.MuiButton-root {
+  white-space: nowrap;
+}
+
+
+/* ==========================================================
+   UI PHASE 2.A — New Discovery premium page polish
+   ========================================================== */
+
+.cf-discovery-page {
+  animation: cfFadeUp 240ms cubic-bezier(0.4,0,0.2,1);
+}
+
+.cf-discovery-page > .MuiBox-root:first-of-type {
+  border-radius: 26px !important;
+  background:
+    radial-gradient(circle at 80% 10%, rgba(255,255,255,0.20), transparent 28%),
+    radial-gradient(circle at 10% 100%, rgba(255,255,255,0.14), transparent 30%),
+    linear-gradient(135deg, #2D0B6B 0%, #5B21B6 48%, #7C3AED 100%) !important;
+  box-shadow: 0 24px 60px rgba(76,29,149,0.26) !important;
+  border: 1px solid rgba(255,255,255,0.16) !important;
+}
+
+.cf-discovery-page > .MuiCard-root {
+  border-radius: 22px !important;
+  border: 1px solid rgba(109,40,217,0.10) !important;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FCFBFF 100%) !important;
+  box-shadow: 0 18px 46px rgba(109,40,217,0.08) !important;
+  overflow: hidden;
+}
+
+.cf-discovery-page .MuiTextField-root .MuiOutlinedInput-root {
+  min-height: 48px;
+  border-radius: 14px !important;
+  background: #FFFFFF !important;
+  box-shadow: 0 1px 2px rgba(15,10,30,0.04);
+}
+
+.cf-discovery-page .MuiTextField-root .MuiOutlinedInput-root.Mui-focused {
+  box-shadow: 0 0 0 4px rgba(109,40,217,0.10), 0 10px 24px rgba(109,40,217,0.08) !important;
+}
+
+.cf-discovery-page .MuiButton-contained {
+  background: linear-gradient(135deg, #5B21B6, #7C3AED) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 10px 24px rgba(109,40,217,0.24) !important;
+  border-radius: 12px !important;
+  font-weight: 900 !important;
+}
+
+.cf-discovery-page .MuiButton-contained:hover {
+  background: linear-gradient(135deg, #4C1D95, #6D28D9) !important;
+  box-shadow: 0 14px 34px rgba(109,40,217,0.34) !important;
+  transform: translateY(-1px);
+}
+
+.cf-discovery-page .MuiButton-outlined {
+  border-color: rgba(109,40,217,0.16) !important;
+  color: #5B21B6 !important;
+  background: #F5F3FF !important;
+  border-radius: 12px !important;
+  font-weight: 800 !important;
+}
+
+.cf-discovery-page .MuiButton-outlined:hover {
+  background: #EDE9FE !important;
+  border-color: #A78BFA !important;
+}
+
+.cf-discovery-page .MuiLinearProgress-root {
+  height: 7px !important;
+  border-radius: 999px !important;
+  background: rgba(109,40,217,0.10) !important;
+}
+
+.cf-discovery-page .MuiLinearProgress-bar {
+  border-radius: 999px !important;
+  background: linear-gradient(90deg, #5B21B6, #8B5CF6) !important;
+}
+
+.cf-discovery-page .MuiChip-root {
+  border-radius: 999px !important;
+  font-weight: 900 !important;
+  border: 1px solid rgba(109,40,217,0.10);
+}
+
+.cf-discovery-page .MuiAlert-root {
+  border-radius: 14px !important;
+  border: 1px solid rgba(220,38,38,0.18) !important;
+}
+
+.cf-discovery-page .MuiDivider-root {
+  border-color: rgba(109,40,217,0.08) !important;
+}
+
+/* Idle how-it-works cards */
+.cf-discovery-page .MuiGrid-container + .MuiGrid-container .MuiCard-root,
+.cf-discovery-page .MuiCard-root .MuiCard-root {
+  border-radius: 18px !important;
+  border-color: rgba(109,40,217,0.10) !important;
+  background: #FFFFFF !important;
+  box-shadow: 0 8px 24px rgba(109,40,217,0.06) !important;
+}
+
+
+/* ==========================================================
+   UI PHASE 3.A — Prospects List premium polish
+   ========================================================== */
+
+.cf-prospects-page {
+  animation: cfFadeUp 240ms cubic-bezier(0.4,0,0.2,1);
+}
+
+/* Hero / first section */
+.cf-prospects-page > .MuiBox-root:first-of-type,
+.cf-prospects-page > .MuiCard-root:first-of-type {
+  border-radius: 26px !important;
+}
+
+/* KPI cards */
+.cf-prospects-page .MuiCard-root {
+  border-radius: 20px !important;
+  border: 1px solid rgba(109,40,217,0.10) !important;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FCFBFF 100%) !important;
+  box-shadow: 0 14px 38px rgba(109,40,217,0.08) !important;
+}
+
+.cf-prospects-page .MuiCard-root:hover {
+  border-color: rgba(109,40,217,0.20) !important;
+}
+
+/* Toolbar filters */
+.cf-prospects-page .MuiTextField-root .MuiOutlinedInput-root,
+.cf-prospects-page .MuiFormControl-root .MuiOutlinedInput-root {
+  border-radius: 13px !important;
+  background: #FFFFFF !important;
+  box-shadow: 0 1px 2px rgba(15,10,30,0.04);
+}
+
+.cf-prospects-page .MuiTextField-root .MuiOutlinedInput-root.Mui-focused,
+.cf-prospects-page .MuiFormControl-root .MuiOutlinedInput-root.Mui-focused {
+  box-shadow: 0 0 0 4px rgba(109,40,217,0.10), 0 8px 22px rgba(109,40,217,0.08) !important;
+}
+
+/* Main table container */
+.cf-prospects-page table {
+  border-collapse: separate !important;
+  border-spacing: 0 6px !important;
+}
+
+.cf-prospects-page thead th {
+  background: #F7F7FB !important;
+  color: #9B91C4 !important;
+  font-size: 10.5px !important;
+  font-weight: 900 !important;
+  letter-spacing: 0.10em !important;
+  text-transform: uppercase !important;
+  border-bottom: none !important;
+  padding-top: 14px !important;
+  padding-bottom: 14px !important;
+}
+
+.cf-prospects-page tbody tr {
+  background: #FFFFFF !important;
+  box-shadow: 0 4px 14px rgba(109,40,217,0.04);
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1);
+}
+
+.cf-prospects-page tbody tr:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(109,40,217,0.10);
+}
+
+.cf-prospects-page tbody td {
+  background: #FFFFFF !important;
+  border-top: 1px solid rgba(109,40,217,0.08) !important;
+  border-bottom: 1px solid rgba(109,40,217,0.08) !important;
+  padding-top: 14px !important;
+  padding-bottom: 14px !important;
+}
+
+.cf-prospects-page tbody td:first-of-type {
+  border-left: 1px solid rgba(109,40,217,0.08) !important;
+  border-radius: 14px 0 0 14px;
+}
+
+.cf-prospects-page tbody td:last-of-type {
+  border-right: 1px solid rgba(109,40,217,0.08) !important;
+  border-radius: 0 14px 14px 0;
+}
+
+/* Service chips and labels */
+.cf-prospects-page .MuiChip-root {
+  border-radius: 999px !important;
+  font-weight: 900 !important;
+  border: 1px solid rgba(109,40,217,0.10) !important;
+}
+
+.cf-prospects-page .MuiChip-label {
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+/* Action buttons */
+.cf-prospects-page .MuiIconButton-root,
+.cf-prospects-page .MuiButton-root {
+  border-radius: 11px !important;
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-prospects-page .MuiIconButton-root:hover,
+.cf-prospects-page .MuiButton-root:hover {
+  transform: translateY(-1px);
+}
+
+/* Footer count */
+.cf-prospects-page strong {
+  color: #5B21B6 !important;
+}
+
+
+/* ==========================================================
+   UI PHASE 3.B — Ranking premium polish
+   ========================================================== */
+
+.cf-ranking-page {
+  animation: cfFadeUp 240ms cubic-bezier(0.4,0,0.2,1);
+}
+
+/* Ranking cards */
+.cf-ranking-page .MuiCard-root {
+  border-radius: 20px !important;
+  border: 1px solid rgba(109,40,217,0.10) !important;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FCFBFF 100%) !important;
+  box-shadow: 0 14px 38px rgba(109,40,217,0.08) !important;
+}
+
+.cf-ranking-page .MuiCard-root:hover {
+  border-color: rgba(109,40,217,0.20) !important;
+}
+
+/* Top 3 podium */
+.cf-ranking-page .MuiCard-root::before {
+  border-radius: 999px;
+}
+
+.cf-ranking-page .MuiCard-root .MuiCardContent-root {
+  position: relative;
+}
+
+/* Filters */
+.cf-ranking-page .MuiTextField-root .MuiOutlinedInput-root,
+.cf-ranking-page .MuiFormControl-root .MuiOutlinedInput-root {
+  border-radius: 13px !important;
+  background: #FFFFFF !important;
+  box-shadow: 0 1px 2px rgba(15,10,30,0.04);
+}
+
+.cf-ranking-page .MuiTextField-root .MuiOutlinedInput-root.Mui-focused,
+.cf-ranking-page .MuiFormControl-root .MuiOutlinedInput-root.Mui-focused {
+  box-shadow: 0 0 0 4px rgba(109,40,217,0.10), 0 8px 22px rgba(109,40,217,0.08) !important;
+}
+
+/* Ranking table */
+.cf-ranking-page table {
+  border-collapse: separate !important;
+  border-spacing: 0 6px !important;
+}
+
+.cf-ranking-page thead th {
+  background: #F7F7FB !important;
+  color: #9B91C4 !important;
+  font-size: 10.5px !important;
+  font-weight: 900 !important;
+  letter-spacing: 0.10em !important;
+  text-transform: uppercase !important;
+  border-bottom: none !important;
+  padding-top: 14px !important;
+  padding-bottom: 14px !important;
+}
+
+.cf-ranking-page tbody tr {
+  background: #FFFFFF !important;
+  box-shadow: 0 4px 14px rgba(109,40,217,0.04);
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1);
+}
+
+.cf-ranking-page tbody tr:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(109,40,217,0.10);
+}
+
+.cf-ranking-page tbody tr:hover .act-btns {
+  opacity: 1 !important;
+}
+
+.cf-ranking-page tbody td {
+  background: #FFFFFF !important;
+  border-top: 1px solid rgba(109,40,217,0.08) !important;
+  border-bottom: 1px solid rgba(109,40,217,0.08) !important;
+  padding-top: 14px !important;
+  padding-bottom: 14px !important;
+}
+
+.cf-ranking-page tbody td:first-of-type {
+  border-left: 1px solid rgba(109,40,217,0.08) !important;
+  border-radius: 14px 0 0 14px;
+}
+
+.cf-ranking-page tbody td:last-of-type {
+  border-right: 1px solid rgba(109,40,217,0.08) !important;
+  border-radius: 0 14px 14px 0;
+}
+
+/* Chips / labels */
+.cf-ranking-page .MuiChip-root {
+  border-radius: 999px !important;
+  font-weight: 900 !important;
+  border: 1px solid rgba(109,40,217,0.10) !important;
+}
+
+.cf-ranking-page .MuiChip-label {
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+/* Action buttons */
+.cf-ranking-page .MuiIconButton-root,
+.cf-ranking-page .MuiButton-root {
+  border-radius: 11px !important;
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-ranking-page .MuiIconButton-root:hover,
+.cf-ranking-page .MuiButton-root:hover {
+  transform: translateY(-1px);
+}
+
+/* Rank number blocks */
+.cf-ranking-page tbody td:first-of-type .MuiBox-root {
+  box-shadow: 0 8px 18px rgba(109,40,217,0.10);
+}
+
+
+/* ==========================================================
+   UI PHASE 3.C — Prospect Details premium polish
+   ========================================================== */
+
+.cf-prospect-details-page {
+  animation: cfFadeUp 240ms cubic-bezier(0.4,0,0.2,1);
+}
+
+.cf-prospect-details-page > .MuiStack-root:first-of-type {
+  padding: 4px 0 10px;
+}
+
+.cf-prospect-details-page .MuiCard-root {
+  border-radius: 22px !important;
+  border: 1px solid rgba(109,40,217,0.10) !important;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FCFBFF 100%) !important;
+  box-shadow: 0 18px 46px rgba(109,40,217,0.08) !important;
+}
+
+.cf-prospect-details-page .MuiCard-root:hover {
+  border-color: rgba(109,40,217,0.20) !important;
+}
+
+.cf-prospect-details-page .MuiButton-root {
+  border-radius: 12px !important;
+  font-weight: 850 !important;
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-prospect-details-page .MuiButton-root:hover {
+  transform: translateY(-1px);
+}
+
+.cf-prospect-details-page .MuiButton-contained {
+  background: linear-gradient(135deg, #5B21B6, #7C3AED) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 10px 24px rgba(109,40,217,0.24) !important;
+}
+
+.cf-prospect-details-page .MuiButton-contained:hover {
+  background: linear-gradient(135deg, #4C1D95, #6D28D9) !important;
+  box-shadow: 0 14px 34px rgba(109,40,217,0.34) !important;
+}
+
+.cf-prospect-details-page .MuiButton-outlined {
+  border-color: rgba(109,40,217,0.16) !important;
+  color: #5B21B6 !important;
+  background: #F5F3FF !important;
+}
+
+.cf-prospect-details-page .MuiButton-outlined:hover {
+  background: #EDE9FE !important;
+  border-color: #A78BFA !important;
+}
+
+.cf-prospect-details-page .MuiChip-root {
+  border-radius: 999px !important;
+  font-weight: 900 !important;
+  border: 1px solid rgba(109,40,217,0.10) !important;
+}
+
+.cf-prospect-details-page .MuiChip-label {
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+.cf-prospect-details-page .MuiLinearProgress-root {
+  height: 7px !important;
+  border-radius: 999px !important;
+  background: rgba(109,40,217,0.10) !important;
+}
+
+.cf-prospect-details-page .MuiLinearProgress-bar {
+  border-radius: 999px !important;
+}
+
+.cf-prospect-details-page .MuiDivider-root {
+  border-color: rgba(109,40,217,0.08) !important;
+}
+
+.cf-prospect-details-page a {
+  color: #5B21B6 !important;
+  font-weight: 750;
+}
+
+.cf-prospect-details-page a:hover {
+  text-decoration: underline;
+}
+
+/* Big hero score block */
+.cf-prospect-details-page .MuiCard-root:first-of-type {
+  overflow: hidden;
+}
+
+/* Info rows */
+.cf-prospect-details-page .MuiCard-root .MuiStack-root {
+  scrollbar-gutter: stable;
+}
+
+
+/* ==========================================================
+   UI PHASE 4.A — History premium polish
+   ========================================================== */
+
+.cf-history-page {
+  animation: cfFadeUp 240ms cubic-bezier(0.4,0,0.2,1);
+  background:
+    radial-gradient(circle at 0 0, rgba(109,40,217,0.08), transparent 26%),
+    #F7F7FB !important;
+}
+
+.cf-history-page input,
+.cf-history-page select {
+  border-radius: 13px !important;
+  border-color: rgba(109,40,217,0.14) !important;
+  background: #FFFFFF !important;
+  box-shadow: 0 1px 2px rgba(15,10,30,0.04);
+}
+
+.cf-history-page input:focus,
+.cf-history-page select:focus {
+  outline: none !important;
+  border-color: #7C3AED !important;
+  box-shadow: 0 0 0 4px rgba(109,40,217,0.10), 0 8px 22px rgba(109,40,217,0.08) !important;
+}
+
+.cf-history-page .filter-pill {
+  border-radius: 999px !important;
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-history-page .filter-pill:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(109,40,217,0.12);
+}
+
+.cf-history-page .btn-primary,
+.cf-history-page .btn-ghost,
+.cf-history-page button {
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-history-page button:hover {
+  transform: translateY(-1px);
+}
+
+.cf-history-page .kpi-card > div {
+  border-radius: 20px !important;
+  border: 1px solid rgba(109,40,217,0.10) !important;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FCFBFF 100%) !important;
+  box-shadow: 0 14px 38px rgba(109,40,217,0.08) !important;
+}
+
+.cf-history-page .job-row {
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+  background: #FFFFFF;
+}
+
+.cf-history-page .job-row:hover {
+  background: #F5F3FF !important;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(109,40,217,0.10);
+}
+
+.cf-history-page .open-report-btn {
+  border-radius: 10px !important;
+  border-color: #7C3AED !important;
+  color: #5B21B6 !important;
+  background: #F5F3FF !important;
+  font-weight: 900 !important;
+}
+
+.cf-history-page .open-report-btn:hover {
+  background: linear-gradient(135deg, #5B21B6, #7C3AED) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 10px 24px rgba(109,40,217,0.24);
+}
+
+.cf-history-page span {
+  scrollbar-gutter: stable;
+}
+
+
+/* ==========================================================
+   UI PHASE 4.B — Watchlist premium polish
+   CSS only, no business logic changes
+   ========================================================== */
+
+.cf-watchlist-page {
+  animation: cfFadeUp 240ms cubic-bezier(0.4,0,0.2,1);
+}
+
+/* Global cards */
+.cf-watchlist-page .MuiCard-root {
+  border-radius: 22px !important;
+  border: 1px solid rgba(109,40,217,0.10) !important;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FCFBFF 100%) !important;
+  box-shadow: 0 16px 42px rgba(109,40,217,0.08) !important;
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-watchlist-page .MuiCard-root:hover {
+  border-color: rgba(109,40,217,0.20) !important;
+  box-shadow: 0 20px 52px rgba(109,40,217,0.12) !important;
+}
+
+/* Inputs and selects */
+.cf-watchlist-page .MuiTextField-root .MuiOutlinedInput-root,
+.cf-watchlist-page .MuiFormControl-root .MuiOutlinedInput-root {
+  border-radius: 13px !important;
+  background: #FFFFFF !important;
+  box-shadow: 0 1px 2px rgba(15,10,30,0.04);
+}
+
+.cf-watchlist-page .MuiTextField-root .MuiOutlinedInput-root.Mui-focused,
+.cf-watchlist-page .MuiFormControl-root .MuiOutlinedInput-root.Mui-focused {
+  box-shadow: 0 0 0 4px rgba(109,40,217,0.10), 0 8px 22px rgba(109,40,217,0.08) !important;
+}
+
+/* Chips */
+.cf-watchlist-page .MuiChip-root {
+  border-radius: 999px !important;
+  font-weight: 900 !important;
+  border: 1px solid rgba(109,40,217,0.10) !important;
+}
+
+.cf-watchlist-page .MuiChip-label {
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+/* Buttons */
+.cf-watchlist-page .MuiButton-root,
+.cf-watchlist-page .MuiIconButton-root {
+  border-radius: 12px !important;
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-watchlist-page .MuiButton-root:hover,
+.cf-watchlist-page .MuiIconButton-root:hover {
+  transform: translateY(-1px);
+}
+
+.cf-watchlist-page .MuiButton-contained {
+  background: linear-gradient(135deg, #5B21B6, #7C3AED) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 10px 24px rgba(109,40,217,0.24) !important;
+}
+
+.cf-watchlist-page .MuiButton-contained:hover {
+  background: linear-gradient(135deg, #4C1D95, #6D28D9) !important;
+  box-shadow: 0 14px 34px rgba(109,40,217,0.34) !important;
+}
+
+.cf-watchlist-page .MuiButton-outlined {
+  border-color: rgba(109,40,217,0.16) !important;
+  color: #5B21B6 !important;
+  background: #F5F3FF !important;
+}
+
+.cf-watchlist-page .MuiButton-outlined:hover {
+  background: #EDE9FE !important;
+  border-color: #A78BFA !important;
+}
+
+/* Watchlist rows */
+.cf-watchlist-page .MuiCardContent-root {
+  position: relative;
+}
+
+.cf-watchlist-page .MuiCard-root .MuiCardContent-root > .MuiStack-root {
+  scrollbar-gutter: stable;
+}
+
+/* Score circles / important blocks */
+.cf-watchlist-page .MuiCard-root .MuiTypography-root {
+  overflow-wrap: anywhere;
+}
+
+/* Dialog polish */
+.MuiDialog-paper {
+  border-radius: 20px !important;
+  border: 1px solid rgba(109,40,217,0.10) !important;
+  box-shadow: 0 24px 70px rgba(109,40,217,0.18) !important;
+}
+
+.MuiDialog-paper .MuiButton-contained {
+  background: linear-gradient(135deg, #5B21B6, #7C3AED) !important;
+}
+
+
+/* ==========================================================
+   UI PHASE 4.C — Tasks premium polish
+   CSS only, no business logic changes
+   ========================================================== */
+
+.cf-tasks-page {
+  animation: cfFadeUp 240ms cubic-bezier(0.4,0,0.2,1);
+  background:
+    radial-gradient(circle at 0 0, rgba(109,40,217,0.08), transparent 26%),
+    #F7F7FB !important;
+}
+
+/* General action buttons */
+.cf-tasks-page button {
+  border-radius: 11px !important;
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-tasks-page button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(109,40,217,0.12);
+}
+
+/* Inputs / selects / textarea */
+.cf-tasks-page input,
+.cf-tasks-page select,
+.cf-tasks-page textarea {
+  border-radius: 13px !important;
+  border-color: rgba(109,40,217,0.14) !important;
+  background: #FFFFFF !important;
+  box-shadow: 0 1px 2px rgba(15,10,30,0.04);
+}
+
+.cf-tasks-page input:focus,
+.cf-tasks-page select:focus,
+.cf-tasks-page textarea:focus {
+  outline: none !important;
+  border-color: #7C3AED !important;
+  box-shadow: 0 0 0 4px rgba(109,40,217,0.10), 0 8px 22px rgba(109,40,217,0.08) !important;
+}
+
+/* KPI cards */
+.cf-tasks-page [style*="animation: fadeInUp"] {
+  border-radius: 20px !important;
+  border: 1px solid rgba(109,40,217,0.10) !important;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FCFBFF 100%) !important;
+  box-shadow: 0 14px 38px rgba(109,40,217,0.08) !important;
+}
+
+/* Suggested tasks container/cards */
+.cf-tasks-page .sug-card {
+  border-radius: 18px !important;
+  border: 1px solid rgba(109,40,217,0.10) !important;
+  background: #FFFFFF !important;
+  box-shadow: 0 8px 24px rgba(109,40,217,0.06) !important;
+}
+
+.cf-tasks-page .sug-card:hover {
+  border-color: rgba(109,40,217,0.22) !important;
+  box-shadow: 0 18px 42px rgba(109,40,217,0.13) !important;
+}
+
+/* Task cards */
+.cf-tasks-page .task-row,
+.cf-tasks-page [style*="border: 1.5px solid"] {
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-tasks-page [style*="cursor: default"] {
+  border-radius: 18px !important;
+}
+
+.cf-tasks-page [style*="cursor: default"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px rgba(109,40,217,0.11) !important;
+}
+
+/* Kanban columns */
+.cf-tasks-page [style*="minHeight: 200"] {
+  border-radius: 18px !important;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FCFBFF 100%) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.9), 0 10px 28px rgba(109,40,217,0.05);
+}
+
+/* Toolbar containers */
+.cf-tasks-page [style*="display: flex"][style*="flexWrap"] {
+  scrollbar-gutter: stable;
+}
+
+/* Modal */
+.cf-tasks-page [style*="position: fixed"] input,
+.cf-tasks-page [style*="position: fixed"] select,
+.cf-tasks-page [style*="position: fixed"] textarea {
+  background: #FFFFFF !important;
+}
+
+.cf-tasks-page [style*="position: fixed"] [style*="maxWidth: 720"] {
+  border-radius: 24px !important;
+  border: 1px solid rgba(109,40,217,0.10) !important;
+  box-shadow: 0 24px 70px rgba(109,40,217,0.18) !important;
+}
+
+/* Tiny badges */
+.cf-tasks-page span {
+  scrollbar-gutter: stable;
+}
+
+/* Better disabled buttons */
+.cf-tasks-page button:disabled {
+  opacity: 0.65;
+}
+
+
+/* ==========================================================
+   UI PHASE 4.D — Inbox premium polish
+   CSS only, no business logic changes
+   ========================================================== */
+
+.cf-inbox-page {
+  animation: cfFadeUp 240ms cubic-bezier(0.4,0,0.2,1);
+  background:
+    radial-gradient(circle at 0 0, rgba(109,40,217,0.08), transparent 26%),
+    #F7F7FB !important;
+}
+
+/* General buttons */
+.cf-inbox-page button {
+  border-radius: 11px !important;
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-inbox-page button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(109,40,217,0.12);
+}
+
+/* Inputs and selects */
+.cf-inbox-page input,
+.cf-inbox-page select {
+  border-radius: 13px !important;
+  border-color: rgba(109,40,217,0.14) !important;
+  background: #FFFFFF !important;
+  box-shadow: 0 1px 2px rgba(15,10,30,0.04);
+}
+
+.cf-inbox-page input:focus,
+.cf-inbox-page select:focus {
+  outline: none !important;
+  border-color: #7C3AED !important;
+  box-shadow: 0 0 0 4px rgba(109,40,217,0.10), 0 8px 22px rgba(109,40,217,0.08) !important;
+}
+
+/* KPI cards */
+.cf-inbox-page [style*="animation: fadeInUp"] {
+  border-radius: 20px !important;
+  border: 1px solid rgba(109,40,217,0.10) !important;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FCFBFF 100%) !important;
+  box-shadow: 0 14px 38px rgba(109,40,217,0.08) !important;
+}
+
+/* Category panel */
+.cf-inbox-page .cat-pill {
+  border-radius: 13px !important;
+}
+
+.cf-inbox-page .cat-pill:hover {
+  background: #F5F3FF !important;
+  color: #5B21B6 !important;
+  box-shadow: 0 8px 18px rgba(109,40,217,0.10);
+}
+
+/* Notification cards */
+.cf-inbox-page .notif-card > div {
+  border-radius: 18px !important;
+  border: 1px solid rgba(109,40,217,0.10) !important;
+  box-shadow: 0 8px 24px rgba(109,40,217,0.06) !important;
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-inbox-page .notif-card:hover > div {
+  transform: translateY(-2px);
+  border-color: rgba(109,40,217,0.22) !important;
+  box-shadow: 0 18px 42px rgba(109,40,217,0.13) !important;
+}
+
+/* Small pills and badges */
+.cf-inbox-page span {
+  scrollbar-gutter: stable;
+}
+
+/* Detail side panel */
+.cf-inbox-page [style*="position: fixed"][style*="right: 0"] {
+  border-left: 1px solid rgba(109,40,217,0.12) !important;
+  box-shadow: -20px 0 60px rgba(109,40,217,0.14) !important;
+}
+
+/* Detail message box */
+.cf-inbox-page [style*="lineHeight: 1.7"] {
+  border-radius: 14px !important;
+}
+
+/* Empty and error panels */
+.cf-inbox-page [style*="padding: 80px 24px"],
+.cf-inbox-page [style*="padding: 48px 24px"] {
+  border-radius: 22px !important;
+  box-shadow: 0 14px 38px rgba(109,40,217,0.08);
+}
+
+/* Main content cards that use inline white background */
+.cf-inbox-page [style*="background: #fff"][style*="borderRadius: 20"] {
+  border: 1px solid rgba(109,40,217,0.10) !important;
+  box-shadow: 0 16px 42px rgba(109,40,217,0.08) !important;
+}
+
+/* Primary action look */
+.cf-inbox-page .ib-btn {
+  font-weight: 900 !important;
+}
+
+.cf-inbox-page .ib-btn:hover {
+  box-shadow: 0 14px 34px rgba(109,40,217,0.20) !important;
+}
+
+
+/* ==========================================================
+   UI PHASE 4.E — Reports premium polish
+   CSS only, no business logic changes
+   ========================================================== */
+
+.cf-reports-page {
+  animation: cfFadeUp 240ms cubic-bezier(0.4,0,0.2,1);
+  background:
+    radial-gradient(circle at 0 0, rgba(109,40,217,0.08), transparent 26%),
+    #F7F7FB !important;
+}
+
+/* All report cards */
+.cf-reports-page [style*="background: rgb(255, 255, 255)"],
+.cf-reports-page [style*="background:C.card"],
+.cf-reports-page [style*="background: C.card"],
+.cf-reports-page [style*="background:#FFFFFF"],
+.cf-reports-page [style*="background: #FFFFFF"],
+.cf-reports-page [style*="background: #fff"],
+.cf-reports-page [style*="background:#fff"] {
+  border-radius: 22px !important;
+  border-color: rgba(109,40,217,0.10) !important;
+  box-shadow: 0 16px 42px rgba(109,40,217,0.08) !important;
+}
+
+/* KPI cards and small statistic blocks */
+.cf-reports-page [style*="boxShadow"] {
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-reports-page [style*="boxShadow"]:hover {
+  border-color: rgba(109,40,217,0.20) !important;
+  box-shadow: 0 20px 52px rgba(109,40,217,0.12) !important;
+}
+
+/* Buttons */
+.cf-reports-page button {
+  border-radius: 12px !important;
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-reports-page button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(109,40,217,0.14);
+}
+
+/* Tabs */
+.cf-reports-page [role="tab"],
+.cf-reports-page button[aria-selected] {
+  border-radius: 999px !important;
+  font-weight: 900 !important;
+}
+
+/* Recharts */
+.cf-reports-page .recharts-wrapper {
+  filter: drop-shadow(0 8px 18px rgba(109,40,217,0.06));
+}
+
+.cf-reports-page .recharts-cartesian-grid line {
+  stroke: rgba(109,40,217,0.08);
+}
+
+/* Report rows / clickable rows */
+.cf-reports-page [style*="cursor:pointer"],
+.cf-reports-page [style*="cursor: pointer"] {
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-reports-page [style*="cursor:pointer"]:hover,
+.cf-reports-page [style*="cursor: pointer"]:hover {
+  transform: translateY(-1px);
+}
+
+/* Progress bars */
+.cf-reports-page [style*="overflow:hidden"],
+.cf-reports-page [style*="overflow: hidden"] {
+  scrollbar-gutter: stable;
+}
+
+/* Section titles */
+.cf-reports-page h1,
+.cf-reports-page h2 {
+  letter-spacing: -0.025em;
+}
+
+.cf-reports-page h2 {
+  color: #0F0A1E !important;
+}
+
+/* Small badges */
+.cf-reports-page span {
+  scrollbar-gutter: stable;
+}
+
+/* Empty states */
+.cf-reports-page [style*="No data available"],
+.cf-reports-page [style*="textAlign:\"center\""],
+.cf-reports-page [style*="text-align: center"] {
+  border-radius: 18px !important;
+}
+
+/* Improve table/list-like ranking rows */
+.cf-reports-page [style*="border:`1px solid"],
+.cf-reports-page [style*="border: `1px solid"] {
+  border-color: rgba(109,40,217,0.10) !important;
+}
+
+/* Keep chart containers clean on smaller screens */
+.cf-reports-page svg {
+  overflow: visible;
+}
+
+
+/* ==========================================================
+   UI PHASE 4.F — Pipeline Monitor premium polish
+   CSS only, no business logic changes
+   ========================================================== */
+
+.cf-pipeline-monitor-page {
+  animation: cfFadeUp 240ms cubic-bezier(0.4,0,0.2,1);
+  background:
+    radial-gradient(circle at 0 0, rgba(109,40,217,0.08), transparent 26%),
+    #F7F7FB !important;
+}
+
+/* General buttons */
+.cf-pipeline-monitor-page button {
+  border-radius: 12px !important;
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-pipeline-monitor-page button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(109,40,217,0.12);
+}
+
+/* KPI cards */
+.cf-pipeline-monitor-page [style*="animation: fadeInUp"] {
+  border-radius: 20px !important;
+  border: 1px solid rgba(109,40,217,0.10) !important;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FCFBFF 100%) !important;
+  box-shadow: 0 14px 38px rgba(109,40,217,0.08) !important;
+}
+
+/* Main white containers */
+.cf-pipeline-monitor-page [style*="background: #fff"],
+.cf-pipeline-monitor-page [style*="background:#fff"] {
+  border-color: rgba(109,40,217,0.10) !important;
+}
+
+/* Sections: status distribution, active jobs, errors, execution time, all jobs */
+.cf-pipeline-monitor-page [style*="borderRadius: 20"] {
+  border-radius: 22px !important;
+  box-shadow: 0 16px 42px rgba(109,40,217,0.08) !important;
+}
+
+/* Status distribution cards */
+.cf-pipeline-monitor-page [style*="flex: \"1 1 120px\""],
+.cf-pipeline-monitor-page [style*="flex: 1 1 120px"] {
+  border: 1px solid rgba(109,40,217,0.08) !important;
+  box-shadow: 0 8px 22px rgba(109,40,217,0.05);
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-pipeline-monitor-page [style*="flex: \"1 1 120px\""]:hover,
+.cf-pipeline-monitor-page [style*="flex: 1 1 120px"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px rgba(109,40,217,0.11);
+}
+
+/* Active job cards and failed job cards */
+.cf-pipeline-monitor-page [style*="cursor: pointer"] {
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-pipeline-monitor-page [style*="cursor: pointer"]:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 32px rgba(109,40,217,0.10) !important;
+}
+
+/* All jobs rows */
+.cf-pipeline-monitor-page .pm-row {
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-pipeline-monitor-page .pm-row:hover {
+  background: #F5F3FF !important;
+  box-shadow: inset 3px 0 0 #7C3AED;
+}
+
+/* Filter pills */
+.cf-pipeline-monitor-page .pm-row button,
+.cf-pipeline-monitor-page [style*="borderRadius: 18"] {
+  border-radius: 999px !important;
+}
+
+/* Phase stepper */
+.cf-pipeline-monitor-page [title] {
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-pipeline-monitor-page [title]:hover {
+  transform: translateY(-1px);
+}
+
+/* Detail side panel */
+.cf-pipeline-monitor-page [style*="position: fixed"][style*="right: 0"] {
+  border-left: 1px solid rgba(109,40,217,0.12) !important;
+  box-shadow: -20px 0 60px rgba(109,40,217,0.14) !important;
+}
+
+/* Error blocks */
+.cf-pipeline-monitor-page [style*="#FEF2F2"] {
+  border-radius: 16px !important;
+}
+
+/* Empty and error panels */
+.cf-pipeline-monitor-page [style*="padding: 80px 24px"],
+.cf-pipeline-monitor-page [style*="padding: 60px 24px"] {
+  border-radius: 24px !important;
+  box-shadow: 0 18px 46px rgba(109,40,217,0.08) !important;
+}
+
+/* Typography polish */
+.cf-pipeline-monitor-page h1 {
+  letter-spacing: -0.035em !important;
+}
+
+.cf-pipeline-monitor-page span,
+.cf-pipeline-monitor-page div {
+  scrollbar-gutter: stable;
+}
+
+
+/* ==========================================================
+   UI PHASE 4.G — Settings premium polish
+   CSS only, no business logic changes
+   ========================================================== */
+
+.cf-settings-page {
+  animation: cfFadeUp 240ms cubic-bezier(0.4,0,0.2,1);
+  min-height: 100vh;
+  padding-bottom: 48px;
+}
+
+.cf-settings-page > .MuiTypography-h4 {
+  font-size: 30px !important;
+  font-weight: 950 !important;
+  letter-spacing: -0.04em !important;
+  color: #0F0A1E !important;
+  margin-bottom: 22px !important;
+}
+
+.cf-settings-page .MuiCard-root {
+  border-radius: 22px !important;
+  border: 1px solid rgba(109,40,217,0.10) !important;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FCFBFF 100%) !important;
+  box-shadow: 0 16px 42px rgba(109,40,217,0.08) !important;
+  overflow: hidden;
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-settings-page .MuiCard-root:hover {
+  border-color: rgba(109,40,217,0.20) !important;
+  box-shadow: 0 20px 52px rgba(109,40,217,0.12) !important;
+  transform: translateY(-1px);
+}
+
+.cf-settings-page .MuiCardContent-root {
+  padding: 26px !important;
+}
+
+.cf-settings-page .MuiCardContent-root > .MuiTypography-root:first-child {
+  font-size: 18px !important;
+  font-weight: 950 !important;
+  color: #0F0A1E !important;
+  letter-spacing: -0.025em !important;
+}
+
+.cf-settings-page .MuiCardContent-root > .MuiTypography-body2 {
+  color: #6B5F9E !important;
+  margin-top: 4px !important;
+  margin-bottom: 20px !important;
+}
+
+.cf-settings-page .MuiTextField-root .MuiOutlinedInput-root {
+  border-radius: 13px !important;
+  background: #FFFFFF !important;
+  box-shadow: 0 1px 2px rgba(15,10,30,0.04);
+}
+
+.cf-settings-page .MuiTextField-root .MuiOutlinedInput-root.Mui-focused {
+  box-shadow: 0 0 0 4px rgba(109,40,217,0.10), 0 8px 22px rgba(109,40,217,0.08) !important;
+}
+
+.cf-settings-page .MuiTextField-root .MuiInputLabel-root.Mui-focused {
+  color: #5B21B6 !important;
+}
+
+.cf-settings-page .MuiButton-root {
+  border-radius: 12px !important;
+  font-weight: 900 !important;
+  text-transform: none !important;
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-settings-page .MuiButton-root:hover {
+  transform: translateY(-1px);
+}
+
+.cf-settings-page .MuiButton-contained {
+  background: linear-gradient(135deg, #5B21B6, #7C3AED) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 10px 24px rgba(109,40,217,0.24) !important;
+}
+
+.cf-settings-page .MuiButton-contained:hover {
+  background: linear-gradient(135deg, #4C1D95, #6D28D9) !important;
+  box-shadow: 0 14px 34px rgba(109,40,217,0.34) !important;
+}
+
+.cf-settings-page .MuiButton-outlined {
+  border-color: rgba(109,40,217,0.16) !important;
+  color: #5B21B6 !important;
+  background: #F5F3FF !important;
+}
+
+.cf-settings-page .MuiButton-outlined:hover {
+  background: #EDE9FE !important;
+  border-color: #A78BFA !important;
+}
+
+.cf-settings-page .MuiDivider-root {
+  border-color: rgba(109,40,217,0.08) !important;
+}
+
+.cf-settings-page .MuiSwitch-root {
+  opacity: 0.85;
+}
+
+.cf-settings-page .MuiAlert-root {
+  border-radius: 14px !important;
+  font-weight: 800 !important;
+}
+
+
+/* ==========================================================
+   UI PHASE 4.H — Team premium polish
+   CSS only, no business logic changes
+   ========================================================== */
+
+.cf-team-page {
+  animation: cfFadeUp 240ms cubic-bezier(0.4,0,0.2,1);
+  min-height: 100vh;
+  padding-bottom: 48px;
+}
+
+/* Cards */
+.cf-team-page .MuiCard-root {
+  border-radius: 22px !important;
+  border: 1px solid rgba(109,40,217,0.10) !important;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FCFBFF 100%) !important;
+  box-shadow: 0 16px 42px rgba(109,40,217,0.08) !important;
+  overflow: hidden;
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-team-page .MuiCard-root:hover {
+  border-color: rgba(109,40,217,0.20) !important;
+  box-shadow: 0 20px 52px rgba(109,40,217,0.12) !important;
+  transform: translateY(-1px);
+}
+
+.cf-team-page .MuiCardContent-root {
+  padding: 24px !important;
+}
+
+/* KPI cards */
+.cf-team-page .MuiStack-root > .MuiCard-root .MuiTypography-h4 {
+  font-size: 30px !important;
+  font-weight: 950 !important;
+  letter-spacing: -0.04em !important;
+  color: #0F0A1E !important;
+}
+
+.cf-team-page .MuiStack-root > .MuiCard-root .MuiTypography-body2 {
+  color: #6B5F9E !important;
+}
+
+/* Members title */
+.cf-team-page .MuiCardContent-root > .MuiTypography-root:first-child {
+  font-size: 18px !important;
+  font-weight: 950 !important;
+  color: #0F0A1E !important;
+  letter-spacing: -0.025em !important;
+}
+
+/* Table */
+.cf-team-page .MuiTable-root {
+  border-collapse: separate !important;
+  border-spacing: 0 6px !important;
+}
+
+.cf-team-page .MuiTableHead-root .MuiTableCell-root {
+  background: #F7F7FB !important;
+  color: #9B91C4 !important;
+  font-size: 10.5px !important;
+  font-weight: 900 !important;
+  letter-spacing: 0.10em !important;
+  text-transform: uppercase !important;
+  border-bottom: none !important;
+  padding-top: 14px !important;
+  padding-bottom: 14px !important;
+}
+
+.cf-team-page .MuiTableBody-root .MuiTableRow-root {
+  background: #FFFFFF !important;
+  box-shadow: 0 4px 14px rgba(109,40,217,0.04);
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-team-page .MuiTableBody-root .MuiTableRow-root:hover {
+  background: #F5F3FF !important;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(109,40,217,0.10);
+}
+
+.cf-team-page .MuiTableBody-root .MuiTableCell-root {
+  background: transparent !important;
+  border-top: 1px solid rgba(109,40,217,0.08) !important;
+  border-bottom: 1px solid rgba(109,40,217,0.08) !important;
+  padding-top: 14px !important;
+  padding-bottom: 14px !important;
+}
+
+.cf-team-page .MuiTableBody-root .MuiTableCell-root:first-of-type {
+  border-left: 1px solid rgba(109,40,217,0.08) !important;
+  border-radius: 14px 0 0 14px;
+}
+
+.cf-team-page .MuiTableBody-root .MuiTableCell-root:last-of-type {
+  border-right: 1px solid rgba(109,40,217,0.08) !important;
+  border-radius: 0 14px 14px 0;
+}
+
+/* Chips */
+.cf-team-page .MuiChip-root {
+  border-radius: 999px !important;
+  font-weight: 900 !important;
+  border: 1px solid rgba(109,40,217,0.10) !important;
+}
+
+/* Buttons */
+.cf-team-page .MuiButton-root,
+.cf-team-page .MuiIconButton-root {
+  border-radius: 12px !important;
+  font-weight: 900 !important;
+  text-transform: none !important;
+  transition: all 160ms cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+.cf-team-page .MuiButton-root:hover,
+.cf-team-page .MuiIconButton-root:hover {
+  transform: translateY(-1px);
+}
+
+.cf-team-page .MuiButton-contained {
+  background: linear-gradient(135deg, #5B21B6, #7C3AED) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 10px 24px rgba(109,40,217,0.24) !important;
+}
+
+.cf-team-page .MuiButton-contained:hover {
+  background: linear-gradient(135deg, #4C1D95, #6D28D9) !important;
+  box-shadow: 0 14px 34px rgba(109,40,217,0.34) !important;
+}
+
+/* Dialog */
+.MuiDialog-paper {
+  border-radius: 22px !important;
+  border: 1px solid rgba(109,40,217,0.10) !important;
+  box-shadow: 0 24px 70px rgba(109,40,217,0.18) !important;
+}
+
+.MuiDialog-paper .MuiDialogTitle-root {
+  font-weight: 950 !important;
+  color: #0F0A1E !important;
+  letter-spacing: -0.025em !important;
+}
+
+.MuiDialog-paper .MuiTextField-root .MuiOutlinedInput-root {
+  border-radius: 13px !important;
+  background: #FFFFFF !important;
+}
+
+.MuiDialog-paper .MuiTextField-root .MuiOutlinedInput-root.Mui-focused {
+  box-shadow: 0 0 0 4px rgba(109,40,217,0.10), 0 8px 22px rgba(109,40,217,0.08) !important;
+}
+
+
+/* ==========================================================
+   PHASE 5.A1 — ProspectDetails consultant-first layout
+   ========================================================== */
+
+.cf-consultant-details-page .cf-company-avatar {
+  width: 76px;
+  height: 76px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #5B21B6, #7C3AED);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 950;
+  font-size: 22px;
+  box-shadow: 0 18px 42px rgba(109,40,217,0.22);
+  flex-shrink: 0;
+}
+
+.cf-consultant-details-page .cf-consultant-decision-card {
+  border: 1px solid rgba(109,40,217,0.12) !important;
+  background:
+    radial-gradient(circle at top right, rgba(124,58,237,0.12), transparent 34%),
+    linear-gradient(180deg, #FFFFFF 0%, #FCFBFF 100%) !important;
+  box-shadow: 0 22px 60px rgba(109,40,217,0.12) !important;
+}
+
+.cf-consultant-details-page .cf-score-panel {
+  border: 1.5px solid;
+  border-radius: 22px;
+  padding: 22px;
+  text-align: right;
+  min-width: 190px;
+}
+
+.cf-consultant-details-page .cf-score-label {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 950;
+  color: #8E84B7;
+  margin-bottom: 6px;
+}
+
+.cf-consultant-details-page .cf-score-number {
+  font-size: 74px;
+  font-weight: 950;
+  line-height: 0.86;
+  letter-spacing: -0.06em;
+}
+
+.cf-consultant-details-page .cf-score-number span {
+  font-size: 20px;
+  color: #9B91C4;
+  margin-left: 4px;
+  font-weight: 850;
+}
+
+.cf-consultant-details-page .cf-score-confidence {
+  margin-top: 12px;
+  font-size: 12px;
+  color: #6B5F9E;
+  font-weight: 850;
+}
+
+.cf-consultant-details-page .cf-decision-mini-card {
+  min-height: 92px;
+  padding: 16px 18px;
+  border-radius: 18px;
+  background: #FFFFFF;
+  border: 1px solid rgba(109,40,217,0.10);
+  box-shadow: 0 10px 28px rgba(109,40,217,0.06);
+}
+
+.cf-consultant-details-page .mini-label {
+  font-size: 10px;
+  font-weight: 950;
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  color: #9B91C4;
+  margin-bottom: 7px;
+}
+
+.cf-consultant-details-page .mini-value {
+  font-size: 14px;
+  line-height: 1.35;
+  font-weight: 900;
+  color: #0F0A1E;
+}
+
+.cf-consultant-details-page .cf-consultant-card {
+  border-radius: 22px !important;
+  border: 1px solid rgba(109,40,217,0.10) !important;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FCFBFF 100%) !important;
+  box-shadow: 0 16px 42px rgba(109,40,217,0.08) !important;
+}
+
+.cf-consultant-details-page .cf-consultant-card .MuiCardContent-root {
+  padding: 26px !important;
+}
+
+.cf-consultant-details-page .cf-action-plan {
+  display: grid;
+  gap: 12px;
+}
+
+.cf-consultant-details-page .cf-action-plan > div {
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  column-gap: 12px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: #FFFFFF;
+  border: 1px solid rgba(109,40,217,0.10);
+}
+
+.cf-consultant-details-page .cf-action-plan span {
+  grid-row: span 2;
+  width: 34px;
+  height: 34px;
+  border-radius: 12px;
+  background: #F5F3FF;
+  color: #5B21B6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 950;
+  font-size: 12px;
+}
+
+.cf-consultant-details-page .cf-action-plan strong {
+  font-size: 13px;
+  color: #0F0A1E;
+  font-weight: 950;
+}
+
+.cf-consultant-details-page .cf-action-plan p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #6B5F9E;
+  font-weight: 650;
+}
+
+.cf-consultant-details-page .cf-score-driver {
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: #FFFFFF;
+  border: 1px solid rgba(109,40,217,0.10);
+}
+
+.cf-consultant-details-page .cf-driver-bar {
+  height: 8px;
+  border-radius: 999px;
+  background: #F1F0FB;
+  overflow: hidden;
+  margin-top: 11px;
+}
+
+.cf-consultant-details-page .cf-driver-bar span {
+  height: 100%;
+  display: block;
+  border-radius: 999px;
+}
+
+.cf-consultant-details-page .cf-empty-explain {
+  padding: 16px 18px;
+  border-radius: 16px;
+  background: #F8FAFC;
+  border: 1px dashed rgba(109,40,217,0.22);
+  color: #6B5F9E;
+  font-size: 13px;
+  line-height: 1.6;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .cf-consultant-details-page .cf-score-panel {
+    text-align: left;
+    width: 100%;
+  }
+}
+
+
+/* ==========================================================
+   PHASE 5.A2 — CompanyReport creative consultant brief
+   ========================================================== */
+
+.cr-consultant-hero {
+  position: relative;
+  margin-bottom: 18px;
+  padding: 26px;
+  border-radius: 30px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 8% 0%, rgba(124,58,237,0.20), transparent 30%),
+    radial-gradient(circle at 100% 10%, rgba(14,165,233,0.16), transparent 34%),
+    linear-gradient(135deg, #0F0A1E 0%, #1E1240 44%, #2D1B69 100%);
+  box-shadow: 0 28px 80px rgba(15,10,30,0.26);
+  color: #FFFFFF;
+}
+
+.cr-consultant-topbar,
+.cr-consultant-actions-left,
+.cr-company-tags,
+.cr-company-meta-line,
+.cr-company-links-line,
+.cr-consultant-shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.cr-consultant-topbar {
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.cr-soft-btn,
+.cr-primary-mini-btn {
+  border-radius: 12px;
+  padding: 9px 14px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 900;
+  border: 1px solid rgba(255,255,255,0.16);
+}
+
+.cr-soft-btn {
+  background: rgba(255,255,255,0.08);
+  color: rgba(255,255,255,0.86);
+}
+
+.cr-primary-mini-btn {
+  border: none;
+  color: #21123F;
+  background: linear-gradient(135deg, #FFFFFF, #EDE9FE);
+}
+
+.cr-consultant-generated {
+  color: rgba(255,255,255,0.62);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.cr-consultant-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 330px;
+  gap: 22px;
+}
+
+.cr-company-identity-panel {
+  display: flex;
+  gap: 20px;
+  padding: 24px;
+  border-radius: 26px;
+  background: rgba(255,255,255,0.075);
+  border: 1px solid rgba(255,255,255,0.13);
+  backdrop-filter: blur(18px);
+}
+
+.cr-company-orb {
+  width: 84px;
+  height: 84px;
+  flex-shrink: 0;
+  border-radius: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #7C3AED, #0EA5E9);
+  color: #FFFFFF;
+  font-weight: 950;
+  font-size: 28px;
+  box-shadow: 0 18px 46px rgba(0,0,0,0.28);
+}
+
+.cr-company-title-zone h1 {
+  margin: 0;
+  color: #FFFFFF;
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 0.98;
+  letter-spacing: -0.06em;
+  font-weight: 950;
+}
+
+.cr-modern-tag {
+  border: 1px solid;
+  border-radius: 999px;
+  padding: 5px 10px;
+  font-size: 10px;
+  font-weight: 950;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.cr-rank-tag {
+  background: rgba(16,185,129,0.16);
+  color: #A7F3D0;
+  border-color: rgba(167,243,208,0.28);
+}
+
+.cr-cluster-tag {
+  background: rgba(255,255,255,0.10);
+  color: rgba(255,255,255,0.86);
+  border-color: rgba(255,255,255,0.18);
+}
+
+.cr-company-meta-line,
+.cr-company-links-line {
+  margin-top: 14px;
+  color: rgba(255,255,255,0.72);
+  font-size: 13px;
+  line-height: 1.5;
+  font-weight: 700;
+}
+
+.cr-company-links-line a {
+  color: #C4B5FD !important;
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.cr-score-command-panel {
+  padding: 24px;
+  border-radius: 26px;
+  background: rgba(255,255,255,0.92);
+  color: #0F172A;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  box-shadow: 0 22px 58px rgba(0,0,0,0.18);
+}
+
+.cr-score-ring-shell {
+  position: relative;
+  width: 120px;
+  height: 120px;
+}
+
+.cr-score-ring-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.cr-score-ring-center strong {
+  font-size: 34px;
+  line-height: 1;
+  font-weight: 950;
+  letter-spacing: -0.05em;
+}
+
+.cr-score-ring-center span {
+  color: #94A3B8;
+  font-size: 10px;
+  font-weight: 900;
+}
+
+.cr-score-command-text {
+  text-align: center;
+}
+
+.cr-score-command-text span {
+  display: block;
+  color: #94A3B8;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 950;
+  margin-bottom: 7px;
+}
+
+.cr-score-command-text strong {
+  display: block;
+  font-size: 17px;
+  line-height: 1.25;
+  font-weight: 950;
+}
+
+.cr-score-command-text p {
+  margin: 9px 0 0;
+  font-size: 12px;
+  line-height: 1.55;
+  color: #64748B;
+  font-weight: 700;
+}
+
+.cr-consultant-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.cr-consultant-card {
+  padding: 16px 18px;
+  border-radius: 18px;
+  border: 1px solid rgba(255,255,255,0.13);
+  border-top: 4px solid #7C3AED;
+  background: rgba(255,255,255,0.09);
+  backdrop-filter: blur(16px);
+}
+
+.cr-consultant-card-label {
+  color: rgba(255,255,255,0.56);
+  font-size: 10px;
+  font-weight: 950;
+  text-transform: uppercase;
+  letter-spacing: 0.10em;
+  margin-bottom: 8px;
+}
+
+.cr-consultant-card-value {
+  font-size: 18px;
+  line-height: 1.25;
+  font-weight: 950;
+}
+
+.cr-consultant-card-sub {
+  margin-top: 7px;
+  color: rgba(255,255,255,0.68);
+  font-size: 12px;
+  line-height: 1.45;
+  font-weight: 700;
+}
+
+.cr-consultant-brief-strip {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr 1fr;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.cr-consultant-brief-strip > div {
+  padding: 16px 18px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.92);
+  color: #0F172A;
+}
+
+.cr-consultant-brief-strip span {
+  display: block;
+  color: #7C728F;
+  font-size: 10px;
+  font-weight: 950;
+  text-transform: uppercase;
+  letter-spacing: 0.10em;
+  margin-bottom: 7px;
+}
+
+.cr-consultant-brief-strip strong {
+  display: block;
+  font-size: 13px;
+  line-height: 1.55;
+  font-weight: 850;
+  color: #0F172A;
+}
+
+.cr-consultant-shortcuts {
+  margin-top: 18px;
+}
+
+.cr-consultant-shortcuts button {
+  border: 1px solid rgba(255,255,255,0.16);
+  color: rgba(255,255,255,0.86);
+  background: rgba(255,255,255,0.08);
+  border-radius: 999px;
+  padding: 9px 13px;
+  font-size: 12px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.cr2-tabs {
+  background: #FFFFFF !important;
+  border: 1px solid rgba(15,23,42,0.08) !important;
+  box-shadow: 0 14px 38px rgba(15,23,42,0.055) !important;
+  border-radius: 18px !important;
+  padding: 8px !important;
+  gap: 8px !important;
+}
+
+.cr2-tab {
+  border-radius: 14px !important;
+  padding: 11px 15px !important;
+  font-weight: 950 !important;
+  letter-spacing: 0 !important;
+}
+
+@media (max-width: 980px) {
+  .cr-consultant-hero-grid,
+  .cr-consultant-brief-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .cr-company-identity-panel {
+    flex-direction: column;
+  }
+}
+
+
+/* ==========================================================
+   PHASE 5.A2 FIX — CompanyReport light consultant hero
+   ========================================================== */
+
+.cr-consultant-hero {
+  background:
+    radial-gradient(circle at 8% 0%, rgba(124,58,237,0.10), transparent 30%),
+    radial-gradient(circle at 100% 10%, rgba(14,165,233,0.10), transparent 34%),
+    linear-gradient(135deg, #FFFFFF 0%, #F8FAFC 48%, #F5F3FF 100%) !important;
+  color: #0F172A !important;
+  box-shadow: 0 22px 60px rgba(109,40,217,0.12) !important;
+  border: 1px solid rgba(109,40,217,0.12) !important;
+}
+
+.cr-company-identity-panel {
+  background: rgba(255,255,255,0.82) !important;
+  border: 1px solid rgba(109,40,217,0.12) !important;
+  box-shadow: 0 16px 42px rgba(109,40,217,0.08) !important;
+}
+
+.cr-company-title-zone h1 {
+  color: #0F172A !important;
+}
+
+.cr-company-meta-line,
+.cr-company-links-line {
+  color: #64748B !important;
+}
+
+.cr-company-links-line a {
+  color: #6254E8 !important;
+}
+
+.cr-score-command-panel {
+  background: #FFFFFF !important;
+  color: #0F172A !important;
+  border: 1px solid rgba(109,40,217,0.10) !important;
+  box-shadow: 0 18px 46px rgba(109,40,217,0.10) !important;
+}
+
+.cr-consultant-card {
+  background: #FFFFFF !important;
+  border: 1px solid rgba(109,40,217,0.10) !important;
+  border-top: 4px solid #7C3AED !important;
+  box-shadow: 0 14px 34px rgba(109,40,217,0.08) !important;
+}
+
+.cr-consultant-card-label {
+  color: #94A3B8 !important;
+}
+
+.cr-consultant-card-sub {
+  color: #64748B !important;
+}
+
+.cr-consultant-shortcuts button {
+  background: #FFFFFF !important;
+  color: #5B21B6 !important;
+  border: 1px solid rgba(109,40,217,0.16) !important;
+  box-shadow: 0 8px 20px rgba(109,40,217,0.06);
+}
+
+.cr-consultant-shortcuts button:hover {
+  background: #F5F3FF !important;
+}
+
+.cr-soft-btn {
+  background: #FFFFFF !important;
+  color: #5B21B6 !important;
+  border: 1px solid rgba(109,40,217,0.16) !important;
+}
+
+.cr-primary-mini-btn {
+  color: #FFFFFF !important;
+  background: linear-gradient(135deg, #5B21B6, #7C3AED) !important;
+}
+
+.cr-consultant-generated {
+  color: #64748B !important;
+}
+
+.cr-rank-tag {
+  background: #ECFDF5 !important;
+  color: #047857 !important;
+  border-color: #A7F3D0 !important;
+}
+
+.cr-cluster-tag {
+  background: #F5F3FF !important;
+  color: #5B21B6 !important;
+  border-color: rgba(109,40,217,0.18) !important;
+}
+
+
+/* ==========================================================
+   PHASE 5.A2 FIX — cleaner report section headers
+   ========================================================== */
+
+.cr2-company-polished h1,
+.cr2-company-polished h2,
+.cr2-company-polished h3 {
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+}
+
+.cr2-company-polished [style*="fontSize: 32"],
+.cr2-company-polished [style*="font-size: 32"],
+.cr2-company-polished [style*="fontSize: 34"],
+.cr2-company-polished [style*="font-size: 34"],
+.cr2-company-polished [style*="fontSize: 36"],
+.cr2-company-polished [style*="font-size: 36"],
+.cr2-company-polished [style*="fontSize: 38"],
+.cr2-company-polished [style*="font-size: 38"] {
+  font-size: 26px !important;
+  line-height: 1.16 !important;
+  letter-spacing: -0.025em !important;
+}
+
+.cr2-company-polished [style*="fontSize: 15"],
+.cr2-company-polished [style*="font-size: 15"],
+.cr2-company-polished [style*="fontSize: 16"],
+.cr2-company-polished [style*="font-size: 16"] {
+  line-height: 1.55 !important;
+}
+
+.cr2-company-polished .cr2-card,
+.cr2-company-polished [style*="borderRadius: 24"],
+.cr2-company-polished [style*="border-radius: 24"] {
+  padding-top: 22px !important;
+}
+
+
+/* ==========================================================
+   PHASE 5.A2 FIX — CompanyReport readable typography
+   Make report titles simple, clean and consultant-friendly
+   ========================================================== */
+
+.cr2-company-polished,
+.cr2-company-polished * {
+  font-family: "DM Sans", Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+}
+
+.cr2-company-polished h1,
+.cr2-company-polished h2,
+.cr2-company-polished h3,
+.cr2-company-polished [style*="Syne"],
+.cr2-company-polished [style*="fontFamily"],
+.cr2-company-polished [style*="font-family"] {
+  font-family: "DM Sans", Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  letter-spacing: -0.02em !important;
+  word-spacing: normal !important;
+  text-transform: none !important;
+  font-stretch: normal !important;
+}
+
+/* Section big titles: Sources / Company profile / Members */
+.cr2-company-polished h1,
+.cr2-company-polished h2,
+.cr2-company-polished [style*="fontSize: 30"],
+.cr2-company-polished [style*="font-size: 30"],
+.cr2-company-polished [style*="fontSize: 31"],
+.cr2-company-polished [style*="font-size: 31"],
+.cr2-company-polished [style*="fontSize: 32"],
+.cr2-company-polished [style*="font-size: 32"],
+.cr2-company-polished [style*="fontSize: 33"],
+.cr2-company-polished [style*="font-size: 33"],
+.cr2-company-polished [style*="fontSize: 34"],
+.cr2-company-polished [style*="font-size: 34"],
+.cr2-company-polished [style*="fontSize: 35"],
+.cr2-company-polished [style*="font-size: 35"],
+.cr2-company-polished [style*="fontSize: 36"],
+.cr2-company-polished [style*="font-size: 36"],
+.cr2-company-polished [style*="fontSize: 37"],
+.cr2-company-polished [style*="font-size: 37"],
+.cr2-company-polished [style*="fontSize: 38"],
+.cr2-company-polished [style*="font-size: 38"] {
+  font-family: "DM Sans", Inter, system-ui, sans-serif !important;
+  font-size: 26px !important;
+  line-height: 1.18 !important;
+  font-weight: 900 !important;
+  letter-spacing: -0.025em !important;
+  color: #0F172A !important;
+  text-transform: none !important;
+}
+
+/* Small purple section labels like SOURCE INTELLIGENCE */
+.cr2-company-polished [style*="letterSpacing"],
+.cr2-company-polished [style*="letter-spacing"] {
+  font-family: "DM Sans", Inter, system-ui, sans-serif !important;
+}
+
+/* Paragraphs under section titles */
+.cr2-company-polished p,
+.cr2-company-polished [style*="fontSize: 14"],
+.cr2-company-polished [style*="font-size: 14"],
+.cr2-company-polished [style*="fontSize: 15"],
+.cr2-company-polished [style*="font-size: 15"],
+.cr2-company-polished [style*="fontSize: 16"],
+.cr2-company-polished [style*="font-size: 16"] {
+  font-family: "DM Sans", Inter, system-ui, sans-serif !important;
+  line-height: 1.6 !important;
+  letter-spacing: 0 !important;
+  word-spacing: normal !important;
+}
+
+/* Keep consultant hero title clean too */
+.cr-company-title-zone h1 {
+  font-family: "DM Sans", Inter, system-ui, sans-serif !important;
+  letter-spacing: -0.045em !important;
+  font-weight: 950 !important;
+}
+
+/* Prevent ugly stretched text */
+.cr2-company-polished div,
+.cr2-company-polished span,
+.cr2-company-polished strong {
+  font-stretch: normal !important;
+  word-spacing: normal !important;
+}
+
+
+/* ==========================================================
+   PHASE 5.A2 FIX — hero links and badges order
+   ========================================================== */
+
+.cr-company-tags-under-links {
+  margin-top: 14px !important;
+}
+
+.cr-company-links-line {
+  gap: 10px !important;
+  align-items: center !important;
+}
+
+.cr-hero-link-pill {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 11px;
+  border-radius: 999px;
+  background: #F8FAFC;
+  border: 1px solid rgba(109,40,217,0.12);
+  color: #5B21B6 !important;
+  font-size: 13px;
+  font-weight: 900;
+  text-decoration: none !important;
+  box-shadow: 0 6px 16px rgba(109,40,217,0.06);
+}
+
+.cr-hero-link-pill:hover {
+  background: #F5F3FF;
+  border-color: rgba(109,40,217,0.24);
+  transform: translateY(-1px);
+}
+
+.cr-hero-link-icon {
+  width: 19px;
+  height: 19px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #EEF2FF;
+  color: #5B21B6;
+  font-size: 11px;
+  font-weight: 950;
+  line-height: 1;
+}
+
+.cr-linkedin-pill .cr-hero-link-icon {
+  background: #EAF4FF;
+  color: #0A66C2;
+  font-family: Arial, sans-serif;
+}
+
+
+/* ==========================================================
+   FIX — Hide CompanyReport Export Full PDF button
+   Safe CSS-only removal
+   ========================================================== */
+
+.cr2-export-pdf-floating {
+  display: none !important;
+}
+
+
+/* Stable website icon, avoids emoji encoding issues */
+.cr-hero-link-icon {
+  min-width: 28px !important;
+  width: auto !important;
+  padding: 0 6px !important;
+  font-size: 9px !important;
+  letter-spacing: 0.04em !important;
+}
+
+
+/* FIX — CSS globe icon instead of WEB text / emoji */
+.cr-web-globe-icon {
+  position: relative !important;
+  width: 22px !important;
+  min-width: 22px !important;
+  height: 22px !important;
+  padding: 0 !important;
+  border-radius: 999px !important;
+  background: #EEF2FF !important;
+  border: 1.7px solid #6254E8 !important;
+  box-shadow: none !important;
+}
+
+.cr-web-globe-icon::before {
+  content: "" !important;
+  position: absolute !important;
+  left: 4px !important;
+  right: 4px !important;
+  top: 9px !important;
+  height: 1.6px !important;
+  background: #6254E8 !important;
+  border-radius: 99px !important;
+}
+
+.cr-web-globe-icon::after {
+  content: "" !important;
+  position: absolute !important;
+  top: 3px !important;
+  bottom: 3px !important;
+  left: 7px !important;
+  width: 6px !important;
+  border-left: 1.6px solid #6254E8 !important;
+  border-right: 1.6px solid #6254E8 !important;
+  border-radius: 50% !important;
+}
+
+.cr-hero-link-pill span:last-child {
+  font-size: 14px !important;
+  font-weight: 850 !important;
+}
+
+
+
+/* ==========================================================
+   CompanyReport — Styles locaux (.cr2-*) ?? Déplacés depuis la constante CSS inline dans CompanyReport.tsx
+   ========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Figtree:wght@400;500;600;700&display=swap');
+
+.cr2 { --blue:#6254E8; --violet:#7C3AED; --teal:#0891B2; --green:#16A34A; --amber:#D97706; --red:#DC2626;
+       --bg:#F5F7FB; --bg1:#fff; --bg2:#F8FAFC; --bg3:#EEF2FF;
+       --border:rgba(15,23,42,0.08); --border-md:rgba(15,23,42,0.12);
+       --text:#0F172A; --text2:#64748B; --text3:#94A3B8;
+       --mono:'JetBrains Mono',monospace; --sans:'Figtree',system-ui,sans-serif; --display:'Syne',system-ui,sans-serif;
+       --r-sm:6px; --r-md:10px; --r-lg:14px; --r-xl:20px; --r-full:9999px;
+       font-family:var(--sans); color:var(--text); font-size:13px; line-height:1.55; }
+.cr2 *, .cr2 *::before, .cr2 *::after { box-sizing:border-box; }
+
+/* Tabs nav */
+.cr2-tabs { display:flex; gap:2px; background:#F1F5F9; border-radius:12px; padding:4px; }
+.cr2-tab { padding:8px 16px; border-radius:9px; border:none; cursor:pointer; font-size:13px; font-weight:600;
+           font-family:var(--sans); color:var(--text2); background:transparent; transition:all 0.15s; white-space:nowrap; }
+.cr2-tab:hover { color:var(--text); background:rgba(255,255,255,0.6); }
+.cr2-tab.active { background:#fff; color:var(--blue); box-shadow:0 1px 4px rgba(15,23,42,0.08); }
+
+/* Section */
+.cr2-section { background:#fff; border-radius:16px; border:1px solid var(--border); padding:24px; margin-bottom:16px; }
+.cr2-section-title { font-family:var(--display); font-size:15px; font-weight:700; color:var(--text);
+                     margin:0 0 18px; display:flex; align-items:center; gap:8px; }
+.cr2-section-title .icon { font-size:16px; }
+
+/* KPI grid */
+.cr2-kpi-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(140px,1fr)); gap:12px; }
+.cr2-kpi { background:var(--bg2); border:1px solid var(--border); border-radius:12px; padding:14px 16px; }
+.cr2-kpi-label { font-family:var(--mono); font-size:10px; font-weight:600; letter-spacing:0.08em;
+                 color:var(--text3); text-transform:uppercase; margin-bottom:6px; }
+.cr2-kpi-value { font-size:22px; font-weight:900; font-family:var(--display); line-height:1; }
+.cr2-kpi-sub { font-size:11px; color:var(--text3); margin-top:4px; }
+
+/* Progress bar */
+.cr2-bar-wrap { height:8px; background:#F1F5F9; border-radius:999px; overflow:hidden; margin-top:6px; }
+.cr2-bar { height:100%; border-radius:999px; transition:width 0.6s ease; }
+
+/* Tags */
+.cr2-tag { display:inline-flex; align-items:center; font-family:var(--mono); font-size:10px; font-weight:600;
+           padding:3px 9px; border-radius:var(--r-full); border:1px solid; letter-spacing:0.04em; }
+
+/* Dim card */
+.cr2-dim { background:#FAFBFF; border:1px solid var(--border); border-radius:12px; padding:16px 18px; }
+.cr2-dim-head { display:flex; align-items:center; justify-content:space-between; margin-bottom:8px; }
+.cr2-dim-label { font-size:12px; font-weight:700; color:var(--text); }
+.cr2-dim-score { font-family:var(--mono); font-size:13px; font-weight:700; }
+
+/* Chip */
+.cr2-chip { display:inline-block; padding:4px 10px; border-radius:var(--r-full); font-size:12px; font-weight:600;
+            background:var(--bg3); color:var(--blue); border:1px solid rgba(98,84,232,0.15); margin:3px; }
+.cr2-chip.tech { background:#F0FDF4; color:var(--green); border-color:rgba(22,163,74,0.15); }
+.cr2-chip.neg  { background:#FEF2F2; color:var(--red);   border-color:rgba(220,38,38,0.15); }
+
+/* Info table */
+.cr2-info-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:12px; }
+.cr2-info-item { }
+.cr2-info-key { font-family:var(--mono); font-size:10px; font-weight:600; letter-spacing:0.08em;
+                color:var(--text3); text-transform:uppercase; margin-bottom:3px; }
+.cr2-info-val { font-size:13px; font-weight:600; color:var(--text); word-break:break-word; }
+.cr2-info-val a { color:var(--blue); text-decoration:none; }
+.cr2-info-val a:hover { text-decoration:underline; }
+
+/* Decision card */
+.cr2-decision { border-radius:16px; padding:22px 24px; margin-bottom:16px; border:1.5px solid; }
+
+/* Empty state */
+.cr2-empty { text-align:center; padding:32px 16px; color:var(--text3); font-size:13px; }
+
+/* Expand toggle */
+.cr2-expand-btn { background:none; border:none; cursor:pointer; font-size:12px; color:var(--text2);
+                  font-family:var(--sans); font-weight:600; padding:4px 0; display:flex; align-items:center; gap:4px; }
+.cr2-expand-btn:hover { color:var(--text); }
+
+/* Skeleton */
+.cr2-skel { background:linear-gradient(90deg,#F1F5F9 25%,#E2E8F0 50%,#F1F5F9 75%);
+            background-size:400% 100%; animation:cr2-shimmer 1.4s ease infinite; border-radius:8px; }
+@keyframes cr2-shimmer { 0%{background-position:100% 0} 100%{background-position:-100% 0} }
+
+/* Animations */
+@keyframes cr2-fadeUp { from{opacity:0;transform:translateY(12px)} to{opacity:1;transform:translateY(0)} }
+.cr2-animated { animation:cr2-fadeUp 0.35s ease both; }
+.cr2-animated-d1 { animation-delay:0.05s; }
+.cr2-animated-d2 { animation-delay:0.1s; }
+.cr2-animated-d3 { animation-delay:0.15s; }
+.cr2-animated-d4 { animation-delay:0.2s; }
+
+/* ==========================================================
+   MainLayout — Backgrounds (déplacés depuis MainLayout.tsx) ?? Plus de background inline dans le JSX, tout est ici.
+   ========================================================== */
+
+/* Coquille principale de l'app (remplace le sx background du Box racine) */
+.cf-app-shell {
+  background:
+    radial-gradient(circle at 12% 0%,   rgba(107,92,231,0.12), transparent 28rem),
+    radial-gradient(circle at 100% 100%, rgba(34,211,238,0.09),  transparent 28rem),
+    #F4F5F9;
+}
+
+/* Zone de contenu des pages (remplace le sx background du Box cf-page-stage) */
+.cf-page-stage {
+  background: linear-gradient(135deg, rgba(255,255,255,0.22), rgba(238,242,255,0.30));
+}

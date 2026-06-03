@@ -1,0 +1,51 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\xyz_conseil_789991791_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T17:25:48.338368+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/xyz-conseil-789991791",
+      "scraped_at": "2026-03-31T17:25:47.852589+00:00",
+      "match_score": 60,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "XYZ CONSEIL",
+      "siren": "789991791",
+      "siret": "78999179100011",
+      "vat_number": "FR90789991791",
+      "naf_code": null,
+      "legal_form": "SARL, société à responsabilité limitée",
+      "capital_raw": "71.12"
+    },
+    "localisation": {
+      "adresse_raw": "15 RUE DE CHATEAUDUN, 75009 PARIS 9",
+      "code_postal": "75009",
+      "ville": "PARIS",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Ingénierie, études techniques",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "0 salarié",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [],
+    "finances": {
+      "source": "regex_fallback",
+      "annees_disponibles": [],
+      "historique": {},
+      "derniere_annee": null,
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 27.8
+}

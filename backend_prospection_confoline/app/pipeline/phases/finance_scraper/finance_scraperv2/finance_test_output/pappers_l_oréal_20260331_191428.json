@@ -1,0 +1,122 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\loreal_france_511490856_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T17:14:28.288133+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/loreal-france-511490856",
+      "scraped_at": "2026-03-31T17:13:04.125446+00:00",
+      "match_score": 40,
+      "match_level": "❌ Faible"
+    },
+    "identite": {
+      "company_name": "L'OREAL FRANCE",
+      "siren": "511490856",
+      "siret": "51149085600016",
+      "vat_number": "FR92511490856",
+      "naf_code": null,
+      "legal_form": "SAS, société par actions simplifiée",
+      "capital_raw": "13 100,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "41 RUE MARTRE, 92110 CLICHY",
+      "code_postal": "92110",
+      "ville": "CLICHY",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Autres activités de soutien aux entreprises n.c.a.",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "0 salarié",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [],
+    "finances": {
+      "source": "html_table",
+      "annees_disponibles": [
+        "2017",
+        "2016",
+        "2015"
+      ],
+      "historique": {
+        "2017": {
+          "ca": {
+            "value": 330000,
+            "unit": "EUR",
+            "raw": "330K"
+          },
+          "ebitda": {
+            "value": 9680,
+            "unit": "EUR",
+            "raw": "9,68K"
+          },
+          "dettes_financieres": {
+            "value": -1.1,
+            "unit": "EUR",
+            "raw": "-1,1"
+          },
+          "capitaux_propres": {
+            "value": 18500,
+            "unit": "EUR",
+            "raw": "18,5K"
+          }
+        },
+        "2016": {
+          "ca": {
+            "value": 326000,
+            "unit": "EUR",
+            "raw": "326K"
+          },
+          "ebitda": {
+            "value": 8900,
+            "unit": "EUR",
+            "raw": "8,9K"
+          },
+          "dettes_financieres": {
+            "value": -0.8,
+            "unit": "EUR",
+            "raw": "-0,8"
+          },
+          "capitaux_propres": {
+            "value": 18000,
+            "unit": "EUR",
+            "raw": "18K"
+          }
+        },
+        "2015": {
+          "ca": {
+            "value": 311000,
+            "unit": "EUR",
+            "raw": "311K"
+          },
+          "ebitda": {
+            "value": 12300,
+            "unit": "EUR",
+            "raw": "12,3K"
+          },
+          "dettes_financieres": {
+            "value": -0.8,
+            "unit": "EUR",
+            "raw": "-0,8"
+          },
+          "capitaux_propres": {
+            "value": 36600,
+            "unit": "EUR",
+            "raw": "36,6K"
+          }
+        }
+      },
+      "derniere_annee": "2017",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 128.6
+}

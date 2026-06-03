@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bslgroup_com_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bslgroup_com__contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bslgroup_com__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bslgroup_com__services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bslgroup_com__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bslgroup_com__clients.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://bslgroup.com/5-ways-proactive-ai-can-reduce-manual-workload-in-contact-centres",
+        "about": "https://bslgroup.com/about-us",
+        "services": "https://bslgroup.com/solutions",
+        "team": "https://bslgroup.com/solutions/cx-management-solutions",
+        "clients": "https://bslgroup.com/case-studies/experian-drive-business-change-and-customer-retention-with-analytics"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://bslgroup.com/5-ways-proactive-ai-can-reduce-manual-workload-in-contact-centres",
+            "text": "",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://bslgroup.com/about-us",
+            "text": "About us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://bslgroup.com/solutions",
+            "text": "Solutions",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://bslgroup.com/solutions/cx-management-solutions",
+            "text": "",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://bslgroup.com/case-studies/experian-drive-business-change-and-customer-retention-with-analytics",
+            "text": "Read the case study",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_bslgroup_com_.html"
+}

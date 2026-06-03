@@ -1,0 +1,220 @@
+import React from "react";
+import {
+  Box, Stack, Typography, Divider, Avatar, IconButton,
+} from "@mui/material";
+import { NavLink, useNavigate } from "react-router-dom";
+import DashboardIcon from "@mui/icons-material/Dashboard";
+import AutoAwesomeIcon from "@mui/icons-material/AutoAwesome";
+import PeopleAltIcon from "@mui/icons-material/PeopleAlt";
+import HistoryIcon from "@mui/icons-material/History";
+import QueryStatsIcon from "@mui/icons-material/QueryStats";
+import TaskAltIcon from "@mui/icons-material/TaskAlt";
+import CampaignIcon from "@mui/icons-material/Campaign";
+import MailOutlineIcon from "@mui/icons-material/MailOutline";
+import ExtensionIcon from "@mui/icons-material/Extension";
+import GroupsIcon from "@mui/icons-material/Groups";
+import PaymentsIcon from "@mui/icons-material/Payments";
+import SettingsIcon from "@mui/icons-material/Settings";
+import WorkIcon from "@mui/icons-material/Work";
+import PersonIcon from "@mui/icons-material/Person";
+import MoreHorizIcon from "@mui/icons-material/MoreHoriz";
+import FavoriteIcon from "@mui/icons-material/FavoriteBorder";
+import BarChartIcon from "@mui/icons-material/BarChart";
+import NotificationsIcon from "@mui/icons-material/NotificationsNone";
+import PublicIcon from "@mui/icons-material/Public";
+
+type NavItem = { label: string; to: string; icon: React.ReactNode; badge?: string };
+
+const iconItems: { icon: React.ReactNode; to: string; label: string }[] = [
+  { icon: <PublicIcon sx={{ fontSize: 20 }} />, to: "/dashboard", label: "Dashboard" },
+  { icon: <PersonIcon sx={{ fontSize: 20 }} />, to: "/prospects", label: "Prospects" },
+  { icon: <FavoriteIcon sx={{ fontSize: 20 }} />, to: "/campaigns", label: "Campaigns" },
+  { icon: <BarChartIcon sx={{ fontSize: 20 }} />, to: "/reports", label: "Reports" },
+  { icon: <NotificationsIcon sx={{ fontSize: 20 }} />, to: "/inbox", label: "Inbox" },
+  { icon: <SettingsIcon sx={{ fontSize: 20 }} />, to: "/settings", label: "Settings" },
+];
+
+const core: NavItem[] = [
+  { label: "Dashboard", to: "/dashboard", icon: <DashboardIcon sx={{ fontSize: 18 }} /> },
+  { label: "New Discovery", to: "/new-discovery", icon: <AutoAwesomeIcon sx={{ fontSize: 18 }} /> },
+  { label: "Prospects", to: "/prospects", icon: <PeopleAltIcon sx={{ fontSize: 18 }} /> },
+  { label: "History", to: "/history", icon: <HistoryIcon sx={{ fontSize: 18 }} /> },
+  { label: "Reports", to: "/reports", icon: <QueryStatsIcon sx={{ fontSize: 18 }} /> },
+  { label: "Tasks", to: "/tasks", icon: <TaskAltIcon sx={{ fontSize: 18 }} /> },
+  { label: "Campaigns", to: "/campaigns", icon: <CampaignIcon sx={{ fontSize: 18 }} /> },
+];
+
+const workspace: NavItem[] = [
+  { label: "Inbox", to: "/inbox", icon: <MailOutlineIcon sx={{ fontSize: 18 }} />, badge: "3" },
+  { label: "Integrations", to: "/integrations", icon: <ExtensionIcon sx={{ fontSize: 18 }} /> },
+  { label: "Team", to: "/team", icon: <GroupsIcon sx={{ fontSize: 18 }} /> },
+  { label: "Billing", to: "/billing", icon: <PaymentsIcon sx={{ fontSize: 18 }} /> },
+  { label: "Settings", to: "/settings", icon: <SettingsIcon sx={{ fontSize: 18 }} /> },
+];
+
+const admin: NavItem[] = [
+  { label: "Jobs", to: "/admin/jobs", icon: <WorkIcon sx={{ fontSize: 18 }} /> },
+  { label: "Users", to: "/admin/users", icon: <PersonIcon sx={{ fontSize: 18 }} /> },
+];
+
+function NavItem({ item }: { item: NavItem }) {
+  return (
+    <NavLink
+      to={item.to}
+      style={{ textDecoration: "none" }}
+      className={({ isActive }) => isActive ? "active" : ""}
+    >
+      {({ isActive }) => (
+        <Box
+          sx={{
+            display: "flex",
+            alignItems: "center",
+            gap: 1.5,
+            px: 1.5,
+            py: 0.9,
+            borderRadius: "10px",
+            mb: 0.3,
+            cursor: "pointer",
+            transition: "all 0.15s",
+            background: isActive ? "linear-gradient(135deg, #6B5CE7, #5B5BD6)" : "transparent",
+            color: isActive ? "#fff" : "#374151",
+            "&:hover": {
+              background: isActive ? "linear-gradient(135deg, #6B5CE7, #5B5BD6)" : "#F3F4F6",
+            },
+          }}
+        >
+          <Box sx={{ color: isActive ? "#fff" : "#9CA3AF", display: "flex" }}>{item.icon}</Box>
+          <Typography sx={{ fontSize: 14, fontWeight: isActive ? 700 : 600, flex: 1, color: "inherit" }}>
+            {item.label}
+          </Typography>
+          {item.badge && (
+            <Box sx={{
+              background: isActive ? "rgba(255,255,255,0.25)" : "#6B5CE7",
+              color: "#fff",
+              borderRadius: 999,
+              px: 0.8,
+              py: 0.1,
+              fontSize: 11,
+              fontWeight: 800,
+              minWidth: 20,
+              textAlign: "center",
+            }}>
+              {item.badge}
+            </Box>
+          )}
+        </Box>
+      )}
+    </NavLink>
+  );
+}
+
+function SectionLabel({ label }: { label: string }) {
+  return (
+    <Typography
+      sx={{ fontSize: 11, fontWeight: 700, color: "#9CA3AF", letterSpacing: 0.8, px: 1.5, mb: 0.5, mt: 1 }}
+    >
+      {label.toUpperCase()}
+    </Typography>
+  );
+}
+
+export default function Sidebar() {
+  return (
+    <Box sx={{ display: "flex", height: "100vh" }}>
+      {/* Icon rail */}
+      <Box sx={{
+        width: 56,
+        background: "#fff",
+        borderRight: "1px solid rgba(0,0,0,0.07)",
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "center",
+        py: 2,
+        gap: 0.5,
+      }}>
+        {/* Logo icon */}
+        <Box sx={{
+          width: 36, height: 36, borderRadius: "10px",
+          background: "linear-gradient(135deg, #6B5CE7, #5B5BD6)",
+          display: "flex", alignItems: "center", justifyContent: "center",
+          mb: 2,
+        }}>
+          <Typography sx={{ color: "#fff", fontWeight: 900, fontSize: 16 }}>C</Typography>
+        </Box>
+
+        {iconItems.map((it) => (
+          <NavLink key={it.to} to={it.to} title={it.label} style={{ textDecoration: "none" }}>
+            {({ isActive }) => (
+              <Box sx={{
+                width: 36, height: 36, borderRadius: "10px",
+                display: "flex", alignItems: "center", justifyContent: "center",
+                color: isActive ? "#6B5CE7" : "#9CA3AF",
+                background: isActive ? "#EEF2FF" : "transparent",
+                cursor: "pointer",
+                transition: "all 0.15s",
+                "&:hover": { background: "#F3F4F6", color: "#374151" },
+              }}>
+                {it.icon}
+              </Box>
+            )}
+          </NavLink>
+        ))}
+
+        <Box sx={{ flex: 1 }} />
+        <Avatar sx={{ width: 32, height: 32, fontSize: 13, fontWeight: 700, background: "#6B5CE7" }}>K</Avatar>
+      </Box>
+
+      {/* Full sidebar */}
+      <Box sx={{
+        width: 220,
+        background: "#FFFFFF",
+        borderRight: "1px solid rgba(0,0,0,0.07)",
+        display: "flex",
+        flexDirection: "column",
+        py: 2,
+        px: 1.5,
+        overflowY: "auto",
+      }}>
+        {/* Brand */}
+        <Stack direction="row" alignItems="center" spacing={1.5} sx={{ px: 1, mb: 2.5 }}>
+          <Box sx={{
+            width: 32, height: 32, borderRadius: "9px",
+            background: "linear-gradient(135deg, #6B5CE7, #5B5BD6)",
+            display: "flex", alignItems: "center", justifyContent: "center",
+            flexShrink: 0,
+          }}>
+            <Typography sx={{ color: "#fff", fontWeight: 900, fontSize: 14 }}>C</Typography>
+          </Box>
+          <Box>
+            <Typography sx={{ fontSize: 15, fontWeight: 800, color: "#111827", lineHeight: 1.2 }}>Confoline</Typography>
+            <Typography sx={{ fontSize: 11, color: "#9CA3AF", fontWeight: 500 }}>B2B Intelligence</Typography>
+          </Box>
+        </Stack>
+
+        <SectionLabel label="Core" />
+        {core.map((it) => <NavItem key={it.to} item={it} />)}
+
+        <SectionLabel label="Workspace" />
+        {workspace.map((it) => <NavItem key={it.to} item={it} />)}
+
+        <SectionLabel label="Admin" />
+        {admin.map((it) => <NavItem key={it.to} item={it} />)}
+
+        {/* User footer */}
+        <Box sx={{ mt: "auto", pt: 2 }}>
+          <Divider sx={{ mb: 1.5 }} />
+          <Stack direction="row" alignItems="center" spacing={1.5} sx={{ px: 1 }}>
+            <Avatar sx={{ width: 30, height: 30, fontSize: 13, fontWeight: 700, background: "#6B5CE7" }}>K</Avatar>
+            <Box sx={{ flex: 1, minWidth: 0 }}>
+              <Typography sx={{ fontSize: 13, fontWeight: 700, color: "#111827" }}>Khaled</Typography>
+              <Typography sx={{ fontSize: 11, color: "#9CA3AF" }}>Admin</Typography>
+            </Box>
+            <IconButton size="small" sx={{ color: "#9CA3AF" }}>
+              <MoreHorizIcon sx={{ fontSize: 16 }} />
+            </IconButton>
+          </Stack>
+        </Box>
+      </Box>
+    </Box>
+  );
+}

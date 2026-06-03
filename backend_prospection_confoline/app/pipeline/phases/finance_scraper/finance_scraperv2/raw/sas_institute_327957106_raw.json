@@ -1,0 +1,771 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/sas-institute-327957106",
+    "scraped_at": "2026-03-31T17:20:50.547161+00:00",
+    "match_score": 60,
+    "match_detail": "nom exact +40",
+    "match_level": "⚠️ Moyen"
+  },
+  "identite": {
+    "company_name_raw": "SAS INSTITUTE",
+    "main_bloc_pairs": {
+      "Adresse ": "DOMAINE DE GREGY, 77166 EVRY-GREGY-SUR-YERRE",
+      "Activité ": "Édition de logiciels applicatifs",
+      "Effectif ": "Entre 200 et 249 salariés",
+      "Création ": "01/08/1983",
+      "Dirigeant ": "Otto Catherine"
+    },
+    "siren_raw": "327 957 106",
+    "siret_raw": "327 957 106 00039",
+    "vat_raw": "FR39327957106",
+    "naf_raw": "4900Z",
+    "capital_raw": "8 242 928,00 €",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Entre 200 et 249 salariés",
+    "adresse_raw": "DOMAINE DE GREGY, 77166 EVRY-GREGY-SUR-YERRE",
+    "activite_raw": "Édition de logiciels applicatifs"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Otto Catherine",
+        "Président",
+        "50 ans - 10/1975",
+        "Depuis le 10/06/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/catherine_otto_1975-10\"> Otto Catherine </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span> 50 ans - 10/1975 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 10/06/2025 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div c"
+    },
+    {
+      "parts_raw": [
+        "BDO FRANCE - Léger et associés",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "480307131",
+        "Depuis le 06/09/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"bdo-france-leger-et-associes-480307131\"> BDO FRANCE - Léger et associés </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"bdo-france-leger-et-associes-480307131\">480307131</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 06/09/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i c"
+    },
+    {
+      "parts_raw": [
+        "DYNA AUDIT",
+        "Commissaire aux comptes suppléant",
+        "SIREN :",
+        "793932823",
+        "Depuis le 06/09/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"dyna-audit-793932823\"> DYNA AUDIT </a></div><span class=\"qualite\"> Commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"dyna-audit-793932823\">793932823</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 06/09/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top:"
+    },
+    {
+      "parts_raw": [
+        "Davis William",
+        "Ancien président",
+        "66 ans - 02/1960",
+        "Du 25/06/2019 au 18/05/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/william_davis_1960-02\"> Davis William </a></div><span class=\"qualite\"> Ancien président </span><div class=\"age-siren\"><span> 66 ans - 02/1960 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 25/06/2019 au 18/05/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suiv"
+    },
+    {
+      "parts_raw": [
+        "Boers Gijsbert",
+        "Ancien directeur général",
+        "62 ans - 08/1963",
+        "Du 06/09/2016 au 18/05/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/gijsbert_boers_1963-08\"> Boers Gijsbert </a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"><span> 62 ans - 08/1963 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/09/2016 au 18/05/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i>"
+    },
+    {
+      "parts_raw": [
+        "PARKER Donald",
+        "Ancien président",
+        "66 ans - 04/1959",
+        "Du 06/09/2016 au 25/06/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/donald_parker_1959-04\"> PARKER Donald </a></div><span class=\"qualite\"> Ancien président </span><div class=\"age-siren\"><span> 66 ans - 04/1959 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/09/2016 au 25/06/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suiv"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n83,4M",
+      "CA (%)\n112",
+      "CA)\n-34,6",
+      "CA)\n113",
+      "CA)\n-147",
+      "CA (j)\n0",
+      "CA (%)\n6,8",
+      "CA (%)\n91,6"
+    ],
+    "resultat_lines": [
+      "Résultat net\nEffectif",
+      "Résultat net (€)\n2,18M",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBER 67000 STRASBOURG\nVoir sur la carte",
+      "EBITDA - EBE (€)\n5,88M",
+      "EBITDA (%)\n7,1",
+      "EBITDA)\n-5,6"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n26,5M",
+      "fonds propres (%)\n8,2"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n78K",
+      "endettement (Gearing)\n-1,2"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "SAS INSTITUTE"
+      },
+      {
+        "year": "2022",
+        "context": "Création :"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2016",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2013",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2018",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2012",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2018",
+        "context": "Enseigne :"
+      },
+      {
+        "year": "2010",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2014",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2007",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2010",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2002",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2004",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2001",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2013",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2001",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2015",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2010",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2016",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2012",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "DOMAINE DE GREGY, 77166 EVRY-GREGY-SUR-YERRE"
+        ],
+        [
+          "Activité :",
+          "Édition de logiciels applicatifs"
+        ],
+        [
+          "Effectif :",
+          "Entre 200 et 249 salariés(donnée 2022)"
+        ],
+        [
+          "Création :",
+          "01/08/1983"
+        ],
+        [
+          "Dirigeant :",
+          "Otto Catherine"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "327 957 106"
+        ],
+        [
+          "SIRET (siège) :",
+          "327 957 106 00039"
+        ],
+        [
+          "Numéro LEI :",
+          "254900ZOYCTD3UR2RK37"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR39327957106"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de MELUN , le 14/12/1991 )"
+        ],
+        [
+          "",
+          "Voir 3 observations du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 14/12/1991)"
+        ],
+        [
+          "Numéro RCS :",
+          "327 957 106 R.C.S. Melun"
+        ],
+        [
+          "Capital social :",
+          "8 242 928,00 €"
+        ]
+      ],
+      "row_count": 10
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Distribution de produits développés pär la societe sas institute inc logiciels et progiciels appartenant aux gammes institute programm products et institute vidéo products. Distribution exclusive et maintenance...Voir plus"
+        ],
+        [
+          "Code NAF ou APE :",
+          "58.29C(Édition de logiciels applicatifs)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Édition"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collective :",
+          "Bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "83,4M",
+          "39,4M",
+          "84,2M",
+          "77,1M"
+        ],
+        [
+          "Marge brute (€)",
+          "84,5M",
+          "40,4M",
+          "85,6M",
+          "77,7M"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "5,88M",
+          "984K",
+          "5,54M",
+          "7,06M"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "3,47M",
+          "880K",
+          "5,83M",
+          "2,86M"
+        ],
+        [
+          "Résultat net (€)",
+          "2,18M",
+          "1,03M",
+          "4,13M",
+          "54,5K"
+        ],
+        [
+          "Croissance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "112",
+          "-53,2",
+          "9,2",
+          "7,9"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "101",
+          "103",
+          "102",
+          "101"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "7,1",
+          "2,5",
+          "6,6",
+          "9,2"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "4,2",
+          "2,2",
+          "6,9",
+          "3,7"
+        ],
+        [
+          "Gestion BFR",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "BFR (€)",
+          "-7,9M",
+          "-6,2M",
+          "-6,31M",
+          "-4,08M"
+        ],
+        [
+          "BFR exploitation (€)",
+          "25,7M",
+          "29,9M",
+          "22,9M",
+          "35,5M"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-33,6M",
+          "-36,1M",
+          "-29,2M",
+          "-39,5M"
+        ],
+        [
+          "BFR (j de CA)",
+          "-34,6",
+          "-57,5",
+          "-27,4",
+          "-19,3"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "113",
+          "277",
+          "99,2",
+          "168"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-147",
+          "-335",
+          "-127",
+          "-187"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "158",
+          "358",
+          "103",
+          "170"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "519",
+          "400",
+          "42,1",
+          "27,3"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Autonomie financière",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "5,65M",
+          "1,85M",
+          "5,33M",
+          "4,77M"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "6,8",
+          "4,7",
+          "6,3",
+          "6,2"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "25,1M",
+          "21,7M",
+          "34,6M",
+          "16,9M"
+        ],
+        [
+          "Couverture du BFR",
+          "-3,2",
+          "-3,5",
+          "-5,5",
+          "-4,2"
+        ],
+        [
+          "Trésorerie (€)",
+          "33M",
+          "27,9M",
+          "41M",
+          "21M"
+        ],
+        [
+          "Dettes financières (€)",
+          "78K",
+          "9,25K",
+          "13,9M",
+          "9,25K"
+        ],
+        [
+          "Capacité de remboursement",
+          "-5,8",
+          "-15,1",
+          "-5,1",
+          "-4,4"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "-1,2",
+          "-1,1",
+          "-1,1",
+          "-1,1"
+        ],
+        [
+          "Autonomie financière (%)",
+          "19,9",
+          "19,3",
+          "28,9",
+          "28,5"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "-5,6",
+          "-28,3",
+          "-4,9",
+          "-3"
+        ],
+        [
+          "Solvabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "99,6M",
+          "96,6M",
+          "52M",
+          "41,7M"
+        ],
+        [
+          "Liquidité générale",
+          "1,3",
+          "1,2",
+          "1,4",
+          "1,4"
+        ],
+        [
+          "Couverture des dettes",
+          "-0,2",
+          "-0,3",
+          "-0,3",
+          "-0,5"
+        ],
+        [
+          "Fonds propres (€)",
+          "26,5M",
+          "24,5M",
+          "23,6M",
+          "19,4M"
+        ],
+        [
+          "Rentabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Marge nette (%)",
+          "2,6",
+          "2,6",
+          "4,9",
+          "0,1"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "8,2",
+          "4,2",
+          "17,5",
+          "0,3"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "1,6",
+          "0,8",
+          "5,1",
+          "0,1"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "76,4M",
+          "31,4M",
+          "77,2M",
+          "69,9M"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "91,6",
+          "79,7",
+          "91,7",
+          "90,7"
+        ],
+        [
+          "Structure d'activité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Effectif",
+          "",
+          "242",
+          "",
+          "242"
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "35,6M",
+          "36,8M",
+          "36,7M",
+          "40,8M"
+        ],
+        [
+          "Salaires / CA (%)",
+          "42,7",
+          "93,5",
+          "43,6",
+          "52,9"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "1,08M",
+          "1,09M",
+          "1,49M",
+          "1,54M"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "109K",
+          "1,35M",
+          "1,69M",
+          "3,16M"
+        ]
+      ],
+      "row_count": 49
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "DOMAINE DE GREGY77166 EVRY-GREGY-SUR-YERRE"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n83,4M\n39,4M\n84,2M\n77,1M\nMarge brute (€)\n84,5M\n40,4M\n85,6M\n77,7M\nEBITDA - EBE (€)\n5,88M\n984K\n5,54M\n7,06M\nRésultat d'exploitation (€)\n3,47M\n880K\n5,83M\n2,86M\nRésultat net (€)\n2,18M\n1,03M\n4,13M\n54,5K\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n112\n-53,2\n9,2\n7,9\nTaux de marge brute (%)\n101\n103\n102\n101\nTaux de marge d'EBITDA (%)\n7,1\n2,5\n6,6\n9,2\nTaux de marge opérationnelle (%)\n4,2\n2,2\n6,9\n3,7\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n-7,9M\n-6,2M\n-6,31M\n-4,08M\nBFR exploitation (€)\n25,7M\n29,9M\n22,9M\n35,5M\nBFR hors exploitation (€)\n-33,6M\n-36,1M\n-29,2M\n-39,5M\nBFR (j de CA)\n-34,6\n-57,5\n-27,4\n-19,3\nBFR exploitation (j de CA)\n113\n277\n99,2\n168\nBFR hors exploitation (j de CA)\n-147\n-335\n-127\n-187\nDélai de paiement clients (j)\n158\n358\n103\n170\nDélai de paiement fournisseurs (j)\n519\n400\n42,1\n27,3\nRatio des stocks / CA (j)\n0\n0\n0\n0\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n5,65M\n1,85M\n5,33M\n4,77M\nCapacité d'autofinancement / CA (%)\n6,8\n4,7\n6,3\n6,2\nFonds de roulement net global (€)\n25,1M\n21,7M\n34,6M\n16,9M\nCouverture du BFR\n-3,2\n-3,5\n-5,5\n-4,2\nTrésorerie (€)\n33M\n27,9M\n41M\n21M\nDettes financières (€)\n78K\n9,25K\n13,9M\n9,25K\nCapacité de remboursement\n-5,8\n-15,1\n-5,1\n-4,4\nRatio d'endettement (Gearing)\n-1,2\n-1,1\n-1,1\n-1,1\nAutonomie financière (%)\n19,9\n19,3\n28,9\n28,5\nTaux de levier (DFN/EBITDA)\n-5,6\n-28,3\n-4,9\n-3\nSolvabilité\n2024\n2023\n2022\n2021\nÉtat des dettes à 1 an au plus (€)\n99,6M\n96,6M\n52M\n41,7M\nLiquidité générale\n1,3\n1,2\n1,4\n1,4\nCouverture des dettes\n-0,2\n-0,3\n-0,3\n-0,5\nFonds propres (€)\n26,5M\n24,5M\n23,6M\n19,4M\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n2,6\n2,6\n4,9\n0,1\nRentabilité sur fonds propres (%)\n8,2\n4,2\n17,5\n0,3\nRentabilité économique (%)\n1,6\n0,8\n5,1\n0,1\nValeur ajoutée (€)\n76,4M\n31,4M\n77,2M\n69,9M\nValeur ajoutée / CA (%)\n91,6\n79,7\n91,7\n90,7\nStructure d'activité\n2024\n2023\n2022\n2021\nEffectif\n242\n242\nSalaires et charges sociales (€)\n35,6M\n36,8M\n36,7M\n40,8M\nSalaires / CA (%)\n42,7\n93,5\n43,6\n52,9\nImpôts et taxes (€)\n1,08M\n1,09M\n1,49M\n1,54M\nChiffre d'affaires à l'export (€)\n109K\n1,35M\n1,69M\n3,16M"
+    ],
+    "id_finances": "Finances de SAS INSTITUTE\nChiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n83,4M\n39,4M\n84,2M\n77,1M\nMarge brute (€)\n84,5M\n40,4M\n85,6M\n77,7M\nEBITDA - EBE (€)\n5,88M\n984K\n5,54M\n7,06M\nRésultat d'exploitation (€)\n3,47M\n880K\n5,83M\n2,86M\nRésultat net (€)\n2,18M\n1,03M\n4,13M\n54,5K\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n112\n-53,2\n9,2\n7,9\nTaux de marge brute (%)\n101\n103\n102\n101\nTaux de marge d'EBITDA (%)\n7,1\n2,5\n6,6\n9,2\nTaux de marge opérationnelle (%)\n4,2\n2,2\n6,9\n3,7\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n-7,9M\n-6,2M\n-6,31M\n-4,08M\nBFR exploitation (€)\n25,7M\n29,9M\n22,9M\n35,5M\nBFR hors exploitation (€)\n-33,6M\n-36,1M\n-29,2M\n-39,5M\nBFR (j de CA)\n-34,6\n-57,5\n-27,4\n-19,3\nBFR exploitation (j de CA)\n113\n277\n99,2\n168\nBFR hors exploitation (j de CA)\n-147\n-335\n-127\n-187\nDélai de paiement clients (j)\n158\n358\n103\n170\nDélai de paiement fournisseurs (j)\n519\n400\n42,1\n27,3\nRatio des stocks / CA (j)\n0\n0\n0\n0\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n5,65M\n1,85M\n5,33M\n4,77M\nCapacité d'autofinancement / CA (%)\n6,8\n4,7\n6,3\n6,2\nFonds de roulement net global (€)\n25,1M\n21,7M\n34,6M\n16,9M\nCouverture du BFR\n-3,2\n-3,5\n-5,5\n-4,2\nTrésorerie (€)\n33M\n27,9M\n41M\n21M\nDettes financières (€)\n78K\n9,25K\n13,9M\n9,25K\nCapacité de remboursement\n-5,8\n-15,1\n-5,1\n-4,4\nRatio d'endettement (Gearing)\n-1,2\n-1,1\n-1,1\n-1,1\nAutonomie financière (%)\n19,9\n19,3\n28,9\n28,5\nTaux de levier (DFN/EBITDA)\n-5,6\n-28,3\n-4,9\n-3\nSolvabilité\n2024\n2023\n2022\n2021\nÉtat des dettes à 1 an au plus (€)\n99,6M\n96,6M\n52M\n41,7M\nLiquidité générale\n1,3\n1,2\n1,4\n1,4\nCouverture des dettes\n-0,2\n-0,3\n-0,3\n-0,5\nFonds propres (€)\n26,5M\n24,5M\n23,6M\n19,4M\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n2,6\n2,6\n4,9\n0,1\nRentabilité sur fonds propres (%)\n8,2\n4,2\n17,5\n0,3\nRentabilité économique (%)\n1,6\n0,8\n5,1\n0,1\nValeur ajoutée (€)\n76,4M\n31,4M\n77,2M\n69,9M\nValeur ajoutée / CA (%)\n91,6\n79,7\n91,7\n90,7\nStructure d'activité\n2024\n2023\n2022\n2021\nEffectif\n242\n242\nSalaires et charges sociales (€)\n35,6M\n36,8M\n36,7M\n40,8M\nSalaires / CA (%)\n42,7\n93,5\n43,6\n52,9\nImpôts et taxes (€)\n1,08M\n1,09M\n1,49M\n1,54M\nChiffre d'affaires à l'export (€)\n109K\n1,35M\n1,69M\n3,16M"
+  },
+  "full_text_length": 32800,
+  "full_text_preview": "Société SAS INSTITUTE : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nSAS INSTITUTE\n327 957 106\n·\nActive\nAdresse :\nDOMAINE DE GREGY, 77166 EVRY-GREGY-SUR-YERRE\nActivité :\nÉdition de logiciels applicatifs\nEffectif :\nEntre 200 et 249 salariés\n(donnée 2022)\nCréation :\n01/08/1983\nDirigeant :\nOtto Catherine\nSuivre cette entreprise\nVoir les statuts\nVoir les comptes\nSolvabilité\nInformations juridiques de SAS INSTITUTE\nSIREN :\n327 957 106\nSIRET (siège) :\n327 957 106 00039\nNuméro LEI :\n254900ZOYCTD3UR2RK37\nForme juridique :\nSAS, société par actions simplifiée\nNuméro de TVA :\nFR39327957106\nInscription au RCS :\nINSCRIT\n(au greffe de MELUN , le 14/12/1991 )\nVoir 3 observations du greffe\nInscription "
+}

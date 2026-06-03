@@ -1,0 +1,50 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_flashbay_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_flashbay_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_flashbay_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_flashbay_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_flashbay_com_about.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://www.flashbay.com/contact",
+        "team": "https://www.flashbay.com/careers",
+        "services": "https://www.flashbay.com/services",
+        "about": "https://www.flashbay.com/about/about-us",
+        "clients": "https://www.flashbay.com/support/customer-center"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.flashbay.com/contact",
+            "text": "Contact Us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.flashbay.com/careers",
+            "text": "Careers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.flashbay.com/services",
+            "text": "Services We have a wide range of Services for your order, including Pantone® Matching, USB Data Preloading, Individual Naming & more.  Your browser does not support the video tag.",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.flashbay.com/about/about-us",
+            "text": "About Us",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.flashbay.com/support/customer-center",
+            "text": "Customer Center",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_flashbay_com.html"
+}

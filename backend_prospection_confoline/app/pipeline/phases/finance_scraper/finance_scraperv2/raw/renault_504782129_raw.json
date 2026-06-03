@@ -1,0 +1,279 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/renault-504782129",
+    "scraped_at": "2026-03-31T17:46:58.853210+00:00",
+    "match_score": 60,
+    "match_detail": "nom exact +40",
+    "match_level": "⚠️ Moyen"
+  },
+  "identite": {
+    "company_name_raw": "RENAULT",
+    "main_bloc_pairs": {
+      "Adresse ": "Faye-d'Anjou, LA GUEPIERE, 49380 BELLEVIGNE-EN-LAYON",
+      "Activité ": "Location de terrains et d'autres biens immobiliers",
+      "Effectif ": "0 salarié",
+      "Création ": "26/05/2008",
+      "Dirigeants ": "Renault Sebastien"
+    },
+    "siren_raw": "504 782 129",
+    "siret_raw": "504 782 129 00010",
+    "vat_raw": "FR53504782129",
+    "capital_raw": "500,00 €",
+    "legal_form_raw": "SCI, société civile immobilière",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "Faye-d'Anjou, LA GUEPIERE, 49380 BELLEVIGNE-EN-LAYON",
+    "activite_raw": "Location de terrains et d'autres biens immobiliers"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Renault Sebastien",
+        "Gérant et associé indéfiniment responsable",
+        "04/1980 - 11/2024",
+        "Une personne avec le même nom et la même date de naissance est présente dans le fichier des personnes décédées",
+        "Depuis le 26/05/2008"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/sebastien_renault_1980-04\"> Renault Sebastien </a></div><span class=\"qualite\"> Gérant et associé indéfiniment responsable </span><div class=\"age-siren\"><span> 04/1980 - 11/2024 <span class=\"tooltip\"><i class=\"fa fa-info-circle\" style=\"margin-left: 3px; vertical-align: 1px;\"></i><span class=\"tooltiptext ttt-right ttt-bottom\" style=\"width: 195px;\">Une personne avec le même nom et la même date de naissance est p"
+    },
+    {
+      "parts_raw": [
+        "Brault Laetitia",
+        "Autre",
+        "43 ans - 04/1982",
+        "Depuis le 26/05/2008",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/laetitia_brault_1982-04\"> Brault Laetitia </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span> 43 ans - 04/1982 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 26/05/2008 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div cla"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "RENAULT"
+      },
+      {
+        "year": "2026",
+        "context": "Création :"
+      },
+      {
+        "year": "2008",
+        "context": "Dirigeants :"
+      },
+      {
+        "year": "2008",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2008",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2008",
+        "context": "Finances de RENAULT"
+      },
+      {
+        "year": "2024",
+        "context": "Une personne avec le même nom et la même date de naissance est présente dans le fichier des personne"
+      },
+      {
+        "year": "2008",
+        "context": "Brault Laetitia"
+      },
+      {
+        "year": "2008",
+        "context": "Suivre"
+      },
+      {
+        "year": "2008",
+        "context": "Rechercher dans les documents"
+      },
+      {
+        "year": "2008",
+        "context": "RCS d'Angers"
+      },
+      {
+        "year": "2008",
+        "context": "Cartographie de RENAULT"
+      },
+      {
+        "year": "2019",
+        "context": "Nature"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "Faye-d'Anjou, LA GUEPIERE, 49380 BELLEVIGNE-EN-LAYON"
+        ],
+        [
+          "Activité :",
+          "Location de terrains et d'autres biens immobiliers"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2026)"
+        ],
+        [
+          "Création :",
+          "26/05/2008"
+        ],
+        [
+          "Dirigeants :",
+          "Renault Sebastien,Brault Laetitia"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "504 782 129"
+        ],
+        [
+          "SIRET (siège) :",
+          "504 782 129 00010"
+        ],
+        [
+          "Forme juridique :",
+          "SCI, société civile immobilière"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR53504782129"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe d'ANGERS , le 17/06/2008 )"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 17/06/2008)"
+        ],
+        [
+          "Numéro RCS :",
+          "504 782 129 R.C.S. Angers"
+        ],
+        [
+          "Capital social :",
+          "500,00 €"
+        ]
+      ],
+      "row_count": 8
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Acquisition, construction, propriété de tous biens immobiliers"
+        ],
+        [
+          "Code NAF ou APE :",
+          "68.20B(Location de terrains et d'autres biens immobiliers)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités immobilières"
+        ],
+        [
+          "Formes d'exercice :",
+          "Gestion de biens, Commerciale"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que RENAULT applique soit différente.:",
+          "Immobilier - IDCC 1527"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "Faye-d'AnjouLA GUEPIERE49380 BELLEVIGNE-EN-LAYON"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Expert-comptable immobilier",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Gestion locative",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Assurance",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de RENAULT\nAucune information financière disponible."
+  },
+  "full_text_length": 8161,
+  "full_text_preview": "Société RENAULT (504782129) : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos différentes solutions selon vos besoins\nDécouvrez les autres services Pappers\nFormalités d’entreprise\nAnnonces légales, création d'entreprise, registres dématérialisés\nPappers Services\nL'actualité institutionnelle\nTextes de lois, amendements, questions et députés\nPappers Politique\nVotre\nveille juridique\nConsultez la jurisprudence et activez une veille personnalisée\nPappers Justice\nToute la donnée immobilière\nProspectez et détecter des opportunités immobilières\nPappers Immobilier\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nRENAULT\n504 782 129\n·\nActive\nAdresse :\nFaye-d'Anjou, LA GUEPIERE, 49380 BELLEVIGNE-EN-LAYON\nActivité :\nLocation de terrains et d'aut"
+}

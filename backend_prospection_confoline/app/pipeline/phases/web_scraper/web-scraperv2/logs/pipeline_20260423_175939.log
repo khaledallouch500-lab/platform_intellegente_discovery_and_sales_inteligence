@@ -1,0 +1,178 @@
+2026-04-23 17:59:39,629 [INFO] Initialisation du scorer LLM (Ollama)...
+2026-04-23 17:59:39,630 [INFO] Scorer LLM prêt — modèle : llama3.1:8b
+2026-04-23 17:59:39,630 [INFO] Pipeline démarré (Stratégie B) — 1 URL(s)
+2026-04-23 17:59:39,630 [INFO]   HTML welcome → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html
+2026-04-23 17:59:39,631 [INFO]   Markdown     → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md
+2026-04-23 17:59:39,631 [INFO]   JSON final   → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\final
+2026-04-23 17:59:39,631 [INFO] [1/1] https://www.atos.net
+2026-04-23 17:59:39,631 [INFO] 
+2026-04-23 17:59:39,631 [INFO] ============================================================
+2026-04-23 17:59:39,631 [INFO] TRAITEMENT : https://www.atos.net
+2026-04-23 17:59:39,631 [INFO] ============================================================
+2026-04-23 17:59:39,632 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-23 17:59:39,632 [INFO] Scrapper 1 → https://www.atos.net
+2026-04-23 17:59:39,715 [INFO]   Crawl4AI : https://www.atos.net
+2026-04-23 18:00:04,182 [INFO]   Contenu valide (crawl4ai)
+2026-04-23 18:00:04,184 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_atos_net.md
+2026-04-23 18:00:04,185 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_atos_net.md  [méthode: crawl4ai]
+2026-04-23 18:00:04,185 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-23 18:00:16,359 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_atos_net.html
+2026-04-23 18:00:16,586 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-23 18:00:16,609 [INFO]   LLM scorer — 71 liens à classifier (modèle: llama3.1:8b)
+2026-04-23 18:00:16,610 [INFO]   [regex] [contact] (score=1.08) https://atos.net/fr/contactez-nous
+2026-04-23 18:00:16,610 [INFO]   [regex] [services] (score=1.03) https://atos.net/fr/services/ia-atos-sovereign-agentic-studios
+2026-04-23 18:00:16,610 [INFO]   [regex] [services] (score=1.03) https://atos.net/fr/services/applications-digitales
+2026-04-23 18:00:16,610 [INFO]   [regex] [services] (score=1.03) https://atos.net/fr/services/cloud-et-infrastructure
+2026-04-23 18:00:16,611 [INFO]   [regex] [services] (score=1.03) https://atos.net/fr/services/atos-amplify
+2026-04-23 18:00:16,611 [INFO]   [regex] [services] (score=1.03) https://atos.net/fr/services/cybersecurite
+2026-04-23 18:00:16,611 [INFO]   [regex] [services] (score=1.03) https://atos.net/fr/services/data-et-ia
+2026-04-23 18:00:16,611 [INFO]   [regex] [services] (score=1.00) https://atos.net/fr/services/data-et-ia/plateforme-atos-codex
+2026-04-23 18:00:16,611 [INFO]   [regex] [services] (score=1.03) https://atos.net/fr/services/digital-workplace
+2026-04-23 18:00:16,611 [INFO]   [regex] [services] (score=1.03) https://atos.net/fr/services/services-technologiques
+2026-04-23 18:00:16,611 [INFO]   [regex] [services] (score=1.03) https://atos.net/fr/services/sport-et-grands-evenements
+2026-04-23 18:00:16,612 [INFO]   [regex] [services] (score=1.08) https://atos.net/fr/services
+2026-04-23 18:00:16,612 [INFO]   [regex] [technology] (score=1.00) https://atos.net/fr/2026/communiques-de-presse_2026_04_08/atos-rejoint-le-programme-de-cyber-resilience-territoriale-de-gigalis
+2026-04-23 18:00:16,612 [INFO]   [skip] article/news : https://atos.net/fr/blog
+2026-04-23 18:00:16,612 [INFO]   [skip] article/news : https://atos.net/fr/blog/l-ia-moteur-de-transformation-des-soc
+2026-04-23 18:00:16,612 [INFO]   [skip] article/news : https://atos.net/fr/blog/l-identite-cle-de-voute-de-la-cybersecurite-moderne
+2026-04-23 18:00:16,612 [INFO]   [skip] article/news : https://atos.net/fr/blog/relever-le-defi-de-la-souverainete-numerique-dans-les-territoires
+2026-04-23 18:00:16,612 [INFO]   [skip] article/news : https://atos.net/fr/blog/comment-la-gestion-des-vulnerabilites-basee-sur-lintelligence-artificielle-ia-transforme-les-technologies-operationnelles-ot
+2026-04-23 18:00:16,612 [INFO]   [regex] [clients] (score=1.08) https://atos.net/fr/references-clients
+2026-04-23 18:00:16,613 [INFO]   [regex] [clients] (score=1.03) https://atos.net/fr/references-clients/le-conseil-departemental-des-yvelines-modernise-son-processus-daccompagnement-social
+2026-04-23 18:00:16,613 [INFO]   [regex] [clients] (score=1.03) https://atos.net/fr/references-clients/pierre-fabre-accelere-sa-transformation-numerique-securisee-et-decarbonee
+2026-04-23 18:00:16,613 [INFO]   [regex] [clients] (score=1.03) https://atos.net/fr/references-clients/atos-impact-ia-et-anticipation-des-crises-climatiques
+2026-04-23 18:00:16,613 [INFO]   [regex] [clients] (score=1.03) https://atos.net/fr/references-clients/atos-smartsi-ia-et-gestion-des-incidents
+2026-04-23 18:00:16,613 [INFO]   [regex] [technology] (score=1.03) https://atos.net/fr/events/souverainete-et-performance-le-nouveau-standard-du-cloud-agile
+2026-04-23 18:00:16,613 [INFO]   [regex] [technology] (score=1.03) https://atos.net/fr/events/google-cloud-summit-france-2026
+2026-04-23 18:00:16,613 [INFO]   [regex] [partners] (score=1.08) https://atos.net/fr/alliances-et-partenariats
+2026-04-23 18:00:16,613 [INFO]   [regex] [services] (score=1.03) https://atos.net/fr/lp/co-innover-pour-accelerer-votre-transformation
+2026-04-23 18:00:16,614 [INFO]   [regex] [services] (score=1.00) https://atos.net/fr/services/data-et-ia/plateforme-atos-polaris-ai
+2026-04-23 18:00:16,614 [INFO]   [regex] [clients] (score=1.03) https://atos.net/fr/lp/numerique-souverain
+2026-04-23 18:00:16,614 [INFO]   [skip] article/news : https://atos.net/fr/blog/apres-lai-act-lhumain-doit-rester-au-coeur-de-la-demarche
+2026-04-23 18:00:16,614 [INFO]   [skip] article/news : https://atos.net/fr/blog/reinventer-les-parcours-de-soins-grace-a-la-navigation-virtuelle
+2026-04-23 18:00:16,614 [INFO]   [regex] [clients] (score=1.03) https://atos.net/fr/references-clients/uefa-euro-2024
+2026-04-23 18:00:16,614 [INFO]   [regex] [clients] (score=1.03) https://atos.net/fr/references-clients/ugap-un-levier-de-transformation-vers-le-cloud
+2026-04-23 18:00:16,614 [INFO]   26 classifiés par regex, 38 envoyés à Ollama
+2026-04-23 18:01:14,779 [INFO]   [llm]   [contact] https://atos.net/fr
+2026-04-23 18:01:14,779 [INFO]   [llm]   [partners] https://atos.net/en
+2026-04-23 18:01:14,779 [INFO]   [llm]   [partners] https://atos.net/pt-br/brasil
+2026-04-23 18:01:14,780 [INFO]   [llm]   [partners] https://atos.net/en-us/usa
+2026-04-23 18:01:14,780 [INFO]   [llm]   [partners] https://atos.net/es-mx/mexico
+2026-04-23 18:01:14,780 [INFO]   [llm]   [partners] https://atos.net/en/africa
+2026-04-23 18:01:14,780 [INFO]   [llm]   [partners] https://atos.net/fr/afrique
+2026-04-23 18:01:14,780 [INFO]   [llm]   [technology] https://atos.net/en/asia-pacific
+2026-04-23 18:01:14,780 [INFO]   [llm]   [technology] https://atos.net/de
+2026-04-23 18:01:14,780 [INFO]   [llm]   [technology] https://atos.net/de-at/austria
+2026-04-23 18:01:14,781 [INFO]   [llm]   [technology] https://atos.net/en/belux
+2026-04-23 18:01:14,781 [INFO]   [llm]   [technology] https://atos.net/es/espania
+2026-04-23 18:01:14,781 [INFO]   [llm]   [technology] https://atos.net/hu/magyarorszag
+2026-04-23 18:01:14,781 [INFO]   [llm]   [technology] https://atos.net/en/nordics
+2026-04-23 18:01:14,781 [INFO]   [llm]   [technology] https://atos.net/pl/polska
+2026-04-23 18:01:14,781 [INFO]   [llm]   [technology] https://atos.net/cs/ceska-republika
+2026-04-23 18:01:14,781 [INFO]   [llm]   [technology] https://atos.net/en-gb/uk
+2026-04-23 18:01:14,781 [INFO]   [llm]   [technology] https://atos.net/en/switzerland
+2026-04-23 18:01:14,781 [INFO]   [llm]   [technology] https://atos.net/en/middle-east
+2026-04-23 18:01:14,781 [INFO]   [llm]   [technology] https://atos.net/en/turkiye
+2026-04-23 18:01:14,781 [INFO]   [llm]   [partners] https://atos.net/en/worldwide
+2026-04-23 18:01:14,782 [INFO]   [llm]   [about] https://atos.net/fr/numerique-responsable
+2026-04-23 18:01:14,782 [INFO]   [llm]   [services] https://atos.net/fr/plateformes-intelligentes
+2026-04-23 18:01:14,782 [INFO]   [llm]   [clients] https://atos.net/fr/industries
+2026-04-23 18:01:14,782 [INFO]   [llm]   [about] https://atos.net/fr/newsroom
+2026-04-23 18:01:14,782 [INFO]   [llm]   [about] https://atos.net/fr/2026/communiques-de-presse_2026_03_27/convocation-de-lassemblee-generale-annuelle-dapprobation-des-comptes-2025-prevue-le-22-mai-2026-et-evolution-du-conseil-dadministration-datos
+2026-04-23 18:01:14,783 [INFO]   [llm]   [team] https://atos.net/fr?page_id=31934
+2026-04-23 18:01:14,783 [INFO]   [llm]   [clients] https://atos.net/fr/evenements
+2026-04-23 18:01:14,783 [INFO]   [llm]   [team] https://atos.net/fr/analystes-et-advisors
+2026-04-23 18:01:14,783 [INFO]   [llm]   [contact] https://atos.net/fr/implantations
+2026-04-23 18:01:14,783 [INFO]   [llm]   [about] https://atos.net/fr/qui-nous-sommes
+2026-04-23 18:01:14,784 [INFO]   [llm]   [contact] https://atos.net/fr/rejoignez-nous
+2026-04-23 18:01:14,784 [INFO]   [llm]   [services] https://atos.net/fr/lia-generative-un-nouveau-chapitre-pour-tdf
+2026-04-23 18:01:14,784 [INFO]   [llm]   [about] https://atos.net/fr/declaration-accessibilite
+2026-04-23 18:01:14,785 [INFO]   9 pages sélectionnées (contact=2, autres=7) : ['contact', 'contact', 'about', 'about', 'team', 'team', 'services', 'services', 'clients']
+2026-04-23 18:01:14,786 [INFO]   9 pages sélectionnées :
+2026-04-23 18:01:14,786 [INFO]     [contact] score=1.08  https://atos.net/fr/contactez-nous
+2026-04-23 18:01:14,787 [INFO]     [clients] score=1.08  https://atos.net/fr/references-clients
+2026-04-23 18:01:14,787 [INFO]     [services] score=1.03  https://atos.net/fr/services/ia-atos-sovereign-agentic-studios
+2026-04-23 18:01:14,787 [INFO]     [about] score=0.92  https://atos.net/fr/numerique-responsable
+2026-04-23 18:01:14,788 [INFO]     [team] score=0.92  https://atos.net/fr?page_id=31934
+2026-04-23 18:01:14,788 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-04-23 18:01:14,788 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-04-23 18:01:14,789 [INFO]   [contact] https://atos.net/fr/contactez-nous
+2026-04-23 18:01:14,861 [INFO]     Crawl4AI contact (networkidle) : https://atos.net/fr/contactez-nous
+2026-04-23 18:01:23,637 [INFO]     Contenu valide (valid)
+2026-04-23 18:01:23,638 [INFO]     Pause 4.7s
+2026-04-23 18:01:28,366 [INFO]   [clients] https://atos.net/fr/references-clients
+2026-04-23 18:01:28,369 [INFO]     Crawl4AI : https://atos.net/fr/references-clients
+2026-04-23 18:01:41,534 [INFO]     Contenu valide (valid)
+2026-04-23 18:01:41,535 [INFO]     Pause 2.4s
+2026-04-23 18:01:43,914 [INFO]   [services] https://atos.net/fr/services/ia-atos-sovereign-agentic-studios
+2026-04-23 18:01:43,915 [INFO]     Crawl4AI : https://atos.net/fr/services/ia-atos-sovereign-agentic-studios
+2026-04-23 18:01:57,323 [INFO]     Contenu valide (valid)
+2026-04-23 18:01:57,323 [INFO]     Pause 4.5s
+2026-04-23 18:02:01,852 [INFO]   [about] https://atos.net/fr/numerique-responsable
+2026-04-23 18:02:01,854 [INFO]     Crawl4AI : https://atos.net/fr/numerique-responsable
+2026-04-23 18:02:15,282 [INFO]     Contenu valide (valid)
+2026-04-23 18:02:15,282 [INFO]     Pause 3.7s
+2026-04-23 18:02:19,040 [INFO]   [team] https://atos.net/fr?page_id=31934
+2026-04-23 18:02:19,048 [INFO]     Crawl4AI : https://atos.net/fr?page_id=31934
+2026-04-23 18:02:31,303 [INFO]     Contenu valide (valid)
+2026-04-23 18:02:31,304 [INFO]     Pause 2.1s
+2026-04-23 18:02:33,428 [INFO]   5/5 pages scrapees
+2026-04-23 18:02:33,430 [INFO]   OK : 5/5 pages scrapées
+2026-04-23 18:02:33,434 [INFO]   Sauvegardé : www_atos_net_contact.md
+2026-04-23 18:02:33,441 [INFO]   Sauvegardé : www_atos_net_clients.md
+2026-04-23 18:02:33,446 [INFO]   Sauvegardé : www_atos_net_services.md
+2026-04-23 18:02:33,448 [INFO]   Sauvegardé : www_atos_net_about.md
+2026-04-23 18:02:33,451 [INFO]   Sauvegardé : www_atos_net_team.md
+2026-04-23 18:02:33,452 [INFO]   Scraping terminé : 6 fichier(s) markdown
+2026-04-23 18:02:33,453 [INFO] EXTRACTION — Phase unique (regex + Ollama + validation)
+2026-04-23 18:02:33,455 [INFO]   [extract] Page [welcome] : www_atos_net.md
+2026-04-23 18:02:33,520 [INFO]     [regex] email=None | phone=None
+2026-04-23 18:02:33,521 [INFO]     [Ollama] appel sur 11297 chars...
+2026-04-23 18:02:59,848 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-23 18:02:59,848 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-23 18:02:59,849 [INFO]     [extract] company_name=Atos | services=9 | clients=0
+2026-04-23 18:02:59,849 [INFO]   [extract] Page [contact] : www_atos_net_contact.md
+2026-04-23 18:02:59,864 [INFO]     [regex] email=None | phone=None
+2026-04-23 18:02:59,864 [INFO]     [Ollama] appel sur 10603 chars...
+2026-04-23 18:03:27,108 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-23 18:03:27,109 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-23 18:03:27,109 [INFO]     [extract] company_name=Atos | services=10 | clients=0
+2026-04-23 18:03:27,110 [INFO]   [extract] Page [clients] : www_atos_net_clients.md
+2026-04-23 18:03:27,167 [INFO]     [regex] email=None | phone=None
+2026-04-23 18:03:27,168 [INFO]     [Ollama] appel sur 8494 chars...
+2026-04-23 18:03:55,808 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-23 18:03:55,809 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-23 18:03:55,809 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'mesurer l'engagement de l'audience' absent → supprimé
+2026-04-23 18:03:55,809 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'analyser l'utilisation de nos pages web' absent → supprimé
+2026-04-23 18:03:55,809 [INFO]     [extract] company_name=None | services=3 | clients=0
+2026-04-23 18:03:55,809 [INFO]   [extract] Page [services] : www_atos_net_services.md
+2026-04-23 18:03:55,904 [INFO]     [regex] email=None | phone=None
+2026-04-23 18:03:55,904 [INFO]     [Ollama] appel sur 22139 chars...
+2026-04-23 18:04:30,665 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-23 18:04:30,665 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-23 18:04:30,666 [INFO]     [extract] company_name=None | services=10 | clients=0
+2026-04-23 18:04:30,666 [INFO]   [extract] Page [about] : www_atos_net_about.md
+2026-04-23 18:04:30,729 [INFO]     [regex] email=None | phone=None
+2026-04-23 18:04:30,729 [INFO]     [Ollama] appel sur 15008 chars...
+2026-04-23 18:04:59,466 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-23 18:04:59,466 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-23 18:04:59,467 [INFO]     [extract] company_name=Atos | services=10 | clients=0
+2026-04-23 18:04:59,467 [INFO]   [extract] Page [team] : www_atos_net_team.md
+2026-04-23 18:04:59,534 [INFO]     [regex] email=None | phone=None
+2026-04-23 18:04:59,535 [INFO]     [Ollama] appel sur 11306 chars...
+2026-04-23 18:05:23,775 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-23 18:05:23,776 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-23 18:05:23,776 [INFO]     [extract] company_name=Atos | services=8 | clients=0
+2026-04-23 18:05:23,776 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-04-23 18:05:23,778 [INFO]   Extraction OK : company_name=Atos
+2026-04-23 18:05:23,779 [WARNING]   [post-processing] champs vides : ['email', 'phone', 'address']
+2026-04-23 18:05:23,779 [INFO]   ✅ SUCCÈS : https://www.atos.net
+2026-04-23 18:05:23,781 [INFO] Dataset final : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\final\sales_intelligence_20260423_180523.json
+2026-04-23 18:05:23,782 [INFO] 
+2026-04-23 18:05:23,782 [INFO] ============================================================
+2026-04-23 18:05:23,782 [INFO] PIPELINE TERMINÉ — Stratégie B
+2026-04-23 18:05:23,782 [INFO] Succès  : 1/1
+2026-04-23 18:05:23,783 [INFO] Échecs  : 0
+2026-04-23 18:05:23,783 [INFO] Skipped : 0
+2026-04-23 18:05:23,784 [INFO] HTML sauvegardés dans : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html
+2026-04-23 18:05:23,784 [INFO] ============================================================

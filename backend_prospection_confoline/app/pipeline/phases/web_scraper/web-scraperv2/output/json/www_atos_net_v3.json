@@ -1,0 +1,65 @@
+{
+    "company_name": "Atos",
+    "services": [
+        "IA – Atos Sovereign Agentic Studios",
+        "Applications digitales",
+        "Cloud et Infrastructure",
+        "Conseil et accompagnement Atos Amplify",
+        "Plateforme Atos Codex",
+        "Numérique responsable",
+        "Plateformes intelligentes",
+        "Services technologiques",
+        "Sport & Grands événements",
+        "Data et IA",
+        "améliorer les fonctionnalités du site",
+        "proposer des contenus marketing pertinents et personnalisés",
+        "mesurer la performance de nos campagnes de publicité digitale"
+    ],
+    "clients": null,
+    "technologies": [
+        "Adobe Experience Cloud",
+        "Marketo",
+        "Google Ads",
+        "Adobe Experience Cloud Marketo"
+    ],
+    "founded_year": null,
+    "company_size": null,
+    "linkedin_url": "https://www.linkedin.com/company/atos",
+    "_source_page": "welcome",
+    "country": "Tunisia",
+    "scored_navigation": {
+        "contact": {
+            "url": "https://atos.net/fr/contactez-nous",
+            "text": "Contactez-nous",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://atos.net/fr/references-clients",
+            "text": "Références Clients",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://atos.net/fr/services/ia-atos-sovereign-agentic-studios",
+            "text": "IA – Atos Sovereign Agentic Studios",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://atos.net/fr/numerique-responsable",
+            "text": "Numérique responsable",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://atos.net/fr?page_id=31934",
+            "text": "Future Makers Research Community",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.atos.net",
+    "region": "MENA"
+}

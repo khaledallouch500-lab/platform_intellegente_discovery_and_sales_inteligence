@@ -1,0 +1,154 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\orange_380129866_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T17:22:14.591310+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/orange-380129866",
+      "scraped_at": "2026-03-31T17:22:12.025550+00:00",
+      "match_score": 60,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "ORANGE",
+      "siren": "380129866",
+      "siret": "38012986648625",
+      "vat_number": "FR89380129866",
+      "naf_code": "9500M",
+      "legal_form": "SA à conseil d'administration (s.a.i.)",
+      "capital_raw": "10 640 226 396,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "111 QUAI DU PRESIDENT ROOSEVELT, 92130 ISSY-LES-MOULINEAUX",
+      "code_postal": "92130",
+      "ville": "ISSY-LES-MOULINEAUX",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Télécommunications filaires",
+      "naf_code": "9500M",
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "Plus de 10 000 salariés",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [
+      {
+        "nom": "Aschenbroich Jacques",
+        "titre": "Président du conseil d'administration, Administrateur",
+        "age": 71,
+        "naissance": "06/2022",
+        "is_pdg": true,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "html_table",
+      "annees_disponibles": [
+        "2024",
+        "2023",
+        "2022",
+        "2021"
+      ],
+      "historique": {
+        "2024": {
+          "ca": {
+            "value": 24700000,
+            "unit": "EUR",
+            "raw": "24,7M"
+          },
+          "ebitda": {
+            "value": 6360000,
+            "unit": "EUR",
+            "raw": "6,36M"
+          },
+          "dettes_financieres": {
+            "value": 31600000,
+            "unit": "EUR",
+            "raw": "31,6M"
+          },
+          "capitaux_propres": {
+            "value": 39200000,
+            "unit": "EUR",
+            "raw": "39,2M"
+          }
+        },
+        "2023": {
+          "ca": {
+            "value": 22.3,
+            "unit": "EUR",
+            "raw": "22,3Mds"
+          },
+          "ebitda": {
+            "value": 6.34,
+            "unit": "EUR",
+            "raw": "6,34Mds"
+          },
+          "dettes_financieres": {
+            "value": 35.8,
+            "unit": "EUR",
+            "raw": "35,8Mds"
+          },
+          "capitaux_propres": {
+            "value": 38.1,
+            "unit": "EUR",
+            "raw": "38,1Mds"
+          }
+        },
+        "2022": {
+          "ca": {
+            "value": 22.5,
+            "unit": "EUR",
+            "raw": "22,5Mds"
+          },
+          "ebitda": {
+            "value": 5.37,
+            "unit": "EUR",
+            "raw": "5,37Mds"
+          },
+          "dettes_financieres": {
+            "value": 37,
+            "unit": "EUR",
+            "raw": "37Mds"
+          },
+          "capitaux_propres": {
+            "value": 43.2,
+            "unit": "EUR",
+            "raw": "43,2Mds"
+          }
+        },
+        "2021": {
+          "ca": {
+            "value": 22.7,
+            "unit": "EUR",
+            "raw": "22,7Mds"
+          },
+          "ebitda": {
+            "value": 6.86,
+            "unit": "EUR",
+            "raw": "6,86Mds"
+          },
+          "dettes_financieres": {
+            "value": 35.9,
+            "unit": "EUR",
+            "raw": "35,9Mds"
+          },
+          "capitaux_propres": {
+            "value": 37.2,
+            "unit": "EUR",
+            "raw": "37,2Mds"
+          }
+        }
+      },
+      "derniere_annee": "2024",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 83.2
+}

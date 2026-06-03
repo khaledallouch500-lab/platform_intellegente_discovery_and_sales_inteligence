@@ -1,0 +1,955 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/gie-axa-333491066",
+    "scraped_at": "2026-03-31T17:41:33.451405+00:00",
+    "match_score": 65,
+    "match_detail": "nom partiel +25 | code postal exact (75008) +40",
+    "match_level": "⚠️ Moyen"
+  },
+  "identite": {
+    "company_name_raw": "GIE AXA",
+    "main_bloc_pairs": {
+      "Adresse ": "23 AVENUE MATIGNON, 75008 PARIS",
+      "Activité ": "Conseil pour les affaires et autres conseils de gestion",
+      "Effectif ": "Entre 1 000 et 1 999 salariés",
+      "Création ": "01/08/1985",
+      "Dirigeants ": "ERNST & YOUNG AUDIT"
+    },
+    "siren_raw": "333 491 066",
+    "siret_raw": "333 491 066 00028",
+    "vat_raw": "FR78333491066",
+    "naf_raw": "9500N",
+    "capital_raw": "70.22",
+    "legal_form_raw": "GIE, groupement d'intérêt économique",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Entre 1 000 et 1 999 salariés",
+    "adresse_raw": "23 AVENUE MATIGNON, 75008 PARIS",
+    "activite_raw": "Conseil pour les affaires et autres conseils de gestion"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "ERNST & YOUNG AUDIT",
+        "Contrôleur des comptes",
+        "Depuis le 27/06/2022"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"#\"> ERNST &amp; YOUNG AUDIT </a></div><span class=\"qualite\"> Contrôleur des comptes </span><div class=\"age-siren\"></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 27/06/2022 </span></span></li>"
+    },
+    {
+      "parts_raw": [
+        "Hermans Koen",
+        "Administrateur",
+        "50 ans - 04/1975",
+        "Depuis le 01/02/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/koen_hermans_1975-04\"> Hermans Koen </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 50 ans - 04/1975 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/02/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div "
+    },
+    {
+      "parts_raw": [
+        "Browne Helen",
+        "Contrôleur de gestion",
+        "63 ans - 12/1962",
+        "Depuis le 30/09/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/helen_browne_1962-12\"> Browne Helen </a></div><span class=\"qualite\"> Contrôleur de gestion </span><div class=\"age-siren\"><span> 63 ans - 12/1962 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 30/09/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></"
+    },
+    {
+      "parts_raw": [
+        "AVANSSUR",
+        "Autre",
+        "SIREN :",
+        "378393946",
+        "Depuis le 30/06/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"avanssur-378393946\"> AVANSSUR </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"avanssur-378393946\">378393946</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 30/06/2021 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a>"
+    },
+    {
+      "parts_raw": [
+        "Desvaux Georges",
+        "Contrôleur de gestion",
+        "65 ans - 07/1960",
+        "Depuis le 30/06/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/georges_desvaux_1960-07\"> Desvaux Georges </a></div><span class=\"qualite\"> Contrôleur de gestion </span><div class=\"age-siren\"><span> 65 ans - 07/1960 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 30/06/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</s"
+    },
+    {
+      "parts_raw": [
+        "AXA AFRICA HOLDING",
+        "Membre",
+        "SIREN :",
+        "799163845",
+        "Depuis le 01/01/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"axa-africa-holding-799163845\"> AXA AFRICA HOLDING </a></div><span class=\"qualite\"> Membre </span><div class=\"age-siren\"><span>SIREN : <a href=\"axa-africa-holding-799163845\">799163845</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/01/2019 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1p"
+    },
+    {
+      "parts_raw": [
+        "de Mailly Nesle Alban",
+        "Contrôleur de gestion",
+        "56 ans - 03/1970",
+        "Depuis le 24/01/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/alban_de mailly nesle_1970-03\"> de Mailly Nesle Alban </a></div><span class=\"qualite\"> Contrôleur de gestion </span><div class=\"age-siren\"><span> 56 ans - 03/1970 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 24/01/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><sp"
+    },
+    {
+      "parts_raw": [
+        "AXA",
+        "Membre",
+        "SIREN :",
+        "572093920",
+        "Depuis le 22/09/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"axa-572093920\"> AXA </a></div><span class=\"qualite\"> Membre </span><div class=\"age-siren\"><span>SIREN : <a href=\"axa-572093920\">572093920</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 22/09/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div class=\"el"
+    },
+    {
+      "parts_raw": [
+        "GIE AXA TRESORERIE EUROPE",
+        "Autre",
+        "SIREN :",
+        "342660107",
+        "Depuis le 22/09/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-axa-tresorerie-europe-342660107\"> GIE AXA TRESORERIE EUROPE </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-axa-tresorerie-europe-342660107\">342660107</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 22/09/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right:"
+    },
+    {
+      "parts_raw": [
+        "GIE AXA GROUP OPERATIONS FRANCE",
+        "Membre",
+        "SIREN :",
+        "351151196",
+        "Depuis le 22/09/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-axa-group-operations-france-351151196\"> GIE AXA GROUP OPERATIONS FRANCE </a></div><span class=\"qualite\"> Membre </span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-axa-group-operations-france-351151196\">351151196</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 22/09/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" s"
+    },
+    {
+      "parts_raw": [
+        "Stansfield George",
+        "Contrôleur de gestion",
+        "66 ans - 03/1960",
+        "Depuis le 27/06/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/george_stansfield_1960-03\"> Stansfield George </a></div><span class=\"qualite\"> Contrôleur de gestion </span><div class=\"age-siren\"><span> 66 ans - 03/1960 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 27/06/2016 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivr"
+    },
+    {
+      "parts_raw": [
+        "Charnavel Emmanuel",
+        "Contrôleur des comptes",
+        "52 ans - 12/1973",
+        "Depuis le 27/06/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/emmanuel_charnavel_1973-12\"> Charnavel Emmanuel </a></div><span class=\"qualite\"> Contrôleur des comptes </span><div class=\"age-siren\"><span> 52 ans - 12/1973 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 27/06/2016 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Su"
+    },
+    {
+      "parts_raw": [
+        "AXA ASIA",
+        "Autre",
+        "SIREN :",
+        "428197149",
+        "Depuis le 01/01/2012",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"axa-asia-428197149\"> AXA ASIA </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"axa-asia-428197149\">428197149</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/01/2012 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a>"
+    },
+    {
+      "parts_raw": [
+        "GLOBEX INTERNATIONAL (SA)",
+        "Autre",
+        "SIREN :",
+        "432106755",
+        "Depuis le 07/04/2005",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"globex-international-sa-432106755\"> GLOBEX INTERNATIONAL (SA) </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"globex-international-sa-432106755\">432106755</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 07/04/2005 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px"
+    },
+    {
+      "parts_raw": [
+        "CFP MANAGEMENT",
+        "Autre",
+        "SIREN :",
+        "552083396",
+        "Depuis le 17/09/2002",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"cfp-management-552083396\"> CFP MANAGEMENT </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"cfp-management-552083396\">552083396</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 17/09/2002 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span"
+    },
+    {
+      "parts_raw": [
+        "AXA FRANCE",
+        "Autre",
+        "SIREN :",
+        "382717791",
+        "Depuis le 17/09/2002",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"axa-france-382717791\"> AXA FRANCE </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"axa-france-382717791\">382717791</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 17/09/2002 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</spa"
+    },
+    {
+      "parts_raw": [
+        "AXA BANQUE",
+        "Autre",
+        "SIREN :",
+        "542016993",
+        "Depuis le 17/09/2002",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"axa-banque-542016993\"> AXA BANQUE </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"axa-banque-542016993\">542016993</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 17/09/2002 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</spa"
+    },
+    {
+      "parts_raw": [
+        "VAMOPAR (SA)",
+        "Autre",
+        "SIREN :",
+        "392504270",
+        "Depuis le 13/09/2000",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"vamopar-sa-392504270\"> VAMOPAR (SA) </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"vamopar-sa-392504270\">392504270</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 13/09/2000 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</s"
+    },
+    {
+      "parts_raw": [
+        "VENDOME PARTICIPATIONS 3 (SAP)",
+        "Autre",
+        "SIREN :",
+        "399198100",
+        "Depuis le 13/09/2000",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"vendome-participations-3-sap-399198100\"> VENDOME PARTICIPATIONS 3 (SAP) </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"vendome-participations-3-sap-399198100\">399198100</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 13/09/2000 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"ma"
+    },
+    {
+      "parts_raw": [
+        "SOCIETE BEAUJON (SAS)",
+        "Autre",
+        "SIREN :",
+        "632050316",
+        "Depuis le 13/09/2000",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"societe-beaujon-sas-632050316\"> SOCIETE BEAUJON (SAS) </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"societe-beaujon-sas-632050316\">632050316</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 13/09/2000 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top"
+    },
+    {
+      "parts_raw": [
+        "AXA CHINA (SA)",
+        "Autre",
+        "SIREN :",
+        "409155934",
+        "Depuis le 13/09/2000",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"axa-china-sa-409155934\"> AXA CHINA (SA) </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"axa-china-sa-409155934\">409155934</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 13/09/2000 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Sui"
+    },
+    {
+      "parts_raw": [
+        "ASSOCIATIONS DIFFUSION SERVICES - ADIS SA",
+        "Autre",
+        "SIREN :",
+        "306843731",
+        "Depuis le 13/08/1998",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"associations-diffusion-services-adis-sa-306843731\"> ASSOCIATIONS DIFFUSION SERVICES - ADIS SA </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"associations-diffusion-services-adis-sa-306843731\">306843731</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 13/08/1998 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\""
+    },
+    {
+      "parts_raw": [
+        "AXA FRANCE VIE (SA)",
+        "Autre",
+        "SIREN :",
+        "310499959",
+        "Depuis le 13/08/1998",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"axa-france-vie-sa-310499959\"> AXA FRANCE VIE (SA) </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"axa-france-vie-sa-310499959\">310499959</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 13/08/1998 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;"
+    },
+    {
+      "parts_raw": [
+        "AXA ASSURANCES IARD MUTUELLE",
+        "Autre",
+        "Depuis le 13/08/1998"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"#\"> AXA ASSURANCES IARD MUTUELLE </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 13/08/1998 </span></span></li>"
+    },
+    {
+      "parts_raw": [
+        "AXA ASSURANCES VIE MUTUELLE",
+        "Autre",
+        "Depuis le 13/08/1998"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"#\"> AXA ASSURANCES VIE MUTUELLE </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 13/08/1998 </span></span></li>"
+    },
+    {
+      "parts_raw": [
+        "MUTUELLE SAINT-CHRISTOPHE ASSURANCES - SOCIETES D'ASSURANCES MUTUELLES A COTISATIONS VARIABLES -",
+        "Autre",
+        "Depuis le 13/08/1998"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"#\"> MUTUELLE SAINT-CHRISTOPHE ASSURANCES - SOCIETES D'ASSURANCES MUTUELLES A COTISATIONS VARIABLES - </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 13/08/1998 </span></span></li>"
+    },
+    {
+      "parts_raw": [
+        "LA MUTUELLE PHOCEENNE ASSURANCE (SOCIETE A FORME TONTINIERE)",
+        "Autre",
+        "Depuis le 13/08/1998"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"#\"> LA MUTUELLE PHOCEENNE ASSURANCE (SOCIETE A FORME TONTINIERE) </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 13/08/1998 </span></span></li>"
+    },
+    {
+      "parts_raw": [
+        "AXA FRANCE IARD (SA)",
+        "Autre",
+        "SIREN :",
+        "722057460",
+        "Depuis le 13/08/1998",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"axa-france-iard-sa-722057460\"> AXA FRANCE IARD (SA) </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"axa-france-iard-sa-722057460\">722057460</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 13/08/1998 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1"
+    },
+    {
+      "parts_raw": [
+        "AXA MILLESIMES SAS",
+        "Autre",
+        "SIREN :",
+        "702047424",
+        "Depuis le 13/08/1998",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"axa-millesimes-sas-702047424\"> AXA MILLESIMES SAS </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"axa-millesimes-sas-702047424\">702047424</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 13/08/1998 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px"
+    },
+    {
+      "parts_raw": [
+        "AXA BANQUE FINANCEMENT",
+        "Autre",
+        "SIREN :",
+        "348211244",
+        "Depuis le 13/08/1998",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"axa-banque-financement-348211244\"> AXA BANQUE FINANCEMENT </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"axa-banque-financement-348211244\">348211244</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 13/08/1998 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; mar"
+    },
+    {
+      "parts_raw": [
+        "SAINT CHRISTOPHE PREVOYANCE SA",
+        "Autre",
+        "SIREN :",
+        "399227404",
+        "Depuis le 13/08/1998",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"saint-christophe-prevoyance-sa-399227404\"> SAINT CHRISTOPHE PREVOYANCE SA </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"saint-christophe-prevoyance-sa-399227404\">399227404</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 13/08/1998 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style"
+    },
+    {
+      "parts_raw": [
+        "JURIDICA",
+        "Autre",
+        "SIREN :",
+        "572079150",
+        "Depuis le 13/08/1998",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"juridica-572079150\"> JURIDICA </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"juridica-572079150\">572079150</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 13/08/1998 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a>"
+    },
+    {
+      "parts_raw": [
+        "AXA IM Select France",
+        "Ancien autre",
+        "SIREN :",
+        "414881508",
+        "Du 22/09/2016 au 06/02/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"axa-im-select-france-414881508\"> AXA IM Select France </a></div><span class=\"qualite\"> Ancien autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"axa-im-select-france-414881508\">414881508</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/09/2016 au 06/02/2025 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-"
+    },
+    {
+      "parts_raw": [
+        "AXA Global Re",
+        "Ancien membre",
+        "SIREN :",
+        "552091449",
+        "Du 22/09/2016 au 20/10/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"axa-global-re-552091449\"> AXA Global Re </a></div><span class=\"qualite\"> Ancien membre </span><div class=\"age-siren\"><span>SIREN : <a href=\"axa-global-re-552091449\">552091449</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/09/2016 au 20/10/2022 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-t"
+    },
+    {
+      "parts_raw": [
+        "HOLDING VENDOME 3 (SA)",
+        "Ancien membre",
+        "SIREN :",
+        "403197155",
+        "Du 22/09/2016 au 20/10/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"holding-vendome-3-sa-403197155\"> HOLDING VENDOME 3 (SA) </a></div><span class=\"qualite\"> Ancien membre </span><div class=\"age-siren\"><span>SIREN : <a href=\"holding-vendome-3-sa-403197155\">403197155</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/09/2016 au 20/10/2022 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"marg"
+    },
+    {
+      "parts_raw": [
+        "MAZARS",
+        "Ancien contrôleur des comptes",
+        "SIREN :",
+        "784824153",
+        "Du 22/09/2016 au 31/08/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"mazars-784824153\"> MAZARS </a></div><span class=\"qualite\"> Ancien contrôleur des comptes </span><div class=\"age-siren\"><span>SIREN : <a href=\"mazars-784824153\">784824153</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/09/2016 au 31/08/2022 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1"
+    },
+    {
+      "parts_raw": [
+        "AXA Climate",
+        "Ancien membre",
+        "SIREN :",
+        "493363378",
+        "Du 23/12/2019 au 07/03/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"axa-climate-493363378\"> AXA Climate </a></div><span class=\"qualite\"> Ancien membre </span><div class=\"age-siren\"><span>SIREN : <a href=\"axa-climate-493363378\">493363378</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 23/12/2019 au 07/03/2022 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1p"
+    },
+    {
+      "parts_raw": [
+        "Bou Obeid Marie",
+        "(El-Habre)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien administrateur",
+        "52 ans - 01/1974",
+        "Du 01/08/2019 au 07/03/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/marie_el-habre_1974-01\"> Bou Obeid Marie <span class=\"personne-nom-usage\"> (El-Habre) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 52 ans - 01/1974 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 01/08/2019 au 07/03/2022 </span><div class=\"notification\"><a c"
+    },
+    {
+      "parts_raw": [
+        "COLISEE RE",
+        "Ancien membre",
+        "SIREN :",
+        "542066394",
+        "Du 22/09/2016 au 07/03/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"colisee-re-542066394\"> COLISEE RE </a></div><span class=\"qualite\"> Ancien membre </span><div class=\"age-siren\"><span>SIREN : <a href=\"colisee-re-542066394\">542066394</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/09/2016 au 07/03/2022 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\""
+    },
+    {
+      "parts_raw": [
+        "GIE DIRECT ASSURANCE",
+        "Ancien membre",
+        "SIREN :",
+        "384415378",
+        "Du 22/09/2016 au 07/03/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-direct-assurance-384415378\"> GIE DIRECT ASSURANCE </a></div><span class=\"qualite\"> Ancien membre </span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-direct-assurance-384415378\">384415378</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/09/2016 au 07/03/2022 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin"
+    },
+    {
+      "parts_raw": [
+        "Stange Astrid",
+        "Ancien contrôleur de gestion",
+        "60 ans - 12/1965",
+        "Du 06/12/2018 au 09/11/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/astrid_stange_1965-12\"> Stange Astrid </a></div><span class=\"qualite\"> Ancien contrôleur de gestion </span><div class=\"age-siren\"><span> 60 ans - 12/1965 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/12/2018 au 09/11/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></"
+    },
+    {
+      "parts_raw": [
+        "AXA Next",
+        "Ancien membre",
+        "SIREN :",
+        "811018720",
+        "Du 10/05/2019 au 12/03/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"axa-next-811018720\"> AXA Next </a></div><span class=\"qualite\"> Ancien membre </span><div class=\"age-siren\"><span>SIREN : <a href=\"axa-next-811018720\">811018720</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 10/05/2019 au 12/03/2021 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><"
+    },
+    {
+      "parts_raw": [
+        "HOLMUPAR",
+        "Ancien membre",
+        "SIREN :",
+        "383584984",
+        "Du 22/09/2016 au 27/08/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"holmupar-383584984\"> HOLMUPAR </a></div><span class=\"qualite\"> Ancien membre </span><div class=\"age-siren\"><span>SIREN : <a href=\"holmupar-383584984\">383584984</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/09/2016 au 27/08/2020 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><"
+    },
+    {
+      "parts_raw": [
+        "Lienhart Isabelle",
+        "(Comte)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien contrôleur de gestion",
+        "63 ans - 02/1963",
+        "Du 22/09/2016 au 27/08/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/isabelle_comte_1963-02\"> Lienhart Isabelle <span class=\"personne-nom-usage\"> (Comte) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien contrôleur de gestion </span><div class=\"age-siren\"><span> 63 ans - 02/1963 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/09/2016 au 27/08/2020 </span><div class=\"notification"
+    },
+    {
+      "parts_raw": [
+        "AXA CORPORATE SOLUTIONS ASSURANCE",
+        "Ancien membre",
+        "SIREN :",
+        "399227354",
+        "Du 22/09/2016 au 31/07/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"axa-corporate-solutions-assurance-399227354\"> AXA CORPORATE SOLUTIONS ASSURANCE </a></div><span class=\"qualite\"> Ancien membre </span><div class=\"age-siren\"><span>SIREN : <a href=\"axa-corporate-solutions-assurance-399227354\">399227354</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/09/2016 au 31/07/2020 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\""
+    },
+    {
+      "parts_raw": [
+        "AXA FRANCE ASSURANCE - SAS",
+        "Ancien membre",
+        "SIREN :",
+        "334356672",
+        "Du 22/09/2016 au 27/07/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"axa-france-assurance-sas-334356672\"> AXA FRANCE ASSURANCE - SAS </a></div><span class=\"qualite\"> Ancien membre </span><div class=\"age-siren\"><span>SIREN : <a href=\"axa-france-assurance-sas-334356672\">334356672</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/09/2016 au 27/07/2020 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\""
+    },
+    {
+      "parts_raw": [
+        "FAMILYPROTECT",
+        "Ancien membre",
+        "SIREN :",
+        "528115926",
+        "Du 22/09/2016 au 27/07/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"familyprotect-528115926\"> FAMILYPROTECT </a></div><span class=\"qualite\"> Ancien membre </span><div class=\"age-siren\"><span>SIREN : <a href=\"familyprotect-528115926\">528115926</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/09/2016 au 27/07/2020 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-t"
+    },
+    {
+      "parts_raw": [
+        "AXA OEUVRES D'ART (SAS)",
+        "Ancien membre",
+        "SIREN :",
+        "348217548",
+        "Du 22/09/2016 au 27/07/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"axa-oeuvres-dart-sas-348217548\"> AXA OEUVRES D'ART (SAS) </a></div><span class=\"qualite\"> Ancien membre </span><div class=\"age-siren\"><span>SIREN : <a href=\"axa-oeuvres-dart-sas-348217548\">348217548</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/09/2016 au 27/07/2020 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"mar"
+    },
+    {
+      "parts_raw": [
+        "Duchêne Sandrine",
+        "Ancien contrôleur de gestion",
+        "56 ans - 05/1969",
+        "1 alerte detectée",
+        "Du 22/09/2016 au 27/07/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/sandrine_duchene_1969-05\"> Duchêne Sandrine </a></div><span class=\"qualite\"> Ancien contrôleur de gestion </span><div class=\"age-siren\"><span> 56 ans - 05/1969 </span></div><span><span data-v-41ca5c38=\"\" plain=\"\"> 1 alerte detectée </span><div class=\"el-overlay\" style=\"z-index: 2092; display: none;\"><div aria-describedby=\"el-id-2675-194\" aria-labelledby=\"el-id-2675-193\" aria-modal=\"true\" class=\"el-over"
+    },
+    {
+      "parts_raw": [
+        "Touzeau Emmanuel",
+        "Ancien administrateur",
+        "49 ans - 05/1976",
+        "Du 22/09/2016 au 01/08/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/emmanuel_touzeau_1976-05\"> Touzeau Emmanuel </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 49 ans - 05/1976 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/09/2016 au 01/08/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i"
+    },
+    {
+      "parts_raw": [
+        "Henry Reginald",
+        "Ancien contrôleur de gestion",
+        "65 ans - 12/1960",
+        "Du 22/09/2016 au 06/12/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/reginald_henry_1960-12\"> Henry Reginald </a></div><span class=\"qualite\"> Ancien contrôleur de gestion </span><div class=\"age-siren\"><span> 65 ans - 12/1960 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/09/2016 au 06/12/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\">"
+    },
+    {
+      "parts_raw": [
+        "Claveranne Benoit",
+        "Ancien contrôleur de gestion",
+        "51 ans - 03/1975",
+        "Du 22/09/2016 au 06/12/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/benoit_claveranne_1975-03\"> Claveranne Benoit </a></div><span class=\"qualite\"> Ancien contrôleur de gestion </span><div class=\"age-siren\"><span> 51 ans - 03/1975 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/09/2016 au 06/12/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: "
+    },
+    {
+      "parts_raw": [
+        "GIE AXA GROUP SOLUTIONS",
+        "Ancien membre",
+        "SIREN :",
+        "388071433",
+        "Du 22/09/2016 au 06/12/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-axa-group-solutions-388071433\"> GIE AXA GROUP SOLUTIONS </a></div><span class=\"qualite\"> Ancien membre </span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-axa-group-solutions-388071433\">388071433</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/09/2016 au 06/12/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" styl"
+    },
+    {
+      "parts_raw": [
+        "OUDINOT PARTICIPATIONS",
+        "Ancien membre",
+        "SIREN :",
+        "451291256",
+        "Du 22/09/2016 au 06/12/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"oudinot-participations-451291256\"> OUDINOT PARTICIPATIONS </a></div><span class=\"qualite\"> Ancien membre </span><div class=\"age-siren\"><span>SIREN : <a href=\"oudinot-participations-451291256\">451291256</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/09/2016 au 06/12/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\""
+    },
+    {
+      "parts_raw": [
+        "AXA GLOBAL LIFE",
+        "Ancien membre",
+        "SIREN :",
+        "410368757",
+        "Du 22/09/2016 au 06/12/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"axa-global-life-410368757\"> AXA GLOBAL LIFE </a></div><span class=\"qualite\"> Ancien membre </span><div class=\"age-siren\"><span>SIREN : <a href=\"axa-global-life-410368757\">410368757</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/09/2016 au 06/12/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; ma"
+    },
+    {
+      "parts_raw": [
+        "AXA UNIVERSITE",
+        "Membre",
+        "SIREN :",
+        "342312931",
+        "Depuis le 11/08/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"axa-universite-342312931\" rel=\"nofollow\" title=\"AXA UNIVERSITE\"> AXA UNIVERSITE </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"axa-universite-342312931\">342312931</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 11/08/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-ri"
+    },
+    {
+      "parts_raw": [
+        "GIE AXA TRESORERIE EUROPE",
+        "Membre",
+        "SIREN :",
+        "342660107",
+        "Depuis le 19/09/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-axa-tresorerie-europe-342660107\" rel=\"nofollow\" title=\"GIE AXA TRESORERIE EUROPE\"> GIE AXA TRESORERIE EUROPE </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-axa-tresorerie-europe-342660107\">342660107</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 19/09/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href"
+    },
+    {
+      "parts_raw": [
+        "GIE AXA GROUP OPERATIONS FRANCE",
+        "Membre",
+        "SIREN :",
+        "351151196",
+        "Depuis le 01/07/2003",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-axa-group-operations-france-351151196\" rel=\"nofollow\" title=\"GIE AXA GROUP OPERATIONS FRANCE\"> GIE AXA GROUP OPERATIONS FRANCE </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-axa-group-operations-france-351151196\">351151196</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/07/2003 </span><div class=\"notification\"><a class=\"short-label"
+    },
+    {
+      "parts_raw": [
+        "GIE AXA FRANCE",
+        "Membre",
+        "SIREN :",
+        "382717791",
+        "Depuis le 03/05/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-axa-france-382717791\" rel=\"nofollow\" title=\"GIE AXA FRANCE\"> GIE AXA FRANCE </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-axa-france-382717791\">382717791</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 03/05/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-ri"
+    },
+    {
+      "parts_raw": [
+        "GIE DIRECT ASSURANCE",
+        "Membre",
+        "SIREN :",
+        "384415378",
+        "Depuis le 22/12/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-direct-assurance-384415378\" rel=\"nofollow\" title=\"GIE DIRECT ASSURANCE\"> GIE DIRECT ASSURANCE </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-direct-assurance-384415378\">384415378</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 22/12/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far f"
+    },
+    {
+      "parts_raw": [
+        "GIE AXA GROUP SOLUTIONS",
+        "Membre",
+        "SIREN :",
+        "388071433",
+        "Depuis le 02/08/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-axa-group-solutions-388071433\" rel=\"nofollow\" title=\"GIE AXA GROUP SOLUTIONS\"> GIE AXA GROUP SOLUTIONS </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-axa-group-solutions-388071433\">388071433</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 02/08/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i "
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "CA HOLDING\n,",
+      "CA HOLDING\nMembre",
+      "CA\nAutre",
+      "CA, Mutuelle Saint-Christophe, Gie Informatique, Axa SA, Axa investments managers, Axa investments managers Paris, AXA REAL ESTATE INVESTMENT MANAGERS FRANCE EN ABREGE AXA REIM FRANCE, AXA ASSURANCES IARD MUTUELLE, AXA ASSURANCES VIE MUTUELLE, Axa conseil vie assurances mutuelle\nDispositif :",
+      "CA\net 25 autres",
+      "CA (572 079 150)\nCité 5 fois entre 2019 et 2021",
+      "CA\nde la relation :",
+      "CA HOLDING (799 163 845)\nCité 5 fois entre 2019 et 2021",
+      "CA HOLDING\nde la relation :"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "ebey, nom d'usage : Weill, Véronique, Contrôleur de gestion partant : Steimer, Julien, nomination du Contrôleur de gestion : Duchêne, Sandrine, nomination du Contrôleur de gestion : Stansfield, Georges\nBodacc B n°20160190, annonce n°812",
+      "ebey, nom d'usage : Weill, Véronique\nBodacc B n°20110023, annonce n°1936",
+      "EBERT DE NEUVILLE\net 5 autres",
+      "EBERT DE NEUVILLE\n,"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "GIE AXA"
+      },
+      {
+        "year": "2022",
+        "context": "Création :"
+      },
+      {
+        "year": "2023",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2024",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2020",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2024",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2017",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2022",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2016",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2018",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2014",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2021",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2011",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2018",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2015",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2022",
+        "context": "Hermans Koen"
+      },
+      {
+        "year": "2022",
+        "context": "Suivre"
+      },
+      {
+        "year": "2021",
+        "context": "Suivre"
+      },
+      {
+        "year": "2021",
+        "context": "Suivre"
+      },
+      {
+        "year": "2020",
+        "context": "Suivre"
+      },
+      {
+        "year": "2019",
+        "context": "Suivre"
+      },
+      {
+        "year": "2018",
+        "context": "Suivre"
+      },
+      {
+        "year": "2093",
+        "context": "Depuis le 22/09/2016"
+      },
+      {
+        "year": "2016",
+        "context": "Suivre"
+      },
+      {
+        "year": "2016",
+        "context": "Suivre"
+      },
+      {
+        "year": "2016",
+        "context": "Suivre"
+      },
+      {
+        "year": "2016",
+        "context": "Suivre"
+      },
+      {
+        "year": "2012",
+        "context": "Suivre"
+      },
+      {
+        "year": "2005",
+        "context": "Suivre"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "23 AVENUE MATIGNON, 75008 PARIS"
+        ],
+        [
+          "Activité :",
+          "Conseil pour les affaires et autres conseils de gestion"
+        ],
+        [
+          "Effectif :",
+          "Entre 1 000 et 1 999 salariés(donnée 2022)"
+        ],
+        [
+          "Création :",
+          "01/08/1985"
+        ],
+        [
+          "Dirigeants :",
+          "ERNST & YOUNG AUDIT,Hermans Koen,Browne Helen,AVANSSUR,Desvaux Georges,AXA AFRICA HOLDING,de Mailly Nesle Alban,AXA,GIE AXA TRESORERIE EUROPE, et23 autres."
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "333 491 066"
+        ],
+        [
+          "SIRET (siège) :",
+          "333 491 066 00028"
+        ],
+        [
+          "Numéro LEI :",
+          "969500NWL0UGSFMZK421"
+        ],
+        [
+          "Forme juridique :",
+          "GIE, groupement d'intérêt économique"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR78333491066"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de PARIS , le 20/09/1985 )"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 20/09/1985)"
+        ],
+        [
+          "Numéro RCS :",
+          "333 491 066 R.C.S. Paris"
+        ],
+        [
+          "Capital social :",
+          "Inconnu"
+        ]
+      ],
+      "row_count": 9
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "En vue de faciliter ou de développer l'activité économique de ses membres, d'améliorer ou d'accroître les résultats de cette activité, le Groupement a pour objet le regroupement de services communs à ses...Voir plus"
+        ],
+        [
+          "Code NAF ou APE :",
+          "70.22Z(Conseil pour les affaires et autres conseils de gestion)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités des sièges sociaux ; conseil de gestion"
+        ],
+        [
+          "Formes d'exercice :",
+          "Commerciale, Agent commercial"
+        ],
+        [
+          "Conventions collectives :",
+          "Sociétés d'assurances - IDCC 1672Accord professionnel national du 3 mars 1993 relatif aux cadres de direction des sociétés d'assurances - IDCC 2357"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Sites internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "23 AVENUE MATIGNON75008 PARIS"
+        ]
+      ],
+      "row_count": 5
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de GIE AXA\nAucune information financière disponible."
+  },
+  "full_text_length": 66398,
+  "full_text_preview": "Société GIE AXA (333491066) : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nGIE AXA\n333 491 066\n·\nActive\nAdresse :\n23 AVENUE MATIGNON, 75008 PARIS\nActivité :\nConseil pour les affaires et autres conseils de gestion\nEffectif :\nEntre 1 000 et 1 999 salariés\n(donnée 2022)\nCréation :\n01/08/1985\nDirigeants :\nERNST & YOUNG AUDIT\n,\nHermans Koen\n,\nBrowne Helen\n,\nAVANSSUR\n,\nDesvaux Georges\n,\nAXA AFRICA HOLDING\n,\nde Mailly Nesle Alban\n,\nAXA\n,\nGIE AXA TRESORERIE EUROPE\n, et\n23 autres\n.\nSuivre cette entreprise\nVoir les statuts\nInformations juridiques de GIE AXA\nSIREN :\n333 491 066\nSIRET (siège) :\n333 491 066 00028\nNuméro LEI :\n969500NWL0UGSFMZK421\nForme juridique :\nGIE, groupement d'intérêt économiqu"
+}

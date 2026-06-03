@@ -1,0 +1,305 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/sci-aubay-753212745",
+    "scraped_at": "2026-03-31T16:32:53.376991+00:00",
+    "match_score": 25,
+    "match_detail": "nom partiel +25",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "SCI AUBAY",
+    "main_bloc_pairs": {
+      "Adresse ": "779 CHE PIED MARIN N1, 84380 MAZAN",
+      "Activité ": "Location de terrains et d'autres biens immobiliers",
+      "Effectif ": "0 salarié",
+      "Création ": "20/07/2012",
+      "Dirigeants ": "Reymondon Olivier"
+    },
+    "siren_raw": "753 212 745",
+    "siret_raw": "753 212 745 00016",
+    "vat_raw": "FR64753212745",
+    "capital_raw": "540 000,00 €",
+    "legal_form_raw": "SCI, société civile immobilière",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "779 CHE PIED MARIN N1, 84380 MAZAN",
+    "activite_raw": "Location de terrains et d'autres biens immobiliers"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Reymondon Olivier",
+        "Associé indéfiniment responsable",
+        "54 ans - 03/1972",
+        "Depuis le 21/05/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/olivier_reymondon_1972-03\"> Reymondon Olivier </a></div><span class=\"qualite\"> Associé indéfiniment responsable </span><div class=\"age-siren\"><span> 54 ans - 03/1972 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 21/05/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i>"
+    },
+    {
+      "parts_raw": [
+        "Reymondon Nathalie",
+        "Associé indéfiniment responsable",
+        "48 ans - 03/1978",
+        "Depuis le 21/05/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/nathalie_reymondon_1978-03\"> Reymondon Nathalie </a></div><span class=\"qualite\"> Associé indéfiniment responsable </span><div class=\"age-siren\"><span> 48 ans - 03/1978 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 21/05/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></"
+    },
+    {
+      "parts_raw": [
+        "AUBERGE Daniele",
+        "(Baychere)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Gérant",
+        "77 ans - 04/1948",
+        "Depuis le 03/05/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/daniele_baychere_1948-04\"> AUBERGE Daniele <span class=\"personne-nom-usage\"> (Baychere) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Gérant </span><div class=\"age-siren\"><span> 77 ans - 04/1948 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 03/05/2016 </span><div class=\"notification\"><a class=\"short-label button-wh"
+    },
+    {
+      "parts_raw": [
+        "Auberge Michel",
+        "Gérant et associé indéfiniment responsable",
+        "84 ans - 01/1942",
+        "Depuis le 03/05/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/michel_auberge_1942-01\"> Auberge Michel </a></div><span class=\"qualite\"> Gérant et associé indéfiniment responsable </span><div class=\"age-siren\"><span> 84 ans - 01/1942 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 03/05/2016 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\">"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "SCI AUBAY"
+      },
+      {
+        "year": "2026",
+        "context": "Création :"
+      },
+      {
+        "year": "2012",
+        "context": "Dirigeants :"
+      },
+      {
+        "year": "2012",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2012",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2012",
+        "context": "Finances de SCI AUBAY"
+      },
+      {
+        "year": "2021",
+        "context": "Suivre"
+      },
+      {
+        "year": "2021",
+        "context": "Suivre"
+      },
+      {
+        "year": "2016",
+        "context": "Suivre"
+      },
+      {
+        "year": "2016",
+        "context": "Suivre"
+      },
+      {
+        "year": "2021",
+        "context": "Acte notarié"
+      },
+      {
+        "year": "2012",
+        "context": "Rechercher dans les documents"
+      },
+      {
+        "year": "2012",
+        "context": "RCS d'Avignon"
+      },
+      {
+        "year": "2012",
+        "context": "Cartographie de SCI AUBAY"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "779 CHE PIED MARIN N1, 84380 MAZAN"
+        ],
+        [
+          "Activité :",
+          "Location de terrains et d'autres biens immobiliers"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2026)"
+        ],
+        [
+          "Création :",
+          "20/07/2012"
+        ],
+        [
+          "Dirigeants :",
+          "Reymondon Olivier,Reymondon Nathalie,AUBERGE Daniele,Auberge Michel"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "753 212 745"
+        ],
+        [
+          "SIRET (siège) :",
+          "753 212 745 00016"
+        ],
+        [
+          "Forme juridique :",
+          "SCI, société civile immobilière"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR64753212745"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe d'AVIGNON , le 06/08/2012 )"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 06/08/2012)"
+        ],
+        [
+          "Numéro RCS :",
+          "753 212 745 R.C.S. Avignon"
+        ],
+        [
+          "Capital social :",
+          "540 000,00 €"
+        ]
+      ],
+      "row_count": 8
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Acquisition par voie d'achat ou d'apport, propriété, mise en valeur, transformation, construction, aménagement, administration, location."
+        ],
+        [
+          "Code NAF ou APE :",
+          "68.20B(Location de terrains et d'autres biens immobiliers)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités immobilières"
+        ],
+        [
+          "Formes d'exercice :",
+          "Gestion de biens, Commerciale"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que SCI AUBAY applique soit différente.:",
+          "Immobilier - IDCC 1527"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "779 CHE PIED MARIN N184380 MAZAN"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Expert-comptable immobilier",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Gestion locative",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Assurance",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de SCI AUBAY\nAucune information financière disponible."
+  },
+  "full_text_length": 8311,
+  "full_text_preview": "Société SCI AUBAY : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos différentes solutions selon vos besoins\nDécouvrez les autres services Pappers\nFormalités d’entreprise\nAnnonces légales, création d'entreprise, registres dématérialisés\nPappers Services\nL'actualité institutionnelle\nTextes de lois, amendements, questions et députés\nPappers Politique\nVotre\nveille juridique\nConsultez la jurisprudence et activez une veille personnalisée\nPappers Justice\nToute la donnée immobilière\nProspectez et détecter des opportunités immobilières\nPappers Immobilier\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nSCI AUBAY\n753 212 745\n·\nActive\nAdresse :\n779 CHE PIED MARIN N1, 84380 MAZAN\nActivité :\nLocation de terrains et d'autres biens immobiliers\nEffe"
+}

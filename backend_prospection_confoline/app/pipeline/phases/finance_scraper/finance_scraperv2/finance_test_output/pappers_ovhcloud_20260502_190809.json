@@ -1,0 +1,70 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\ovhcloud_oct2_940253552_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-05-02T18:08:09.954432+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/ovhcloud-oct2-940253552",
+      "scraped_at": "2026-05-02T18:08:09.750118+00:00",
+      "match_score": 65,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "OVHCLOUD OCT2",
+      "siren": "940253552",
+      "siret": "94025355200019",
+      "vat_number": "FR86940253552",
+      "naf_code": null,
+      "legal_form": "SAS, société par actions simplifiée",
+      "capital_raw": "1 000,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "2 RUE KELLERMANN, 59100 ROUBAIX",
+      "code_postal": "59100",
+      "ville": "ROUBAIX",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Traitement de données, hébergement et activités connexes",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "0 salarié",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [
+      {
+        "nom": "Klaba Octave",
+        "titre": "Président",
+        "age": 51,
+        "naissance": "10/2025",
+        "is_pdg": false,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "regex_fallback",
+      "annees_disponibles": [
+        "2026"
+      ],
+      "historique": {
+        "2026": {
+          "ca_estimate": {
+            "value": 14.9,
+            "unit": "EUR",
+            "raw": "14,90€"
+          }
+        }
+      },
+      "derniere_annee": "2026",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 16.4
+}

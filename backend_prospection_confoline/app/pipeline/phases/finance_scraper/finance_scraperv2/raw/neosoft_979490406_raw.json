@@ -1,0 +1,296 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/neosoft-979490406",
+    "scraped_at": "2026-03-31T16:36:28.977736+00:00",
+    "match_score": 0,
+    "match_detail": "",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "NEOSOFT",
+    "main_bloc_pairs": {
+      "Adresse ": "650 BOULEVARD GONTHIER D'ANDERNACH, 67400 ILLKIRCH-GRAFFENSTADEN",
+      "Activité ": "Conseil en systèmes et logiciels informatiques",
+      "Effectif ": "0 salarié",
+      "Création ": "14/06/2023",
+      "Dirigeant ": "NHO GROUPE"
+    },
+    "siren_raw": "979 490 406",
+    "siret_raw": "979 490 406 00019",
+    "vat_raw": "FR81979490406",
+    "capital_raw": "1 000,00 €",
+    "legal_form_raw": "SASU, société par actions simplifiée unipersonnelle",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "650 BOULEVARD GONTHIER D'ANDERNACH, 67400 ILLKIRCH-GRAFFENSTADEN",
+    "activite_raw": "Conseil en systèmes et logiciels informatiques"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "NHO GROUPE",
+        "Président",
+        "SIREN :",
+        "979516739",
+        "Depuis le 30/07/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"nho-groupe-979516739\"> NHO GROUPE </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span>SIREN : <a href=\"nho-groupe-979516739\">979516739</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 30/07/2024 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre<"
+    },
+    {
+      "parts_raw": [
+        "Abitbol Joseph",
+        "Ancien président",
+        "57 ans - 01/1969",
+        "Du 14/06/2023 au 03/07/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/joseph_abitbol_1969-01\"> Abitbol Joseph </a></div><span class=\"qualite\"> Ancien président </span><div class=\"age-siren\"><span> 57 ans - 01/1969 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 14/06/2023 au 03/07/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Su"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "NEOSOFT"
+      },
+      {
+        "year": "2026",
+        "context": "Création :"
+      },
+      {
+        "year": "2023",
+        "context": "Dirigeant :"
+      },
+      {
+        "year": "2023",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2023",
+        "context": "Etablissements de l'entreprise NEOSOFT"
+      },
+      {
+        "year": "2024",
+        "context": "Suivre"
+      },
+      {
+        "year": "2023",
+        "context": "Suivre"
+      },
+      {
+        "year": "2023",
+        "context": "Décision de modification certifiée conforme par le représentant légal"
+      },
+      {
+        "year": "2023",
+        "context": "Copie des statuts"
+      },
+      {
+        "year": "2023",
+        "context": "Attestation de dépôt des fonds"
+      },
+      {
+        "year": "2023",
+        "context": "Rechercher dans les documents"
+      },
+      {
+        "year": "2024",
+        "context": "RCS de Strasbourg"
+      },
+      {
+        "year": "2024",
+        "context": "Cartographie de NEOSOFT"
+      },
+      {
+        "year": "2023",
+        "context": "Nature"
+      },
+      {
+        "year": "2023",
+        "context": "Nature"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "650 BOULEVARD GONTHIER D'ANDERNACH, 67400 ILLKIRCH-GRAFFENSTADEN"
+        ],
+        [
+          "Activité :",
+          "Conseil en systèmes et logiciels informatiques"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2026)"
+        ],
+        [
+          "Création :",
+          "14/06/2023"
+        ],
+        [
+          "Dirigeant :",
+          "NHO GROUPE"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "979 490 406"
+        ],
+        [
+          "SIRET (siège) :",
+          "979 490 406 00019"
+        ],
+        [
+          "Forme juridique :",
+          "SASU, société par actions simplifiée unipersonnelle"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR81979490406"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de STRASBOURG , le 30/10/2023 )"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT"
+        ],
+        [
+          "Numéro RCS :",
+          "979 490 406 R.C.S. Strasbourg"
+        ],
+        [
+          "Capital social :",
+          "1 000,00 €"
+        ]
+      ],
+      "row_count": 8
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Conseil en systèmes et logiciels informatiques"
+        ],
+        [
+          "Code NAF ou APE :",
+          "62.02A(Conseil en systèmes et logiciels informatiques)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Programmation, conseil et autres activités informatiques"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que NEOSOFT applique soit différente.:",
+          "Bureaux d'études techniques et sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "650 BOULEVARD GONTHIER D'ANDERNACH67400 ILLKIRCH-GRAFFENSTADEN"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Formalités juridiques",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Commissaire aux comptes",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de NEOSOFT\nAucune information financière disponible."
+  },
+  "full_text_length": 8161,
+  "full_text_preview": "Société NEOSOFT (979490406) : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nNEOSOFT\n979 490 406\n·\nActive\nAdresse :\n650 BOULEVARD GONTHIER D'ANDERNACH, 67400 ILLKIRCH-GRAFFENSTADEN\nActivité :\nConseil en systèmes et logiciels informatiques\nEffectif :\n0 salarié\n(donnée 2026)\nCréation :\n14/06/2023\nDirigeant :\nNHO GROUPE\nSuivre cette entreprise\nVoir les statuts\nSolvabilité\nInformations juridiques de NEOSOFT\nSIREN :\n979 490 406\nSIRET (siège) :\n979 490 406 00019\nForme juridique :\nSASU, société par actions simplifiée unipersonnelle\nNuméro de TVA :\nFR81979490406\nInscription au RCS :\nINSCRIT\n(au greffe de STRASBOURG , le 30/10/2023 )\nInscription au RNE :\nINSCRIT\nNuméro RCS :\n979 490 406 R.C.S. Str"
+}

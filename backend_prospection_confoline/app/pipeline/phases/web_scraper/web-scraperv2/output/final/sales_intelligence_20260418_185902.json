@@ -1,0 +1,70 @@
+[
+    {
+        "company_id": "9d1ca01e-6151-48ed-8146-74f5878cad30",
+        "company_name": "Ingenius IT",
+        "website_url": "https://ingeniusit.com",
+        "logo_url": null,
+        "linkedin_url": null,
+        "email": "contact@ingeniusit.com",
+        "phone": "+216 92 682 923",
+        "address": "Tunisie : IM L'ALCAZAR AP D5-2, ENNASR II ariana 2037",
+        "region": "Europe | MENA",
+        "country": "Tunisie, France",
+        "services": [
+            "Infogérance Informatique",
+            "Cybersécurité",
+            "Offres Sécurité",
+            "DevSecOps Tunisie",
+            "Forensic Offensif",
+            "Audit et Conseil",
+            "Test d’intrusion",
+            "Expertises Sécurité",
+            "Sécurité des containeurs",
+            "Sécurité Kubernetes",
+            "CI/CD",
+            "AWS",
+            "Azure",
+            "Sensibilisations Sécurité",
+            "Cyber-Entraînement",
+            "Maintenance informatique",
+            "Marketing digital",
+            "Audit",
+            "Solution ERP",
+            "Solution Microsoft 365",
+            "Solution IT",
+            "WIFI pour entreprise",
+            "Installation Firewall Tunisie : Fortinet Fortigate",
+            "Installation serveur Informatique en Tunisie – Virtualisation",
+            "Solution de sécurité informatique",
+            "Solution de restauration de données en Tunisie",
+            "Data Backup",
+            "Hébergement d’espace Emailing",
+            "Développement web",
+            "Hébergement",
+            "Virtualisation",
+            "Téléphonie",
+            "Solutions Spécialisées",
+            "Site Survey",
+            "Certification de Câbles"
+        ],
+        "partners": null,
+        "clients": [
+            "Maintenance Informatique Tunisie",
+            "Firewall",
+            "Clients Satisfaits"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Ekahau Sidekick"
+        ]
+    }
+]

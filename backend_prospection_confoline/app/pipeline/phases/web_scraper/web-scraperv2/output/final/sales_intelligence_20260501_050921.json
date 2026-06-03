@@ -1,0 +1,102 @@
+[
+    {
+        "company_id": null,
+        "company_name": "VERMEG",
+        "website_url": "https://www.vermeg.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/vermeg",
+        "email": "communication@vermeg.com",
+        "phone": "+216 71 160 600",
+        "address": "Rue du Lac Biwa, Tunis 1053",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "collateral management",
+            "post-trade processing and optimization",
+            "collateral email channel automation",
+            "easy agreement",
+            "digital commercial agreement",
+            "easy collateral for ECB",
+            "easy collateral for CB & CCP",
+            "easy collateral platform",
+            "individual health & protection insurance",
+            "individual life insurance"
+        ],
+        "partners": null,
+        "clients": [
+            "A major G7 central bank",
+            "A European central bank",
+            "suravenir",
+            "zurich",
+            "cardif",
+            "stateStreet",
+            "Caceis",
+            "La parisienne",
+            "assurone",
+            "Nordea",
+            "Societe Generale",
+            "ageas",
+            "northernTrust",
+            "abnamro",
+            "santander"
+        ],
+        "team_members": [
+            {
+                "name": "Soundes MEJDOUB",
+                "title": "Legal"
+            },
+            {
+                "name": "Francisco JARREGA",
+                "title": "Europe & UK"
+            },
+            {
+                "name": "Joseph KUBEYKA APAC",
+                "title": "& Middle East"
+            },
+            {
+                "name": "Eric GUILHOU",
+                "title": "Finance"
+            },
+            {
+                "name": "Khaled BEN ABDELJELIL",
+                "title": "Europe & UK"
+            },
+            {
+                "name": "Imed BEN MIMOUN",
+                "title": "Market Operations"
+            },
+            {
+                "name": "Brahim HALMAOUI",
+                "title": "Americas"
+            },
+            {
+                "name": "Anis LOUKIL",
+                "title": "Market Operations"
+            },
+            {
+                "name": "Tarak ACHICH",
+                "title": "CEO"
+            }
+        ],
+        "founded_year": 2016,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "colline",
+            "megara",
+            "optimizer",
+            "solife",
+            "soliam",
+            "Megara platform",
+            "Eurosystem Collateral Management System (ECMS)",
+            "SWIFT Certification label",
+            "Xchanger"
+        ]
+    }
+]

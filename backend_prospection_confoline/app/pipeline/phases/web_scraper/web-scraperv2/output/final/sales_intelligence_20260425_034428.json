@@ -1,0 +1,946 @@
+[
+    {
+        "company_id": null,
+        "company_name": "Bitwarden",
+        "website_url": "https://www.bitwarden.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/bitwarden1",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": null,
+        "services": [
+            "Password Manager",
+            "Secrets Manager",
+            "Access Intelligence",
+            "Bitwarden Authenticator",
+            "Passwordless.dev and Passkeys",
+            "Passwordless.dev",
+            "Full enterprise access",
+            "SCIM provisioning",
+            "Passkeys and passwordless"
+        ],
+        "partners": null,
+        "clients": [
+            "NASA",
+            "AccuRanker",
+            "Glovo",
+            "University of Toronto Press",
+            "Bitdefender"
+        ],
+        "team_members": [
+            {
+                "name": "Solutions LLC",
+                "title": "Contact Us Management team Kyle Spearrin, Founder & CTO |"
+            }
+        ],
+        "founded_year": 2016,
+        "company_size": 220,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Open Source",
+            "Bug Bounty Program",
+            "Passkey features",
+            "end-to-end encryption",
+            "End-to-end encrypted secrets management",
+            "Passwordless.dev",
+            "Passkeys",
+            "TOTP",
+            "Active Directory Integration",
+            "Bitwarden cloud",
+            "End-to-end encrypted secrets management for development, DevOps, and IT teams.",
+            "Passwordless.dev and passkeys"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "BOMBORA",
+        "website_url": "https://www.bombora.com",
+        "logo_url": "https://bombora.com/wp-content/themes/bombora2021/_assets/images/logo-orange.png",
+        "linkedin_url": "https://linkedin.com/company/bomboradata",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": null,
+        "services": [
+            "Intent data",
+            "Identity resolution and enrichment",
+            "Premium B2B digital audiences",
+            "Insights suite",
+            "Identity and Enrichment",
+            "Digital Audiences",
+            "Campaign Measurement",
+            "B2B Intent data solution",
+            "Analytics and actionable insights"
+        ],
+        "partners": null,
+        "clients": [
+            "b1aabb0c2e745843f1ae00c066f347d4ed8cab80",
+            "nyc office",
+            "teamwork",
+            "team building beach"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": 160,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "HubSpot",
+            "LinkedIn",
+            "Salesforce",
+            "AI",
+            "Machine learning (ML)",
+            "Large language models (LLM)",
+            "Natural language processing (NLP)"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "BRIGHTINSIGHT",
+        "website_url": "https://www.brightinsight.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/brightinsight-inc",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": null,
+        "services": [
+            "Disease Management Solution",
+            "Software as a Medical Device (SaMD)",
+            "Data & Insights",
+            "Digital Health Services"
+        ],
+        "partners": null,
+        "clients": [
+            "Sanofi",
+            "CSL Behring",
+            "Slalom",
+            "Bio Merieux",
+            "Customers CSL",
+            "Customers Novo",
+            "Claritas rx",
+            "Rhapsody",
+            "Xealth",
+            "Woebot",
+            "Cooley",
+            "Eclipse",
+            "Flex",
+            "General Catalyst"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "BrightInsight Platform",
+            "Software as a Medical Device (SaMD)"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "BRIGHTSKIESINC",
+        "website_url": "https://www.brightskiesinc.com",
+        "logo_url": "https://www.brightskiesinc.com/assets/icons/white-logo-BhQWk_Ow.svg",
+        "linkedin_url": "https://www.linkedin.com/company/brightskies",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": null,
+        "services": [
+            "High Performance Computing",
+            "Automotive",
+            "Enterprise Solutions",
+            "Careers",
+            "Automotive Services",
+            "High-Performance Computing"
+        ],
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": 2012,
+        "company_size": 400,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "NVIDIA",
+            "AI",
+            "Accelerated computing"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "BSLGROUP",
+        "website_url": "https://www.bslgroup.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/business-systems-uk-ltd",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": null,
+        "services": [
+            "AI & automation",
+            "CX management",
+            "Monitoring and compliance",
+            "Workforce management"
+        ],
+        "partners": null,
+        "clients": [
+            "Reed Wellbeing",
+            "Leeds Building Society",
+            "Experian"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Conversational AI solutions",
+            "Agentic AI",
+            "Real-time interaction guidance",
+            "Proactive engagement",
+            "CCaaS solutions",
+            "Compliant call recording software",
+            "Communications governance & archiving",
+            "Interview recording",
+            "Calabrio Workforce Management (WFM)",
+            "Interaction analytics"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "CALLIGO",
+        "website_url": "https://www.calligo.io",
+        "logo_url": null,
+        "linkedin_url": null,
+        "email": null,
+        "phone": "+44 330 124 2090",
+        "address": null,
+        "region": "MENA",
+        "country": null,
+        "services": [
+            "Cloud Solutions",
+            "Managed Cloud Services",
+            "Disaster Recovery as a Service",
+            "Backup as a Service",
+            "Network Penetration Testing",
+            "Managed Detection and Response",
+            "Cloud Migration",
+            "Cloud Strategy",
+            "Managed Security Services",
+            "User & Device Security"
+        ],
+        "partners": null,
+        "clients": [
+            "T-Mobile",
+            "Costco",
+            "Starbucks",
+            "Mayhew",
+            "Eviivo",
+            "Impero",
+            "The Medical Specialist Group (MSG) UK",
+            "Planning Center",
+            "The Government of Jersey",
+            "Renewal Foodbank: Enhancing Impact Visibility through Data Visualization",
+            "Red Classic – Optimized Logistics Operations",
+            "USAF Air Mobility Command",
+            "T-Mobile Device Sales"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Azure",
+            "Machine Learning",
+            "Snowflake",
+            "Tableau",
+            "Microsoft",
+            "AWS",
+            "Google",
+            "Microsoft Azure"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "CARGOBEACON",
+        "website_url": "https://www.cargobeacon.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/17889361",
+        "email": "support@cargobeacon.com",
+        "phone": "+46271808284",
+        "address": null,
+        "region": "MENA",
+        "country": null,
+        "services": [
+            "Future-Proof Infrastructure",
+            "Cross-Sector Collaboration",
+            "Scalable IT Services & Data Analytics",
+            "Hardware-Software Integration",
+            "Project Management & End-to-End Responsibility",
+            "Security & Robustness",
+            "People-First Approach",
+            "Custom Hardware",
+            "Product Development",
+            "Consulting"
+        ],
+        "partners": null,
+        "clients": [
+            "Intrex",
+            "Senseair"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Wirepas Mesh Technology",
+            "Power BI",
+            "Wirepas Mesh",
+            "EverTag sensors",
+            "Microsoft Power BI",
+            "CB Track",
+            "CB Admin",
+            "APIs",
+            "CB Hub",
+            "ERP systems",
+            "Cloud platforms",
+            "Custom apps"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "CELATON",
+        "website_url": "https://www.celaton.com",
+        "logo_url": "https://celaton.com/images/logo/AdvT/Celaton-AdvT-Logo.svg",
+        "linkedin_url": "https://www.linkedin.com/company/100064",
+        "email": "hello@celaton.com",
+        "phone": "+44 0 7823 422 254",
+        "address": null,
+        "region": "MENA",
+        "country": null,
+        "services": [
+            "Business Process Automation Solution",
+            "Digital Transformation Journey",
+            "Business Process Automation",
+            "Intelligent Document Processing"
+        ],
+        "partners": null,
+        "clients": [
+            "ASOS",
+            "Currys",
+            "Capgemini",
+            "Kuoni",
+            "Virgin Trains",
+            "Zenith Hygiene Group",
+            "Blue Prism",
+            "Crawford IT",
+            "JifJaf",
+            "Symphony"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Robotic Process Automation (RPA)",
+            "cognitive computing",
+            "ISO/IEC 27001"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "ChurnZero",
+        "website_url": "https://www.churnzero.com",
+        "logo_url": "https://churnzero.com/wp-content/uploads/2021/06/churn-zero-logo-dark-on-light-large@2x.png",
+        "linkedin_url": "https://www.linkedin.com/company/churnzero",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": null,
+        "services": [
+            "AI & AI Agents",
+            "Customer health scoring",
+            "Customer journeys",
+            "Plays and automation",
+            "In-app communications",
+            "Renewal forecasting",
+            "Surveys",
+            "Reporting",
+            "Customer Success Software",
+            "Professional Services"
+        ],
+        "partners": null,
+        "clients": [
+            "myshop manager",
+            "icontact",
+            "Cision",
+            "critical mention",
+            "red canary",
+            "cofense",
+            "Cin7",
+            "Brazen",
+            "consumer affairs",
+            "Once For All",
+            "VitalSource",
+            "woven",
+            "ComplianceQuest",
+            "HackerRank"
+        ],
+        "team_members": [
+            {
+                "name": "Report CERTIFICATION PROGRAMS",
+                "title": "ChurnZero Certifications"
+            },
+            {
+                "name": "Contrella JMI",
+                "title": "Equity"
+            }
+        ],
+        "founded_year": 2015,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Cookies",
+            "Generative AI",
+            "Agentic AI",
+            "In-app engagement suite"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "COBALT",
+        "website_url": "https://www.cobalt.io",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/cobalt_io",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": null,
+        "services": [
+            "Pentest Services",
+            "Web Applications Pentest",
+            "API Pentest",
+            "AI & LLM Pentest",
+            "Internal Network Pentest",
+            "External Network Pentest",
+            "Application Security",
+            "Secure Code Review",
+            "Dynamic Application Security Testing",
+            "Network & Cloud Security"
+        ],
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Artificial Intelligence",
+            "Proprietary exploit intelligence",
+            "Cobalt Platform",
+            "PTaaS"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "CloudEagle.ai",
+        "website_url": "https://www.cloudeagle.ai",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/cloudeagle",
+        "email": "sales@cloudeagle.aipartners",
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": null,
+        "services": [
+            "SaaS Management",
+            "SaaS Procurement",
+            "SaaS Security & Compliance",
+            "Identity Governance",
+            "AI Governance",
+            "Optimize your SaaS stack to ensure you are paying only for what you use.",
+            "License Management",
+            "Contract management",
+            "Application Rationalization",
+            "Price Benchmarking & Buying Guides"
+        ],
+        "partners": null,
+        "clients": [
+            "RingCentral",
+            "Automation Anywhere",
+            "Shiji",
+            "Rec Room",
+            "JoVe",
+            "WatchGuard",
+            "Dezerv",
+            "Horizon Media",
+            "DataStax",
+            "Treasure Data",
+            "Bloom & Wild",
+            "Nowports",
+            "Aira",
+            "Wefunder",
+            "Heath Ceramic"
+        ],
+        "team_members": null,
+        "founded_year": 2021,
+        "company_size": 20,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "GenAI",
+            "Claude",
+            "Cursor",
+            "Gemini",
+            "Okta",
+            "Flexera",
+            "Workday",
+            "Netskope"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "DRATA",
+        "website_url": "https://www.drata.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/drata",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": null,
+        "services": [
+            "Enterprise GRC",
+            "Compliance Automation",
+            "Trust Center",
+            "AI Questionnaire Assistance",
+            "Third-Party Risk Management",
+            "AI Questionnaire Automation",
+            "Agentic Platform",
+            "Risk Outcomes You Can Measure",
+            "Manage All Third-Party Risk in a Central Location",
+            "Monitor Risk Continuously and Proactively"
+        ],
+        "partners": null,
+        "clients": [
+            "Timeless Medical Systems",
+            "Mural",
+            "Asana",
+            "Brex",
+            "Instacart",
+            "PCBB",
+            "Connective",
+            "GitLab",
+            "Okta",
+            "Syncron",
+            "Jitterbit",
+            "DailyPay",
+            "Seenons"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Drata AI",
+            "Slack",
+            "Jira",
+            "Agentic TPRM Assessment",
+            "AI Criteria Generation",
+            "Vendor Source Sync",
+            "AI Risk Summaries",
+            "Risk Register",
+            "Third-Party Directory",
+            "Executive Reporting",
+            "SOC 2",
+            "ISO 27001",
+            "GDPR",
+            "HIPAA",
+            "ISO 42001"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "FEEDZAI",
+        "website_url": "https://www.feedzai.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": null,
+        "services": [
+            "Transaction Fraud",
+            "New Account Fraud",
+            "Scam Prevention",
+            "Secure Onboarding",
+            "Watchlist Screening",
+            "RiskOps Platform",
+            "AI for Fraud Prevention and AML",
+            "Feedzai IQ",
+            "Feedzai Orchestration",
+            "fraud prevention and AML"
+        ],
+        "partners": null,
+        "clients": [
+            "Corecard",
+            "STET",
+            "Wio Bank",
+            "Novobanco Digital Trust",
+            "Unzer",
+            "TBC Bank",
+            "Ibercaja",
+            "BTG Pactual",
+            "Banco BV",
+            "Trust Payments",
+            "Credibanco",
+            "PayU",
+            "BigPay",
+            "ANZ Bank"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "AI",
+            "Feedzai IQ",
+            "Feedzai Orchestration",
+            "RiskOps Platform"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "Fonoa",
+        "website_url": "https://www.fonoa.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/fonoa",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": null,
+        "services": [
+            "AI: Tax intelligence 2.0",
+            "Tax Tech Maturity Assessment",
+            "Indirect tax filing process",
+            "Data quality and availability for tax and finance operations"
+        ],
+        "partners": null,
+        "clients": [
+            "Booking.com Transport",
+            "Coda",
+            "Wellhub",
+            "Apaleo",
+            "Limehome",
+            "Remote",
+            "Zoom",
+            "Uber",
+            "Too good to go",
+            "Teachable",
+            "Squarespace",
+            "Rentalcars.com",
+            "Rappi",
+            "Netflix",
+            "Nebius"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "API-first integration",
+            "modular, API-driven approach",
+            "API"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "Shippo",
+        "website_url": "https://www.goshippo.com",
+        "logo_url": null,
+        "linkedin_url": "https://linkedin.com/company/shippo",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": null,
+        "services": [
+            "scalable shipping tools",
+            "API and dashboard",
+            "API support"
+        ],
+        "partners": null,
+        "clients": [
+            "Cao Chocolates",
+            "Pause video",
+            "Play video"
+        ],
+        "team_members": null,
+        "founded_year": 2013,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Shippo intelligence",
+            "Shippo MCP",
+            "API documentation"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "HOKODO",
+        "website_url": "https://www.hokodo.co",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/hokodo",
+        "email": null,
+        "phone": null,
+        "address": "39-41 rue de la Chaussée d’Antin 75009 Paris France À PROPOS Qui nous",
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "paiement différé",
+            "paiement à 30, 60 et 90 jours",
+            "paiement fractionné",
+            "paiement comptant et paiement différé",
+            "Digital Trade Credit solutions",
+            "Payment terms at checkout",
+            "Direct API integration",
+            "E-commerce apps and plugins",
+            "Hosted checkout"
+        ],
+        "partners": null,
+        "clients": [
+            "Vice Golf",
+            "Ankorstore",
+            "Monin",
+            "Yardlink",
+            "Hydr",
+            "Vision Linens",
+            "Penny",
+            "Maison and Objet",
+            "Vroomly",
+            "Hived"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "API",
+            "portail développeurs",
+            "documentation",
+            "Lloyd's of London",
+            "REST API endpoints",
+            "SDK (software development kit)",
+            "Adobe Commerce (Formerly Magento)",
+            "Shopify",
+            "SparkLayer"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "HYPERLINE",
+        "website_url": "https://www.hyperline.xyz",
+        "logo_url": null,
+        "linkedin_url": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": null,
+        "services": [
+            "A single Web3 data platform for startups and enterprises.",
+            "Unify all your data",
+            "Scale beyond SQL",
+            "Automate complex workflows and tasks with Airflow pipelines"
+        ],
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Google Cloud Marketplace",
+            "Web3",
+            "SQL",
+            "Spark",
+            "Notebooks",
+            "Airflow"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "Iterate.ai",
+        "website_url": "https://www.iterate.ai",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/iterateai/posts/?feedView=all",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": null,
+        "services": [
+            "Private AI",
+            "Agentic AI",
+            "AI Code Editing",
+            "AI Consulting",
+            "AI Development",
+            "AI Powered Newsletters",
+            "AI Roadmapping",
+            "Curated AI Research",
+            "Tour of the Possible",
+            "UX Design"
+        ],
+        "partners": null,
+        "clients": [
+            "Intel",
+            "Fujifilm Enterprise",
+            "Qualcomm",
+            "NetApp",
+            "Hughes",
+            "TD SYNNEX",
+            "World Wide Technology",
+            "NVIDIA",
+            "Qualcomm Embedded LLMs for IoT",
+            "AMD Powering modern business with AI, CPUs, and GPUs",
+            "NetApp Driving business with intelligent data infrastructure",
+            "Hughes Reseller of Iterate.ai apps and edge solutions"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": "100",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Interplay Runtime",
+            "Generate",
+            "Extract",
+            "AgentWatch",
+            "AgentOne",
+            "OpenAI",
+            "AWS",
+            "GCP",
+            "Interplay",
+            "ChatGPT",
+            "GitHub",
+            "Oracle",
+            "SAP",
+            "Salesforce",
+            "NVIDIA"
+        ]
+    }
+]

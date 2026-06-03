@@ -1,0 +1,94 @@
+{
+    "company_name": "OVHCLOUD",
+    "services": [
+        "Compute",
+        "Storage",
+        "Network",
+        "Databases",
+        "Analytics",
+        "AI",
+        "Quantum",
+        "Securité & identité",
+        "Opérations",
+        "Outils Développeurs"
+    ],
+    "clients": [
+        "Auchan",
+        "Macopharma",
+        "Société Générale OVHcloud",
+        "Louis Vuitton OVHcloud",
+        "Irontec OVHcloud",
+        "Sopra Steria",
+        "Capgemini OVHcloud"
+    ],
+    "technologies": [
+        "SaaS",
+        "API",
+        "microservices",
+        "Kubernetes",
+        "DevOps",
+        "cloud",
+        "AI",
+        "machine learning",
+        "blockchain",
+        "PostgreSQL",
+        "Azure",
+        "SAP",
+        "Terraform",
+        "ISO 27001",
+        "ISO 27701",
+        "PCI-DSS"
+    ],
+    "founded_year": null,
+    "company_size": null,
+    "email": "abuse@ovh.net",
+    "phone": "+216 71 966 044",
+    "linkedin_url": "https://www.linkedin.com/company/ovhgroup",
+    "country": "France",
+    "_source_page": "welcome",
+    "logo_url": null,
+    "address": null,
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\backend\\app\\pipeline\\phases\\web_scraper\\web-scraperv2\\output\\md\\www_ovhcloud_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\backend\\app\\pipeline\\phases\\web_scraper\\web-scraperv2\\output\\md\\www_ovhcloud_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\backend\\app\\pipeline\\phases\\web_scraper\\web-scraperv2\\output\\md\\www_ovhcloud_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\backend\\app\\pipeline\\phases\\web_scraper\\web-scraperv2\\output\\md\\www_ovhcloud_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\backend\\app\\pipeline\\phases\\web_scraper\\web-scraperv2\\output\\md\\www_ovhcloud_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\backend\\app\\pipeline\\phases\\web_scraper\\web-scraperv2\\output\\md\\www_ovhcloud_com_services.md"
+    ],
+    "region": "Europe",
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.ovhcloud.com/fr-tn/contact",
+            "text": "Cluster on demand",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.ovhcloud.com/fr-tn/about-us",
+            "text": "À propos",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.ovhcloud.com/fr-tn/case-studies",
+            "text": "Réussite de nos clients",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.ovhcloud.com/fr-tn/identity-security-operations/identity-access-management",
+            "text": "Identity and Access Management (IAM)",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.ovhcloud.com/fr-tn/solutions/uc-secnumcloud-environment",
+            "text": "SNC Cloud Platform",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.ovhcloud.com"
+}

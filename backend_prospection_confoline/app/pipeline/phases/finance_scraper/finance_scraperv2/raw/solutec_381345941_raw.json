@@ -1,0 +1,770 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/solutec-381345941",
+    "scraped_at": "2026-03-31T16:32:30.769308+00:00",
+    "match_score": 25,
+    "match_detail": "nom partiel +25",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "SOLUTEC(AUBAY - SOLUTEC)",
+    "main_bloc_pairs": {
+      "Adresse ": "10 RUE JOANNES CARRET, 69009 LYON",
+      "Activité ": "Conseil en systèmes et logiciels informatiques",
+      "Effectif ": "Entre 1 000 et 1 999 salariés",
+      "Création ": "08/03/1991",
+      "Dirigeants ": "AUBAY"
+    },
+    "siren_raw": "381 345 941",
+    "siret_raw": "381 345 941 00185",
+    "vat_raw": "FR47381345941",
+    "capital_raw": "1 044 000,00 €",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Entre 1 000 et 1 999 salariés",
+    "adresse_raw": "10 RUE JOANNES CARRET, 69009 LYON",
+    "activite_raw": "Conseil en systèmes et logiciels informatiques"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "AUBAY",
+        "Président",
+        "SIREN :",
+        "391504693",
+        "Depuis le 07/07/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"aubay-391504693\"> AUBAY </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span>SIREN : <a href=\"aubay-391504693\">391504693</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 07/07/2025 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div "
+    },
+    {
+      "parts_raw": [
+        "DEBRUN VERCHERE CONSEILS",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "353860851",
+        "Depuis le 18/07/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"debrun-verchere-conseils-353860851\"> DEBRUN VERCHERE CONSEILS </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"debrun-verchere-conseils-353860851\">353860851</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 18/07/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-b"
+    },
+    {
+      "parts_raw": [
+        "Invernizzi Nicolas",
+        "Directeur général",
+        "47 ans - 06/1978",
+        "Depuis le 01/02/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/nicolas_invernizzi_1978-06\"> Invernizzi Nicolas </a></div><span class=\"qualite\"> Directeur général </span><div class=\"age-siren\"><span> 47 ans - 06/1978 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/02/2016 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre<"
+    },
+    {
+      "parts_raw": [
+        "Colin Franck",
+        "Commissaire aux comptes suppléant",
+        "54 ans - 04/1971",
+        "Depuis le 25/06/2015",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/franck_colin_1971-04\"> Colin Franck </a></div><span class=\"qualite\"> Commissaire aux comptes suppléant </span><div class=\"age-siren\"><span> 54 ans - 04/1971 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 25/06/2015 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Sui"
+    },
+    {
+      "parts_raw": [
+        "HOLDING SOLUTEC",
+        "Ancien président",
+        "SIREN :",
+        "487678526",
+        "Du 22/10/2024 au 28/04/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"holding-solutec-487678526\"> HOLDING SOLUTEC </a></div><span class=\"qualite\"> Ancien président </span><div class=\"age-siren\"><span>SIREN : <a href=\"holding-solutec-487678526\">487678526</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 22/10/2024 au 28/04/2025 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px;"
+    },
+    {
+      "parts_raw": [
+        "Bruyere Jean",
+        "Ancien président",
+        "78 ans - 03/1948",
+        "Du 18/07/2016 au 10/10/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jean_bruyere_1948-03\"> Bruyere Jean </a></div><span class=\"qualite\"> Ancien président </span><div class=\"age-siren\"><span> 78 ans - 03/1948 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 18/07/2016 au 10/10/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre"
+    },
+    {
+      "parts_raw": [
+        "DEBRUN VERCHERE CONSEILS",
+        "Ancien commissaire aux comptes titulaire",
+        "Du 18/07/2016 au 06/08/2024"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"#\"> DEBRUN VERCHERE CONSEILS </a></div><span class=\"qualite\"> Ancien commissaire aux comptes titulaire </span><div class=\"age-siren\"></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 18/07/2016 au 06/08/2024 </span></span></li>"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n112M",
+      "CA (%)\n0,5",
+      "CA)\n-3,6",
+      "CA)\n68,5",
+      "CA)\n-72,1",
+      "CA (j)\n0",
+      "CA (%)\n4,8",
+      "CA (%)\n89,6"
+    ],
+    "resultat_lines": [
+      "Résultat net\nEffectif",
+      "Résultat net (€)\n3,23M",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n5,28M",
+      "EBITDA (%)\n4,7",
+      "EBITDA)\n-8"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n49,1M",
+      "fonds propres (%)\n6,6"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n14,7K",
+      "endettement (Gearing)\n-0,9"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "SOLUTEC"
+      },
+      {
+        "year": "2023",
+        "context": "Création :"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2024",
+        "context": "Nom commercial :"
+      },
+      {
+        "year": "2026",
+        "context": "Nom commercial :"
+      },
+      {
+        "year": "2024",
+        "context": "Nom commercial :"
+      },
+      {
+        "year": "2024",
+        "context": "Nom commercial :"
+      },
+      {
+        "year": "2018",
+        "context": "Nom commercial :"
+      },
+      {
+        "year": "2017",
+        "context": "Nom commercial :"
+      },
+      {
+        "year": "2023",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2026",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2018",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2024",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2017",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2018",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2016",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2024",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2015",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2023",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2012",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2018",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2010",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2016",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2008",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2010",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2007",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2012",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2000",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2011",
+        "context": "Établissement secondaire"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "10 RUE JOANNES CARRET, 69009 LYON"
+        ],
+        [
+          "Activité :",
+          "Conseil en systèmes et logiciels informatiques"
+        ],
+        [
+          "Effectif :",
+          "Entre 1 000 et 1 999 salariés(donnée 2023)"
+        ],
+        [
+          "Création :",
+          "08/03/1991"
+        ],
+        [
+          "Dirigeants :",
+          "AUBAY,Invernizzi Nicolas"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "381 345 941"
+        ],
+        [
+          "SIRET (siège) :",
+          "381 345 941 00185"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR47381345941"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de LYON , le 02/04/1991 )"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 02/04/1991)"
+        ],
+        [
+          "Numéro RCS :",
+          "381 345 941 R.C.S. Lyon"
+        ],
+        [
+          "Capital social :",
+          "1 044 000,00 €"
+        ]
+      ],
+      "row_count": 8
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Conseil en systèmes et logiciels informatiques, vente de services aux entreprises, études, ingénierie, assistance technique"
+        ],
+        [
+          "Code NAF ou APE :",
+          "62.02A(Conseil en systèmes et logiciels informatiques)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Programmation, conseil et autres activités informatiques"
+        ],
+        [
+          "Forme d'exercice :",
+          "Libérale non réglementée"
+        ],
+        [
+          "Convention collective :",
+          "Bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "112M",
+          "112M",
+          "99,5M",
+          "89,2M"
+        ],
+        [
+          "Marge brute (€)",
+          "112M",
+          "112M",
+          "99,8M",
+          "89,8M"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "5,28M",
+          "3,67M",
+          "4,86M",
+          "9,15M"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "3,57M",
+          "3,43M",
+          "4,28M",
+          "8,66M"
+        ],
+        [
+          "Résultat net (€)",
+          "3,23M",
+          "2,93M",
+          "3,46M",
+          "5,19M"
+        ],
+        [
+          "Croissance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "0,5",
+          "12,3",
+          "11,6",
+          "3,1"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "100",
+          "100",
+          "100",
+          "101"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "4,7",
+          "3,3",
+          "4,9",
+          "10,3"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "3,2",
+          "3,1",
+          "4,3",
+          "9,7"
+        ],
+        [
+          "Gestion BFR",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "BFR (€)",
+          "-1,11M",
+          "7,44M",
+          "6,71M",
+          "1,31M"
+        ],
+        [
+          "BFR exploitation (€)",
+          "21,1M",
+          "26M",
+          "22M",
+          "17,7M"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-22,2M",
+          "-18,5M",
+          "-15,3M",
+          "-16,4M"
+        ],
+        [
+          "BFR (j de CA)",
+          "-3,6",
+          "24,3",
+          "24,6",
+          "5,3"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "68,5",
+          "84,9",
+          "80,8",
+          "72,3"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-72,1",
+          "-60,6",
+          "-56,2",
+          "-67"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "75,7",
+          "93,4",
+          "88,3",
+          "77,9"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "68,9",
+          "89,2",
+          "78,6",
+          "78,4"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Autonomie financière",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "5,35M",
+          "3,72M",
+          "4,38M",
+          "6,31M"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "4,8",
+          "3,3",
+          "4,4",
+          "7,1"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "41,2M",
+          "43,8M",
+          "41,1M",
+          "39,4M"
+        ],
+        [
+          "Couverture du BFR",
+          "-37,2",
+          "5,9",
+          "6,1",
+          "30"
+        ],
+        [
+          "Trésorerie (€)",
+          "42,3M",
+          "36,4M",
+          "34,4M",
+          "38,1M"
+        ],
+        [
+          "Dettes financières (€)",
+          "14,7K",
+          "296K",
+          "9,59K",
+          "975K"
+        ],
+        [
+          "Capacité de remboursement",
+          "-7,9",
+          "-9,7",
+          "-7,9",
+          "-5,9"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "-0,9",
+          "-0,8",
+          "-0,8",
+          "-0,9"
+        ],
+        [
+          "Autonomie financière (%)",
+          "63",
+          "65,5",
+          "66,6",
+          "64,9"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "-8",
+          "-9,8",
+          "-7,1",
+          "-4,1"
+        ],
+        [
+          "Solvabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "23,5M",
+          "23,7M",
+          "20,7M",
+          "20,5M"
+        ],
+        [
+          "Liquidité générale",
+          "2,9",
+          "2,8",
+          "3",
+          "2,9"
+        ],
+        [
+          "Couverture des dettes",
+          "-0,2",
+          "-0,1",
+          "-0,1",
+          "-0,1"
+        ],
+        [
+          "Fonds propres (€)",
+          "49,1M",
+          "46,1M",
+          "43,3M",
+          "39,7M"
+        ],
+        [
+          "Rentabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Marge nette (%)",
+          "2,9",
+          "2,6",
+          "3,5",
+          "5,8"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "6,6",
+          "6,4",
+          "8",
+          "13,1"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "4,1",
+          "4,2",
+          "5,3",
+          "8,5"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "101M",
+          "101M",
+          "90,1M",
+          "82,8M"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "89,6",
+          "90,5",
+          "90,5",
+          "92,9"
+        ],
+        [
+          "Structure d'activité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Effectif",
+          "",
+          "1,55K",
+          "",
+          "1,21K"
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "92,2M",
+          "94,3M",
+          "82,2M",
+          "71,2M"
+        ],
+        [
+          "Salaires / CA (%)",
+          "82,1",
+          "84,5",
+          "82,6",
+          "79,9"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "3,17M",
+          "3,07M",
+          "3,06M",
+          "2,96M"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "214K",
+          "171K",
+          "154K",
+          "62,8K"
+        ]
+      ],
+      "row_count": 49
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "10 RUE JOANNES CARRET69009 LYON"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n112M\n112M\n99,5M\n89,2M\nMarge brute (€)\n112M\n112M\n99,8M\n89,8M\nEBITDA - EBE (€)\n5,28M\n3,67M\n4,86M\n9,15M\nRésultat d'exploitation (€)\n3,57M\n3,43M\n4,28M\n8,66M\nRésultat net (€)\n3,23M\n2,93M\n3,46M\n5,19M\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n0,5\n12,3\n11,6\n3,1\nTaux de marge brute (%)\n100\n100\n100\n101\nTaux de marge d'EBITDA (%)\n4,7\n3,3\n4,9\n10,3\nTaux de marge opérationnelle (%)\n3,2\n3,1\n4,3\n9,7\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n-1,11M\n7,44M\n6,71M\n1,31M\nBFR exploitation (€)\n21,1M\n26M\n22M\n17,7M\nBFR hors exploitation (€)\n-22,2M\n-18,5M\n-15,3M\n-16,4M\nBFR (j de CA)\n-3,6\n24,3\n24,6\n5,3\nBFR exploitation (j de CA)\n68,5\n84,9\n80,8\n72,3\nBFR hors exploitation (j de CA)\n-72,1\n-60,6\n-56,2\n-67\nDélai de paiement clients (j)\n75,7\n93,4\n88,3\n77,9\nDélai de paiement fournisseurs (j)\n68,9\n89,2\n78,6\n78,4\nRatio des stocks / CA (j)\n0\n0\n0\n0\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n5,35M\n3,72M\n4,38M\n6,31M\nCapacité d'autofinancement / CA (%)\n4,8\n3,3\n4,4\n7,1\nFonds de roulement net global (€)\n41,2M\n43,8M\n41,1M\n39,4M\nCouverture du BFR\n-37,2\n5,9\n6,1\n30\nTrésorerie (€)\n42,3M\n36,4M\n34,4M\n38,1M\nDettes financières (€)\n14,7K\n296K\n9,59K\n975K\nCapacité de remboursement\n-7,9\n-9,7\n-7,9\n-5,9\nRatio d'endettement (Gearing)\n-0,9\n-0,8\n-0,8\n-0,9\nAutonomie financière (%)\n63\n65,5\n66,6\n64,9\nTaux de levier (DFN/EBITDA)\n-8\n-9,8\n-7,1\n-4,1\nSolvabilité\n2024\n2023\n2022\n2021\nÉtat des dettes à 1 an au plus (€)\n23,5M\n23,7M\n20,7M\n20,5M\nLiquidité générale\n2,9\n2,8\n3\n2,9\nCouverture des dettes\n-0,2\n-0,1\n-0,1\n-0,1\nFonds propres (€)\n49,1M\n46,1M\n43,3M\n39,7M\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n2,9\n2,6\n3,5\n5,8\nRentabilité sur fonds propres (%)\n6,6\n6,4\n8\n13,1\nRentabilité économique (%)\n4,1\n4,2\n5,3\n8,5\nValeur ajoutée (€)\n101M\n101M\n90,1M\n82,8M\nValeur ajoutée / CA (%)\n89,6\n90,5\n90,5\n92,9\nStructure d'activité\n2024\n2023\n2022\n2021\nEffectif\n1,55K\n1,21K\nSalaires et charges sociales (€)\n92,2M\n94,3M\n82,2M\n71,2M\nSalaires / CA (%)\n82,1\n84,5\n82,6\n79,9\nImpôts et taxes (€)\n3,17M\n3,07M\n3,06M\n2,96M\nChiffre d'affaires à l'export (€)\n214K\n171K\n154K\n62,8K"
+    ],
+    "id_finances": "Finances de SOLUTEC\nChiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n112M\n112M\n99,5M\n89,2M\nMarge brute (€)\n112M\n112M\n99,8M\n89,8M\nEBITDA - EBE (€)\n5,28M\n3,67M\n4,86M\n9,15M\nRésultat d'exploitation (€)\n3,57M\n3,43M\n4,28M\n8,66M\nRésultat net (€)\n3,23M\n2,93M\n3,46M\n5,19M\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n0,5\n12,3\n11,6\n3,1\nTaux de marge brute (%)\n100\n100\n100\n101\nTaux de marge d'EBITDA (%)\n4,7\n3,3\n4,9\n10,3\nTaux de marge opérationnelle (%)\n3,2\n3,1\n4,3\n9,7\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n-1,11M\n7,44M\n6,71M\n1,31M\nBFR exploitation (€)\n21,1M\n26M\n22M\n17,7M\nBFR hors exploitation (€)\n-22,2M\n-18,5M\n-15,3M\n-16,4M\nBFR (j de CA)\n-3,6\n24,3\n24,6\n5,3\nBFR exploitation (j de CA)\n68,5\n84,9\n80,8\n72,3\nBFR hors exploitation (j de CA)\n-72,1\n-60,6\n-56,2\n-67\nDélai de paiement clients (j)\n75,7\n93,4\n88,3\n77,9\nDélai de paiement fournisseurs (j)\n68,9\n89,2\n78,6\n78,4\nRatio des stocks / CA (j)\n0\n0\n0\n0\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n5,35M\n3,72M\n4,38M\n6,31M\nCapacité d'autofinancement / CA (%)\n4,8\n3,3\n4,4\n7,1\nFonds de roulement net global (€)\n41,2M\n43,8M\n41,1M\n39,4M\nCouverture du BFR\n-37,2\n5,9\n6,1\n30\nTrésorerie (€)\n42,3M\n36,4M\n34,4M\n38,1M\nDettes financières (€)\n14,7K\n296K\n9,59K\n975K\nCapacité de remboursement\n-7,9\n-9,7\n-7,9\n-5,9\nRatio d'endettement (Gearing)\n-0,9\n-0,8\n-0,8\n-0,9\nAutonomie financière (%)\n63\n65,5\n66,6\n64,9\nTaux de levier (DFN/EBITDA)\n-8\n-9,8\n-7,1\n-4,1\nSolvabilité\n2024\n2023\n2022\n2021\nÉtat des dettes à 1 an au plus (€)\n23,5M\n23,7M\n20,7M\n20,5M\nLiquidité générale\n2,9\n2,8\n3\n2,9\nCouverture des dettes\n-0,2\n-0,1\n-0,1\n-0,1\nFonds propres (€)\n49,1M\n46,1M\n43,3M\n39,7M\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n2,9\n2,6\n3,5\n5,8\nRentabilité sur fonds propres (%)\n6,6\n6,4\n8\n13,1\nRentabilité économique (%)\n4,1\n4,2\n5,3\n8,5\nValeur ajoutée (€)\n101M\n101M\n90,1M\n82,8M\nValeur ajoutée / CA (%)\n89,6\n90,5\n90,5\n92,9\nStructure d'activité\n2024\n2023\n2022\n2021\nEffectif\n1,55K\n1,21K\nSalaires et charges sociales (€)\n92,2M\n94,3M\n82,2M\n71,2M\nSalaires / CA (%)\n82,1\n84,5\n82,6\n79,9\nImpôts et taxes (€)\n3,17M\n3,07M\n3,06M\n2,96M\nChiffre d'affaires à l'export (€)\n214K\n171K\n154K\n62,8K"
+  },
+  "full_text_length": 39063,
+  "full_text_preview": "Société SOLUTEC (381345941) : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nSOLUTEC\n(AUBAY - SOLUTEC)\n381 345 941\n·\nActive\nAdresse :\n10 RUE JOANNES CARRET, 69009 LYON\nActivité :\nConseil en systèmes et logiciels informatiques\nEffectif :\nEntre 1 000 et 1 999 salariés\n(donnée 2023)\nCréation :\n08/03/1991\nDirigeants :\nAUBAY\n,\nInvernizzi Nicolas\nSuivre cette entreprise\nVoir les statuts\nVoir les comptes\nSolvabilité\nInformations juridiques de SOLUTEC\nSIREN :\n381 345 941\nSIRET (siège) :\n381 345 941 00185\nForme juridique :\nSAS, société par actions simplifiée\nNuméro de TVA :\nFR47381345941\nInscription au RCS :\nINSCRIT\n(au greffe de LYON , le 02/04/1991 )\nInscription au RNE :\nINSCRIT\n(le 02/04/1991)\n"
+}

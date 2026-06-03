@@ -1,0 +1,122 @@
+2026-04-24 06:16:16,125 [INFO] Initialisation du scorer LLM (Ollama)...
+2026-04-24 06:16:16,125 [INFO] Scorer LLM prêt — modèle : llama3.1:8b
+2026-04-24 06:16:16,126 [INFO] Pipeline démarré (Stratégie B) — 5 URL(s)
+2026-04-24 06:16:16,126 [INFO]   HTML welcome → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html
+2026-04-24 06:16:16,127 [INFO]   Markdown     → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md
+2026-04-24 06:16:16,128 [INFO]   JSON final   → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\final
+2026-04-24 06:16:16,128 [INFO] [1/5] https://www.novatek.com.tn
+2026-04-24 06:16:16,129 [INFO] 
+2026-04-24 06:16:16,129 [INFO] ============================================================
+2026-04-24 06:16:16,130 [INFO] TRAITEMENT : https://www.novatek.com.tn
+2026-04-24 06:16:16,130 [INFO] ============================================================
+2026-04-24 06:16:16,131 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 06:16:16,131 [INFO] Scrapper 1 → https://www.novatek.com.tn
+2026-04-24 06:16:16,167 [INFO]   Crawl4AI : https://www.novatek.com.tn
+2026-04-24 06:16:27,682 [INFO]   Contenu valide (crawl4ai)
+2026-04-24 06:16:27,683 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_novatek_com_tn.md
+2026-04-24 06:16:27,683 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_novatek_com_tn.md  [méthode: crawl4ai]
+2026-04-24 06:16:27,683 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-24 06:16:39,366 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_novatek_com_tn.html
+2026-04-24 06:16:39,571 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-24 06:16:39,583 [WARNING]   Aucun lien interne trouvé — scraping welcome seulement
+2026-04-24 06:16:39,584 [INFO]   Scraping terminé : 1 fichier(s) markdown
+2026-04-24 06:16:39,586 [INFO] EXTRACTION — Phase unique (regex + Ollama + validation)
+2026-04-24 06:16:39,586 [INFO]   [extract] Page [welcome] : www_novatek_com_tn.md
+2026-04-24 06:16:39,600 [INFO]     [regex] email=None | phone=None
+2026-04-24 06:16:39,601 [INFO]     [Ollama] appel sur 713 chars...
+2026-04-24 06:16:49,192 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 06:16:49,193 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 06:16:49,193 [INFO]     [extract] company_name=None | services=0 | clients=0
+2026-04-24 06:16:49,193 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-04-24 06:16:49,193 [INFO]   [fallback] company_name depuis URL : NOVATEK
+2026-04-24 06:16:49,194 [INFO]   [country] détecté via TLD/texte → Tunisie
+2026-04-24 06:16:49,197 [INFO]   Extraction OK : company_name=NOVATEK
+2026-04-24 06:16:49,198 [WARNING]   [post-processing] champs vides : ['email', 'phone', 'address', 'services', 'technologies']
+2026-04-24 06:16:49,199 [INFO]   ✅ SUCCÈS : https://www.novatek.com.tn
+2026-04-24 06:16:49,201 [INFO] [2/5] https://www.bdi.com.tn
+2026-04-24 06:16:49,201 [INFO]   Pause anti-ban : 3.2s
+2026-04-24 06:16:52,398 [INFO] 
+2026-04-24 06:16:52,398 [INFO] ============================================================
+2026-04-24 06:16:52,399 [INFO] TRAITEMENT : https://www.bdi.com.tn
+2026-04-24 06:16:52,399 [INFO] ============================================================
+2026-04-24 06:16:52,400 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 06:16:52,401 [INFO] Scrapper 1 → https://www.bdi.com.tn
+2026-04-24 06:16:52,433 [WARNING]   Domaine inexistant : https://www.bdi.com.tn
+2026-04-24 06:16:52,434 [ERROR]   ÉCHEC scraping : Scraper1 échec total sur https://www.bdi.com.tn
+2026-04-24 06:16:52,440 [ERROR] Traceback (most recent call last):
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 788, in process_company
+    md_paths, metadata = await scrape_all(url, logger)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 482, in scrape_all
+    raise RuntimeError(f"Scraper1 échec total sur {url}")
+RuntimeError: Scraper1 échec total sur https://www.bdi.com.tn
+
+2026-04-24 06:16:52,441 [ERROR]   ❌ ÉCHEC : https://www.bdi.com.tn
+2026-04-24 06:16:52,442 [INFO] [3/5] https://www.sofrecom.com.tn
+2026-04-24 06:16:52,442 [INFO]   Pause anti-ban : 2.3s
+2026-04-24 06:16:54,791 [INFO] 
+2026-04-24 06:16:54,791 [INFO] ============================================================
+2026-04-24 06:16:54,791 [INFO] TRAITEMENT : https://www.sofrecom.com.tn
+2026-04-24 06:16:54,792 [INFO] ============================================================
+2026-04-24 06:16:54,792 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 06:16:54,792 [INFO] Scrapper 1 → https://www.sofrecom.com.tn
+2026-04-24 06:16:54,816 [WARNING]   Domaine inexistant : https://www.sofrecom.com.tn
+2026-04-24 06:16:54,817 [ERROR]   ÉCHEC scraping : Scraper1 échec total sur https://www.sofrecom.com.tn
+2026-04-24 06:16:54,818 [ERROR] Traceback (most recent call last):
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 788, in process_company
+    md_paths, metadata = await scrape_all(url, logger)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 482, in scrape_all
+    raise RuntimeError(f"Scraper1 échec total sur {url}")
+RuntimeError: Scraper1 échec total sur https://www.sofrecom.com.tn
+
+2026-04-24 06:16:54,818 [ERROR]   ❌ ÉCHEC : https://www.sofrecom.com.tn
+2026-04-24 06:16:54,819 [INFO] [4/5] https://www.cynapsys.com
+2026-04-24 06:16:54,819 [INFO]   Pause anti-ban : 2.7s
+2026-04-24 06:16:57,580 [INFO] 
+2026-04-24 06:16:57,580 [INFO] ============================================================
+2026-04-24 06:16:57,580 [INFO] TRAITEMENT : https://www.cynapsys.com
+2026-04-24 06:16:57,581 [INFO] ============================================================
+2026-04-24 06:16:57,581 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 06:16:57,582 [INFO] Scrapper 1 → https://www.cynapsys.com
+2026-04-24 06:16:57,831 [WARNING]   Domaine inexistant : https://www.cynapsys.com
+2026-04-24 06:16:57,832 [ERROR]   ÉCHEC scraping : Scraper1 échec total sur https://www.cynapsys.com
+2026-04-24 06:16:57,833 [ERROR] Traceback (most recent call last):
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 788, in process_company
+    md_paths, metadata = await scrape_all(url, logger)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 482, in scrape_all
+    raise RuntimeError(f"Scraper1 échec total sur {url}")
+RuntimeError: Scraper1 échec total sur https://www.cynapsys.com
+
+2026-04-24 06:16:57,833 [ERROR]   ❌ ÉCHEC : https://www.cynapsys.com
+2026-04-24 06:16:57,834 [INFO] [5/5] https://www.expensya.com
+2026-04-24 06:16:57,834 [INFO]   Pause anti-ban : 2.1s
+2026-04-24 06:16:59,921 [INFO] 
+2026-04-24 06:16:59,921 [INFO] ============================================================
+2026-04-24 06:16:59,922 [INFO] TRAITEMENT : https://www.expensya.com
+2026-04-24 06:16:59,922 [INFO] ============================================================
+2026-04-24 06:16:59,923 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 06:16:59,923 [INFO] Scrapper 1 → https://www.expensya.com
+2026-04-24 06:17:00,066 [INFO]   Crawl4AI : https://www.expensya.com
+2026-04-24 06:17:12,912 [WARNING]   Crawl4AI insuffisant → FlareSolverr
+2026-04-24 06:17:17,006 [ERROR]   FlareSolverr echoue : https://www.expensya.com
+2026-04-24 06:17:17,007 [ERROR]   ÉCHEC scraping : Scraper1 échec total sur https://www.expensya.com
+2026-04-24 06:17:17,008 [ERROR] Traceback (most recent call last):
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 788, in process_company
+    md_paths, metadata = await scrape_all(url, logger)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 482, in scrape_all
+    raise RuntimeError(f"Scraper1 échec total sur {url}")
+RuntimeError: Scraper1 échec total sur https://www.expensya.com
+
+2026-04-24 06:17:17,009 [ERROR]   ❌ ÉCHEC : https://www.expensya.com
+2026-04-24 06:17:17,012 [INFO] Dataset final : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\final\sales_intelligence_20260424_061717.json
+2026-04-24 06:17:17,012 [INFO] 
+2026-04-24 06:17:17,013 [INFO] ============================================================
+2026-04-24 06:17:17,013 [INFO] PIPELINE TERMINÉ — Stratégie B
+2026-04-24 06:17:17,014 [INFO] Succès  : 1/5
+2026-04-24 06:17:17,014 [INFO] Échecs  : 4
+2026-04-24 06:17:17,015 [INFO] Skipped : 0
+2026-04-24 06:17:17,015 [INFO] HTML sauvegardés dans : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html
+2026-04-24 06:17:17,016 [INFO] ============================================================

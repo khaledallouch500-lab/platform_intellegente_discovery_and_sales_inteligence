@@ -1,0 +1,81 @@
+{
+    "company_name": "BOMBORA",
+    "services": [
+        "Intent data",
+        "Identity resolution and enrichment",
+        "Premium B2B digital audiences",
+        "Insights suite",
+        "Identity and Enrichment",
+        "Digital Audiences",
+        "Campaign Measurement",
+        "B2B Intent data solution",
+        "Analytics and actionable insights"
+    ],
+    "clients": [
+        "box",
+        "b1aabb0c2e745843f1ae00c066f347d4ed8cab80",
+        "nyc office",
+        "teamwork",
+        "team building beach"
+    ],
+    "technologies": [
+        "HubSpot",
+        "LinkedIn",
+        "Salesforce",
+        "AI",
+        "Machine learning (ML)",
+        "Large language models (LLM)",
+        "Natural language processing (NLP)"
+    ],
+    "founded_year": null,
+    "company_size": 160,
+    "linkedin_url": "https://linkedin.com/company/bomboradata",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "logo_url": "https://bombora.com/wp-content/themes/bombora2021/_assets/images/logo-orange.png",
+    "address": null,
+    "country": null,
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bombora_com_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bombora_com__contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bombora_com__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bombora_com__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bombora_com__clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bombora_com__services.md"
+    ],
+    "scored_navigation": {
+        "contact": {
+            "url": "https://bombora.com/partner-contact",
+            "text": "Become a Partner",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://bombora.com/company",
+            "text": "About Us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://bombora.com/careers",
+            "text": "Careers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://bombora.com/contact-customer-support",
+            "text": "Customer Support",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://bombora.com/intent",
+            "text": "Intent",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.bombora.com"
+}

@@ -1,0 +1,60 @@
+{
+    "linkedin_url": "https://www.linkedin.com/company/brightskies",
+    "logo_url": "https://www.brightskiesinc.com/assets/icons/white-logo-BhQWk_Ow.svg",
+    "founded_year": 2012,
+    "company_size": 400,
+    "_source_page": "welcome",
+    "company_name": "BRIGHTSKIESINC",
+    "email": null,
+    "phone": null,
+    "address": null,
+    "country": null,
+    "services": [
+        "High Performance Computing",
+        "Automotive",
+        "Enterprise Solutions",
+        "Careers",
+        "Automotive Services",
+        "High-Performance Computing"
+    ],
+    "technologies": [
+        "NVIDIA",
+        "AI",
+        "Accelerated computing"
+    ],
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_brightskiesinc_com_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_brightskiesinc_com__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_brightskiesinc_com__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_brightskiesinc_com__services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_brightskiesinc_com__partners.md"
+    ],
+    "scored_navigation": {
+        "about": {
+            "url": "https://www.brightskiesinc.com/company",
+            "text": "Company",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.brightskiesinc.com/careers",
+            "text": "Careers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.brightskiesinc.com/services",
+            "text": "Services",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "partners": {
+            "url": "https://www.brightskiesinc.com/newsroom/11",
+            "text": "READ MORE",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.brightskiesinc.com"
+}

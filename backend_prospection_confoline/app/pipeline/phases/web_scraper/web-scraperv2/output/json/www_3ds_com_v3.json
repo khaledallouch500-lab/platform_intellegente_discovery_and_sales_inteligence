@@ -1,0 +1,103 @@
+{
+    "company_name": "Dassault Systèmes",
+    "services": [
+        "Virtual Worlds for Real Life",
+        "Virtual Twins for Aircraft Composite Repair",
+        "Information Intelligence Revealing and Dashboarding",
+        "Social and Collaborative Working in unstructured and structured environments",
+        "3D Modeling Shaping ideas into reality",
+        "Simulation Where virtual worlds meet reality",
+        "Industry Solution Experiences",
+        "Eco-Friendly Product Development",
+        "Sustainable Innovation Intelligence",
+        "glTF",
+        "Commercialize Product Data",
+        "digitization of the composite repair process",
+        "composite materials' repair in aircraft",
+        "product lifecycle management",
+        "electronic lab notebook"
+    ],
+    "clients": [
+        "ASICS",
+        "Monceau Automobiles",
+        "Electrolux Group",
+        "Peugeot Sport",
+        "Joby Aviation",
+        "HD Hyundai Xitesolution",
+        "Boeing Australia"
+    ],
+    "technologies": [
+        "PLM and lab data",
+        "AI",
+        "Kukdo Chemical",
+        "Geberit",
+        "3DEXPERIENCE PLM Express for SMBs",
+        "Virtual twins",
+        "Forrester Consulting",
+        "CATIA",
+        "SIMULIA",
+        "DELMIA",
+        "ENOVIA",
+        "BIOVIA",
+        "SOLIDWORKS",
+        "3DEXPERIENCE platform"
+    ],
+    "founded_year": 2012,
+    "company_size": null,
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "linkedin_url": "https://www.linkedin.com/company/dassaultsystemes",
+    "logo_url": null,
+    "address": null,
+    "country": "China",
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_3ds_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_3ds_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_3ds_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_3ds_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_3ds_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_3ds_com_partners.md"
+    ],
+    "scored_navigation": {
+        "team": {
+            "url": "https://www.3ds.com/careers",
+            "text": "Career opportunities",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.3ds.com/industries",
+            "text": "Find the right solution for you",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.3ds.com/insights/customer-stories/university-southern-queensland-composite-material-repair",
+            "text": "Discover the story",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.3ds.com/insights/customer-stories/kukdo-chemicals-materials-science",
+            "text": "Discover how",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "partners": {
+            "url": "https://www.3ds.com/edu/skills/certification",
+            "text": "Get certified",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://www.3ds.com/support",
+            "text": "Get support",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.3ds.com",
+    "region": "Asia Pacific"
+}

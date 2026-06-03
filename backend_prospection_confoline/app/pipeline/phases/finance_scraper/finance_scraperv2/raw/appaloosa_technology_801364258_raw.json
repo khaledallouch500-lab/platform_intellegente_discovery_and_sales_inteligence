@@ -1,0 +1,736 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/appaloosa-technology-801364258",
+    "scraped_at": "2026-03-31T16:24:44.421411+00:00",
+    "match_score": 47,
+    "match_detail": "mots communs +7 | code postal exact (75002) +40",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "APPALOOSA TECHNOLOGY",
+    "main_bloc_pairs": {
+      "Adresse ": "34 AV DE L OPERA, 75002 PARIS 2",
+      "Activité ": "Programmation informatique",
+      "Effectif ": "0 salarié",
+      "Création ": "10/03/2014",
+      "Dirigeant ": "OCTO-TECHNOLOGY"
+    },
+    "siren_raw": "801 364 258",
+    "siret_raw": "801 364 258 00021",
+    "vat_raw": "FR69801364258",
+    "capital_raw": "250 000,00 €",
+    "legal_form_raw": "SASU, société par actions simplifiée unipersonnelle",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "34 AV DE L OPERA, 75002 PARIS 2",
+    "activite_raw": "Programmation informatique"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "OCTO-TECHNOLOGY",
+        "Président",
+        "SIREN :",
+        "418166096",
+        "Depuis le 10/03/2014",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"octo-technology-418166096\"> OCTO-TECHNOLOGY </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span>SIREN : <a href=\"octo-technology-418166096\">418166096</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 10/03/2014 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></"
+    },
+    {
+      "parts_raw": [
+        "SAADA & DU REAU ASSOCIES",
+        "Ancien commissaire aux comptes titulaire",
+        "SIREN :",
+        "525205779",
+        "Du 04/01/2017 au 10/09/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"saada-du-reau-associes-525205779\"> SAADA &amp; DU REAU ASSOCIES </a></div><span class=\"qualite\"> Ancien commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"saada-du-reau-associes-525205779\">525205779</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 04/01/2017 au 10/09/2021 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\""
+    },
+    {
+      "parts_raw": [
+        "Saada Gary",
+        "Ancien commissaire aux comptes suppléant",
+        "47 ans - 07/1978",
+        "Du 04/01/2017 au 10/09/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/gary_saada_1978-07\"> Saada Gary </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span> 47 ans - 07/1978 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 04/01/2017 au 10/09/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1p"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n89K",
+      "CA (%)\n-85,4",
+      "CA)\n-9,63K",
+      "CA)\n-128",
+      "CA)\n-9,5K",
+      "CA (j)\n0",
+      "CA (%)\n-414",
+      "CA (%)\n-277"
+    ],
+    "resultat_lines": [
+      "Résultat net\nEffectif",
+      "Résultat net (€)\n-298K",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n-367K",
+      "EBITDA (%)\n-413",
+      "EBITDA)\n0"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n-2,33M",
+      "fonds propres (%)\n12,8",
+      "Capitaux propres inférieurs à la moitié du capital social\nDate :"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n867K",
+      "endettement (Gearing)\n0"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "APPALOOSA TECHNOLOGY"
+      },
+      {
+        "year": "2022",
+        "context": "Une alerte enregistrée"
+      },
+      {
+        "year": "2022",
+        "context": "Création :"
+      },
+      {
+        "year": "2014",
+        "context": "Dirigeant :"
+      },
+      {
+        "year": "2022",
+        "context": "Voir 3 observations du greffe"
+      },
+      {
+        "year": "2022",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2016",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2022",
+        "context": "une autre entreprise"
+      },
+      {
+        "year": "2014",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2016",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2021",
+        "context": "2020"
+      },
+      {
+        "year": "2019",
+        "context": "2018"
+      },
+      {
+        "year": "2021",
+        "context": "2020"
+      },
+      {
+        "year": "2019",
+        "context": "2018"
+      },
+      {
+        "year": "2021",
+        "context": "2020"
+      },
+      {
+        "year": "2019",
+        "context": "2018"
+      },
+      {
+        "year": "2021",
+        "context": "2020"
+      },
+      {
+        "year": "2019",
+        "context": "2018"
+      },
+      {
+        "year": "2021",
+        "context": "2020"
+      },
+      {
+        "year": "2019",
+        "context": "2018"
+      },
+      {
+        "year": "2021",
+        "context": "2020"
+      },
+      {
+        "year": "2019",
+        "context": "2018"
+      },
+      {
+        "year": "2021",
+        "context": "2020"
+      },
+      {
+        "year": "2019",
+        "context": "2018"
+      },
+      {
+        "year": "2014",
+        "context": "Suivre"
+      },
+      {
+        "year": "2057",
+        "context": "Du 04/01/2017 au 10/09/2021"
+      },
+      {
+        "year": "2017",
+        "context": "Suivre"
+      },
+      {
+        "year": "2022",
+        "context": "Décision(s) de l'associé unique"
+      },
+      {
+        "year": "2021",
+        "context": "Ordonnance"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "34 AV DE L OPERA, 75002 PARIS 2"
+        ],
+        [
+          "Activité :",
+          "Programmation informatique"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2022)"
+        ],
+        [
+          "Création :",
+          "10/03/2014"
+        ],
+        [
+          "Dirigeant :",
+          "OCTO-TECHNOLOGY"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "801 364 258"
+        ],
+        [
+          "SIRET (siège) :",
+          "801 364 258 00021"
+        ],
+        [
+          "Forme juridique :",
+          "SASU, société par actions simplifiée unipersonnelle"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR69801364258"
+        ],
+        [
+          "Inscription au RCS :",
+          "RADIÉ(du greffe de PARIS, le 09/08/2022)"
+        ],
+        [
+          "",
+          "Voir 3 observations du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "RADIÉ(le 09/08/2022)"
+        ],
+        [
+          "Numéro RCS :",
+          "801 364 258 R.C.S. Paris"
+        ],
+        [
+          "Capital social :",
+          "250 000,00 €"
+        ]
+      ],
+      "row_count": 9
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Élaboration (conception), développement, commercialisation, installation et mise à jour de logiciels et systèmes informatiques, recherche, développement et commercialisation de nouveaux produits informatiques....Voir plus"
+        ],
+        [
+          "Code NAF ou APE :",
+          "62.01Z(Programmation informatique)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Programmation, conseil et autres activités informatiques"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que APPALOOSA TECHNOLOGY applique soit différente.:",
+          "Bureaux d'études techniques et sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31 Août"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2021",
+          "2020",
+          "2019",
+          "2018"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "89K",
+          "608K",
+          "876K",
+          "592K"
+        ],
+        [
+          "Marge brute (€)",
+          "174K",
+          "610K",
+          "876K",
+          "592K"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "-367K",
+          "-818K",
+          "-587K",
+          "-325K"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "-291K",
+          "-912K",
+          "-607K",
+          "-346K"
+        ],
+        [
+          "Résultat net (€)",
+          "-298K",
+          "-1M",
+          "-810K",
+          "-159K"
+        ],
+        [
+          "Croissance",
+          "2021",
+          "2020",
+          "2019",
+          "2018"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "-85,4",
+          "-30,6",
+          "48,1",
+          "-32,6"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "196",
+          "100",
+          "100",
+          "100"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "-413",
+          "-135",
+          "-67",
+          "-54,9"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "-327",
+          "-150",
+          "-69,3",
+          "-58,4"
+        ],
+        [
+          "Gestion BFR",
+          "2021",
+          "2020",
+          "2019",
+          "2018"
+        ],
+        [
+          "BFR (€)",
+          "-2,35M",
+          "-2,02M",
+          "-1,22M",
+          "466K"
+        ],
+        [
+          "BFR exploitation (€)",
+          "-31,2K",
+          "-401K",
+          "-97K",
+          "-159K"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-2,32M",
+          "-1,62M",
+          "-1,12M",
+          "625K"
+        ],
+        [
+          "BFR (j de CA)",
+          "-9,63K",
+          "-1,21K",
+          "-508",
+          "287"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "-128",
+          "-241",
+          "-40,4",
+          "-98,1"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-9,5K",
+          "-971",
+          "-468",
+          "385"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "38,3",
+          "170",
+          "52",
+          "75,3"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "44",
+          "711",
+          "232",
+          "426"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Autonomie financière",
+          "2021",
+          "2020",
+          "2019",
+          "2018"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "-369K",
+          "-830K",
+          "-790K",
+          "-138K"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "-414",
+          "-137",
+          "-90,1",
+          "-23,3"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "-2,34M",
+          "-1,96M",
+          "-1,13M",
+          "534K"
+        ],
+        [
+          "Couverture du BFR",
+          "1",
+          "1",
+          "0,9",
+          "1,1"
+        ],
+        [
+          "Trésorerie (€)",
+          "11,7K",
+          "56,6K",
+          "87,8K",
+          "68,3K"
+        ],
+        [
+          "Dettes financières (€)",
+          "",
+          "",
+          "",
+          "867K"
+        ],
+        [
+          "Capacité de remboursement",
+          "0",
+          "0,1",
+          "0,1",
+          "-5,8"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "0",
+          "0",
+          "0,1",
+          "-3,6"
+        ],
+        [
+          "Autonomie financière (%)",
+          "-3,19K",
+          "-198",
+          "-104",
+          "-20,2"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "0",
+          "0,1",
+          "0,1",
+          "-2,5"
+        ],
+        [
+          "Solvabilité",
+          "2021",
+          "2020",
+          "2019",
+          "2018"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "",
+          "2,98M",
+          "3,21M",
+          "1,32M"
+        ],
+        [
+          "Liquidité générale",
+          "",
+          "0,3",
+          "0,3",
+          "0,7"
+        ],
+        [
+          "Couverture des dettes",
+          "-0,3",
+          "-0,2",
+          "-1,1",
+          "0,1"
+        ],
+        [
+          "Fonds propres (€)",
+          "-2,33M",
+          "-2,04M",
+          "-1,03M",
+          "-222K"
+        ],
+        [
+          "Rentabilité",
+          "2021",
+          "2020",
+          "2019",
+          "2018"
+        ],
+        [
+          "Marge nette (%)",
+          "-335",
+          "-165",
+          "-92,5",
+          "-26,8"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "12,8",
+          "49,3",
+          "78,5",
+          "71,5"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "-407",
+          "-97,7",
+          "-81,8",
+          "-14,5"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "-247K",
+          "257K",
+          "528K",
+          "351K"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "-277",
+          "42,2",
+          "60,2",
+          "59,3"
+        ],
+        [
+          "Structure d'activité",
+          "2021",
+          "2020",
+          "2019",
+          "2018"
+        ],
+        [
+          "Effectif",
+          "",
+          "12",
+          "14",
+          "14"
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "112K",
+          "1,06M",
+          "1,09M",
+          "669K"
+        ],
+        [
+          "Salaires / CA (%)",
+          "126",
+          "174",
+          "125",
+          "113"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "-539",
+          "16,8K",
+          "22,5K",
+          "6,51K"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "60,9K",
+          "143K",
+          "145K",
+          "94,8K"
+        ]
+      ],
+      "row_count": 49
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "34 AV DE L OPERA75002 PARIS 2"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Formalités juridiques",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Commissaire aux comptes",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2021\n2020\n2019\n2018\nChiffre d'affaires (€)\n89K\n608K\n876K\n592K\nMarge brute (€)\n174K\n610K\n876K\n592K\nEBITDA - EBE (€)\n-367K\n-818K\n-587K\n-325K\nRésultat d'exploitation (€)\n-291K\n-912K\n-607K\n-346K\nRésultat net (€)\n-298K\n-1M\n-810K\n-159K\nCroissance\n2021\n2020\n2019\n2018\nTaux de croissance du CA (%)\n-85,4\n-30,6\n48,1\n-32,6\nTaux de marge brute (%)\n196\n100\n100\n100\nTaux de marge d'EBITDA (%)\n-413\n-135\n-67\n-54,9\nTaux de marge opérationnelle (%)\n-327\n-150\n-69,3\n-58,4\nGestion BFR\n2021\n2020\n2019\n2018\nBFR (€)\n-2,35M\n-2,02M\n-1,22M\n466K\nBFR exploitation (€)\n-31,2K\n-401K\n-97K\n-159K\nBFR hors exploitation (€)\n-2,32M\n-1,62M\n-1,12M\n625K\nBFR (j de CA)\n-9,63K\n-1,21K\n-508\n287\nBFR exploitation (j de CA)\n-128\n-241\n-40,4\n-98,1\nBFR hors exploitation (j de CA)\n-9,5K\n-971\n-468\n385\nDélai de paiement clients (j)\n38,3\n170\n52\n75,3\nDélai de paiement fournisseurs (j)\n44\n711\n232\n426\nRatio des stocks / CA (j)\n0\n0\n0\n0\nAutonomie financière\n2021\n2020\n2019\n2018\nCapacité d'autofinancement (€)\n-369K\n-830K\n-790K\n-138K\nCapacité d'autofinancement / CA (%)\n-414\n-137\n-90,1\n-23,3\nFonds de roulement net global (€)\n-2,34M\n-1,96M\n-1,13M\n534K\nCouverture du BFR\n1\n1\n0,9\n1,1\nTrésorerie (€)\n11,7K\n56,6K\n87,8K\n68,3K\nDettes financières (€)\n867K\nCapacité de remboursement\n0\n0,1\n0,1\n-5,8\nRatio d'endettement (Gearing)\n0\n0\n0,1\n-3,6\nAutonomie financière (%)\n-3,19K\n-198\n-104\n-20,2\nTaux de levier (DFN/EBITDA)\n0\n0,1\n0,1\n-2,5\nSolvabilité\n2021\n2020\n2019\n2018\nÉtat des dettes à 1 an au plus (€)\n2,98M\n3,21M\n1,32M\nLiquidité générale\n0,3\n0,3\n0,7\nCouverture des dettes\n-0,3\n-0,2\n-1,1\n0,1\nFonds propres (€)\n-2,33M\n-2,04M\n-1,03M\n-222K\nRentabilité\n2021\n2020\n2019\n2018\nMarge nette (%)\n-335\n-165\n-92,5\n-26,8\nRentabilité sur fonds propres (%)\n12,8\n49,3\n78,5\n71,5\nRentabilité économique (%)\n-407\n-97,7\n-81,8\n-14,5\nValeur ajoutée (€)\n-247K\n257K\n528K\n351K\nValeur ajoutée / CA (%)\n-277\n42,2\n60,2\n59,3\nStructure d'activité\n2021\n2020\n2019\n2018\nEffectif\n12\n14\n14\nSalaires et charges sociales (€)\n112K\n1,06M\n1,09M\n669K\nSalaires / CA (%)\n126\n174\n125\n113\nImpôts et taxes (€)\n-539\n16,8K\n22,5K\n6,51K\nChiffre d'affaires à l'export (€)\n60,9K\n143K\n145K\n94,8K"
+    ],
+    "id_finances": "Finances de APPALOOSA TECHNOLOGY\nChiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2021\n2020\n2019\n2018\nChiffre d'affaires (€)\n89K\n608K\n876K\n592K\nMarge brute (€)\n174K\n610K\n876K\n592K\nEBITDA - EBE (€)\n-367K\n-818K\n-587K\n-325K\nRésultat d'exploitation (€)\n-291K\n-912K\n-607K\n-346K\nRésultat net (€)\n-298K\n-1M\n-810K\n-159K\nCroissance\n2021\n2020\n2019\n2018\nTaux de croissance du CA (%)\n-85,4\n-30,6\n48,1\n-32,6\nTaux de marge brute (%)\n196\n100\n100\n100\nTaux de marge d'EBITDA (%)\n-413\n-135\n-67\n-54,9\nTaux de marge opérationnelle (%)\n-327\n-150\n-69,3\n-58,4\nGestion BFR\n2021\n2020\n2019\n2018\nBFR (€)\n-2,35M\n-2,02M\n-1,22M\n466K\nBFR exploitation (€)\n-31,2K\n-401K\n-97K\n-159K\nBFR hors exploitation (€)\n-2,32M\n-1,62M\n-1,12M\n625K\nBFR (j de CA)\n-9,63K\n-1,21K\n-508\n287\nBFR exploitation (j de CA)\n-128\n-241\n-40,4\n-98,1\nBFR hors exploitation (j de CA)\n-9,5K\n-971\n-468\n385\nDélai de paiement clients (j)\n38,3\n170\n52\n75,3\nDélai de paiement fournisseurs (j)\n44\n711\n232\n426\nRatio des stocks / CA (j)\n0\n0\n0\n0\nAutonomie financière\n2021\n2020\n2019\n2018\nCapacité d'autofinancement (€)\n-369K\n-830K\n-790K\n-138K\nCapacité d'autofinancement / CA (%)\n-414\n-137\n-90,1\n-23,3\nFonds de roulement net global (€)\n-2,34M\n-1,96M\n-1,13M\n534K\nCouverture du BFR\n1\n1\n0,9\n1,1\nTrésorerie (€)\n11,7K\n56,6K\n87,8K\n68,3K\nDettes financières (€)\n867K\nCapacité de remboursement\n0\n0,1\n0,1\n-5,8\nRatio d'endettement (Gearing)\n0\n0\n0,1\n-3,6\nAutonomie financière (%)\n-3,19K\n-198\n-104\n-20,2\nTaux de levier (DFN/EBITDA)\n0\n0,1\n0,1\n-2,5\nSolvabilité\n2021\n2020\n2019\n2018\nÉtat des dettes à 1 an au plus (€)\n2,98M\n3,21M\n1,32M\nLiquidité générale\n0,3\n0,3\n0,7\nCouverture des dettes\n-0,3\n-0,2\n-1,1\n0,1\nFonds propres (€)\n-2,33M\n-2,04M\n-1,03M\n-222K\nRentabilité\n2021\n2020\n2019\n2018\nMarge nette (%)\n-335\n-165\n-92,5\n-26,8\nRentabilité sur fonds propres (%)\n12,8\n49,3\n78,5\n71,5\nRentabilité économique (%)\n-407\n-97,7\n-81,8\n-14,5\nValeur ajoutée (€)\n-247K\n257K\n528K\n351K\nValeur ajoutée / CA (%)\n-277\n42,2\n60,2\n59,3\nStructure d'activité\n2021\n2020\n2019\n2018\nEffectif\n12\n14\n14\nSalaires et charges sociales (€)\n112K\n1,06M\n1,09M\n669K\nSalaires / CA (%)\n126\n174\n125\n113\nImpôts et taxes (€)\n-539\n16,8K\n22,5K\n6,51K\nChiffre d'affaires à l'export (€)\n60,9K\n143K\n145K\n94,8K"
+  },
+  "full_text_length": 16350,
+  "full_text_preview": "Société APPALOOSA TECHNOLOGY : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos différentes solutions selon vos besoins\nDécouvrez les autres services Pappers\nFormalités d’entreprise\nAnnonces légales, création d'entreprise, registres dématérialisés\nPappers Services\nL'actualité institutionnelle\nTextes de lois, amendements, questions et députés\nPappers Politique\nVotre\nveille juridique\nConsultez la jurisprudence et activez une veille personnalisée\nPappers Justice\nToute la donnée immobilière\nProspectez et détecter des opportunités immobilières\nPappers Immobilier\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nAPPALOOSA TECHNOLOGY\n801 364 258\n·\nRadiée depuis le 09/08/2022\nUne alerte enregistrée\nAdresse :\n34 AV DE L OPERA, 75002 PARIS 2\nAct"
+}

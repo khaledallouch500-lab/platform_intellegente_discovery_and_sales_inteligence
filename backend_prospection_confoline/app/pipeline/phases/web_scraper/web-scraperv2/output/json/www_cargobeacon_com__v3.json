@@ -1,0 +1,88 @@
+{
+    "company_name": "CARGOBEACON",
+    "services": [
+        "Future-Proof Infrastructure",
+        "Cross-Sector Collaboration",
+        "Scalable IT Services & Data Analytics",
+        "Hardware-Software Integration",
+        "Project Management & End-to-End Responsibility",
+        "Security & Robustness",
+        "People-First Approach",
+        "Custom Hardware",
+        "Product Development",
+        "Consulting",
+        "MQTT Console",
+        "Battery Calculator",
+        "Mesh Calculator",
+        "Digital Infrastructure for Data Collection & Integration",
+        "Real-Time Location Systems (RTLS)"
+    ],
+    "clients": [
+        "Intrex",
+        "ACC",
+        "Senseair"
+    ],
+    "technologies": [
+        "Wirepas Mesh Technology",
+        "Power BI",
+        "Wirepas Mesh",
+        "EverTag sensors",
+        "Microsoft Power BI",
+        "CB Track",
+        "CB Admin",
+        "APIs",
+        "CB Hub",
+        "ERP systems",
+        "Cloud platforms",
+        "Custom apps"
+    ],
+    "founded_year": null,
+    "company_size": null,
+    "email": "support@cargobeacon.com",
+    "linkedin_url": "https://www.linkedin.com/company/17889361",
+    "_source_page": "welcome",
+    "phone": "+46271808284",
+    "logo_url": null,
+    "address": null,
+    "country": null,
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cargobeacon_com_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cargobeacon_com__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cargobeacon_com__services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_cargobeacon_com__clients.md"
+    ],
+    "scored_navigation": {
+        "about": {
+            "url": "https://www.cargobeacon.com/en/about",
+            "text": "About",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.cargobeacon.com/en/services",
+            "text": "Services",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.cargobeacon.com/_next/image?url=%2Fimages%2Fhero%2FEverTag_Cold_Web.png&w=3840&q=75",
+            "text": "![Cold Chain Management",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://www.cargobeacon.com/_next/image?url=%2Fimages%2Fteam%2FFuture-proof-infrastructure.png&w=3840&q=75",
+            "text": "![Future-Proof Infrastructure",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.cargobeacon.com/en/use-cases",
+            "text": "Use Cases",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.cargobeacon.com"
+}

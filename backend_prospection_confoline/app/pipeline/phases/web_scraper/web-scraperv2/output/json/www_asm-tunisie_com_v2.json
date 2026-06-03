@@ -1,0 +1,59 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_asm-tunisie_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_asm-tunisie_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_asm-tunisie_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_asm-tunisie_com_partners.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_asm-tunisie_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_asm-tunisie_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_asm-tunisie_com_technology.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://asm-tunisie.com/contacts",
+        "services": "https://asm-tunisie.com/societe-de-service-negoce",
+        "partners": "https://asm-tunisie.com/certification-iso-90012015",
+        "about": "https://asm-tunisie.com/a-propos",
+        "team": "https://asm-tunisie.com/promed",
+        "technology": "https://asm-tunisie.com/our-values"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://asm-tunisie.com/contacts",
+            "text": "CONTACT",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://asm-tunisie.com/societe-de-service-negoce",
+            "text": "Société de service et négoce",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "partners": {
+            "url": "https://asm-tunisie.com/certification-iso-90012015",
+            "text": "Voir plus",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://asm-tunisie.com/a-propos",
+            "text": "A propos",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://asm-tunisie.com/promed",
+            "text": "Cabinet médical",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://asm-tunisie.com/our-values",
+            "text": "Développement Web",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_asm-tunisie_com.html"
+}

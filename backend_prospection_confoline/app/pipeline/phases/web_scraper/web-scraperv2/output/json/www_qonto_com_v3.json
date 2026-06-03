@@ -1,0 +1,80 @@
+{
+    "company_name": "Qonto",
+    "services": [
+        "facturation électronique",
+        "publicités personnalisées",
+        "pré-comptabilité en ligne",
+        "cartes de débit et crédit"
+    ],
+    "clients": [
+        "Activateur France Num",
+        "WEB Black La French Tech",
+        "WEB Black France Digitale",
+        "WEB noir PNY",
+        "WEB Noir Scalapay",
+        "WEB Noir Backmarket",
+        "WEB Black Kalios",
+        "WEB Black Capsens",
+        "WEB Poiscaille",
+        "WEB noir trop beau pour partir",
+        "caroussel luko",
+        "WEB à pois noirs",
+        "WEB Ruche Noire"
+    ],
+    "technologies": [
+        "cookies",
+        "Mastercard"
+    ],
+    "founded_year": null,
+    "company_size": 400,
+    "linkedin_url": "https://www.linkedin.com/company/qonto",
+    "address": "18 rue de Navarin, 75009 Paris.",
+    "country": "France",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "logo_url": null,
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_qonto_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_qonto_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_qonto_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_qonto_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_qonto_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_qonto_com_clients.md"
+    ],
+    "scored_navigation": {
+        "contact": {
+            "url": "https://qonto.com/fr/contact-form",
+            "text": "Contact",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://qonto.com/fr/start-a-business",
+            "text": "Toutes les créations d'entreprise",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://qonto.com/fr/finance-management",
+            "text": "Découvrir tous les outils",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://qonto.com/fr/financing",
+            "text": "Offres de financement",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://qonto.com/fr/customers",
+            "text": "Nos cas clients",
+            "score": 1.08,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.qonto.com",
+    "region": "Europe"
+}

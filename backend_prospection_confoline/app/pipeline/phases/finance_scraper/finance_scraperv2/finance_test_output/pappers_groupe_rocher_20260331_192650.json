@@ -1,0 +1,159 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\groupe_rocher_operations_808528731_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T17:26:50.218203+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/groupe-rocher-operations-808528731",
+      "scraped_at": "2026-03-31T17:26:49.517102+00:00",
+      "match_score": 65,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "GROUPE ROCHER OPERATIONS(LECC LABORATOIRE EUROPEEN DE CREATION COSMETIQUE)",
+      "siren": "808528731",
+      "siret": "80852873100025",
+      "vat_number": "FR34808528731",
+      "naf_code": "3006X",
+      "legal_form": "SASU, société par actions simplifiée unipersonnelle",
+      "capital_raw": "127 651 800,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "LA CROIX DES ARCHERS, 56200 LA GACILLY",
+      "code_postal": "56200",
+      "ville": "LA GACILLY",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Fabrication de parfums et de produits pour la toilette",
+      "naf_code": "3006X",
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "Entre 1 000 et 1 999 salariés",
+      "min": 999,
+      "max": 999,
+      "label": "ETI"
+    },
+    "dirigeants": [
+      {
+        "nom": "Taglioni Vincent",
+        "titre": "Président",
+        "age": 51,
+        "naissance": "08/2023",
+        "is_pdg": false,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "html_table",
+      "annees_disponibles": [
+        "2024",
+        "2023",
+        "2022",
+        "2020"
+      ],
+      "historique": {
+        "2024": {
+          "ca": {
+            "value": 362000000,
+            "unit": "EUR",
+            "raw": "362M"
+          },
+          "ebitda": {
+            "value": 24000000,
+            "unit": "EUR",
+            "raw": "24M"
+          },
+          "dettes_financieres": {
+            "value": 28000,
+            "unit": "EUR",
+            "raw": "28K"
+          },
+          "capitaux_propres": {
+            "value": 179000000,
+            "unit": "EUR",
+            "raw": "179M"
+          }
+        },
+        "2023": {
+          "ca": {
+            "value": 383000000,
+            "unit": "EUR",
+            "raw": "383M"
+          },
+          "ebitda": {
+            "value": 24900000,
+            "unit": "EUR",
+            "raw": "24,9M"
+          },
+          "dettes_financieres": {
+            "value": 9000,
+            "unit": "EUR",
+            "raw": "9K"
+          },
+          "capitaux_propres": {
+            "value": 174000000,
+            "unit": "EUR",
+            "raw": "174M"
+          }
+        },
+        "2022": {
+          "ca": {
+            "value": 379000000,
+            "unit": "EUR",
+            "raw": "379M"
+          },
+          "ebitda": {
+            "value": 20000000,
+            "unit": "EUR",
+            "raw": "20M"
+          },
+          "dettes_financieres": {
+            "value": 202000,
+            "unit": "EUR",
+            "raw": "202K"
+          },
+          "capitaux_propres": {
+            "value": 158000000,
+            "unit": "EUR",
+            "raw": "158M"
+          }
+        },
+        "2020": {
+          "ca": {
+            "value": 382000000,
+            "unit": "EUR",
+            "raw": "382M"
+          },
+          "ebitda": {
+            "value": 22000000,
+            "unit": "EUR",
+            "raw": "22M"
+          },
+          "dettes_financieres": {
+            "value": 131000,
+            "unit": "EUR",
+            "raw": "131K"
+          },
+          "capitaux_propres": {
+            "value": 179000000,
+            "unit": "EUR",
+            "raw": "179M"
+          },
+          "effectif": {
+            "value": 1400,
+            "unit": "EUR",
+            "raw": "1,4K"
+          }
+        }
+      },
+      "derniere_annee": "2024",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 34.3
+}

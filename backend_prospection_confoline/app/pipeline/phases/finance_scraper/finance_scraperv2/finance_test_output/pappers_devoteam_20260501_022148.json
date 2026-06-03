@@ -1,0 +1,436 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\devoteam_402968655_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-05-01T01:21:48.690025+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/devoteam-402968655",
+      "scraped_at": "2026-05-01T01:21:47.349080+00:00",
+      "match_score": 60,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "DEVOTEAM",
+      "siren": "402968655",
+      "siret": "40296865500165",
+      "vat_number": "FR21402968655",
+      "naf_code": "5002Z",
+      "legal_form": "SAS, société par actions simplifiée",
+      "capital_raw": "1 263 014,93 €"
+    },
+    "localisation": {
+      "adresse_raw": "73 RUE ANATOLE FRANCE, 92300 LEVALLOIS-PERRET",
+      "code_postal": "92300",
+      "ville": "LEVALLOIS-PERRET",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Traitement de données, hébergement et activités connexes",
+      "naf_code": "5002Z",
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "Entre 2 000 et 4 999 salariés",
+      "min": 999,
+      "max": 999,
+      "label": "ETI"
+    },
+    "dirigeants": [
+      {
+        "nom": "DEVOTEAM GROUP",
+        "titre": "Président",
+        "age": null,
+        "naissance": "8817",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "DEVOTEAM CONSULTING",
+        "titre": "Président",
+        "age": null,
+        "naissance": "4120",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "DEVOTEAM OUTSOURCING",
+        "titre": "Président",
+        "age": null,
+        "naissance": "4434",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "DEVOTEAM G MAPS",
+        "titre": "Président",
+        "age": null,
+        "naissance": "4932",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "S TEAM MANAGEMENT",
+        "titre": "Président",
+        "age": null,
+        "naissance": "5392",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "ALFUN",
+        "titre": "Président",
+        "age": null,
+        "naissance": "7898",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "SITICOM",
+        "titre": "Président",
+        "age": null,
+        "naissance": "8038",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "SLAG MANAGEMENT",
+        "titre": "Président",
+        "age": null,
+        "naissance": "8083",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "MEL",
+        "titre": "Président",
+        "age": null,
+        "naissance": "8088",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "DEVOTEAM CREATIVE TECHNOLOGY FRANCE",
+        "titre": "Président",
+        "age": null,
+        "naissance": "8124",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "DEVOTEAM INNOVATIVE TECH ENTERPRISE APPLICATION",
+        "titre": "Président",
+        "age": null,
+        "naissance": "8133",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "DEVOTEAM CUSTOMER EFFECTIVENESS",
+        "titre": "Président",
+        "age": null,
+        "naissance": "8228",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "MAXANCE",
+        "titre": "Président",
+        "age": null,
+        "naissance": "8342",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "DEVOTEAM NEXDIGITAL",
+        "titre": "Président",
+        "age": null,
+        "naissance": "8342",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "DEEPEDGE CONSULTING",
+        "titre": "Président",
+        "age": null,
+        "naissance": "8922",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "AXANCE TECHNOLOGY",
+        "titre": "Président",
+        "age": null,
+        "naissance": "8141",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "FI-MAKERS",
+        "titre": "Président",
+        "age": null,
+        "naissance": "8228",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "DEVOTEAM MODERN APPLICATIONS",
+        "titre": "Président",
+        "age": null,
+        "naissance": "8441",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "DEVOTEAM AI BUSINESS APPS",
+        "titre": "Président",
+        "age": null,
+        "naissance": "9419",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "DEVOTEAM SYSTEM OF WORK",
+        "titre": "Président",
+        "age": null,
+        "naissance": "9426",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "DEVOTEAM MODERN DATA STACK",
+        "titre": "Président",
+        "age": null,
+        "naissance": "9430",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "BE'TEAM",
+        "titre": "Président",
+        "age": null,
+        "naissance": "8048",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "TECHNOLOGIES & OPERATIONS",
+        "titre": "Président",
+        "age": null,
+        "naissance": "8190",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "DEVOTEAM REVOLVE",
+        "titre": "Président",
+        "age": null,
+        "naissance": "4883",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "DEVOTEAM HYPERBOTS",
+        "titre": "Président",
+        "age": null,
+        "naissance": "9926",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "STARTX",
+        "titre": "Président",
+        "age": null,
+        "naissance": "4499",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "INFINITY",
+        "titre": "Président",
+        "age": null,
+        "naissance": "8837",
+        "is_pdg": false,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "html_table",
+      "annees_disponibles": [
+        "2024",
+        "2023",
+        "2022",
+        "2021",
+        "2020",
+        "2019",
+        "2018"
+      ],
+      "historique": {
+        "2024": {
+          "ca": {
+            "value": 486000000,
+            "unit": "EUR",
+            "raw": "486M"
+          },
+          "ebitda": {
+            "value": 7980000,
+            "unit": "EUR",
+            "raw": "7,98M"
+          },
+          "dettes_financieres": {
+            "value": 195000000,
+            "unit": "EUR",
+            "raw": "195M"
+          },
+          "capitaux_propres": {
+            "value": 385000000,
+            "unit": "EUR",
+            "raw": "385M"
+          }
+        },
+        "2023": {
+          "ca": {
+            "value": 470000000,
+            "unit": "EUR",
+            "raw": "470M"
+          },
+          "ebitda": {
+            "value": 10700000,
+            "unit": "EUR",
+            "raw": "10,7M"
+          },
+          "dettes_financieres": {
+            "value": 122000000,
+            "unit": "EUR",
+            "raw": "122M"
+          },
+          "capitaux_propres": {
+            "value": 277000000,
+            "unit": "EUR",
+            "raw": "277M"
+          }
+        },
+        "2022": {
+          "ca": {
+            "value": 429000000,
+            "unit": "EUR",
+            "raw": "429M"
+          },
+          "ebitda": {
+            "value": 8370000.0,
+            "unit": "EUR",
+            "raw": "8,37M"
+          },
+          "dettes_financieres": {
+            "value": 128000000,
+            "unit": "EUR",
+            "raw": "128M"
+          },
+          "capitaux_propres": {
+            "value": 241000000,
+            "unit": "EUR",
+            "raw": "241M"
+          }
+        },
+        "2021": {
+          "ca": {
+            "value": 341000000,
+            "unit": "EUR",
+            "raw": "341M"
+          },
+          "ebitda": {
+            "value": 6570000,
+            "unit": "EUR",
+            "raw": "6,57M"
+          },
+          "dettes_financieres": {
+            "value": 104000000,
+            "unit": "EUR",
+            "raw": "104M"
+          },
+          "capitaux_propres": {
+            "value": 242000000,
+            "unit": "EUR",
+            "raw": "242M"
+          },
+          "effectif": {
+            "value": 1830,
+            "unit": "EUR",
+            "raw": "1,83K"
+          }
+        },
+        "2020": {
+          "ca": {
+            "value": 760000000,
+            "unit": "EUR",
+            "raw": "760M"
+          },
+          "ebitda": {
+            "value": 95700000,
+            "unit": "EUR",
+            "raw": "95,7M"
+          },
+          "dettes_financieres": {
+            "value": -0.7,
+            "unit": "EUR",
+            "raw": "-0,7"
+          },
+          "capitaux_propres": {
+            "value": 215000000,
+            "unit": "EUR",
+            "raw": "215M"
+          }
+        },
+        "2019": {
+          "ca": {
+            "value": 762000000,
+            "unit": "EUR",
+            "raw": "762M"
+          },
+          "ebitda": {
+            "value": 94300000,
+            "unit": "EUR",
+            "raw": "94,3M"
+          },
+          "dettes_financieres": {
+            "value": 33700000,
+            "unit": "EUR",
+            "raw": "33,7M"
+          },
+          "capitaux_propres": {
+            "value": 196000000,
+            "unit": "EUR",
+            "raw": "196M"
+          }
+        },
+        "2018": {
+          "ca": {
+            "value": 652000000,
+            "unit": "EUR",
+            "raw": "652M"
+          },
+          "ebitda": {
+            "value": 68500000,
+            "unit": "EUR",
+            "raw": "68,5M"
+          },
+          "dettes_financieres": {
+            "value": 33400000,
+            "unit": "EUR",
+            "raw": "33,4M"
+          },
+          "capitaux_propres": {
+            "value": 176000000,
+            "unit": "EUR",
+            "raw": "176M"
+          }
+        }
+      },
+      "derniere_annee": "2024",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 23.4
+}

@@ -1,0 +1,50 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_churnzero_com_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_churnzero_com__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_churnzero_com__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_churnzero_com__clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_churnzero_com__services.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "about": "https://churnzero.com/about",
+        "team": "https://churnzero.com/careers",
+        "clients": "https://churnzero.com/customer-success-software",
+        "services": "https://churnzero.com",
+        "contact": "https://churnzero.com/live-demo-of-churnzero"
+    },
+    "scored_navigation": {
+        "about": {
+            "url": "https://churnzero.com/about",
+            "text": "About the Company",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://churnzero.com/careers",
+            "text": "Careers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://churnzero.com/customer-success-software",
+            "text": "Software",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://churnzero.com",
+            "text": "Solutions",
+            "score": 1.05,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://churnzero.com/live-demo-of-churnzero",
+            "text": "BOOK A DEMO",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_churnzero_com_.html"
+}

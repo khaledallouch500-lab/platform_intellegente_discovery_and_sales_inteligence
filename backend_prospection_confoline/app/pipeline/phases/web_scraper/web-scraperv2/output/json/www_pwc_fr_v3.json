@@ -1,0 +1,148 @@
+{
+    "company_name": "PwC",
+    "services": [
+        "Conseil",
+        "Audit",
+        "Expertise juridique et fiscale",
+        "Intelligence artificielle",
+        "Managed services",
+        "Conseil juridique et fiscal",
+        "Conseil en management",
+        "Conseil en stratégie",
+        "Conseil en transactions",
+        "Expertise comptable",
+        "Gestion déléguée",
+        "Investissements internationaux",
+        "Services managés",
+        "Alliances stratégiques",
+        "Conseil aux organisations"
+    ],
+    "clients": [
+        "Pour un",
+        "Urbasolar",
+        "Responsable",
+        "Découvrez nos",
+        "Eastern EuropeChannel",
+        "Immobilier",
+        "Industries de santé",
+        "Menu Votre secteur Immobilier",
+        "Menu Votre secteur Ingénierie",
+        "Menu Votre",
+        "Technologie Menu Votre",
+        "Télécommunications Menu Votre",
+        "Audit Conseil",
+        "Menu Technologie Tech",
+        "Menu Technologie Blockchain",
+        "Menu Actualités Espace presse",
+        "Stratégie Raison d’être",
+        "Agir",
+        "Stratégie Menu Qui",
+        "Gouvernance Comité exécutif"
+    ],
+    "technologies": [
+        "PwC Store",
+        "VivaTech",
+        "Blockchain",
+        "Intelligence artificielle",
+        "Transformation Cloud",
+        "Développement durable et technologie",
+        "Tech Lab"
+    ],
+    "founded_year": null,
+    "company_size": null,
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "linkedin_url": null,
+    "logo_url": null,
+    "address": null,
+    "country": "ManIsraelItalyJamaicaJapanJordanKazakhstanKenyaKosovoKuwaitLaosLatviaLebanonLiberiaLibyaLiechtensteinLithuaniaLuxembourgMacedoniaMalaysiaMaltaMauritiusMexicoMiddle East",
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_pwc_fr.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_pwc_fr_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_pwc_fr_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_pwc_fr_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_pwc_fr_team.md"
+    ],
+    "team_members": [
+        {
+            "name": "Histoires",
+            "title": "CEO"
+        },
+        {
+            "name": "Menu Actualités Actualités Etudes",
+            "title": "CEO"
+        },
+        {
+            "name": "Actualités Voix",
+            "title": "CEO"
+        },
+        {
+            "name": "Menu Actualités",
+            "title": "CEO"
+        },
+        {
+            "name": "Menu Qui",
+            "title": "CEO"
+        },
+        {
+            "name": "Menu Qui sommes-nous",
+            "title": "CEO"
+        },
+        {
+            "name": "Menu Carrières Carrières",
+            "title": "CEO"
+        },
+        {
+            "name": "Menu Carrières",
+            "title": "CEO"
+        },
+        {
+            "name": "Jeune diplômé Expérimenté A la une",
+            "title": "CEO"
+        },
+        {
+            "name": "Jean-Paul Bouteloup Directeur Marketing",
+            "title": "Directeur"
+        },
+        {
+            "name": "Vos enjeux Votre",
+            "title": "Directeur"
+        }
+    ],
+    "region": "MENA",
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.pwc.fr/fr/contactez-nous.html",
+            "text": "Contactez-nous",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.pwc.fr/fr/expertises.html",
+            "text": "Expertises",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.pwc.fr/fr/cas-clients.html",
+            "text": "Cas clients",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.pwc.fr/fr/publications/histoires-d-ia.html",
+            "text": "Histoires d'IA",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.pwc.fr/fr/publications/series/priorites-des-directions-financieres.html",
+            "text": "Les nouvelles priorités des directions financières en 2026",
+            "score": 1.0,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.pwc.fr"
+}

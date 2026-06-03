@@ -1,0 +1,59 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_salesforce_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_salesforce_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_salesforce_com_technology.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_salesforce_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_salesforce_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_salesforce_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_salesforce_com_clients.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "services": "https://www.salesforce.com/fr/products",
+        "technology": "https://www.salesforce.com/fr/agentforce",
+        "about": "https://www.salesforce.com/fr/events/paris",
+        "team": "https://www.salesforce.com/fr/service/it-service-management",
+        "contact": "https://www.salesforce.com/fr/small-business/pricing",
+        "clients": "https://www.salesforce.com/fr/small-business/resources/ai-guide-for-smbs"
+    },
+    "scored_navigation": {
+        "services": {
+            "url": "https://www.salesforce.com/fr/products",
+            "text": "Découvrir tous les produits",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://www.salesforce.com/fr/agentforce",
+            "text": "Observez Agentforce en action",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.salesforce.com/fr/events/paris",
+            "text": "Jeudi 21 mai 2026 | Paris Plongez au cœur de l'Entreprise Agentique",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.salesforce.com/fr/service/it-service-management",
+            "text": "Transformez les tickets IT en résolutions conversationnelles 24/7 avec Agentforce IT Service",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://www.salesforce.com/fr/small-business/pricing",
+            "text": "Voir les tarifs",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.salesforce.com/fr/small-business/resources/ai-guide-for-smbs",
+            "text": "Découvrez comment les PME les plus performantes utilisent l'IA",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_salesforce_com.html"
+}

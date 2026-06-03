@@ -1,0 +1,53 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_atos_net.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_atos_net_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_atos_net_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_atos_net_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_atos_net_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_atos_net_team.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://atos.net/fr/contactez-nous",
+        "clients": "https://atos.net/fr/references-clients",
+        "services": "https://atos.net/fr/services/ia-atos-sovereign-agentic-studios",
+        "about": "https://atos.net/fr/numerique-responsable",
+        "team": "https://atos.net/fr?page_id=31934"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://atos.net/fr/contactez-nous",
+            "text": "Contactez-nous",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://atos.net/fr/references-clients",
+            "text": "Références Clients",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://atos.net/fr/services/ia-atos-sovereign-agentic-studios",
+            "text": "IA – Atos Sovereign Agentic Studios",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://atos.net/fr/numerique-responsable",
+            "text": "Numérique responsable",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://atos.net/fr?page_id=31934",
+            "text": "Future Makers Research Community",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "input_url": "https://www.atos.net",
+    "website_url": "https://www.atos.net",
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_atos_net.html"
+}

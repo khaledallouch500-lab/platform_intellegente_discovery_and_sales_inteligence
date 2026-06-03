@@ -1,0 +1,817 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/ippon-technologies-441716412",
+    "scraped_at": "2026-03-31T16:25:08.434079+00:00",
+    "match_score": 80,
+    "match_detail": "nom exact +40 | ville commune +20",
+    "match_level": "✅ Excellent"
+  },
+  "identite": {
+    "company_name_raw": "IPPON TECHNOLOGIES",
+    "main_bloc_pairs": {
+      "Adresse ": "43-47, 43 AVENUE DE LA GRANDE ARMEE, 75016 PARIS",
+      "Activité ": "Conseil en systèmes et logiciels informatiques",
+      "Effectif ": "Entre 250 et 499 salariés",
+      "Création ": "19/04/2002",
+      "Dirigeants ": "Meunier Christophe"
+    },
+    "siren_raw": "441 716 412",
+    "siret_raw": "441 716 412 00099",
+    "vat_raw": "FR44441716412",
+    "capital_raw": "61 272,40 €",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Entre 250 et 499 salariés",
+    "adresse_raw": "43-47, 43 AVENUE DE LA GRANDE ARMEE, 75016 PARIS",
+    "activite_raw": "Conseil en systèmes et logiciels informatiques"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Meunier Christophe",
+        "Directeur général",
+        "57 ans - 04/1968",
+        "Depuis le 23/09/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/christophe_meunier_1968-04\"> Meunier Christophe </a></div><span class=\"qualite\"> Directeur général </span><div class=\"age-siren\"><span> 57 ans - 04/1968 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 23/09/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre<"
+    },
+    {
+      "parts_raw": [
+        "YCC AUDIT ET CONSEIL",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "529388969",
+        "Depuis le 29/04/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"ycc-audit-et-conseil-529388969\"> YCC AUDIT ET CONSEIL </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"ycc-audit-et-conseil-529388969\">529388969</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 29/04/2022 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\""
+    },
+    {
+      "parts_raw": [
+        "SCRUM CONSULTING",
+        "Directeur général délégué",
+        "SIREN :",
+        "522716315",
+        "Depuis le 01/01/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"scrum-consulting-522716315\"> SCRUM CONSULTING </a></div><span class=\"qualite\"> Directeur général délégué </span><div class=\"age-siren\"><span>SIREN : <a href=\"scrum-consulting-522716315\">522716315</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/01/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; m"
+    },
+    {
+      "parts_raw": [
+        "IPPON HOLDING",
+        "Président",
+        "SIREN :",
+        "441076940",
+        "Depuis le 02/06/2014",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"ippon-holding-441076940\"> IPPON HOLDING </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span>SIREN : <a href=\"ippon-holding-441076940\">441076940</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 02/06/2014 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><spa"
+    },
+    {
+      "parts_raw": [
+        "Attias Aaron",
+        "Commissaire aux comptes titulaire",
+        "58 ans - 03/1968",
+        "Depuis le 03/07/2013",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/aaron_attias_1968-03\"> Attias Aaron </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span> 58 ans - 03/1968 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 03/07/2013 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Sui"
+    },
+    {
+      "parts_raw": [
+        "Benabou Michael",
+        "Commissaire aux comptes suppléant",
+        "56 ans - 09/1969",
+        "Depuis le 03/07/2013",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/michael_benabou_1969-09\"> Benabou Michael </a></div><span class=\"qualite\"> Commissaire aux comptes suppléant </span><div class=\"age-siren\"><span> 56 ans - 09/1969 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 03/07/2013 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><sp"
+    },
+    {
+      "parts_raw": [
+        "SN HOLDING OFSHORE",
+        "Ancien directeur général",
+        "Du 21/09/2018 au 03/04/2020"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"#\"> SN HOLDING OFSHORE </a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 21/09/2018 au 03/04/2020 </span></span></li>"
+    },
+    {
+      "parts_raw": [
+        "Gruel Geoffray",
+        "Ancien directeur général délégué",
+        "51 ans - 06/1974",
+        "Du 19/01/2017 au 21/09/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/geoffray_gruel_1974-06\"> Gruel Geoffray </a></div><span class=\"qualite\"> Ancien directeur général délégué </span><div class=\"age-siren\"><span> 51 ans - 06/1974 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 19/01/2017 au 21/09/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1p"
+    },
+    {
+      "parts_raw": [
+        "IPPON SPORTS",
+        "Président",
+        "SIREN :",
+        "820201549",
+        "Depuis le 04/09/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"ippon-sports-820201549\" rel=\"nofollow\" title=\"IPPON SPORTS\"> IPPON SPORTS </a></div><span class=\"qualite\">Président</span><div class=\"age-siren\"><span>SIREN : <a href=\"ippon-sports-820201549\">820201549</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 04/09/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: "
+    },
+    {
+      "parts_raw": [
+        "ICS NANTES",
+        "Autre",
+        "SIREN :",
+        "831624127",
+        "Depuis le 11/08/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"ics-nantes-831624127\" rel=\"nofollow\" title=\"ICS NANTES\"> ICS NANTES </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"ics-nantes-831624127\">831624127</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 11/08/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-"
+    },
+    {
+      "parts_raw": [
+        "SCI ICS BORDEAUX",
+        "Gérant",
+        "SIREN :",
+        "847837945",
+        "Depuis le 16/01/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"sci-ics-bordeaux-847837945\" rel=\"nofollow\" title=\"SCI ICS BORDEAUX\"> SCI ICS BORDEAUX </a></div><span class=\"qualite\">Gérant</span><div class=\"age-siren\"><span>SIREN : <a href=\"sci-ics-bordeaux-847837945\">847837945</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 16/01/2019 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"m"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n51,8M",
+      "CA (%)\n-1,3",
+      "CA)\n51,8",
+      "CA)\n107",
+      "CA)\n-55,4",
+      "CA (j)\n0",
+      "CA (%)\n4,6",
+      "CA (%)\n76,8"
+    ],
+    "resultat_lines": [
+      "Résultat net\nEffectif",
+      "Résultat net (€)\n1,24M",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n54,8K",
+      "EBITDA (%)\n0,1",
+      "EBITDA)\n-4,3"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n13,2M",
+      "fonds propres (%)\n9,4"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n12,9M",
+      "endettement (Gearing)\n0"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "IPPON TECHNOLOGIES"
+      },
+      {
+        "year": "2022",
+        "context": "Création :"
+      },
+      {
+        "year": "2002",
+        "context": "Dirigeants :"
+      },
+      {
+        "year": "2003",
+        "context": "Voir 3 observations du greffe"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2013",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2024",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2024",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2023",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2021",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2020",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2019",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2019",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2019",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2022",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2024",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2022",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2024",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2018",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2019",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2017",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2022",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2013",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2019",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2011",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2013",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2011",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2013",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2010",
+        "context": "Date de clôture :"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "43-47, 43 AVENUE DE LA GRANDE ARMEE, 75016 PARIS"
+        ],
+        [
+          "Activité :",
+          "Conseil en systèmes et logiciels informatiques"
+        ],
+        [
+          "Effectif :",
+          "Entre 250 et 499 salariés(donnée 2022)"
+        ],
+        [
+          "Création :",
+          "19/04/2002"
+        ],
+        [
+          "Dirigeants :",
+          "Meunier Christophe,SCRUM CONSULTING,IPPON HOLDING"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "441 716 412"
+        ],
+        [
+          "SIRET (siège) :",
+          "441 716 412 00099"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR44441716412"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de PARIS , le 05/03/2003 )"
+        ],
+        [
+          "",
+          "Voir 3 observations du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT"
+        ],
+        [
+          "Numéro RCS :",
+          "441 716 412 R.C.S. Paris"
+        ],
+        [
+          "Capital social :",
+          "61 272,40 €"
+        ]
+      ],
+      "row_count": 9
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Conseil en systèmes informatiques"
+        ],
+        [
+          "Code NAF ou APE :",
+          "62.02A(Conseil en systèmes et logiciels informatiques)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Programmation, conseil et autres activités informatiques"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collective :",
+          "Bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "51,8M",
+          "52,5M",
+          "48,5M",
+          ""
+        ],
+        [
+          "Marge brute (€)",
+          "55,4M",
+          "53,9M",
+          "49,7M",
+          ""
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "54,8K",
+          "3,42M",
+          "6,28M",
+          "-44,7K"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "1,07M",
+          "2,55M",
+          "5,35M",
+          "-44,7K"
+        ],
+        [
+          "Résultat net (€)",
+          "1,24M",
+          "2,19M",
+          "2,95M",
+          "-45,9K"
+        ],
+        [
+          "Croissance",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "-1,3",
+          "8,1",
+          "22,7",
+          ""
+        ],
+        [
+          "Taux de marge brute (%)",
+          "107",
+          "103",
+          "102",
+          ""
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "0,1",
+          "6,5",
+          "12,9",
+          ""
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "2,1",
+          "4,9",
+          "11",
+          ""
+        ],
+        [
+          "Gestion BFR",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "BFR (€)",
+          "7,35M",
+          "5,63M",
+          "2,27M",
+          "-4,24K"
+        ],
+        [
+          "BFR exploitation (€)",
+          "15,2M",
+          "12,6M",
+          "9,5M",
+          "-3,11K"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-7,86M",
+          "-7,02M",
+          "-7,23M",
+          "-1,13K"
+        ],
+        [
+          "BFR (j de CA)",
+          "51,8",
+          "39,2",
+          "17,1",
+          ""
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "107",
+          "88",
+          "71,5",
+          ""
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-55,4",
+          "-48,8",
+          "-54,4",
+          ""
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "122",
+          "106",
+          "85,7",
+          ""
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "62",
+          "79,8",
+          "81,4",
+          "167"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "0",
+          "0",
+          "0",
+          ""
+        ],
+        [
+          "Autonomie financière",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "2,36M",
+          "3,73M",
+          "5,54M",
+          "-45,9K"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "4,6",
+          "7,1",
+          "11,4",
+          ""
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "20,4M",
+          "21,2M",
+          "14,1M",
+          "362"
+        ],
+        [
+          "Couverture du BFR",
+          "2,8",
+          "3,8",
+          "6,2",
+          "-0,1"
+        ],
+        [
+          "Trésorerie (€)",
+          "13,2M",
+          "15,7M",
+          "11,5M",
+          "4,6K"
+        ],
+        [
+          "Dettes financières (€)",
+          "12,9M",
+          "13,5M",
+          "7,04M",
+          "125K"
+        ],
+        [
+          "Capacité de remboursement",
+          "-0,1",
+          "-0,6",
+          "-0,8",
+          "-2,6"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "0",
+          "-0,2",
+          "-0,4",
+          "1"
+        ],
+        [
+          "Autonomie financière (%)",
+          "32,8",
+          "29,1",
+          "36,5",
+          "46,7"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "-4,3",
+          "-0,6",
+          "-0,7",
+          "-2,7"
+        ],
+        [
+          "Solvabilité",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "16,8M",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Liquidité générale",
+          "2,1",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Couverture des dettes",
+          "-24,6",
+          "-2,4",
+          "-1,4",
+          "2"
+        ],
+        [
+          "Fonds propres (€)",
+          "13,2M",
+          "12M",
+          "12,2M",
+          "115K"
+        ],
+        [
+          "Rentabilité",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "Marge nette (%)",
+          "2,4",
+          "4,2",
+          "6,1",
+          ""
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "9,4",
+          "18,3",
+          "24,2",
+          "-39,8"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "3,1",
+          "5,3",
+          "8,8",
+          "-18,6"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "39,8M",
+          "40,6M",
+          "40M",
+          "-6,8K"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "76,8",
+          "77,3",
+          "82,4",
+          ""
+        ],
+        [
+          "Structure d'activité",
+          "2023",
+          "2022",
+          "2021",
+          "2020"
+        ],
+        [
+          "Effectif",
+          "481",
+          "460",
+          "",
+          ""
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "38,9M",
+          "36,9M",
+          "33,3M",
+          "37,6K"
+        ],
+        [
+          "Salaires / CA (%)",
+          "75,2",
+          "70,4",
+          "68,6",
+          ""
+        ],
+        [
+          "Impôts et taxes (€)",
+          "1,2M",
+          "1,23M",
+          "1,11M",
+          "369"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "1,72M",
+          "4,13M",
+          "3,2M",
+          ""
+        ]
+      ],
+      "row_count": 49
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "43-4743 AVENUE DE LA GRANDE ARMEE75016 PARIS"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2023\n2022\n2021\n2020\nChiffre d'affaires (€)\n51,8M\n52,5M\n48,5M\nMarge brute (€)\n55,4M\n53,9M\n49,7M\nEBITDA - EBE (€)\n54,8K\n3,42M\n6,28M\n-44,7K\nRésultat d'exploitation (€)\n1,07M\n2,55M\n5,35M\n-44,7K\nRésultat net (€)\n1,24M\n2,19M\n2,95M\n-45,9K\nCroissance\n2023\n2022\n2021\n2020\nTaux de croissance du CA (%)\n-1,3\n8,1\n22,7\nTaux de marge brute (%)\n107\n103\n102\nTaux de marge d'EBITDA (%)\n0,1\n6,5\n12,9\nTaux de marge opérationnelle (%)\n2,1\n4,9\n11\nGestion BFR\n2023\n2022\n2021\n2020\nBFR (€)\n7,35M\n5,63M\n2,27M\n-4,24K\nBFR exploitation (€)\n15,2M\n12,6M\n9,5M\n-3,11K\nBFR hors exploitation (€)\n-7,86M\n-7,02M\n-7,23M\n-1,13K\nBFR (j de CA)\n51,8\n39,2\n17,1\nBFR exploitation (j de CA)\n107\n88\n71,5\nBFR hors exploitation (j de CA)\n-55,4\n-48,8\n-54,4\nDélai de paiement clients (j)\n122\n106\n85,7\nDélai de paiement fournisseurs (j)\n62\n79,8\n81,4\n167\nRatio des stocks / CA (j)\n0\n0\n0\nAutonomie financière\n2023\n2022\n2021\n2020\nCapacité d'autofinancement (€)\n2,36M\n3,73M\n5,54M\n-45,9K\nCapacité d'autofinancement / CA (%)\n4,6\n7,1\n11,4\nFonds de roulement net global (€)\n20,4M\n21,2M\n14,1M\n362\nCouverture du BFR\n2,8\n3,8\n6,2\n-0,1\nTrésorerie (€)\n13,2M\n15,7M\n11,5M\n4,6K\nDettes financières (€)\n12,9M\n13,5M\n7,04M\n125K\nCapacité de remboursement\n-0,1\n-0,6\n-0,8\n-2,6\nRatio d'endettement (Gearing)\n0\n-0,2\n-0,4\n1\nAutonomie financière (%)\n32,8\n29,1\n36,5\n46,7\nTaux de levier (DFN/EBITDA)\n-4,3\n-0,6\n-0,7\n-2,7\nSolvabilité\n2023\n2022\n2021\n2020\nÉtat des dettes à 1 an au plus (€)\n16,8M\nLiquidité générale\n2,1\nCouverture des dettes\n-24,6\n-2,4\n-1,4\n2\nFonds propres (€)\n13,2M\n12M\n12,2M\n115K\nRentabilité\n2023\n2022\n2021\n2020\nMarge nette (%)\n2,4\n4,2\n6,1\nRentabilité sur fonds propres (%)\n9,4\n18,3\n24,2\n-39,8\nRentabilité économique (%)\n3,1\n5,3\n8,8\n-18,6\nValeur ajoutée (€)\n39,8M\n40,6M\n40M\n-6,8K\nValeur ajoutée / CA (%)\n76,8\n77,3\n82,4\nStructure d'activité\n2023\n2022\n2021\n2020\nEffectif\n481\n460\nSalaires et charges sociales (€)\n38,9M\n36,9M\n33,3M\n37,6K\nSalaires / CA (%)\n75,2\n70,4\n68,6\nImpôts et taxes (€)\n1,2M\n1,23M\n1,11M\n369\nChiffre d'affaires à l'export (€)\n1,72M\n4,13M\n3,2M"
+    ],
+    "id_finances": "Finances de IPPON TECHNOLOGIES\nChiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2023\n2022\n2021\n2020\nChiffre d'affaires (€)\n51,8M\n52,5M\n48,5M\nMarge brute (€)\n55,4M\n53,9M\n49,7M\nEBITDA - EBE (€)\n54,8K\n3,42M\n6,28M\n-44,7K\nRésultat d'exploitation (€)\n1,07M\n2,55M\n5,35M\n-44,7K\nRésultat net (€)\n1,24M\n2,19M\n2,95M\n-45,9K\nCroissance\n2023\n2022\n2021\n2020\nTaux de croissance du CA (%)\n-1,3\n8,1\n22,7\nTaux de marge brute (%)\n107\n103\n102\nTaux de marge d'EBITDA (%)\n0,1\n6,5\n12,9\nTaux de marge opérationnelle (%)\n2,1\n4,9\n11\nGestion BFR\n2023\n2022\n2021\n2020\nBFR (€)\n7,35M\n5,63M\n2,27M\n-4,24K\nBFR exploitation (€)\n15,2M\n12,6M\n9,5M\n-3,11K\nBFR hors exploitation (€)\n-7,86M\n-7,02M\n-7,23M\n-1,13K\nBFR (j de CA)\n51,8\n39,2\n17,1\nBFR exploitation (j de CA)\n107\n88\n71,5\nBFR hors exploitation (j de CA)\n-55,4\n-48,8\n-54,4\nDélai de paiement clients (j)\n122\n106\n85,7\nDélai de paiement fournisseurs (j)\n62\n79,8\n81,4\n167\nRatio des stocks / CA (j)\n0\n0\n0\nAutonomie financière\n2023\n2022\n2021\n2020\nCapacité d'autofinancement (€)\n2,36M\n3,73M\n5,54M\n-45,9K\nCapacité d'autofinancement / CA (%)\n4,6\n7,1\n11,4\nFonds de roulement net global (€)\n20,4M\n21,2M\n14,1M\n362\nCouverture du BFR\n2,8\n3,8\n6,2\n-0,1\nTrésorerie (€)\n13,2M\n15,7M\n11,5M\n4,6K\nDettes financières (€)\n12,9M\n13,5M\n7,04M\n125K\nCapacité de remboursement\n-0,1\n-0,6\n-0,8\n-2,6\nRatio d'endettement (Gearing)\n0\n-0,2\n-0,4\n1\nAutonomie financière (%)\n32,8\n29,1\n36,5\n46,7\nTaux de levier (DFN/EBITDA)\n-4,3\n-0,6\n-0,7\n-2,7\nSolvabilité\n2023\n2022\n2021\n2020\nÉtat des dettes à 1 an au plus (€)\n16,8M\nLiquidité générale\n2,1\nCouverture des dettes\n-24,6\n-2,4\n-1,4\n2\nFonds propres (€)\n13,2M\n12M\n12,2M\n115K\nRentabilité\n2023\n2022\n2021\n2020\nMarge nette (%)\n2,4\n4,2\n6,1\nRentabilité sur fonds propres (%)\n9,4\n18,3\n24,2\n-39,8\nRentabilité économique (%)\n3,1\n5,3\n8,8\n-18,6\nValeur ajoutée (€)\n39,8M\n40,6M\n40M\n-6,8K\nValeur ajoutée / CA (%)\n76,8\n77,3\n82,4\nStructure d'activité\n2023\n2022\n2021\n2020\nEffectif\n481\n460\nSalaires et charges sociales (€)\n38,9M\n36,9M\n33,3M\n37,6K\nSalaires / CA (%)\n75,2\n70,4\n68,6\nImpôts et taxes (€)\n1,2M\n1,23M\n1,11M\n369\nChiffre d'affaires à l'export (€)\n1,72M\n4,13M\n3,2M"
+  },
+  "full_text_length": 35826,
+  "full_text_preview": "Société IPPON TECHNOLOGIES : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nIPPON TECHNOLOGIES\n441 716 412\n·\nActive\nAdresse :\n43-47, 43 AVENUE DE LA GRANDE ARMEE, 75016 PARIS\nActivité :\nConseil en systèmes et logiciels informatiques\nEffectif :\nEntre 250 et 499 salariés\n(donnée 2022)\nCréation :\n19/04/2002\nDirigeants :\nMeunier Christophe\n,\nSCRUM CONSULTING\n,\nIPPON HOLDING\nSuivre cette entreprise\nVoir les statuts\nVoir les comptes\nSolvabilité\nInformations juridiques de IPPON TECHNOLOGIES\nSIREN :\n441 716 412\nSIRET (siège) :\n441 716 412 00099\nForme juridique :\nSAS, société par actions simplifiée\nNuméro de TVA :\nFR44441716412\nInscription au RCS :\nINSCRIT\n(au greffe de PARIS , le 05/03/2003 )\nVoi"
+}

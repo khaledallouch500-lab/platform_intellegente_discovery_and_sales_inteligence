@@ -1,0 +1,59 @@
+[
+    {
+        "company_id": "357bf0df-7575-41a4-9e6d-db0f97111618",
+        "company_name": "ManageEngine",
+        "website_url": "https://www.manageengine.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/manageengine",
+        "email": "Emailsales@manageengine.com",
+        "phone": "+1 888 720 9500",
+        "address": "116, Lane No 2,, Milap Nagar",
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Training and support",
+            "Connect with us:"
+        ],
+        "partners": [
+            "TCS",
+            "Airbus",
+            "Godaddy",
+            "Aiaasia",
+            "Ntt data",
+            "Toyota",
+            "Etihad airways",
+            "Celtic manor resort",
+            "Samsung",
+            "University cambridge",
+            "Four seasons",
+            "HCL"
+        ],
+        "clients": [
+            "SupportCenter Plus"
+        ],
+        "team_members": null,
+        "founded_year": 2003,
+        "company_size": "10",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Unified service management",
+            "Enterprise asset management",
+            "Identity and access management (IAM)",
+            "Cloud-based workforce IAM",
+            "Privileged access management",
+            "Unified endpoint management and security",
+            "Next-generation anti-virus",
+            "Ransomware protection",
+            "Full-stack observability",
+            "Security analytics and automation",
+            "Identity threat detection and response",
+            "Endpoint security"
+        ]
+    }
+]

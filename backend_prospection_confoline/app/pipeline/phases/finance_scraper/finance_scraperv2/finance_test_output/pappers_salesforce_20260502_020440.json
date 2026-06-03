@@ -1,0 +1,51 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\salesforce_one_802554089_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-05-02T01:04:40.317725+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/salesforce-one-802554089",
+      "scraped_at": "2026-05-02T01:04:39.840303+00:00",
+      "match_score": 65,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "SALESFORCE ONE",
+      "siren": "802554089",
+      "siret": "80255408900010",
+      "vat_number": "FR59802554089",
+      "naf_code": null,
+      "legal_form": "SAS, société par actions simplifiée",
+      "capital_raw": "70.22"
+    },
+    "localisation": {
+      "adresse_raw": "7 B RUE SCHEFFER, 75016 PARIS 16",
+      "code_postal": "75016",
+      "ville": "PARIS",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Conseil pour les affaires et autres conseils de gestion",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "0 salarié",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [],
+    "finances": {
+      "source": "regex_fallback",
+      "annees_disponibles": [],
+      "historique": {},
+      "derniere_annee": null,
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 17.5
+}

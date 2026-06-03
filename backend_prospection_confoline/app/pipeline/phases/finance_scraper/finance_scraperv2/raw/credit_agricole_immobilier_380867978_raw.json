@@ -1,0 +1,2140 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/credit-agricole-immobilier-380867978",
+    "scraped_at": "2026-03-31T17:48:49.449232+00:00",
+    "match_score": 25,
+    "match_detail": "mots communs +5 | ville commune +20",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "CREDIT AGRICOLE IMMOBILIER",
+    "main_bloc_pairs": {
+      "Adresse ": "12 PLACE DES ETATS UNIS, 92120 MONTROUGE",
+      "Activité ": "Activités des sièges sociaux",
+      "Effectif ": "Entre 100 et 199 salariés",
+      "Création ": "01/02/1991",
+      "Dirigeants ": "Reboul Didier"
+    },
+    "siren_raw": "380 867 978",
+    "siret_raw": "380 867 978 00047",
+    "vat_raw": "FR12380867978",
+    "naf_raw": "9500M",
+    "capital_raw": "166 119 600,00 €",
+    "legal_form_raw": "SA à conseil d'administration (s.a.i.)",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Entre 100 et 199 salariés",
+    "adresse_raw": "12 PLACE DES ETATS UNIS, 92120 MONTROUGE",
+    "activite_raw": "Activités des sièges sociaux"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Reboul Didier",
+        "Administrateur",
+        "59 ans - 03/1967",
+        "Depuis le 18/02/2026",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/didier_reboul_1967-03\"> Reboul Didier </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 59 ans - 03/1967 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 18/02/2026 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><di"
+    },
+    {
+      "parts_raw": [
+        "Vandenkoornhuyse Christophe",
+        "Directeur général",
+        "55 ans - 12/1970",
+        "Depuis le 20/11/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/christophe_vandenkoornhuyse_1970-12\"> Vandenkoornhuyse Christophe </a></div><span class=\"qualite\"> Directeur général </span><div class=\"age-siren\"><span> 55 ans - 12/1970 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 20/11/2025 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\""
+    },
+    {
+      "parts_raw": [
+        "Borel Olivier",
+        "Administrateur",
+        "61 ans - 03/1965",
+        "Depuis le 30/10/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/olivier_borel_1965-03\"> Borel Olivier </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 61 ans - 03/1965 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 30/10/2025 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><di"
+    },
+    {
+      "parts_raw": [
+        "Gregoire Gerald",
+        "Administrateur",
+        "51 ans - 08/1974",
+        "Depuis le 20/03/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/gerald_gregoire_1974-08\"> Gregoire Gerald </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 51 ans - 08/1974 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 20/03/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a"
+    },
+    {
+      "parts_raw": [
+        "Baraut Frederic",
+        "Administrateur",
+        "56 ans - 06/1969",
+        "Depuis le 11/03/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/frederic_baraut_1969-06\"> Baraut Frederic </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 56 ans - 06/1969 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 11/03/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a"
+    },
+    {
+      "parts_raw": [
+        "CBA",
+        "Commissaire aux comptes suppléant",
+        "SIREN :",
+        "382420958",
+        "Depuis le 27/07/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"cba-382420958\"> CBA </a></div><span class=\"qualite\"> Commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"cba-382420958\">382420958</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 27/07/2022 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suiv"
+    },
+    {
+      "parts_raw": [
+        "Le Floc' H Herve",
+        "Administrateur",
+        "63 ans - 09/1962",
+        "Depuis le 14/09/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/herve_le floc' h_1962-09\"> Le Floc' H Herve </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 63 ans - 09/1962 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 14/09/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span><"
+    },
+    {
+      "parts_raw": [
+        "Langevin Nicolas",
+        "Président du conseil d'administration, Administrateur",
+        "63 ans - 04/1962",
+        "Depuis le 31/05/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/nicolas_langevin_1962-04\"> Langevin Nicolas </a></div><span class=\"qualite\"> Président du conseil d'administration, Administrateur </span><div class=\"age-siren\"><span> 63 ans - 04/1962 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 31/05/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; mar"
+    },
+    {
+      "parts_raw": [
+        "Desamais Pascal",
+        "Administrateur",
+        "65 ans - 02/1961",
+        "Depuis le 31/05/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/pascal_desamais_1961-02\"> Desamais Pascal </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 65 ans - 02/1961 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 31/05/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a"
+    },
+    {
+      "parts_raw": [
+        "Duret Eve",
+        "Administrateur",
+        "58 ans - 09/1967",
+        "Depuis le 31/05/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/eve_duret_1967-09\"> Duret Eve </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 58 ans - 09/1967 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 31/05/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div class="
+    },
+    {
+      "parts_raw": [
+        "Lhuissier Yann",
+        "Administrateur",
+        "56 ans - 11/1969",
+        "Depuis le 01/04/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/yann_lhuissier_1969-11\"> Lhuissier Yann </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 56 ans - 11/1969 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/04/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><"
+    },
+    {
+      "parts_raw": [
+        "Genet Franck",
+        "Administrateur",
+        "55 ans - 05/1970",
+        "Depuis le 20/05/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/franck_genet_1970-05\"> Genet Franck </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 55 ans - 05/1970 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 20/05/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div "
+    },
+    {
+      "parts_raw": [
+        "CREDIT AGRICOLE SA",
+        "Administrateur",
+        "SIREN :",
+        "784608416",
+        "Depuis le 24/04/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"credit-agricole-sa-784608416\"> CREDIT AGRICOLE SA </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span>SIREN : <a href=\"credit-agricole-sa-784608416\">784608416</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 24/04/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin"
+    },
+    {
+      "parts_raw": [
+        "Carillet Jean-Yves",
+        "Administrateur",
+        "62 ans - 10/1963",
+        "Depuis le 24/04/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jean-yves_carillet_1963-10\"> Carillet Jean-Yves </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 62 ans - 10/1963 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 24/04/2017 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</sp"
+    },
+    {
+      "parts_raw": [
+        "FORVIS MAZARS SA",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "784824153",
+        "Depuis le 24/04/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"forvis-mazars-sa-784824153\"> FORVIS MAZARS SA </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"forvis-mazars-sa-784824153\">784824153</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 24/04/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right"
+    },
+    {
+      "parts_raw": [
+        "Varillon Herve",
+        "Ancien administrateur",
+        "58 ans - 12/1967",
+        "Du 20/05/2020 au 08/12/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/herve_varillon_1967-12\"> Varillon Herve </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 58 ans - 12/1967 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 20/05/2020 au 08/12/2025 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><sp"
+    },
+    {
+      "parts_raw": [
+        "Chouraqui David",
+        "Ancien directeur général",
+        "54 ans - 12/1971",
+        "Du 07/11/2025 au 07/11/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/david_chouraqui_1971-12\"> Chouraqui David </a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"><span> 54 ans - 12/1971 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 07/11/2025 au 07/11/2025 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></"
+    },
+    {
+      "parts_raw": [
+        "Wanquet Valerie",
+        "Ancien directeur général",
+        "60 ans - 02/1966",
+        "Du 18/06/2024 au 31/10/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/valerie_wanquet_1966-02\"> Wanquet Valerie </a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"><span> 60 ans - 02/1966 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 18/06/2024 au 31/10/2025 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></"
+    },
+    {
+      "parts_raw": [
+        "GRILLET Christine",
+        "(Tisserand)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien administrateur",
+        "59 ans - 05/1966",
+        "Du 01/04/2021 au 29/10/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/christine_tisserand_1966-05\"> GRILLET Christine <span class=\"personne-nom-usage\"> (Tisserand) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 59 ans - 05/1966 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 01/04/2021 au 29/10/2025 </span><div class=\"notificati"
+    },
+    {
+      "parts_raw": [
+        "Oppenheim Marc",
+        "Ancien directeur général",
+        "59 ans - 01/1967",
+        "Du 24/04/2017 au 20/05/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/marc_oppenheim_1967-01\"> Oppenheim Marc </a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"><span> 59 ans - 01/1967 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 24/04/2017 au 20/05/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i>"
+    },
+    {
+      "parts_raw": [
+        "Metge Pierre",
+        "Ancien administrateur",
+        "62 ans - 12/1963",
+        "Du 20/05/2020 au 16/02/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/pierre_metge_1963-12\"> Metge Pierre </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 62 ans - 12/1963 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 20/05/2020 au 16/02/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>S"
+    },
+    {
+      "parts_raw": [
+        "MAGDELEINE Serge",
+        "Ancien administrateur",
+        "54 ans - 03/1972",
+        "Du 27/07/2021 au 11/03/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/serge_magdeleine_1972-03\"> MAGDELEINE Serge </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 54 ans - 03/1972 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 27/07/2021 au 11/03/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i"
+    },
+    {
+      "parts_raw": [
+        "LE FLOC'H Hervé",
+        "Ancien administrateur",
+        "73 ans - 09/1952",
+        "Du 27/07/2021 au 27/07/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/herve_le floc'h_1952-09\"> LE FLOC'H Hervé </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 73 ans - 09/1952 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 27/07/2021 au 27/07/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><"
+    },
+    {
+      "parts_raw": [
+        "BARBET-MASSIN Michel",
+        "Ancien commissaire aux comptes suppléant",
+        "68 ans - 10/1957",
+        "Du 24/04/2017 au 27/07/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/michel_barbet-massin_1957-10\"> BARBET-MASSIN Michel </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span> 68 ans - 10/1957 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 24/04/2017 au 27/07/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right:"
+    },
+    {
+      "parts_raw": [
+        "ERNST & YOUNG ET AUTRES",
+        "Ancien commissaire aux comptes titulaire",
+        "SIREN :",
+        "438476913",
+        "Du 24/04/2017 au 29/06/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"ernst-young-et-autres-438476913\"> ERNST &amp; YOUNG ET AUTRES </a></div><span class=\"qualite\"> Ancien commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"ernst-young-et-autres-438476913\">438476913</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 24/04/2017 au 29/06/2021 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\">"
+    },
+    {
+      "parts_raw": [
+        "PICARLE ET ASSOCIES",
+        "Ancien commissaire aux comptes suppléant",
+        "SIREN :",
+        "410105894",
+        "Du 24/04/2017 au 29/06/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"picarle-et-associes-410105894\"> PICARLE ET ASSOCIES </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"picarle-et-associes-410105894\">410105894</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 24/04/2017 au 29/06/2021 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"fa"
+    },
+    {
+      "parts_raw": [
+        "OUVRIER-BUFFET Gérard",
+        "Ancien président du conseil d'administration, Administrateur",
+        "69 ans - 03/1957",
+        "Du 24/04/2017 au 31/05/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/gerard_ouvrier-buffet_1957-03\"> OUVRIER-BUFFET Gérard </a></div><span class=\"qualite\"> Ancien président du conseil d'administration, Administrateur </span><div class=\"age-siren\"><span> 69 ans - 03/1957 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 24/04/2017 au 31/05/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell"
+    },
+    {
+      "parts_raw": [
+        "FOUBERT Paul",
+        "Ancien administrateur",
+        "56 ans - 07/1969",
+        "Du 24/04/2017 au 31/05/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/paul_foubert_1969-07\"> FOUBERT Paul </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 56 ans - 07/1969 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 24/04/2017 au 31/05/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>S"
+    },
+    {
+      "parts_raw": [
+        "BOYER Jacques",
+        "Ancien administrateur",
+        "72 ans - 07/1953",
+        "Du 24/04/2017 au 31/05/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jacques_boyer_1953-07\"> BOYER Jacques </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 72 ans - 07/1953 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 24/04/2017 au 31/05/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span"
+    },
+    {
+      "parts_raw": [
+        "PACORY Bernard",
+        "Ancien administrateur",
+        "72 ans - 07/1953",
+        "Du 24/04/2017 au 31/05/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/bernard_pacory_1953-07\"> PACORY Bernard </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 72 ans - 07/1953 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 24/04/2017 au 31/05/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><sp"
+    },
+    {
+      "parts_raw": [
+        "DUCROIZET-BOITAUD Stéphane",
+        "Ancien administrateur",
+        "56 ans - 12/1969",
+        "Du 01/04/2021 au 16/04/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/stephane_ducroizet-boitaud_1969-12\"> DUCROIZET-BOITAUD Stéphane </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 56 ans - 12/1969 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 01/04/2021 au 16/04/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; m"
+    },
+    {
+      "parts_raw": [
+        "BOCQUET Marie",
+        "(CHAPRON)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien administrateur",
+        "74 ans - 06/1951",
+        "Du 24/04/2017 au 01/04/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/marie_chapron_1951-06\"> BOCQUET Marie <span class=\"personne-nom-usage\"> (CHAPRON) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 74 ans - 06/1951 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 24/04/2017 au 01/04/2021 </span><div class=\"notification\"><a class"
+    },
+    {
+      "parts_raw": [
+        "CHENAIN Laurent",
+        "Ancien administrateur",
+        "62 ans - 02/1964",
+        "Du 24/04/2017 au 01/04/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/laurent_chenain_1964-02\"> CHENAIN Laurent </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 62 ans - 02/1964 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 24/04/2017 au 01/04/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><"
+    },
+    {
+      "parts_raw": [
+        "JACQUES Christian",
+        "Ancien administrateur",
+        "70 ans - 02/1956",
+        "Du 24/04/2017 au 01/04/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/christian_jacques_1956-02\"> JACQUES Christian </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 70 ans - 02/1956 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 24/04/2017 au 01/04/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"><"
+    },
+    {
+      "parts_raw": [
+        "DUPONCHEL Véronique",
+        "(FAUJOUR)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien administrateur",
+        "62 ans - 11/1963",
+        "Du 24/04/2017 au 20/05/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/veronique_faujour_1963-11\"> DUPONCHEL Véronique <span class=\"personne-nom-usage\"> (FAUJOUR) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 62 ans - 11/1963 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 24/04/2017 au 20/05/2020 </span><div class=\"notification"
+    },
+    {
+      "parts_raw": [
+        "Carayol Philippe",
+        "Ancien administrateur",
+        "68 ans - 08/1957",
+        "Du 24/04/2017 au 20/05/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/philippe_carayol_1957-08\"> Carayol Philippe </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 68 ans - 08/1957 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 24/04/2017 au 20/05/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i"
+    },
+    {
+      "parts_raw": [
+        "GECICA",
+        "Autre",
+        "SIREN :",
+        "347956757",
+        "Depuis le 08/06/2011",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gecica-347956757\" rel=\"nofollow\" title=\"GECICA\"> GECICA </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gecica-347956757\">347956757</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 08/06/2011 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><"
+    },
+    {
+      "parts_raw": [
+        "FACETCA",
+        "Autre",
+        "SIREN :",
+        "380372276",
+        "Depuis le 19/11/2014",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"facetca-380372276\" rel=\"nofollow\" title=\"FACETCA\"> FACETCA </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"facetca-380372276\">380372276</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 19/11/2014 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"><"
+    },
+    {
+      "parts_raw": [
+        "SOCIETE IMMOBILIERE DE LA SEINE",
+        "Liquidateur",
+        "SIREN :",
+        "391861796",
+        "Depuis le 21/12/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"societe-immobiliere-de-la-seine-391861796\" rel=\"nofollow\" title=\"SOCIETE IMMOBILIERE DE LA SEINE\"> SOCIETE IMMOBILIERE DE LA SEINE </a></div><span class=\"qualite\">Liquidateur</span><div class=\"age-siren\"><span>SIREN : <a href=\"societe-immobiliere-de-la-seine-391861796\">391861796</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 21/12/2020 </span><div class=\"notification\"><a class=\"short-"
+    },
+    {
+      "parts_raw": [
+        "LESICA",
+        "Administrateur",
+        "SIREN :",
+        "444633283",
+        "Depuis le 03/06/2014",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"lesica-444633283\" rel=\"nofollow\" title=\"LESICA\"> LESICA </a></div><span class=\"qualite\">Administrateur</span><div class=\"age-siren\"><span>SIREN : <a href=\"lesica-444633283\">444633283</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 03/06/2014 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1p"
+    },
+    {
+      "parts_raw": [
+        "SCI LE DECISIUM",
+        "Autre",
+        "SIREN :",
+        "445019433",
+        "Depuis le 25/06/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"sci-le-decisium-445019433\" rel=\"nofollow\" title=\"SCI LE DECISIUM\"> SCI LE DECISIUM </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"sci-le-decisium-445019433\">445019433</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 25/06/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin"
+    },
+    {
+      "parts_raw": [
+        "LE CLOS DE LA NOE MITRIE",
+        "Autre",
+        "SIREN :",
+        "490681970",
+        "Depuis le 20/12/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"le-clos-de-la-noe-mitrie-490681970\" rel=\"nofollow\" title=\"LE CLOS DE LA NOE MITRIE\"> LE CLOS DE LA NOE MITRIE </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"le-clos-de-la-noe-mitrie-490681970\">490681970</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 20/12/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\">"
+    },
+    {
+      "parts_raw": [
+        "LES BALCONS DE L'HIPPODROME",
+        "Autre",
+        "SIREN :",
+        "490992823",
+        "Depuis le 21/03/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"les-balcons-de-lhippodrome-490992823\" rel=\"nofollow\" title=\"LES BALCONS DE L'HIPPODROME\"> LES BALCONS DE L'HIPPODROME </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"les-balcons-de-lhippodrome-490992823\">490992823</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 21/03/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\""
+    },
+    {
+      "parts_raw": [
+        "LES JARDINS DE GRIGNY",
+        "Gérant",
+        "SIREN :",
+        "497893750",
+        "Depuis le 11/02/2011",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"les-jardins-de-grigny-497893750\" rel=\"nofollow\" title=\"LES JARDINS DE GRIGNY\"> LES JARDINS DE GRIGNY </a></div><span class=\"qualite\">Gérant</span><div class=\"age-siren\"><span>SIREN : <a href=\"les-jardins-de-grigny-497893750\">497893750</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 11/02/2011 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"f"
+    },
+    {
+      "parts_raw": [
+        "LES JARDINS DE MANTES",
+        "Gérant",
+        "SIREN :",
+        "503315939",
+        "Depuis le 01/04/2011",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"les-jardins-de-mantes-503315939\" rel=\"nofollow\" title=\"LES JARDINS DE MANTES\"> LES JARDINS DE MANTES </a></div><span class=\"qualite\">Gérant</span><div class=\"age-siren\"><span>SIREN : <a href=\"les-jardins-de-mantes-503315939\">503315939</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/04/2011 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"f"
+    },
+    {
+      "parts_raw": [
+        "LYON BON LAIT",
+        "Gérant",
+        "SIREN :",
+        "519254783",
+        "Depuis le 01/04/2011",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"lyon-bon-lait-519254783\" rel=\"nofollow\" title=\"LYON BON LAIT\"> LYON BON LAIT </a></div><span class=\"qualite\">Gérant</span><div class=\"age-siren\"><span>SIREN : <a href=\"lyon-bon-lait-519254783\">519254783</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/04/2011 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right:"
+    },
+    {
+      "parts_raw": [
+        "LE DOMAINE DE RIVESALTES",
+        "Gérant",
+        "SIREN :",
+        "522450485",
+        "Depuis le 01/04/2011",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"le-domaine-de-rivesaltes-522450485\" rel=\"nofollow\" title=\"LE DOMAINE DE RIVESALTES\"> LE DOMAINE DE RIVESALTES </a></div><span class=\"qualite\">Gérant</span><div class=\"age-siren\"><span>SIREN : <a href=\"le-domaine-de-rivesaltes-522450485\">522450485</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/04/2011 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\""
+    },
+    {
+      "parts_raw": [
+        "SCI BLOIS LES COMTES DE SOLOGNE",
+        "Associé indéfiniment responsable",
+        "SIREN :",
+        "524333291",
+        "Depuis le 23/04/2015",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"sci-blois-les-comtes-de-sologne-524333291\" rel=\"nofollow\" title=\"SCI BLOIS LES COMTES DE SOLOGNE\"> SCI BLOIS LES COMTES DE SOLOGNE </a></div><span class=\"qualite\">Associé indéfiniment responsable</span><div class=\"age-siren\"><span>SIREN : <a href=\"sci-blois-les-comtes-de-sologne-524333291\">524333291</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 23/04/2015 </span><div class=\"notificat"
+    },
+    {
+      "parts_raw": [
+        "VILLA PAROSEAUX II",
+        "Gérant",
+        "SIREN :",
+        "524883642",
+        "Depuis le 01/04/2011",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"villa-paroseaux-ii-524883642\" rel=\"nofollow\" title=\"VILLA PAROSEAUX II\"> VILLA PAROSEAUX II </a></div><span class=\"qualite\">Gérant</span><div class=\"age-siren\"><span>SIREN : <a href=\"villa-paroseaux-ii-524883642\">524883642</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/04/2011 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" "
+    },
+    {
+      "parts_raw": [
+        "RESIDENCE MASSALIA",
+        "Autre",
+        "SIREN :",
+        "528031784",
+        "Depuis le 01/04/2011",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"residence-massalia-528031784\" rel=\"nofollow\" title=\"RESIDENCE MASSALIA\"> RESIDENCE MASSALIA </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"residence-massalia-528031784\">528031784</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/04/2011 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" s"
+    },
+    {
+      "parts_raw": [
+        "PAVILLON VERT",
+        "Gérant",
+        "SIREN :",
+        "528974579",
+        "Depuis le 01/04/2011",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"pavillon-vert-528974579\" rel=\"nofollow\" title=\"PAVILLON VERT\"> PAVILLON VERT </a></div><span class=\"qualite\">Gérant</span><div class=\"age-siren\"><span>SIREN : <a href=\"pavillon-vert-528974579\">528974579</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/04/2011 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right:"
+    },
+    {
+      "parts_raw": [
+        "LE MARAIS-MONTREUIL",
+        "Gérant",
+        "SIREN :",
+        "529334450",
+        "Depuis le 01/04/2011",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"le-marais-montreuil-529334450\" rel=\"nofollow\" title=\"LE MARAIS-MONTREUIL\"> LE MARAIS-MONTREUIL </a></div><span class=\"qualite\">Gérant</span><div class=\"age-siren\"><span>SIREN : <a href=\"le-marais-montreuil-529334450\">529334450</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/04/2011 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-be"
+    },
+    {
+      "parts_raw": [
+        "LES BALCONS DU MONT BLANC",
+        "Gérant",
+        "SIREN :",
+        "531273514",
+        "Depuis le 01/04/2011",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"les-balcons-du-mont-blanc-531273514\" rel=\"nofollow\" title=\"LES BALCONS DU MONT BLANC\"> LES BALCONS DU MONT BLANC </a></div><span class=\"qualite\">Gérant</span><div class=\"age-siren\"><span>SIREN : <a href=\"les-balcons-du-mont-blanc-531273514\">531273514</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/04/2011 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href"
+    },
+    {
+      "parts_raw": [
+        "COEUR LILAS",
+        "Gérant",
+        "SIREN :",
+        "532015633",
+        "Depuis le 18/04/2011",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"coeur-lilas-532015633\" rel=\"nofollow\" title=\"COEUR LILAS\"> COEUR LILAS </a></div><span class=\"qualite\">Gérant</span><div class=\"age-siren\"><span>SIREN : <a href=\"coeur-lilas-532015633\">532015633</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 18/04/2011 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; ma"
+    },
+    {
+      "parts_raw": [
+        "LE PERRIERES",
+        "Gérant",
+        "SIREN :",
+        "532015773",
+        "Depuis le 18/04/2011",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"le-perrieres-532015773\" rel=\"nofollow\" title=\"LE PERRIERES\"> LE PERRIERES </a></div><span class=\"qualite\">Gérant</span><div class=\"age-siren\"><span>SIREN : <a href=\"le-perrieres-532015773\">532015773</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 18/04/2011 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px"
+    },
+    {
+      "parts_raw": [
+        "13 RUE DE GUIGNEGAULT",
+        "Autre",
+        "SIREN :",
+        "532144391",
+        "Depuis le 18/04/2011",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"13-rue-de-guignegault-532144391\" rel=\"nofollow\" title=\"13 RUE DE GUIGNEGAULT\"> 13 RUE DE GUIGNEGAULT </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"13-rue-de-guignegault-532144391\">532144391</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 18/04/2011 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"fa"
+    },
+    {
+      "parts_raw": [
+        "LIEUDIT CHAMPS COFFIN",
+        "Autre",
+        "SIREN :",
+        "532147477",
+        "Depuis le 18/04/2011",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"lieudit-champs-coffin-532147477\" rel=\"nofollow\" title=\"LIEUDIT CHAMPS COFFIN\"> LIEUDIT CHAMPS COFFIN </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"lieudit-champs-coffin-532147477\">532147477</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 18/04/2011 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"fa"
+    },
+    {
+      "parts_raw": [
+        "LIEUDIT CLOS DE BRUNETTE",
+        "Gérant",
+        "SIREN :",
+        "532153418",
+        "Depuis le 18/04/2011",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"lieudit-clos-de-brunette-532153418\" rel=\"nofollow\" title=\"LIEUDIT CLOS DE BRUNETTE\"> LIEUDIT CLOS DE BRUNETTE </a></div><span class=\"qualite\">Gérant</span><div class=\"age-siren\"><span>SIREN : <a href=\"lieudit-clos-de-brunette-532153418\">532153418</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 18/04/2011 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\""
+    },
+    {
+      "parts_raw": [
+        "JARDIN PRIMAVERA",
+        "Gérant",
+        "SIREN :",
+        "534911789",
+        "Depuis le 19/09/2011",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"jardin-primavera-534911789\" rel=\"nofollow\" title=\"JARDIN PRIMAVERA\"> JARDIN PRIMAVERA </a></div><span class=\"qualite\">Gérant</span><div class=\"age-siren\"><span>SIREN : <a href=\"jardin-primavera-534911789\">534911789</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 19/09/2011 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"m"
+    },
+    {
+      "parts_raw": [
+        "L'ANTHRACITE",
+        "Autre",
+        "SIREN :",
+        "535202329",
+        "Depuis le 26/09/2011",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"lanthracite-535202329\" rel=\"nofollow\" title=\"L'ANTHRACITE\"> L'ANTHRACITE </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"lanthracite-535202329\">535202329</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 26/09/2011 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; m"
+    },
+    {
+      "parts_raw": [
+        "WHITE HORIZON",
+        "Gérant",
+        "SIREN :",
+        "537719866",
+        "Depuis le 20/10/2011",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"white-horizon-537719866\" rel=\"nofollow\" title=\"WHITE HORIZON\"> WHITE HORIZON </a></div><span class=\"qualite\">Gérant</span><div class=\"age-siren\"><span>SIREN : <a href=\"white-horizon-537719866\">537719866</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 20/10/2011 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right:"
+    },
+    {
+      "parts_raw": [
+        "SCI CHARBONNIERES",
+        "Autre",
+        "SIREN :",
+        "537968083",
+        "Depuis le 16/12/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"sci-charbonnieres-537968083\" rel=\"nofollow\" title=\"SCI CHARBONNIERES\"> SCI CHARBONNIERES </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"sci-charbonnieres-537968083\">537968083</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 16/12/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style"
+    },
+    {
+      "parts_raw": [
+        "SCCV LES OLIVIERS",
+        "Autre",
+        "SIREN :",
+        "538316191",
+        "Depuis le 27/04/2015",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"sccv-les-oliviers-538316191\" rel=\"nofollow\" title=\"SCCV LES OLIVIERS\"> SCCV LES OLIVIERS </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"sccv-les-oliviers-538316191\">538316191</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 27/04/2015 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style"
+    },
+    {
+      "parts_raw": [
+        "AUBERVILLIERS JARDIN PHILOSOPHIA",
+        "Autre",
+        "SIREN :",
+        "788968139",
+        "Depuis le 10/10/2012",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"aubervilliers-jardin-philosophia-788968139\" rel=\"nofollow\" title=\"AUBERVILLIERS JARDIN PHILOSOPHIA\"> AUBERVILLIERS JARDIN PHILOSOPHIA </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"aubervilliers-jardin-philosophia-788968139\">788968139</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 10/10/2012 </span><div class=\"notification\"><a class=\"short-la"
+    },
+    {
+      "parts_raw": [
+        "SANARY CYPRES",
+        "Autre",
+        "SIREN :",
+        "791358526",
+        "Depuis le 17/01/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"sanary-cypres-791358526\" rel=\"nofollow\" title=\"SANARY CYPRES\"> SANARY CYPRES </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"sanary-cypres-791358526\">791358526</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 17/01/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: "
+    },
+    {
+      "parts_raw": [
+        "SNC REPUBLIQUE MONTROUGE",
+        "Associé indéfiniment et solidairement responsable",
+        "SIREN :",
+        "792433153",
+        "Depuis le 10/07/2015",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"snc-republique-montrouge-792433153\" rel=\"nofollow\" title=\"SNC REPUBLIQUE MONTROUGE\"> SNC REPUBLIQUE MONTROUGE </a></div><span class=\"qualite\">Associé indéfiniment et solidairement responsable</span><div class=\"age-siren\"><span>SIREN : <a href=\"snc-republique-montrouge-792433153\">792433153</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 10/07/2015 </span><div class=\"notification\"><a cla"
+    },
+    {
+      "parts_raw": [
+        "PATIO SAINT-JOSEPH",
+        "Autre",
+        "SIREN :",
+        "793864364",
+        "Depuis le 22/05/2013",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"patio-saint-joseph-793864364\" rel=\"nofollow\" title=\"PATIO SAINT-JOSEPH\"> PATIO SAINT-JOSEPH </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"patio-saint-joseph-793864364\">793864364</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 22/05/2013 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" s"
+    },
+    {
+      "parts_raw": [
+        "L'OPALITE",
+        "Autre",
+        "SIREN :",
+        "793964842",
+        "Depuis le 17/06/2013",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"lopalite-793964842\" rel=\"nofollow\" title=\"L'OPALITE\"> L'OPALITE </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"lopalite-793964842\">793964842</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 17/06/2013 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1"
+    },
+    {
+      "parts_raw": [
+        "LA PLAINE DE MONTAIGU - SWEET HOME",
+        "Autre",
+        "SIREN :",
+        "794434654",
+        "Depuis le 24/01/2013",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"la-plaine-de-montaigu-sweet-home-794434654\" rel=\"nofollow\" title=\"LA PLAINE DE MONTAIGU - SWEET HOME\"> LA PLAINE DE MONTAIGU - SWEET HOME </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"la-plaine-de-montaigu-sweet-home-794434654\">794434654</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 24/01/2013 </span><div class=\"notification\"><a class=\"shor"
+    },
+    {
+      "parts_raw": [
+        "VILLA PAROSEAUX III",
+        "Autre",
+        "SIREN :",
+        "797647484",
+        "Depuis le 28/08/2013",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"villa-paroseaux-iii-797647484\" rel=\"nofollow\" title=\"VILLA PAROSEAUX III\"> VILLA PAROSEAUX III </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"villa-paroseaux-iii-797647484\">797647484</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 28/08/2013 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bel"
+    },
+    {
+      "parts_raw": [
+        "PRAT BIHAN",
+        "Autre",
+        "SIREN :",
+        "799528948",
+        "Depuis le 11/04/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"prat-bihan-799528948\" rel=\"nofollow\" title=\"PRAT BIHAN\"> PRAT BIHAN </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"prat-bihan-799528948\">799528948</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 11/04/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-"
+    },
+    {
+      "parts_raw": [
+        "HELLEBORIE",
+        "Autre",
+        "SIREN :",
+        "799964283",
+        "Depuis le 09/01/2014",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"helleborie-799964283\" rel=\"nofollow\" title=\"HELLEBORIE\"> HELLEBORIE </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"helleborie-799964283\">799964283</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 09/01/2014 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-"
+    },
+    {
+      "parts_raw": [
+        "CLICHY 28 PARK",
+        "Autre",
+        "SIREN :",
+        "801563883",
+        "Depuis le 04/04/2014",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"clichy-28-park-801563883\" rel=\"nofollow\" title=\"CLICHY 28 PARK\"> CLICHY 28 PARK </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"clichy-28-park-801563883\">801563883</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 04/04/2014 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-rig"
+    },
+    {
+      "parts_raw": [
+        "VILLIERS 137 DE GAULLE",
+        "Autre",
+        "SIREN :",
+        "801563974",
+        "Depuis le 04/04/2014",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"villiers-137-de-gaulle-801563974\" rel=\"nofollow\" title=\"VILLIERS 137 DE GAULLE\"> VILLIERS 137 DE GAULLE </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"villiers-137-de-gaulle-801563974\">801563974</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 04/04/2014 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class"
+    },
+    {
+      "parts_raw": [
+        "IVRY CARMINEO",
+        "Autre",
+        "SIREN :",
+        "801564048",
+        "Depuis le 04/04/2014",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"ivry-carmineo-801564048\" rel=\"nofollow\" title=\"IVRY CARMINEO\"> IVRY CARMINEO </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"ivry-carmineo-801564048\">801564048</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 04/04/2014 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: "
+    },
+    {
+      "parts_raw": [
+        "LIV'IN BUSSY SAINT-GEORGES",
+        "Autre",
+        "SIREN :",
+        "801564196",
+        "Depuis le 04/04/2014",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"livin-bussy-saint-georges-801564196\" rel=\"nofollow\" title=\"LIV'IN BUSSY SAINT-GEORGES\"> LIV'IN BUSSY SAINT-GEORGES </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"livin-bussy-saint-georges-801564196\">801564196</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 04/04/2014 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" hre"
+    },
+    {
+      "parts_raw": [
+        "EXIA EXIA PARADIS 14",
+        "Associé indéfiniment responsable",
+        "SIREN :",
+        "801619966",
+        "Depuis le 17/12/2015",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"exia-exia-paradis-14-801619966\" rel=\"nofollow\" title=\"EXIA EXIA PARADIS 14\"> EXIA EXIA PARADIS 14 </a></div><span class=\"qualite\">Associé indéfiniment responsable</span><div class=\"age-siren\"><span>SIREN : <a href=\"exia-exia-paradis-14-801619966\">801619966</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 17/12/2015 </span><div class=\"notification\"><a class=\"short-label button-white-blue"
+    },
+    {
+      "parts_raw": [
+        "SHELTER",
+        "Autre",
+        "SIREN :",
+        "804000370",
+        "Depuis le 16/07/2014",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"shelter-804000370\" rel=\"nofollow\" title=\"SHELTER\"> SHELTER </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"shelter-804000370\">804000370</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 16/07/2014 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"><"
+    },
+    {
+      "parts_raw": [
+        "GENTILLY-PRIMA LUCE",
+        "Autre",
+        "SIREN :",
+        "808057046",
+        "Depuis le 17/11/2014",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gentilly-prima-luce-808057046\" rel=\"nofollow\" title=\"GENTILLY-PRIMA LUCE\"> GENTILLY-PRIMA LUCE </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gentilly-prima-luce-808057046\">808057046</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 17/11/2014 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bel"
+    },
+    {
+      "parts_raw": [
+        "SNC SANARY BEAUCOURS",
+        "Autre",
+        "SIREN :",
+        "809504319",
+        "Depuis le 17/01/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"snc-sanary-beaucours-809504319\" rel=\"nofollow\" title=\"SNC SANARY BEAUCOURS\"> SNC SANARY BEAUCOURS </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"snc-sanary-beaucours-809504319\">809504319</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 17/01/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa"
+    },
+    {
+      "parts_raw": [
+        "ROS VRAZ",
+        "Autre",
+        "SIREN :",
+        "810312488",
+        "Depuis le 25/04/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"ros-vraz-810312488\" rel=\"nofollow\" title=\"ROS VRAZ\"> ROS VRAZ </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"ros-vraz-810312488\">810312488</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 25/04/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px"
+    },
+    {
+      "parts_raw": [
+        "46 RIMBAUD",
+        "Autre",
+        "SIREN :",
+        "810427310",
+        "Depuis le 04/03/2015",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"46-rimbaud-810427310\" rel=\"nofollow\" title=\"46 RIMBAUD\"> 46 RIMBAUD </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"46-rimbaud-810427310\">810427310</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 04/03/2015 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-"
+    },
+    {
+      "parts_raw": [
+        "LA SEIGNEURIE",
+        "Associé",
+        "SIREN :",
+        "449054352",
+        "Du 20/12/2016 au 16/10/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"la-seigneurie-449054352\" rel=\"nofollow\" title=\"LA SEIGNEURIE\"> LA SEIGNEURIE </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"la-seigneurie-449054352\">449054352</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 20/12/2016 au 16/10/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style"
+    },
+    {
+      "parts_raw": [
+        "LE CLOS DES NOYERS",
+        "Associé",
+        "SIREN :",
+        "522493576",
+        "Du 08/08/2016 au 28/05/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"le-clos-des-noyers-522493576\" rel=\"nofollow\" title=\"LE CLOS DES NOYERS\"> LE CLOS DES NOYERS </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"le-clos-des-noyers-522493576\">522493576</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 08/08/2016 au 28/05/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class"
+    },
+    {
+      "parts_raw": [
+        "SCCV LES MARINES",
+        "Associé",
+        "SIREN :",
+        "535050843",
+        "Du 11/04/2016 au 28/05/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"sccv-les-marines-535050843\" rel=\"nofollow\" title=\"SCCV LES MARINES\"> SCCV LES MARINES </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"sccv-les-marines-535050843\">535050843</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 11/04/2016 au 28/05/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa"
+    },
+    {
+      "parts_raw": [
+        "DOMAINE MONTANAY",
+        "Associé",
+        "SIREN :",
+        "539299727",
+        "Du 18/01/2012 au 25/10/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"domaine-montanay-539299727\" rel=\"nofollow\" title=\"DOMAINE MONTANAY\"> DOMAINE MONTANAY </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"domaine-montanay-539299727\">539299727</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 18/01/2012 au 25/10/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa"
+    },
+    {
+      "parts_raw": [
+        "LE FAUCIGNY",
+        "Associé",
+        "SIREN :",
+        "539302091",
+        "Du 18/01/2012 au 23/02/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"le-faucigny-539302091\" rel=\"nofollow\" title=\"LE FAUCIGNY\"> LE FAUCIGNY </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"le-faucigny-539302091\">539302091</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 18/01/2012 au 23/02/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin"
+    },
+    {
+      "parts_raw": [
+        "LE LAGUNET",
+        "Associé",
+        "SIREN :",
+        "539302141",
+        "Du 03/10/2014 au 03/10/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"le-lagunet-539302141\" rel=\"nofollow\" title=\"LE LAGUNET\"> LE LAGUNET </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"le-lagunet-539302141\">539302141</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 03/10/2014 au 03/10/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-rig"
+    },
+    {
+      "parts_raw": [
+        "28 A 32 RUE ARISTIDE BRIAND",
+        "Associé",
+        "SIREN :",
+        "539449421",
+        "Du 25/01/2012 au 28/10/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"28-a-32-rue-aristide-briand-539449421\" rel=\"nofollow\" title=\"28 A 32 RUE ARISTIDE BRIAND\"> 28 A 32 RUE ARISTIDE BRIAND </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"28-a-32-rue-aristide-briand-539449421\">539449421</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 25/01/2012 au 28/10/2021 </span><div class=\"notification\"><a class=\"short-label "
+    },
+    {
+      "parts_raw": [
+        "ATHISSEA",
+        "Associé",
+        "SIREN :",
+        "539528448",
+        "Du 12/03/2014 au 03/10/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"athissea-539528448\" rel=\"nofollow\" title=\"ATHISSEA\"> ATHISSEA </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"athissea-539528448\">539528448</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 12/03/2014 au 03/10/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px;"
+    },
+    {
+      "parts_raw": [
+        "COTE SEVRE",
+        "Associé",
+        "SIREN :",
+        "539528752",
+        "Du 03/10/2014 au 03/10/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"cote-sevre-539528752\" rel=\"nofollow\" title=\"COTE SEVRE\"> COTE SEVRE </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"cote-sevre-539528752\">539528752</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 03/10/2014 au 03/10/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-rig"
+    },
+    {
+      "parts_raw": [
+        "AUBERVILLIERS 61 A 65 RUE DE LA MOTTE",
+        "Associé",
+        "SIREN :",
+        "539585372",
+        "Du 12/03/2014 au 03/10/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"aubervilliers-61-a-65-rue-de-la-motte-539585372\" rel=\"nofollow\" title=\"AUBERVILLIERS 61 A 65 RUE DE LA MOTTE\"> AUBERVILLIERS 61 A 65 RUE DE LA MOTTE </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"aubervilliers-61-a-65-rue-de-la-motte-539585372\">539585372</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 12/03/2014 au 03/10/2017 </span><div cla"
+    },
+    {
+      "parts_raw": [
+        "LE STERLING",
+        "Autre",
+        "SIREN :",
+        "539591776",
+        "Du 30/08/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"le-sterling-539591776\" rel=\"nofollow\" title=\"LE STERLING\"> LE STERLING </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"le-sterling-539591776\">539591776</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 30/08/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; mar"
+    },
+    {
+      "parts_raw": [
+        "JARDIN D'HIVER",
+        "Associé",
+        "SIREN :",
+        "539891895",
+        "Du 03/10/2014 au 03/10/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"jardin-dhiver-539891895\" rel=\"nofollow\" title=\"JARDIN D'HIVER\"> JARDIN D'HIVER </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"jardin-dhiver-539891895\">539891895</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 03/10/2014 au 03/10/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" sty"
+    },
+    {
+      "parts_raw": [
+        "LE VENDOME",
+        "Associé",
+        "SIREN :",
+        "539893420",
+        "Du 16/03/2015 au 03/10/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"le-vendome-539893420\" rel=\"nofollow\" title=\"LE VENDOME\"> LE VENDOME </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"le-vendome-539893420\">539893420</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 16/03/2015 au 03/10/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-rig"
+    },
+    {
+      "parts_raw": [
+        "LE PATIO DE TOUNIS",
+        "Associé",
+        "SIREN :",
+        "750605321",
+        "Du 16/03/2015 au 03/10/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"le-patio-de-tounis-750605321\" rel=\"nofollow\" title=\"LE PATIO DE TOUNIS\"> LE PATIO DE TOUNIS </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"le-patio-de-tounis-750605321\">750605321</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 16/03/2015 au 03/10/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class"
+    },
+    {
+      "parts_raw": [
+        "LE MILLESIME",
+        "Associé",
+        "SIREN :",
+        "751175647",
+        "Du 03/10/2014 au 29/05/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"le-millesime-751175647\" rel=\"nofollow\" title=\"LE MILLESIME\"> LE MILLESIME </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"le-millesime-751175647\">751175647</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 03/10/2014 au 29/05/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"ma"
+    },
+    {
+      "parts_raw": [
+        "VILLA BLUE BAY",
+        "Associé",
+        "SIREN :",
+        "752271270",
+        "Du 16/03/2015 au 16/05/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"villa-blue-bay-752271270\" rel=\"nofollow\" title=\"VILLA BLUE BAY\"> VILLA BLUE BAY </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"villa-blue-bay-752271270\">752271270</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 16/03/2015 au 16/05/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" s"
+    },
+    {
+      "parts_raw": [
+        "LES HAUTS DE GENTILLY",
+        "Associé",
+        "SIREN :",
+        "752903575",
+        "Du 16/03/2016 au 10/11/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"les-hauts-de-gentilly-752903575\" rel=\"nofollow\" title=\"LES HAUTS DE GENTILLY\"> LES HAUTS DE GENTILLY </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"les-hauts-de-gentilly-752903575\">752903575</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 16/03/2016 au 10/11/2021 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href="
+    },
+    {
+      "parts_raw": [
+        "GALINEA",
+        "Associé",
+        "SIREN :",
+        "753104256",
+        "Du 03/10/2014 au 03/10/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"galinea-753104256\" rel=\"nofollow\" title=\"GALINEA\"> GALINEA </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"galinea-753104256\">753104256</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 03/10/2014 au 03/10/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; mar"
+    },
+    {
+      "parts_raw": [
+        "SCCV DOMAINE NATURA",
+        "Associé",
+        "SIREN :",
+        "753105204",
+        "Du 16/03/2015 au 03/10/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"sccv-domaine-natura-753105204\" rel=\"nofollow\" title=\"SCCV DOMAINE NATURA\"> SCCV DOMAINE NATURA </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"sccv-domaine-natura-753105204\">753105204</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 16/03/2015 au 03/10/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i c"
+    },
+    {
+      "parts_raw": [
+        "RESIDENCE DELLA ROSA",
+        "Autre",
+        "SIREN :",
+        "753483080",
+        "Du 03/03/2015 au 30/10/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"residence-della-rosa-753483080\" rel=\"nofollow\" title=\"RESIDENCE DELLA ROSA\"> RESIDENCE DELLA ROSA </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"residence-della-rosa-753483080\">753483080</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 03/03/2015 au 30/10/2023 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i"
+    },
+    {
+      "parts_raw": [
+        "LE GEORGE SAND",
+        "Autre",
+        "SIREN :",
+        "753941681",
+        "Du 16/03/2015 au 25/03/2015",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"le-george-sand-753941681\" rel=\"nofollow\" title=\"LE GEORGE SAND\"> LE GEORGE SAND </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"le-george-sand-753941681\">753941681</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 16/03/2015 au 25/03/2015 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" sty"
+    },
+    {
+      "parts_raw": [
+        "SCCV FRESNES - URBANGREY",
+        "Associé",
+        "SIREN :",
+        "753969369",
+        "Du 26/02/2015 au 16/05/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"sccv-fresnes-urbangrey-753969369\" rel=\"nofollow\" title=\"SCCV FRESNES - URBANGREY\"> SCCV FRESNES - URBANGREY </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"sccv-fresnes-urbangrey-753969369\">753969369</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 26/02/2015 au 16/05/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blu"
+    },
+    {
+      "parts_raw": [
+        "LE BOREAL",
+        "Associé",
+        "SIREN :",
+        "788968725",
+        "Du 11/04/2016 au 14/09/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"le-boreal-788968725\" rel=\"nofollow\" title=\"LE BOREAL\"> LE BOREAL </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"le-boreal-788968725\">788968725</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 11/04/2016 au 14/09/2022 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: "
+    },
+    {
+      "parts_raw": [
+        "L'OREJALLE",
+        "Associé",
+        "SIREN :",
+        "789573441",
+        "Du 16/03/2015 au 03/10/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"lorejalle-789573441\" rel=\"nofollow\" title=\"L'OREJALLE\"> L'OREJALLE </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"lorejalle-789573441\">789573441</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 16/03/2015 au 03/10/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right"
+    },
+    {
+      "parts_raw": [
+        "LE CLOS DES DUNES II",
+        "Associé",
+        "SIREN :",
+        "790262257",
+        "Du 25/04/2017 au 29/05/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"le-clos-des-dunes-ii-790262257\" rel=\"nofollow\" title=\"LE CLOS DES DUNES II\"> LE CLOS DES DUNES II </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"le-clos-des-dunes-ii-790262257\">790262257</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 25/04/2017 au 29/05/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\">"
+    },
+    {
+      "parts_raw": [
+        "171 FAUBOURG",
+        "Associé",
+        "SIREN :",
+        "792624702",
+        "Du 26/02/2015 au 02/06/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"171-faubourg-792624702\" rel=\"nofollow\" title=\"171 FAUBOURG\"> 171 FAUBOURG </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"171-faubourg-792624702\">792624702</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 26/02/2015 au 02/06/2020 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"ma"
+    },
+    {
+      "parts_raw": [
+        "LA RAMEE RESIDENTIEL",
+        "Associé",
+        "SIREN :",
+        "793159872",
+        "Du 24/04/2017 au 28/05/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"la-ramee-residentiel-793159872\" rel=\"nofollow\" title=\"LA RAMEE RESIDENTIEL\"> LA RAMEE RESIDENTIEL </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"la-ramee-residentiel-793159872\">793159872</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 24/04/2017 au 28/05/2019 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\">"
+    },
+    {
+      "parts_raw": [
+        "VILLA OLEA",
+        "Associé",
+        "SIREN :",
+        "793264870",
+        "Du 11/04/2016 au 03/10/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"villa-olea-793264870\" rel=\"nofollow\" title=\"VILLA OLEA\"> VILLA OLEA </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"villa-olea-793264870\">793264870</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 11/04/2016 au 03/10/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-rig"
+    },
+    {
+      "parts_raw": [
+        "L'ANORIANTE",
+        "Associé",
+        "SIREN :",
+        "793863671",
+        "Du 11/04/2016 au 14/09/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"lanoriante-793863671\" rel=\"nofollow\" title=\"L'ANORIANTE\"> L'ANORIANTE </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"lanoriante-793863671\">793863671</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 11/04/2016 au 14/09/2022 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-r"
+    },
+    {
+      "parts_raw": [
+        "160 ROUTE DE VANNES",
+        "Associé",
+        "SIREN :",
+        "797455128",
+        "Du 11/04/2016 au 28/05/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"160-route-de-vannes-797455128\" rel=\"nofollow\" title=\"160 ROUTE DE VANNES\"> 160 ROUTE DE VANNES </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"160-route-de-vannes-797455128\">797455128</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 11/04/2016 au 28/05/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i c"
+    },
+    {
+      "parts_raw": [
+        "ALGORITHME",
+        "Autre",
+        "SIREN :",
+        "798283339",
+        "Du 14/03/2016 au 22/03/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"algorithme-798283339\" rel=\"nofollow\" title=\"ALGORITHME\"> ALGORITHME </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"algorithme-798283339\">798283339</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 14/03/2016 au 22/03/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right"
+    },
+    {
+      "parts_raw": [
+        "CARRE GAMBETTA",
+        "Associé",
+        "SIREN :",
+        "798574091",
+        "Du 14/03/2016 au 04/04/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"carre-gambetta-798574091\" rel=\"nofollow\" title=\"CARRE GAMBETTA\"> CARRE GAMBETTA </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"carre-gambetta-798574091\">798574091</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 14/03/2016 au 04/04/2019 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" s"
+    },
+    {
+      "parts_raw": [
+        "OPEN AIR",
+        "Associé",
+        "SIREN :",
+        "798709358",
+        "Du 11/04/2016 au 03/10/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"open-air-798709358\" rel=\"nofollow\" title=\"OPEN AIR\"> OPEN AIR </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"open-air-798709358\">798709358</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 11/04/2016 au 03/10/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px;"
+    },
+    {
+      "parts_raw": [
+        "JARDIN DES CONTES",
+        "Associé",
+        "SIREN :",
+        "798712220",
+        "Du 11/04/2016 au 02/06/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"jardin-des-contes-798712220\" rel=\"nofollow\" title=\"JARDIN DES CONTES\"> JARDIN DES CONTES </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"jardin-des-contes-798712220\">798712220</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 11/04/2016 au 02/06/2020 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"fa"
+    },
+    {
+      "parts_raw": [
+        "LE SAINT-FELIX",
+        "Associé",
+        "SIREN :",
+        "798719233",
+        "Du 11/04/2016 au 03/10/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"le-saint-felix-798719233\" rel=\"nofollow\" title=\"LE SAINT-FELIX\"> LE SAINT-FELIX </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"le-saint-felix-798719233\">798719233</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 11/04/2016 au 03/10/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" s"
+    },
+    {
+      "parts_raw": [
+        "AUBERVILLIERS KARMAN",
+        "Associé",
+        "SIREN :",
+        "800548364",
+        "Du 25/02/2014 au 19/10/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"aubervilliers-karman-800548364\" rel=\"nofollow\" title=\"AUBERVILLIERS KARMAN\"> AUBERVILLIERS KARMAN </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"aubervilliers-karman-800548364\">800548364</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 25/02/2014 au 19/10/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\">"
+    },
+    {
+      "parts_raw": [
+        "SO PABLO",
+        "Associé",
+        "SIREN :",
+        "800902504",
+        "Du 09/03/2016 au 26/08/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"so-pablo-800902504\" rel=\"nofollow\" title=\"SO PABLO\"> SO PABLO </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"so-pablo-800902504\">800902504</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 09/03/2016 au 26/08/2020 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px;"
+    },
+    {
+      "parts_raw": [
+        "RAMESCENCE",
+        "Associé",
+        "SIREN :",
+        "801027905",
+        "Du 11/04/2016 au 02/06/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"ramescence-801027905\" rel=\"nofollow\" title=\"RAMESCENCE\"> RAMESCENCE </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"ramescence-801027905\">801027905</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 11/04/2016 au 02/06/2020 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-rig"
+    },
+    {
+      "parts_raw": [
+        "IN'MEMORY",
+        "Associé",
+        "SIREN :",
+        "802549055",
+        "Du 28/05/2014 au 30/11/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"inmemory-802549055\" rel=\"nofollow\" title=\"IN'MEMORY\"> IN'MEMORY </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"inmemory-802549055\">802549055</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 28/05/2014 au 30/11/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7p"
+    },
+    {
+      "parts_raw": [
+        "MAGENTA GARDEN",
+        "Associé",
+        "SIREN :",
+        "802621847",
+        "Du 02/06/2014 au 14/05/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"magenta-garden-802621847\" rel=\"nofollow\" title=\"MAGENTA GARDEN\"> MAGENTA GARDEN </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"magenta-garden-802621847\">802621847</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 02/06/2014 au 14/05/2019 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" s"
+    },
+    {
+      "parts_raw": [
+        "VILLA MELLINET",
+        "Associé",
+        "SIREN :",
+        "802777094",
+        "Du 06/06/2014 au 16/10/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"villa-mellinet-802777094\" rel=\"nofollow\" title=\"VILLA MELLINET\"> VILLA MELLINET </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"villa-mellinet-802777094\">802777094</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/06/2014 au 16/10/2019 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" s"
+    },
+    {
+      "parts_raw": [
+        "VILLA OBELIE",
+        "Associé",
+        "SIREN :",
+        "803999523",
+        "Du 08/08/2014 au 14/09/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"villa-obelie-803999523\" rel=\"nofollow\" title=\"VILLA OBELIE\"> VILLA OBELIE </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"villa-obelie-803999523\">803999523</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 08/08/2014 au 14/09/2022 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"ma"
+    },
+    {
+      "parts_raw": [
+        "VALVERDE",
+        "Associé",
+        "SIREN :",
+        "805080165",
+        "Du 08/10/2014 au 03/10/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"valverde-805080165\" rel=\"nofollow\" title=\"VALVERDE\"> VALVERDE </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"valverde-805080165\">805080165</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 08/10/2014 au 03/10/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px;"
+    },
+    {
+      "parts_raw": [
+        "PAVILLONS DE BEL AIR",
+        "Associé",
+        "SIREN :",
+        "805083318",
+        "Du 08/10/2014 au 25/08/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"pavillons-de-bel-air-805083318\" rel=\"nofollow\" title=\"PAVILLONS DE BEL AIR\"> PAVILLONS DE BEL AIR </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"pavillons-de-bel-air-805083318\">805083318</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 08/10/2014 au 25/08/2020 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\">"
+    },
+    {
+      "parts_raw": [
+        "L'ERDREBELLE",
+        "Associé",
+        "SIREN :",
+        "808071252",
+        "Du 27/11/2014 au 28/05/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"lerdrebelle-808071252\" rel=\"nofollow\" title=\"L'ERDREBELLE\"> L'ERDREBELLE </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"lerdrebelle-808071252\">808071252</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 27/11/2014 au 28/05/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"marg"
+    },
+    {
+      "parts_raw": [
+        "HOME ET CENS",
+        "Associé",
+        "SIREN :",
+        "808185516",
+        "Du 24/04/2017 au 30/11/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"home-et-cens-808185516\" rel=\"nofollow\" title=\"HOME ET CENS\"> HOME ET CENS </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"home-et-cens-808185516\">808185516</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 24/04/2017 au 30/11/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"ma"
+    },
+    {
+      "parts_raw": [
+        "ROMAINVILLE WILSON LIBERTE",
+        "Associé",
+        "SIREN :",
+        "808232458",
+        "Du 10/12/2014 au 03/10/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"romainville-wilson-liberte-808232458\" rel=\"nofollow\" title=\"ROMAINVILLE WILSON LIBERTE\"> ROMAINVILLE WILSON LIBERTE </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"romainville-wilson-liberte-808232458\">808232458</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 10/12/2014 au 03/10/2017 </span><div class=\"notification\"><a class=\"short-label butt"
+    },
+    {
+      "parts_raw": [
+        "SCI LE CASANOVA",
+        "Associé",
+        "SIREN :",
+        "809337587",
+        "Du 14/01/2016 au 10/02/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"sci-le-casanova-809337587\" rel=\"nofollow\" title=\"SCI LE CASANOVA\"> SCI LE CASANOVA </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"sci-le-casanova-809337587\">809337587</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 14/01/2016 au 10/02/2020 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bel"
+    },
+    {
+      "parts_raw": [
+        "L'ECRIN SAINT CYPRIEN",
+        "Associé",
+        "SIREN :",
+        "811797976",
+        "Du 03/06/2015 au 02/06/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"lecrin-saint-cyprien-811797976\" rel=\"nofollow\" title=\"L'ECRIN SAINT CYPRIEN\"> L'ECRIN SAINT CYPRIEN </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"lecrin-saint-cyprien-811797976\">811797976</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 03/06/2015 au 02/06/2020 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#"
+    },
+    {
+      "parts_raw": [
+        "LE HAMEAU COULOUBRIER",
+        "Associé",
+        "SIREN :",
+        "811799469",
+        "Du 03/06/2015 au 18/12/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"le-hameau-couloubrier-811799469\" rel=\"nofollow\" title=\"LE HAMEAU COULOUBRIER\"> LE HAMEAU COULOUBRIER </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"le-hameau-couloubrier-811799469\">811799469</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 03/06/2015 au 18/12/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href="
+    },
+    {
+      "parts_raw": [
+        "CRAPONNE VOIE ROMAINE",
+        "Associé",
+        "SIREN :",
+        "811890623",
+        "Du 05/01/2017 au 25/11/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"craponne-voie-romaine-811890623\" rel=\"nofollow\" title=\"CRAPONNE VOIE ROMAINE\"> CRAPONNE VOIE ROMAINE </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"craponne-voie-romaine-811890623\">811890623</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 05/01/2017 au 25/11/2019 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href="
+    },
+    {
+      "parts_raw": [
+        "SCI JU",
+        "Associé",
+        "SIREN :",
+        "812392793",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"sci-ju-812392793\" rel=\"nofollow\" title=\"SCI JU\"> SCI JU </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"sci-ju-812392793\">812392793</a></span></div></span><span class=\"dirigeant-right\"><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div class=\"el-ov"
+    },
+    {
+      "parts_raw": [
+        "LE MAYMONI",
+        "Associé",
+        "SIREN :",
+        "812548832",
+        "Du 13/07/2015 au 28/10/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"le-maymoni-812548832\" rel=\"nofollow\" title=\"LE MAYMONI\"> LE MAYMONI </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"le-maymoni-812548832\">812548832</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 13/07/2015 au 28/10/2021 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-rig"
+    },
+    {
+      "parts_raw": [
+        "PARC ANGELY",
+        "Associé",
+        "SIREN :",
+        "812566834",
+        "Du 08/09/2015 au 16/10/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"parc-angely-812566834\" rel=\"nofollow\" title=\"PARC ANGELY\"> PARC ANGELY </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"parc-angely-812566834\">812566834</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 08/09/2015 au 16/10/2019 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n31,1M",
+      "CA (%)\n12,9",
+      "CA)\n-165",
+      "CA)\n11,7",
+      "CA)\n-176",
+      "CA (j)\n0,1",
+      "CA (%)\n37,5",
+      "CA (%)\n26,3"
+    ],
+    "resultat_lines": [
+      "Résultat net\nEffectif",
+      "Résultat net (€)\n-644K",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n-7,96M",
+      "EBITDA (%)\n-25,6",
+      "EBITDA)\n-20,5",
+      "EBELLE\nAssocié"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n318M",
+      "fonds propres (%)\n-0,2"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n200M",
+      "endettement (Gearing)\n0,5"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "CREDIT AGRICOLE IMMOBILIER"
+      },
+      {
+        "year": "2023",
+        "context": "Création :"
+      },
+      {
+        "year": "2011",
+        "context": "Voir 6 observations du greffe"
+      },
+      {
+        "year": "2011",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2011",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2017",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2016",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2015",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2016",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2015",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2016",
+        "context": "une autre entreprise"
+      },
+      {
+        "year": "2015",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2016",
+        "context": "une autre entreprise"
+      },
+      {
+        "year": "2015",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2016",
+        "context": "une autre entreprise"
+      },
+      {
+        "year": "2011",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2017",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2011",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2012",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2011",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2012",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2011",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2011",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2001",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2010",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2012",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "12 PLACE DES ETATS UNIS, 92120 MONTROUGE"
+        ],
+        [
+          "Activité :",
+          "Activités des sièges sociaux"
+        ],
+        [
+          "Effectif :",
+          "Entre 100 et 199 salariés(donnée 2023)"
+        ],
+        [
+          "Création :",
+          "01/02/1991"
+        ],
+        [
+          "Dirigeants :",
+          "Reboul Didier,Vandenkoornhuyse Christophe,Borel Olivier,Gregoire Gerald,Baraut Frederic,Le Floc' H Herve,Langevin Nicolas, et6 autres."
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "380 867 978"
+        ],
+        [
+          "SIRET (siège) :",
+          "380 867 978 00047"
+        ],
+        [
+          "Numéro LEI :",
+          "969500MRGUE67PAU3145"
+        ],
+        [
+          "Forme juridique :",
+          "SA à conseil d'administration (s.a.i.)"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR12380867978"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de NANTERRE , le 11/02/2011 )"
+        ],
+        [
+          "",
+          "Voir 6 observations du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 11/02/2011)"
+        ],
+        [
+          "Numéro RCS :",
+          "380 867 978 R.C.S. Nanterre"
+        ],
+        [
+          "Capital social :",
+          "166 119 600,00 €"
+        ]
+      ],
+      "row_count": 10
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "En France et à l'étranger la prise de participations par voie de constitution de sociétés, apports, souscriptions d'actions ou de parts sociales, dans toutes sociétés de capitaux ou de personnes dont l'objet...Voir plus"
+        ],
+        [
+          "Code NAF ou APE :",
+          "70.10Z(Activités des sièges sociaux)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités des sièges sociaux ; conseil de gestion"
+        ],
+        [
+          "Forme d'exercice :",
+          "Gestion de biens"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "31,1M",
+          "27,6M",
+          "27,2M",
+          "35M"
+        ],
+        [
+          "Marge brute (€)",
+          "31,5M",
+          "27,9M",
+          "27,8M",
+          "35,2M"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "-7,96M",
+          "-9,06M",
+          "-10,1M",
+          "-705K"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "-10,8M",
+          "-10,8M",
+          "-10,9M",
+          "-1,99M"
+        ],
+        [
+          "Résultat net (€)",
+          "-644K",
+          "11,2M",
+          "-3,42M",
+          "27,3M"
+        ],
+        [
+          "Croissance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "12,9",
+          "1,4",
+          "-22,2",
+          "-11,3"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "101",
+          "101",
+          "102",
+          "101"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "-25,6",
+          "-32,9",
+          "-37",
+          "-2"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "-34,7",
+          "-39,2",
+          "-40,2",
+          "-5,7"
+        ],
+        [
+          "Gestion BFR",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "BFR (€)",
+          "-14M",
+          "36,4M",
+          "50,9M",
+          "29,1M"
+        ],
+        [
+          "BFR exploitation (€)",
+          "1M",
+          "-4,44M",
+          "25,9M",
+          "7,5M"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-15M",
+          "40,8M",
+          "25M",
+          "21,6M"
+        ],
+        [
+          "BFR (j de CA)",
+          "-165",
+          "481",
+          "684",
+          "304"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "11,7",
+          "-58,8",
+          "348",
+          "78,3"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-176",
+          "540",
+          "336",
+          "226"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "94",
+          "14,2",
+          "423",
+          "147"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "112",
+          "94,3",
+          "95,5",
+          "134"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "0,1",
+          "0,1",
+          "0,1",
+          "0,1"
+        ],
+        [
+          "Autonomie financière",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "11,7M",
+          "13,2M",
+          "-2,95M",
+          "27,6M"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "37,5",
+          "47,8",
+          "-10,8",
+          "79,1"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "23,2M",
+          "78,9M",
+          "96,4M",
+          "53,3M"
+        ],
+        [
+          "Couverture du BFR",
+          "-1,7",
+          "2,2",
+          "1,9",
+          "1,8"
+        ],
+        [
+          "Trésorerie (€)",
+          "37,2M",
+          "42,5M",
+          "21,3M",
+          "16,9K"
+        ],
+        [
+          "Dettes financières (€)",
+          "200M",
+          "122M",
+          "112M",
+          "51,5M"
+        ],
+        [
+          "Capacité de remboursement",
+          "14",
+          "6",
+          "-30,7",
+          "1,9"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "0,5",
+          "0,2",
+          "0,3",
+          "0,2"
+        ],
+        [
+          "Autonomie financière (%)",
+          "54,3",
+          "69,6",
+          "67",
+          "77,7"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "-20,5",
+          "-8,8",
+          "-9",
+          "-73"
+        ],
+        [
+          "Solvabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "69,1M",
+          "19,6M",
+          "34,4M",
+          "37,1M"
+        ],
+        [
+          "Liquidité générale",
+          "1,3",
+          "5",
+          "3,1",
+          "1,7"
+        ],
+        [
+          "Couverture des dettes",
+          "3,1",
+          "4,7",
+          "3,5",
+          "6"
+        ],
+        [
+          "Fonds propres (€)",
+          "318M",
+          "327M",
+          "299M",
+          "311M"
+        ],
+        [
+          "Rentabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Marge nette (%)",
+          "-2,1",
+          "40,5",
+          "-12,6",
+          "78"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "-0,2",
+          "3,4",
+          "-1,1",
+          "8,8"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "-0,1",
+          "2,4",
+          "-0,8",
+          "6,8"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "8,17M",
+          "6,16M",
+          "5,8M",
+          "17,1M"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "26,3",
+          "22,4",
+          "21,3",
+          "49"
+        ],
+        [
+          "Structure d'activité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Effectif",
+          "",
+          "",
+          "",
+          "146"
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "15,5M",
+          "14,5M",
+          "15M",
+          "16,9M"
+        ],
+        [
+          "Salaires / CA (%)",
+          "49,9",
+          "52,8",
+          "55,3",
+          "48,2"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "704K",
+          "754K",
+          "856K",
+          "930K"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "row_count": 49
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "12 PLACE DES ETATS UNIS92120 MONTROUGE"
+        ]
+      ],
+      "row_count": 5
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n31,1M\n27,6M\n27,2M\n35M\nMarge brute (€)\n31,5M\n27,9M\n27,8M\n35,2M\nEBITDA - EBE (€)\n-7,96M\n-9,06M\n-10,1M\n-705K\nRésultat d'exploitation (€)\n-10,8M\n-10,8M\n-10,9M\n-1,99M\nRésultat net (€)\n-644K\n11,2M\n-3,42M\n27,3M\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n12,9\n1,4\n-22,2\n-11,3\nTaux de marge brute (%)\n101\n101\n102\n101\nTaux de marge d'EBITDA (%)\n-25,6\n-32,9\n-37\n-2\nTaux de marge opérationnelle (%)\n-34,7\n-39,2\n-40,2\n-5,7\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n-14M\n36,4M\n50,9M\n29,1M\nBFR exploitation (€)\n1M\n-4,44M\n25,9M\n7,5M\nBFR hors exploitation (€)\n-15M\n40,8M\n25M\n21,6M\nBFR (j de CA)\n-165\n481\n684\n304\nBFR exploitation (j de CA)\n11,7\n-58,8\n348\n78,3\nBFR hors exploitation (j de CA)\n-176\n540\n336\n226\nDélai de paiement clients (j)\n94\n14,2\n423\n147\nDélai de paiement fournisseurs (j)\n112\n94,3\n95,5\n134\nRatio des stocks / CA (j)\n0,1\n0,1\n0,1\n0,1\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n11,7M\n13,2M\n-2,95M\n27,6M\nCapacité d'autofinancement / CA (%)\n37,5\n47,8\n-10,8\n79,1\nFonds de roulement net global (€)\n23,2M\n78,9M\n96,4M\n53,3M\nCouverture du BFR\n-1,7\n2,2\n1,9\n1,8\nTrésorerie (€)\n37,2M\n42,5M\n21,3M\n16,9K\nDettes financières (€)\n200M\n122M\n112M\n51,5M\nCapacité de remboursement\n14\n6\n-30,7\n1,9\nRatio d'endettement (Gearing)\n0,5\n0,2\n0,3\n0,2\nAutonomie financière (%)\n54,3\n69,6\n67\n77,7\nTaux de levier (DFN/EBITDA)\n-20,5\n-8,8\n-9\n-73\nSolvabilité\n2024\n2023\n2022\n2021\nÉtat des dettes à 1 an au plus (€)\n69,1M\n19,6M\n34,4M\n37,1M\nLiquidité générale\n1,3\n5\n3,1\n1,7\nCouverture des dettes\n3,1\n4,7\n3,5\n6\nFonds propres (€)\n318M\n327M\n299M\n311M\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n-2,1\n40,5\n-12,6\n78\nRentabilité sur fonds propres (%)\n-0,2\n3,4\n-1,1\n8,8\nRentabilité économique (%)\n-0,1\n2,4\n-0,8\n6,8\nValeur ajoutée (€)\n8,17M\n6,16M\n5,8M\n17,1M\nValeur ajoutée / CA (%)\n26,3\n22,4\n21,3\n49\nStructure d'activité\n2024\n2023\n2022\n2021\nEffectif\n146\nSalaires et charges sociales (€)\n15,5M\n14,5M\n15M\n16,9M\nSalaires / CA (%)\n49,9\n52,8\n55,3\n48,2\nImpôts et taxes (€)\n704K\n754K\n856K\n930K\nChiffre d'affaires à l'export (€)\n0\n0\n0\n0"
+    ],
+    "id_finances": "Finances de CREDIT AGRICOLE IMMOBILIER\nChiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n31,1M\n27,6M\n27,2M\n35M\nMarge brute (€)\n31,5M\n27,9M\n27,8M\n35,2M\nEBITDA - EBE (€)\n-7,96M\n-9,06M\n-10,1M\n-705K\nRésultat d'exploitation (€)\n-10,8M\n-10,8M\n-10,9M\n-1,99M\nRésultat net (€)\n-644K\n11,2M\n-3,42M\n27,3M\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n12,9\n1,4\n-22,2\n-11,3\nTaux de marge brute (%)\n101\n101\n102\n101\nTaux de marge d'EBITDA (%)\n-25,6\n-32,9\n-37\n-2\nTaux de marge opérationnelle (%)\n-34,7\n-39,2\n-40,2\n-5,7\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n-14M\n36,4M\n50,9M\n29,1M\nBFR exploitation (€)\n1M\n-4,44M\n25,9M\n7,5M\nBFR hors exploitation (€)\n-15M\n40,8M\n25M\n21,6M\nBFR (j de CA)\n-165\n481\n684\n304\nBFR exploitation (j de CA)\n11,7\n-58,8\n348\n78,3\nBFR hors exploitation (j de CA)\n-176\n540\n336\n226\nDélai de paiement clients (j)\n94\n14,2\n423\n147\nDélai de paiement fournisseurs (j)\n112\n94,3\n95,5\n134\nRatio des stocks / CA (j)\n0,1\n0,1\n0,1\n0,1\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n11,7M\n13,2M\n-2,95M\n27,6M\nCapacité d'autofinancement / CA (%)\n37,5\n47,8\n-10,8\n79,1\nFonds de roulement net global (€)\n23,2M\n78,9M\n96,4M\n53,3M\nCouverture du BFR\n-1,7\n2,2\n1,9\n1,8\nTrésorerie (€)\n37,2M\n42,5M\n21,3M\n16,9K\nDettes financières (€)\n200M\n122M\n112M\n51,5M\nCapacité de remboursement\n14\n6\n-30,7\n1,9\nRatio d'endettement (Gearing)\n0,5\n0,2\n0,3\n0,2\nAutonomie financière (%)\n54,3\n69,6\n67\n77,7\nTaux de levier (DFN/EBITDA)\n-20,5\n-8,8\n-9\n-73\nSolvabilité\n2024\n2023\n2022\n2021\nÉtat des dettes à 1 an au plus (€)\n69,1M\n19,6M\n34,4M\n37,1M\nLiquidité générale\n1,3\n5\n3,1\n1,7\nCouverture des dettes\n3,1\n4,7\n3,5\n6\nFonds propres (€)\n318M\n327M\n299M\n311M\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n-2,1\n40,5\n-12,6\n78\nRentabilité sur fonds propres (%)\n-0,2\n3,4\n-1,1\n8,8\nRentabilité économique (%)\n-0,1\n2,4\n-0,8\n6,8\nValeur ajoutée (€)\n8,17M\n6,16M\n5,8M\n17,1M\nValeur ajoutée / CA (%)\n26,3\n22,4\n21,3\n49\nStructure d'activité\n2024\n2023\n2022\n2021\nEffectif\n146\nSalaires et charges sociales (€)\n15,5M\n14,5M\n15M\n16,9M\nSalaires / CA (%)\n49,9\n52,8\n55,3\n48,2\nImpôts et taxes (€)\n704K\n754K\n856K\n930K\nChiffre d'affaires à l'export (€)\n0\n0\n0\n0"
+  },
+  "full_text_length": 135764,
+  "full_text_preview": "Société CREDIT AGRICOLE IMMOBILIER : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nCREDIT AGRICOLE IMMOBILIER\n380 867 978\n·\nActive\nAdresse :\n12 PLACE DES ETATS UNIS, 92120 MONTROUGE\nActivité :\nActivités des sièges sociaux\nEffectif :\nEntre 100 et 199 salariés\n(donnée 2023)\nCréation :\n01/02/1991\nDirigeants :\nReboul Didier\n,\nVandenkoornhuyse Christophe\n,\nBorel Olivier\n,\nGregoire Gerald\n,\nBaraut Frederic\n,\nLe Floc' H Herve\n,\nLangevin Nicolas\n, et\n6 autres\n.\nSuivre cette entreprise\nVoir les statuts\nVoir les comptes\nSolvabilité\nInformations juridiques de CREDIT AGRICOLE IMMOBILIER\nSIREN :\n380 867 978\nSIRET (siège) :\n380 867 978 00047\nNuméro LEI :\n969500MRGUE67PAU3145\nForme juridique :\nSA à con"
+}

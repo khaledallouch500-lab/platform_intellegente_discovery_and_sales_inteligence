@@ -1,0 +1,280 @@
+2026-04-24 07:00:23,739 [INFO] Initialisation du scorer LLM (Ollama)...
+2026-04-24 07:00:23,739 [INFO] Scorer LLM prêt — modèle : llama3.1:8b
+2026-04-24 07:00:23,740 [INFO] Pipeline démarré (Stratégie B) — 10 URL(s)
+2026-04-24 07:00:23,740 [INFO]   HTML welcome → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html
+2026-04-24 07:00:23,740 [INFO]   Markdown     → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md
+2026-04-24 07:00:23,740 [INFO]   JSON final   → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\final
+2026-04-24 07:00:23,740 [INFO] [1/10] https://www.telnet.tn
+2026-04-24 07:00:23,740 [INFO] 
+2026-04-24 07:00:23,740 [INFO] ============================================================
+2026-04-24 07:00:23,740 [INFO] TRAITEMENT : https://www.telnet.tn
+2026-04-24 07:00:23,740 [INFO] ============================================================
+2026-04-24 07:00:23,740 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 07:00:23,740 [INFO] Scrapper 1 → https://www.telnet.tn
+2026-04-24 07:00:23,755 [WARNING]   Domaine inexistant : https://www.telnet.tn
+2026-04-24 07:00:23,755 [ERROR]   ÉCHEC scraping : Scraper1 échec total sur https://www.telnet.tn
+2026-04-24 07:00:23,759 [ERROR] Traceback (most recent call last):
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 788, in process_company
+    md_paths, metadata = await scrape_all(url, logger)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 482, in scrape_all
+    raise RuntimeError(f"Scraper1 échec total sur {url}")
+RuntimeError: Scraper1 échec total sur https://www.telnet.tn
+
+2026-04-24 07:00:23,760 [ERROR]   ❌ ÉCHEC : https://www.telnet.tn
+2026-04-24 07:00:23,763 [INFO] [2/10] https://tn.devoteam.com
+2026-04-24 07:00:23,763 [INFO]   Pause anti-ban : 2.3s
+2026-04-24 07:00:26,048 [INFO] 
+2026-04-24 07:00:26,049 [INFO] ============================================================
+2026-04-24 07:00:26,049 [INFO] TRAITEMENT : https://tn.devoteam.com
+2026-04-24 07:00:26,049 [INFO] ============================================================
+2026-04-24 07:00:26,049 [INFO]   [url] normalisé → https://www.tn.devoteam.com
+2026-04-24 07:00:26,049 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 07:00:26,049 [INFO] Scrapper 1 → https://www.tn.devoteam.com
+2026-04-24 07:00:26,133 [WARNING]   Domaine inexistant : https://www.tn.devoteam.com
+2026-04-24 07:00:26,133 [ERROR]   ÉCHEC scraping : Scraper1 échec total sur https://www.tn.devoteam.com
+2026-04-24 07:00:26,134 [ERROR] Traceback (most recent call last):
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 788, in process_company
+    md_paths, metadata = await scrape_all(url, logger)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 482, in scrape_all
+    raise RuntimeError(f"Scraper1 échec total sur {url}")
+RuntimeError: Scraper1 échec total sur https://www.tn.devoteam.com
+
+2026-04-24 07:00:26,134 [ERROR]   ❌ ÉCHEC : https://tn.devoteam.com
+2026-04-24 07:00:26,135 [INFO] [3/10] https://cynoia.com
+2026-04-24 07:00:26,136 [INFO]   Pause anti-ban : 2.8s
+2026-04-24 07:00:28,919 [INFO] 
+2026-04-24 07:00:28,919 [INFO] ============================================================
+2026-04-24 07:00:28,919 [INFO] TRAITEMENT : https://cynoia.com
+2026-04-24 07:00:28,920 [INFO] ============================================================
+2026-04-24 07:00:28,920 [INFO]   [url] normalisé → https://www.cynoia.com
+2026-04-24 07:00:28,920 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 07:00:28,920 [INFO] Scrapper 1 → https://www.cynoia.com
+2026-04-24 07:00:28,975 [INFO]   Crawl4AI : https://www.cynoia.com
+2026-04-24 07:00:42,935 [INFO]   Contenu valide (crawl4ai)
+2026-04-24 07:00:42,936 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_cynoia_com.md
+2026-04-24 07:00:42,936 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_cynoia_com.md  [méthode: crawl4ai]
+2026-04-24 07:00:42,937 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-24 07:00:54,949 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_cynoia_com.html
+2026-04-24 07:00:55,250 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-24 07:00:55,279 [INFO]   LLM scorer — 65 liens à classifier (modèle: llama3.1:8b)
+2026-04-24 07:00:55,279 [INFO]   [regex] [contact] (score=1.08) https://cynoia.com/contact
+2026-04-24 07:00:55,279 [INFO]   [regex] [partners] (score=1.03) https://cynoia.com/cynoia-impact/partners
+2026-04-24 07:00:55,279 [INFO]   [regex] [about] (score=1.08) https://cynoia.com/about-us
+2026-04-24 07:00:55,279 [INFO]   [skip] article/news : https://cynoia.com/blog
+2026-04-24 07:00:55,280 [INFO]   [regex] [team] (score=1.00) https://cynoia.com/platform/features/screen-sharing-participant-management
+2026-04-24 07:00:55,280 [INFO]   [regex] [about] (score=1.00) https://cynoia.com/platform/features/customizable-organization-permissions
+2026-04-24 07:00:55,280 [INFO]   [regex] [services] (score=1.03) https://cynoia.com/solutions/ngos
+2026-04-24 07:00:55,280 [INFO]   [regex] [about] (score=1.03) https://cynoia.com/solutions/small-business-owners
+2026-04-24 07:00:55,280 [INFO]   [regex] [services] (score=1.03) https://cynoia.com/solutions/educational-institutions
+2026-04-24 07:00:55,280 [INFO]   [regex] [team] (score=1.03) https://cynoia.com/solutions/marketing-teams
+2026-04-24 07:00:55,280 [INFO]   [regex] [services] (score=1.03) https://cynoia.com/solutions/event-planners
+2026-04-24 07:00:55,280 [INFO]   [regex] [services] (score=1.03) https://cynoia.com/solutions/content-creators
+2026-04-24 07:00:55,280 [INFO]   [regex] [team] (score=1.03) https://cynoia.com/solutions/remote-teams
+2026-04-24 07:00:55,280 [INFO]   [regex] [services] (score=1.03) https://cynoia.com/solutions/startups
+2026-04-24 07:00:55,280 [INFO]   [regex] [services] (score=1.03) https://cynoia.com/solutions/designers
+2026-04-24 07:00:55,280 [INFO]   [regex] [team] (score=1.03) https://cynoia.com/solutions/operations-teams
+2026-04-24 07:00:55,280 [INFO]   [regex] [team] (score=1.03) https://cynoia.com/solutions/hospitality-teams
+2026-04-24 07:00:55,280 [INFO]   [regex] [team] (score=1.03) https://cynoia.com/solutions/construction-teams
+2026-04-24 07:00:55,280 [INFO]   [regex] [services] (score=1.03) https://cynoia.com/solutions/community-groups
+2026-04-24 07:00:55,281 [INFO]   [regex] [services] (score=1.03) https://cynoia.com/solutions/volunteer-organizations
+2026-04-24 07:00:55,281 [INFO]   [regex] [services] (score=1.03) https://cynoia.com/solutions/churches-faith-groups
+2026-04-24 07:00:55,281 [INFO]   [regex] [team] (score=1.03) https://cynoia.com/solutions/freelance-teams
+2026-04-24 07:00:55,281 [INFO]   [regex] [services] (score=1.03) https://cynoia.com/solutions/local-government
+2026-04-24 07:00:55,281 [INFO]   [regex] [services] (score=1.08) https://cynoia.com/solutions
+2026-04-24 07:00:55,281 [INFO]   23 classifiés par regex, 41 envoyés à Ollama
+2026-04-24 07:01:47,946 [INFO]   [llm]   [services] https://cynoia.com/pricing
+2026-04-24 07:01:47,947 [INFO]   [llm]   [technology] https://cynoia.com/ai
+2026-04-24 07:01:47,947 [INFO]   [llm]   [services] https://cynoia.com/platform
+2026-04-24 07:01:47,947 [INFO]   [llm]   [team] https://cynoia.com/platform/projects
+2026-04-24 07:01:47,947 [INFO]   [llm]   [services] https://cynoia.com/platform/features
+2026-04-24 07:01:47,947 [INFO]   [llm]   [services] https://cynoia.com/platform/features/task-clarity
+2026-04-24 07:01:47,947 [INFO]   [llm]   [technology] https://cynoia.com/security
+2026-04-24 07:01:47,947 [INFO]   [llm]   [services] https://cynoia.com/platform/features/instant-messaging
+2026-04-24 07:01:47,947 [INFO]   [llm]   [clients] https://cynoia.com/platform/calendar
+2026-04-24 07:01:47,947 [INFO]   [llm]   [services] https://cynoia.com/platform/features/automation-workflows
+2026-04-24 07:01:47,947 [INFO]   [llm]   [about] https://cynoia.com/policies/ai-policy
+2026-04-24 07:01:47,947 [INFO]   [llm]   [services] https://cynoia.com/platform/chat
+2026-04-24 07:01:47,947 [INFO]   [llm]   [services] https://cynoia.com/platform/notes
+2026-04-24 07:01:47,947 [INFO]   [llm]   [services] https://cynoia.com/platform/video-calls
+2026-04-24 07:01:47,947 [INFO]   [llm]   [services] https://cynoia.com/platform/files
+2026-04-24 07:01:47,947 [INFO]   [llm]   [partners] https://cynoia.com/cynoia-impact
+2026-04-24 07:01:47,947 [INFO]   [llm]   [partners] https://cynoia.com/cynoia-impact/startups
+2026-04-24 07:01:47,947 [INFO]   [llm]   [partners] https://cynoia.com/cynoia-impact/ngos
+2026-04-24 07:01:47,947 [INFO]   [llm]   [about] https://cynoia.com/cynoia-impact/education
+2026-04-24 07:01:47,947 [INFO]   [llm]   [services] https://cynoia.com/platform/features/high-quality-video-audio
+2026-04-24 07:01:47,947 [INFO]   [llm]   [services] https://cynoia.com/platform/features/instant-scheduled-meetings
+2026-04-24 07:01:47,947 [INFO]   [llm]   [services] https://cynoia.com/platform/features/smart-scheduling
+2026-04-24 07:01:47,947 [INFO]   [llm]   [clients] https://cynoia.com/platform/features/multiple-calendars-coordination
+2026-04-24 07:01:47,947 [INFO]   [llm]   [technology] https://cynoia.com/platform/features/google-calendar-integration
+2026-04-24 07:01:47,947 [INFO]   [llm]   [services] https://cynoia.com/platform/features/organized-channels
+2026-04-24 07:01:47,947 [INFO]   [llm]   [services] https://cynoia.com/platform/features/integrated-file-sharing
+2026-04-24 07:01:47,948 [INFO]   [llm]   [services] https://cynoia.com/platform/features/public-sharing
+2026-04-24 07:01:47,948 [INFO]   [llm]   [services] https://cynoia.com/platform/features/integrated-file-access
+2026-04-24 07:01:47,948 [INFO]   [llm]   [services] https://cynoia.com/platform/features/integrated-screen-recording
+2026-04-24 07:01:47,948 [INFO]   [llm]   [services] https://cynoia.com/platform/features/real-time-collaborative-editing
+2026-04-24 07:01:47,948 [INFO]   [llm]   [services] https://cynoia.com/platform/features/note-organization-rich-editor
+2026-04-24 07:01:47,948 [INFO]   [llm]   [services] https://cynoia.com/platform/features/voice-to-text-capture
+2026-04-24 07:01:47,948 [INFO]   [llm]   [services] https://cynoia.com/platform/features/budget-tracking
+2026-04-24 07:01:47,948 [INFO]   [llm]   [clients] https://cynoia.com/platform/features/gantt-view
+2026-04-24 07:01:47,948 [INFO]   [llm]   [clients] https://cynoia.com/platform/features/time-tracking
+2026-04-24 07:01:47,948 [INFO]   [llm]   [clients] https://cynoia.com/platform/features/project-import
+2026-04-24 07:01:47,948 [INFO]   [llm]   [partners] https://cynoia.com/platform/features/sprints
+2026-04-24 07:01:51,603 [INFO]   [llm]   [services] https://cynoia.com/compare/cynoia-vs-google-workspace
+2026-04-24 07:01:51,603 [INFO]   9 pages sélectionnées (contact=1, autres=8) : ['contact', 'about', 'about', 'team', 'team', 'services', 'services', 'clients', 'clients']
+2026-04-24 07:01:51,603 [INFO]   9 pages sélectionnées :
+2026-04-24 07:01:51,603 [INFO]     [contact] score=1.08  https://cynoia.com/contact
+2026-04-24 07:01:51,603 [INFO]     [about] score=1.08  https://cynoia.com/about-us
+2026-04-24 07:01:51,603 [INFO]     [team] score=1.03  https://cynoia.com/solutions/marketing-teams
+2026-04-24 07:01:51,603 [INFO]     [services] score=1.03  https://cynoia.com/solutions/ngos
+2026-04-24 07:01:51,603 [INFO]     [clients] score=0.92  https://cynoia.com/platform/calendar
+2026-04-24 07:01:51,603 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-04-24 07:01:51,603 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-04-24 07:01:51,604 [INFO]   [contact] https://cynoia.com/contact
+2026-04-24 07:01:51,717 [INFO]     Crawl4AI contact (networkidle) : https://cynoia.com/contact
+2026-04-24 07:02:02,628 [INFO]     Contenu valide (valid)
+2026-04-24 07:02:02,628 [INFO]     Pause 2.9s
+2026-04-24 07:02:05,518 [INFO]   [about] https://cynoia.com/about-us
+2026-04-24 07:02:05,520 [INFO]     Crawl4AI : https://cynoia.com/about-us
+2026-04-24 07:02:17,400 [INFO]     Contenu valide (valid)
+2026-04-24 07:02:17,400 [INFO]     Pause 2.9s
+2026-04-24 07:02:20,304 [INFO]   [team] https://cynoia.com/solutions/marketing-teams
+2026-04-24 07:02:20,306 [INFO]     Crawl4AI : https://cynoia.com/solutions/marketing-teams
+2026-04-24 07:02:32,643 [INFO]     Contenu valide (valid)
+2026-04-24 07:02:32,643 [INFO]     Pause 2.9s
+2026-04-24 07:02:35,542 [INFO]   [services] https://cynoia.com/solutions/ngos
+2026-04-24 07:02:35,545 [INFO]     Crawl4AI : https://cynoia.com/solutions/ngos
+2026-04-24 07:02:47,652 [INFO]     Contenu valide (valid)
+2026-04-24 07:02:47,652 [INFO]     Pause 3.2s
+2026-04-24 07:02:50,897 [INFO]   [clients] https://cynoia.com/platform/calendar
+2026-04-24 07:02:50,898 [INFO]     Crawl4AI : https://cynoia.com/platform/calendar
+2026-04-24 07:03:02,844 [INFO]     Contenu valide (valid)
+2026-04-24 07:03:02,845 [INFO]     Pause 3.4s
+2026-04-24 07:03:06,270 [INFO]   5/5 pages scrapees
+2026-04-24 07:03:06,271 [INFO]   [debug] secondary_pages keys: ['contact', 'about', 'team', 'services', 'clients']
+2026-04-24 07:03:06,271 [INFO]   [debug] internal_urls keys: ['contact', 'about', 'team', 'services', 'clients']
+2026-04-24 07:03:06,271 [INFO]   OK : 5/5 pages scrapées
+2026-04-24 07:03:06,280 [INFO]   Sauvegardé : www_cynoia_com_contact.md
+2026-04-24 07:03:06,281 [INFO]   Sauvegardé : www_cynoia_com_about.md
+2026-04-24 07:03:06,284 [INFO]   Sauvegardé : www_cynoia_com_team.md
+2026-04-24 07:03:06,287 [INFO]   Sauvegardé : www_cynoia_com_services.md
+2026-04-24 07:03:06,293 [INFO]   Sauvegardé : www_cynoia_com_clients.md
+2026-04-24 07:03:06,294 [INFO]   Scraping terminé : 6 fichier(s) markdown
+2026-04-24 07:03:06,297 [INFO] EXTRACTION — Phase unique (regex + Ollama + validation)
+2026-04-24 07:03:06,297 [INFO]   [extract] Page [welcome] : www_cynoia_com.md
+2026-04-24 07:03:06,371 [INFO]     [regex] email=None | phone=None
+2026-04-24 07:03:06,372 [INFO]     [Ollama] appel sur 28178 chars...
+2026-04-24 07:03:28,764 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:03:28,765 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:03:28,767 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'Traduction en plus de 20 langues' absent → supprimé
+2026-04-24 07:03:28,769 [INFO]     [extract] company_name=None | services=2 | clients=0
+2026-04-24 07:03:28,769 [INFO]   [extract] Page [contact] : www_cynoia_com_contact.md
+2026-04-24 07:03:28,864 [INFO]     [regex] email=Contact@cynoia.com | phone=+33 9 70 44 09 99
+2026-04-24 07:03:28,864 [INFO]     [Ollama] appel sur 3897 chars...
+2026-04-24 07:04:06,260 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:04:06,260 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:04:06,262 [WARNING]   [validate] HALLUCINATION détectée — champ 'address' : '69 rue du rouet, 13008, Marseille - France' absent du markdown → null
+2026-04-24 07:04:06,263 [INFO]     [extract] company_name=None | services=15 | clients=0
+2026-04-24 07:04:06,264 [INFO]   [extract] Page [about] : www_cynoia_com_about.md
+2026-04-24 07:04:06,353 [INFO]     [regex] email=None | phone=None
+2026-04-24 07:04:06,353 [INFO]     [Ollama] appel sur 8676 chars...
+2026-04-24 07:04:32,473 [WARNING]   [Ollama] JSON invalide : Expecting ',' delimiter: line 15 column 16 (char 312) | réponse brute : {
+  "company_name": "Cynoia",
+  "services": [
+    "plateforme de gestion des projets et de collaboration",
+    "solution d'espace de travail unifiée",
+    "intégration de l'IA"
+  ],
+  "clients": null,
+2026-04-24 07:04:32,473 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:04:32,474 [WARNING]   [validate] HALLUCINATION détectée — champ 'country' : 'Tunisia' absent du markdown → null
+2026-04-24 07:04:32,474 [INFO]     [extract] company_name=None | services=0 | clients=0
+2026-04-24 07:04:32,474 [INFO]   [extract] Page [team] : www_cynoia_com_team.md
+2026-04-24 07:04:32,620 [INFO]     [regex] email=None | phone=None
+2026-04-24 07:04:32,621 [INFO]     [Ollama] appel sur 12086 chars...
+2026-04-24 07:04:52,987 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:04:52,988 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:04:52,989 [INFO]     [extract] company_name=None | services=5 | clients=0
+2026-04-24 07:04:52,990 [INFO]   [extract] Page [services] : www_cynoia_com_services.md
+2026-04-24 07:04:53,103 [INFO]     [regex] email=None | phone=None
+2026-04-24 07:04:53,103 [INFO]     [Ollama] appel sur 12195 chars...
+2026-04-24 07:05:14,192 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:05:14,192 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:05:14,194 [INFO]     [extract] company_name=None | services=6 | clients=0
+2026-04-24 07:05:14,194 [INFO]   [extract] Page [clients] : www_cynoia_com_clients.md
+2026-04-24 07:05:14,512 [INFO]     [regex] email=None | phone=None
+2026-04-24 07:05:14,512 [INFO]     [Ollama] appel sur 15557 chars...
+2026-04-24 07:05:39,039 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 07:05:39,039 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 07:05:39,040 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'création et gestion d'événements' absent → supprimé
+2026-04-24 07:05:39,040 [INFO]     [extract] company_name=None | services=4 | clients=0
+2026-04-24 07:05:39,040 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-04-24 07:05:39,040 [INFO]   [fallback] company_name depuis URL : CYNOIA
+2026-04-24 07:05:39,048 [INFO]   Extraction OK : company_name=CYNOIA
+2026-04-24 07:05:39,051 [WARNING]   [post-processing] champs vides : ['address']
+2026-04-24 07:05:39,053 [INFO]   ✅ SUCCÈS : https://cynoia.com
+2026-04-24 07:05:39,055 [INFO] [4/10] https://www.linedata.com
+2026-04-24 07:05:39,056 [INFO]   Pause anti-ban : 2.6s
+2026-04-24 07:05:41,690 [INFO] 
+2026-04-24 07:05:41,690 [INFO] ============================================================
+2026-04-24 07:05:41,691 [INFO] TRAITEMENT : https://www.linedata.com
+2026-04-24 07:05:41,691 [INFO] ============================================================
+2026-04-24 07:05:41,691 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 07:05:41,691 [INFO] Scrapper 1 → https://www.linedata.com
+2026-04-24 07:05:41,704 [INFO]   Crawl4AI : https://www.linedata.com
+2026-04-24 07:05:56,691 [INFO]   Contenu valide (crawl4ai)
+2026-04-24 07:05:56,692 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_linedata_com.md
+2026-04-24 07:05:56,692 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_linedata_com.md  [méthode: crawl4ai]
+2026-04-24 07:05:56,692 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-24 07:06:08,854 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_linedata_com.html
+2026-04-24 07:06:09,099 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-24 07:06:09,151 [INFO]   LLM scorer — 73 liens à classifier (modèle: llama3.1:8b)
+2026-04-24 07:06:09,151 [INFO]   [regex] [about] (score=1.03) https://www.linedata.com/why-linedata/about-linedata
+2026-04-24 07:06:09,151 [INFO]   [regex] [contact] (score=1.08) https://www.linedata.com/our-locations
+2026-04-24 07:06:09,151 [INFO]   [regex] [about] (score=1.03) https://www.linedata.com/why-linedata/ethical-company
+2026-04-24 07:06:09,151 [INFO]   [regex] [technology] (score=1.03) https://www.linedata.com/why-linedata/innovating-intersection-tech-and-humanity
+2026-04-24 07:06:09,151 [INFO]   [regex] [team] (score=1.08) https://www.linedata.com/careers-Linedata
+2026-04-24 07:06:09,151 [INFO]   [regex] [team] (score=1.08) https://www.linedata.com/asset-management-technology-linedata-amp-software-data-analytics-and-services
+2026-04-24 07:06:09,151 [INFO]   [regex] [team] (score=1.08) https://www.linedata.com/portfolio-management-system-software-alternative-managers-linedata-global-hedge
+2026-04-24 07:06:09,152 [INFO]   [regex] [team] (score=1.03) https://www.linedata.com/asset-managers/linedata-risk-management
+2026-04-24 07:06:09,152 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-services/linedata-navquest-digitize-and-automate-your-fund-oversight-greater
+2026-04-24 07:06:09,152 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-services/linedata-fund-accounting-software-clarity-perform-your-very-best
+2026-04-24 07:06:09,152 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-servicers/global-transfer-agency-systems
+2026-04-24 07:06:09,152 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-managers/benefit-predictive-intelligence-and-operational-expertise-portfolio-operations
+2026-04-24 07:06:09,152 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-servicers/gain-deeper-financial-insights-unstructured-data
+2026-04-24 07:06:09,152 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-managers/supercharge-your-operations-generative-ai-solutions-fund-managers-and-private
+2026-04-24 07:06:09,152 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-managers/advisory-services-development-and-digital-transformation-consulting-and
+2026-04-24 07:06:09,152 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-managers/middle-and-back-office-services-outsourcing-solutions
+2026-04-24 07:06:09,152 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-managers/investment-data-analytics-services-and-solutions-front-office-operations
+2026-04-24 07:06:09,152 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-managers/linedata-technology-services-it-managed-services-provider
+2026-04-24 07:06:09,152 [INFO]   [regex] [services] (score=1.08) https://www.linedata.com/enabling-your-fund-services-business-growth-and-transformation
+2026-04-24 07:06:09,152 [INFO]   [regex] [services] (score=1.08) https://www.linedata.com/linedata-admin-edge-global-platform-solution-fund-administration
+2026-04-24 07:06:09,152 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-servicers/fund-oversight-platform-linedata-navquest-nav-oversight-solution
+2026-04-24 07:06:09,152 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-servicers/cash-monitoring-system-cash-flow-monitoring-aifmd-and-ucits-v-compliance
+2026-04-24 07:06:09,152 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/asset-servicers/intelligent-automation-investment-operations-linedata-optima
+2026-04-24 07:06:09,152 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/lenders-and-lessors/business-process-service
+2026-04-24 07:06:09,152 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/lenders-and-lessors/outsourced-spreading
+2026-04-24 07:06:09,152 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/lenders-and-lessors/professional-and-hosting-services
+2026-04-24 07:06:09,152 [INFO]   [regex] [services] (score=1.08) https://www.linedata.com/globalservices
+2026-04-24 07:06:09,152 [INFO]   [regex] [team] (score=1.03) https://www.linedata.com/services/linedata-cognitive-investment-data-management-service
+2026-04-24 07:06:09,153 [INFO]   [regex] [services] (score=1.08) https://www.linedata.com/outsourced-corporate-accounting-services-investment-firms-and-managers
+2026-04-24 07:06:09,153 [INFO]   [regex] [team] (score=1.08) https://www.linedata.com/linedata-expense-management-solution
+2026-04-24 07:06:09,153 [INFO]   [regex] [services] (score=1.08) https://www.linedata.com/outsourced-financial-statements-preparation-and-reporting-investment-managers
+2026-04-24 07:06:09,153 [INFO]   [regex] [services] (score=1.08) https://www.linedata.com/outsourced-fund-accounting-and-nav-operations-support-investment-managers
+2026-04-24 07:06:09,153 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/services/linedata-reconciliation-solution-hedge-funds-private-credit-private-debt-and-private
+2026-04-24 07:06:09,153 [INFO]   [regex] [services] (score=1.03) https://www.linedata.com/services/linedata-protect-hedge-fund-cybersecurity-solution-private-equity-cybersecurity
+2026-04-24 07:06:09,153 [INFO]   [regex] [team] (score=1.03) https://www.linedata.com/newsroom/thought-leadership
+2026-04-24 07:06:09,153 [INFO]   [skip] article/news : https://www.linedata.com/blog
+2026-04-24 07:06:09,153 [INFO]   [regex] [contact] (score=1.08) https://www.linedata.com/contact
+2026-04-24 07:06:09,153 [INFO]   [regex] [services] (score=1.08) https://www.linedata.com/our-services-enable-growth-for-Asia-Pacific-fund-managers
+2026-04-24 07:06:09,153 [INFO]   [regex] [technology] (score=1.08) https://www.linedata.com/linedata-tunis-unveiled-fintech-startups-selected-moove-linedata?_gl=1*1s4md74*_up*MQ..*_ga*MTU1NzMxMzU0Ny4xNzY4MzgzMDk1*_ga_S3PMLJMWFG*czE3NjgzODMwOTUkbzEkZzAkdDE3NjgzODMwOTUkajYwJGwwJGgw
+2026-04-24 07:06:09,153 [INFO]   [regex] [team] (score=1.08) https://www.linedata.com/linedata-analytics-team-develops-custom-generative-ai-solution-one-our-clients
+2026-04-24 07:06:09,153 [INFO]   [regex] [clients] (score=1.08) https://www.linedata.com/listen-now-ibor-edge-mastering-portfolio-data-complex-world
+2026-04-24 07:06:09,153 [INFO]   [regex] [technology] (score=1.08) https://www.linedata.com/listen-now-cybersecurity-threats-and-best-practices-alternative-investment-funds
+2026-04-24 07:06:09,153 [INFO]   [regex] [team] (score=1.08) https://www.linedata.com/linedata-global-asset-management-survey-2023-key-findings-report
+2026-04-24 07:06:09,153 [INFO]   [regex] [services] (score=1.08) https://www.linedata.com/linedata-amplifies-global-services-partnership-broadridges-nyfix-drive-t1-readiness-across-emea-and
+2026-04-24 07:06:09,153 [INFO]   [regex] [team] (score=1.08) https://www.linedata.com/reimagining-integration-how-context-unlocks-productivity-asset-management
+2026-04-24 07:06:09,153 [INFO]   [regex] [services] (score=1.08) https://www.linedata.com/linedata-wins-two-titles-2025-hfm-asia-services-awards
+2026-04-24 07:06:09,154 [INFO]   [regex] [team] (score=1.08) https://www.linedata.com/how-ai-revolutionizing-data-management-investment-management-insights-linedatas-jamil-jiva
+2026-04-24 07:06:09,154 [INFO]   46 classifiés par regex, 26 envoyés à Ollama

@@ -1,0 +1,51 @@
+{
+    "company_name": "OliveSoft",
+    "services": [
+        "Data Integration",
+        "BI & Dashboarding",
+        "AI Development",
+        "Salesforce Ecosystem",
+        "Data Platform"
+    ],
+    "clients": null,
+    "technologies": [
+        "Talend",
+        "SSIS (Microsoft)",
+        "MuleSoft",
+        "Boomi",
+        "Workato",
+        "n8n",
+        "Power BI",
+        "Tableau",
+        "Qlik Sense",
+        "Google Data Studio / Looker Studio",
+        "Qlik",
+        "Datadog",
+        "Salesforce"
+    ],
+    "founded_year": null,
+    "company_size": null,
+    "linkedin": "https://www.linkedin.com/company/olivesoft",
+    "logo_url": "https://www.olivesoft.fr/sites/default/files/olivesoft-logo_0.svg",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "address": null,
+    "country": null,
+    "scored_navigation": {
+        "services": {
+            "url": "https://www.olivesoft.fr/fr/services",
+            "text": "Services",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.olivesoft.fr/fr/propos-de-nous",
+            "text": "a propos",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.olivesoft.fr"
+}

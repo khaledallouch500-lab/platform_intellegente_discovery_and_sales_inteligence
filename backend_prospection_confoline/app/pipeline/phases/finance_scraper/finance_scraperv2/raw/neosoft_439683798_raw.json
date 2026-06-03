@@ -1,0 +1,313 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/neosoft-439683798",
+    "scraped_at": "2026-03-31T16:36:51.346633+00:00",
+    "match_score": 0,
+    "match_detail": "",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "NEOSOFT",
+    "main_bloc_pairs": {
+      "Adresse ": "POLE ACTIV HENRI FARMAN, RUE ALBERTO SANTOS DUMONT, 51100 REIMS",
+      "Activité ": "Programmation informatique",
+      "Effectif ": "0 salarié",
+      "Création ": "04/10/2001",
+      "Dirigeant ": "Bouali Karim"
+    },
+    "siren_raw": "439 683 798",
+    "siret_raw": "439 683 798 00011",
+    "vat_raw": "FR10439683798",
+    "capital_raw": "8 000,00 €",
+    "legal_form_raw": "SARL, société à responsabilité limitée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "POLE ACTIV HENRI FARMAN, RUE ALBERTO SANTOS DUMONT, 51100 REIMS",
+    "activite_raw": "Programmation informatique"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Bouali Karim",
+        "Liquidateur",
+        "55 ans - 07/1970",
+        "Depuis le 23/07/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/karim_bouali_1970-07\"> Bouali Karim </a></div><span class=\"qualite\"> Liquidateur </span><div class=\"age-siren\"><span> 55 ans - 07/1970 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 23/07/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div cla"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "NEOSOFT"
+      },
+      {
+        "year": "2026",
+        "context": "Création :"
+      },
+      {
+        "year": "2001",
+        "context": "Dirigeant :"
+      },
+      {
+        "year": "2014",
+        "context": "Voir 5 observations du greffe"
+      },
+      {
+        "year": "2001",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2001",
+        "context": "Etablissements de l'entreprise NEOSOFT"
+      },
+      {
+        "year": "2020",
+        "context": "Suivre"
+      },
+      {
+        "year": "2006",
+        "context": "06/06/2006"
+      },
+      {
+        "year": "2001",
+        "context": "Comptes annuels de NEOSOFT"
+      },
+      {
+        "year": "2012",
+        "context": "Jugement d'ouverture"
+      },
+      {
+        "year": "2012",
+        "context": "Bodacc A n°20120071/1884"
+      },
+      {
+        "year": "2014",
+        "context": "Bodacc A n°20140229/2492"
+      },
+      {
+        "year": "2014",
+        "context": "Bodacc A n°20140244/1030"
+      },
+      {
+        "year": "2014",
+        "context": "RCS de Reims"
+      },
+      {
+        "year": "2014",
+        "context": "RADIATION"
+      },
+      {
+        "year": "2014",
+        "context": "RCS de Reims"
+      },
+      {
+        "year": "2014",
+        "context": "PROCÉDURE COLLECTIVE"
+      },
+      {
+        "year": "2014",
+        "context": "RCS de Reims"
+      },
+      {
+        "year": "2014",
+        "context": "PROCÉDURE COLLECTIVE"
+      },
+      {
+        "year": "2012",
+        "context": "RCS de Reims"
+      },
+      {
+        "year": "2010",
+        "context": "Bodacc A n°20120071, annonce n°1884"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "POLE ACTIV HENRI FARMAN, RUE ALBERTO SANTOS DUMONT, 51100 REIMS"
+        ],
+        [
+          "Activité :",
+          "Programmation informatique"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2026)"
+        ],
+        [
+          "Création :",
+          "04/10/2001"
+        ],
+        [
+          "Dirigeant :",
+          "Bouali Karim"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "439 683 798"
+        ],
+        [
+          "SIRET (siège) :",
+          "439 683 798 00011"
+        ],
+        [
+          "Forme juridique :",
+          "SARL, société à responsabilité limitée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR10439683798"
+        ],
+        [
+          "Inscription au RCS :",
+          "RADIÉ(du greffe de REIMS, le 19/11/2014)"
+        ],
+        [
+          "",
+          "Voir 5 observations du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 30/10/2001)"
+        ],
+        [
+          "Numéro RCS :",
+          "439 683 798 R.C.S. Reims"
+        ],
+        [
+          "Capital social :",
+          "8 000,00 €"
+        ]
+      ],
+      "row_count": 9
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "toutes prestations internet et multimédia l'achat et la vente de tous matériels informatiques tous logiciels et consommables nécessaires au fonction- nement desdits matériels toutes prestations de services...Voir plus"
+        ],
+        [
+          "Code NAF ou APE :",
+          "62.01Z(Programmation informatique)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Programmation, conseil et autres activités informatiques"
+        ],
+        [
+          "Formes d'exercice :",
+          "Commerciale, Libérale non réglementée"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que NEOSOFT applique soit différente.:",
+          "Bureaux d'études techniques et sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "POLE ACTIV HENRI FARMANRUE ALBERTO SANTOS DUMONT51100 REIMS"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de NEOSOFT\nAucune information financière disponible."
+  },
+  "full_text_length": 9690,
+  "full_text_preview": "Société NEOSOFT (439683798) : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos différentes solutions selon vos besoins\nDécouvrez les autres services Pappers\nFormalités d’entreprise\nAnnonces légales, création d'entreprise, registres dématérialisés\nPappers Services\nL'actualité institutionnelle\nTextes de lois, amendements, questions et députés\nPappers Politique\nVotre\nveille juridique\nConsultez la jurisprudence et activez une veille personnalisée\nPappers Justice\nToute la donnée immobilière\nProspectez et détecter des opportunités immobilières\nPappers Immobilier\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nNEOSOFT\n439 683 798\nAdresse :\nPOLE ACTIV HENRI FARMAN, RUE ALBERTO SANTOS DUMONT, 51100 REIMS\nActivité :\nProgrammation informatique\n"
+}

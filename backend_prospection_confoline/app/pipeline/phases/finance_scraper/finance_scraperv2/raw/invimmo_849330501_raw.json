@@ -1,0 +1,717 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/invimmo-849330501",
+    "scraped_at": "2026-03-31T16:27:47.791250+00:00",
+    "match_score": 0,
+    "match_detail": "",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "INVIMMO",
+    "main_bloc_pairs": {
+      "Adresse ": "100-101 - TOUR FRANKLIN, 100 TERRASSE BOIELDIEU, 92800 PUTEAUX",
+      "Activité ": "Location de terrains et d'autres biens immobiliers",
+      "Effectif ": "0 salarié",
+      "Création ": "01/03/2019",
+      "Dirigeant ": "INVIVOO GROUP"
+    },
+    "siren_raw": "849 330 501",
+    "siret_raw": "849 330 501 00016",
+    "vat_raw": "FR74849330501",
+    "capital_raw": "1 000,00 €",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "100-101 - TOUR FRANKLIN, 100 TERRASSE BOIELDIEU, 92800 PUTEAUX",
+    "activite_raw": "Location de terrains et d'autres biens immobiliers"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "INVIVOO GROUP",
+        "Président",
+        "SIREN :",
+        "513962415",
+        "Depuis le 20/03/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"invivoo-group-513962415\"> INVIVOO GROUP </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span>SIREN : <a href=\"invivoo-group-513962415\">513962415</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 20/03/2019 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><spa"
+    },
+    {
+      "parts_raw": [
+        "Brossard Jean",
+        "Commissaire aux comptes suppléant",
+        "67 ans - 12/1958",
+        "Depuis le 20/03/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jean_brossard_1958-12\"> Brossard Jean </a></div><span class=\"qualite\"> Commissaire aux comptes suppléant </span><div class=\"age-siren\"><span> 67 ans - 12/1958 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 20/03/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>S"
+    },
+    {
+      "parts_raw": [
+        "Devos Pierre",
+        "Ancien commissaire aux comptes titulaire",
+        "66 ans - 12/1959",
+        "Du 20/03/2019 au 19/05/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/pierre_devos_1959-12\"> Devos Pierre </a></div><span class=\"qualite\"> Ancien commissaire aux comptes titulaire </span><div class=\"age-siren\"><span> 66 ans - 12/1959 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 20/03/2019 au 19/05/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n1,04M",
+      "CA (%)\n-15,3",
+      "CA)\n-45,1",
+      "CA)\n-183",
+      "CA)\n138",
+      "CA (j)\n0",
+      "CA (%)\n-36,2",
+      "CA (%)\n-8"
+    ],
+    "resultat_lines": [
+      "Résultat net\nPerformance",
+      "Résultat net (€)\n-423K",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n-177K",
+      "EBITDA (%)\n-17,1",
+      "EBITDA)\n-1,6"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n-344K",
+      "fonds propres (%)\n123",
+      "Capitaux propres inférieurs à la moitié du capital social\nDate :"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n660K",
+      "endettement (Gearing)\n-0,8"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "INVIMMO"
+      },
+      {
+        "year": "2026",
+        "context": "Création :"
+      },
+      {
+        "year": "2019",
+        "context": "Dirigeant :"
+      },
+      {
+        "year": "2019",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2019",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2026",
+        "context": "Découvrir Pappers Immobilier, toutes les données immobilières centralisées sur une plateforme unique"
+      },
+      {
+        "year": "2019",
+        "context": "Etablissements de l'entreprise INVIMMO"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2020",
+        "context": "2019"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2020",
+        "context": "2019"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2020",
+        "context": "2019"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2020",
+        "context": "2019"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2020",
+        "context": "2019"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2020",
+        "context": "2019"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2020",
+        "context": "2019"
+      },
+      {
+        "year": "2019",
+        "context": "Suivre"
+      },
+      {
+        "year": "2019",
+        "context": "Suivre"
+      },
+      {
+        "year": "2019",
+        "context": "Suivre"
+      },
+      {
+        "year": "2025",
+        "context": "Statuts constitutifs"
+      },
+      {
+        "year": "2019",
+        "context": "Rechercher dans les documents"
+      },
+      {
+        "year": "2022",
+        "context": "27/03/2024"
+      },
+      {
+        "year": "2021",
+        "context": "27/03/2024"
+      },
+      {
+        "year": "2020",
+        "context": "27/03/2024"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "100-101 - TOUR FRANKLIN, 100 TERRASSE BOIELDIEU, 92800 PUTEAUX"
+        ],
+        [
+          "Activité :",
+          "Location de terrains et d'autres biens immobiliers"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2026)"
+        ],
+        [
+          "Création :",
+          "01/03/2019"
+        ],
+        [
+          "Dirigeant :",
+          "INVIVOO GROUP"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "849 330 501"
+        ],
+        [
+          "SIRET (siège) :",
+          "849 330 501 00016"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR74849330501"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de NANTERRE , le 20/03/2019 )"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 20/03/2019)"
+        ],
+        [
+          "Numéro RCS :",
+          "849 330 501 R.C.S. Nanterre"
+        ],
+        [
+          "Capital social :",
+          "1 000,00 €"
+        ]
+      ],
+      "row_count": 8
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "L'acquisition, l'administration, la gestion par location ou autrement de tous immeubles et bien immobilier, la vente de tous immeubles et biens immobiliers."
+        ],
+        [
+          "Code NAF ou APE :",
+          "68.20B(Location de terrains et d'autres biens immobiliers)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités immobilières"
+        ],
+        [
+          "Formes d'exercice :",
+          "Gestion de biens, Commerciale"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que INVIMMO applique soit différente.:",
+          "Immobilier - IDCC 1527"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "1,04M",
+          "1,22M",
+          "1,19M",
+          "859K"
+        ],
+        [
+          "Marge brute (€)",
+          "1,04M",
+          "1,22M",
+          "1,19M",
+          "859K"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "-177K",
+          "96K",
+          "115K",
+          "36,5K"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "-225K",
+          "48,1K",
+          "66,7K",
+          "3,87K"
+        ],
+        [
+          "Résultat net (€)",
+          "-423K",
+          "30,9K",
+          "48,9K",
+          "-983"
+        ],
+        [
+          "Croissance",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "-15,3",
+          "2,9",
+          "38,5",
+          ""
+        ],
+        [
+          "Taux de marge brute (%)",
+          "100",
+          "100",
+          "100",
+          "100"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "-17,1",
+          "7,8",
+          "9,6",
+          "4,3"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "-21,7",
+          "3,9",
+          "5,6",
+          "0,5"
+        ],
+        [
+          "Gestion BFR",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "BFR (€)",
+          "-128K",
+          "371K",
+          "113K",
+          "289K"
+        ],
+        [
+          "BFR exploitation (€)",
+          "-520K",
+          "101K",
+          "148K",
+          "-8,76K"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "391K",
+          "270K",
+          "-34,2K",
+          "298K"
+        ],
+        [
+          "BFR (j de CA)",
+          "-45,1",
+          "111",
+          "34,8",
+          "123"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "-183",
+          "30,3",
+          "45,3",
+          "-3,7"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "138",
+          "80,4",
+          "-10,5",
+          "127"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "66,7",
+          "165",
+          "179",
+          "112"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "231",
+          "154",
+          "168",
+          "137"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Autonomie financière",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "-375K",
+          "78,8K",
+          "96,8K",
+          "31,7K"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "-36,2",
+          "6,4",
+          "8,1",
+          "3,7"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "253K",
+          "711K",
+          "616K",
+          "511K"
+        ],
+        [
+          "Couverture du BFR",
+          "-2",
+          "1,9",
+          "5,4",
+          "1,8"
+        ],
+        [
+          "Trésorerie (€)",
+          "381K",
+          "340K",
+          "502K",
+          "222K"
+        ],
+        [
+          "Dettes financières (€)",
+          "660K",
+          "742K",
+          "726K",
+          "718K"
+        ],
+        [
+          "Capacité de remboursement",
+          "-0,7",
+          "5,1",
+          "2,3",
+          "15,6"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "-0,8",
+          "5",
+          "4,6",
+          "29,2K"
+        ],
+        [
+          "Autonomie financière (%)",
+          "-32,2",
+          "5,8",
+          "3",
+          "0"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "-1,6",
+          "4,2",
+          "1,9",
+          "13,6"
+        ],
+        [
+          "Solvabilité",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "1,16M",
+          "1,31M",
+          "1,59M",
+          ""
+        ],
+        [
+          "Liquidité générale",
+          "0,9",
+          "1",
+          "0,9",
+          ""
+        ],
+        [
+          "Couverture des dettes",
+          "0,2",
+          "0,3",
+          "0,7",
+          "0,4"
+        ],
+        [
+          "Fonds propres (€)",
+          "-344K",
+          "79,8K",
+          "48,9K",
+          "17"
+        ],
+        [
+          "Rentabilité",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "Marge nette (%)",
+          "-40,8",
+          "2,5",
+          "4,1",
+          "-0,1"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "123",
+          "38,7",
+          "100",
+          "-5,78K"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "-39,6",
+          "2,2",
+          "3",
+          "-0,1"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "-82,5K",
+          "154K",
+          "238K",
+          "128K"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "-8",
+          "12,6",
+          "20",
+          "14,9"
+        ],
+        [
+          "Structure d'activité",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "Salaires / CA (%)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "94,6K",
+          "58,1K",
+          "124K",
+          "91,9K"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "0",
+          "0",
+          "0",
+          ""
+        ]
+      ],
+      "row_count": 47
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "100-101 - TOUR FRANKLIN100 TERRASSE BOIELDIEU92800 PUTEAUX"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nPerformance\n2022\n2021\n2020\n2019\nChiffre d'affaires (€)\n1,04M\n1,22M\n1,19M\n859K\nMarge brute (€)\n1,04M\n1,22M\n1,19M\n859K\nEBITDA - EBE (€)\n-177K\n96K\n115K\n36,5K\nRésultat d'exploitation (€)\n-225K\n48,1K\n66,7K\n3,87K\nRésultat net (€)\n-423K\n30,9K\n48,9K\n-983\nCroissance\n2022\n2021\n2020\n2019\nTaux de croissance du CA (%)\n-15,3\n2,9\n38,5\nTaux de marge brute (%)\n100\n100\n100\n100\nTaux de marge d'EBITDA (%)\n-17,1\n7,8\n9,6\n4,3\nTaux de marge opérationnelle (%)\n-21,7\n3,9\n5,6\n0,5\nGestion BFR\n2022\n2021\n2020\n2019\nBFR (€)\n-128K\n371K\n113K\n289K\nBFR exploitation (€)\n-520K\n101K\n148K\n-8,76K\nBFR hors exploitation (€)\n391K\n270K\n-34,2K\n298K\nBFR (j de CA)\n-45,1\n111\n34,8\n123\nBFR exploitation (j de CA)\n-183\n30,3\n45,3\n-3,7\nBFR hors exploitation (j de CA)\n138\n80,4\n-10,5\n127\nDélai de paiement clients (j)\n66,7\n165\n179\n112\nDélai de paiement fournisseurs (j)\n231\n154\n168\n137\nRatio des stocks / CA (j)\n0\n0\n0\n0\nAutonomie financière\n2022\n2021\n2020\n2019\nCapacité d'autofinancement (€)\n-375K\n78,8K\n96,8K\n31,7K\nCapacité d'autofinancement / CA (%)\n-36,2\n6,4\n8,1\n3,7\nFonds de roulement net global (€)\n253K\n711K\n616K\n511K\nCouverture du BFR\n-2\n1,9\n5,4\n1,8\nTrésorerie (€)\n381K\n340K\n502K\n222K\nDettes financières (€)\n660K\n742K\n726K\n718K\nCapacité de remboursement\n-0,7\n5,1\n2,3\n15,6\nRatio d'endettement (Gearing)\n-0,8\n5\n4,6\n29,2K\nAutonomie financière (%)\n-32,2\n5,8\n3\n0\nTaux de levier (DFN/EBITDA)\n-1,6\n4,2\n1,9\n13,6\nSolvabilité\n2022\n2021\n2020\n2019\nÉtat des dettes à 1 an au plus (€)\n1,16M\n1,31M\n1,59M\nLiquidité générale\n0,9\n1\n0,9\nCouverture des dettes\n0,2\n0,3\n0,7\n0,4\nFonds propres (€)\n-344K\n79,8K\n48,9K\n17\nRentabilité\n2022\n2021\n2020\n2019\nMarge nette (%)\n-40,8\n2,5\n4,1\n-0,1\nRentabilité sur fonds propres (%)\n123\n38,7\n100\n-5,78K\nRentabilité économique (%)\n-39,6\n2,2\n3\n-0,1\nValeur ajoutée (€)\n-82,5K\n154K\n238K\n128K\nValeur ajoutée / CA (%)\n-8\n12,6\n20\n14,9\nStructure d'activité\n2022\n2021\n2020\n2019\nSalaires / CA (%)\n0\n0\n0\n0\nImpôts et taxes (€)\n94,6K\n58,1K\n124K\n91,9K\nChiffre d'affaires à l'export (€)\n0\n0\n0"
+    ],
+    "id_finances": "Finances de INVIMMO\nChiffre d'affaires\nRésultat net\nPerformance\n2022\n2021\n2020\n2019\nChiffre d'affaires (€)\n1,04M\n1,22M\n1,19M\n859K\nMarge brute (€)\n1,04M\n1,22M\n1,19M\n859K\nEBITDA - EBE (€)\n-177K\n96K\n115K\n36,5K\nRésultat d'exploitation (€)\n-225K\n48,1K\n66,7K\n3,87K\nRésultat net (€)\n-423K\n30,9K\n48,9K\n-983\nCroissance\n2022\n2021\n2020\n2019\nTaux de croissance du CA (%)\n-15,3\n2,9\n38,5\nTaux de marge brute (%)\n100\n100\n100\n100\nTaux de marge d'EBITDA (%)\n-17,1\n7,8\n9,6\n4,3\nTaux de marge opérationnelle (%)\n-21,7\n3,9\n5,6\n0,5\nGestion BFR\n2022\n2021\n2020\n2019\nBFR (€)\n-128K\n371K\n113K\n289K\nBFR exploitation (€)\n-520K\n101K\n148K\n-8,76K\nBFR hors exploitation (€)\n391K\n270K\n-34,2K\n298K\nBFR (j de CA)\n-45,1\n111\n34,8\n123\nBFR exploitation (j de CA)\n-183\n30,3\n45,3\n-3,7\nBFR hors exploitation (j de CA)\n138\n80,4\n-10,5\n127\nDélai de paiement clients (j)\n66,7\n165\n179\n112\nDélai de paiement fournisseurs (j)\n231\n154\n168\n137\nRatio des stocks / CA (j)\n0\n0\n0\n0\nAutonomie financière\n2022\n2021\n2020\n2019\nCapacité d'autofinancement (€)\n-375K\n78,8K\n96,8K\n31,7K\nCapacité d'autofinancement / CA (%)\n-36,2\n6,4\n8,1\n3,7\nFonds de roulement net global (€)\n253K\n711K\n616K\n511K\nCouverture du BFR\n-2\n1,9\n5,4\n1,8\nTrésorerie (€)\n381K\n340K\n502K\n222K\nDettes financières (€)\n660K\n742K\n726K\n718K\nCapacité de remboursement\n-0,7\n5,1\n2,3\n15,6\nRatio d'endettement (Gearing)\n-0,8\n5\n4,6\n29,2K\nAutonomie financière (%)\n-32,2\n5,8\n3\n0\nTaux de levier (DFN/EBITDA)\n-1,6\n4,2\n1,9\n13,6\nSolvabilité\n2022\n2021\n2020\n2019\nÉtat des dettes à 1 an au plus (€)\n1,16M\n1,31M\n1,59M\nLiquidité générale\n0,9\n1\n0,9\nCouverture des dettes\n0,2\n0,3\n0,7\n0,4\nFonds propres (€)\n-344K\n79,8K\n48,9K\n17\nRentabilité\n2022\n2021\n2020\n2019\nMarge nette (%)\n-40,8\n2,5\n4,1\n-0,1\nRentabilité sur fonds propres (%)\n123\n38,7\n100\n-5,78K\nRentabilité économique (%)\n-39,6\n2,2\n3\n-0,1\nValeur ajoutée (€)\n-82,5K\n154K\n238K\n128K\nValeur ajoutée / CA (%)\n-8\n12,6\n20\n14,9\nStructure d'activité\n2022\n2021\n2020\n2019\nSalaires / CA (%)\n0\n0\n0\n0\nImpôts et taxes (€)\n94,6K\n58,1K\n124K\n91,9K\nChiffre d'affaires à l'export (€)\n0\n0\n0"
+  },
+  "full_text_length": 12930,
+  "full_text_preview": "Société INVIMMO (849330501) : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos différentes solutions selon vos besoins\nDécouvrez les autres services Pappers\nFormalités d’entreprise\nAnnonces légales, création d'entreprise, registres dématérialisés\nPappers Services\nL'actualité institutionnelle\nTextes de lois, amendements, questions et députés\nPappers Politique\nVotre\nveille juridique\nConsultez la jurisprudence et activez une veille personnalisée\nPappers Justice\nToute la donnée immobilière\nProspectez et détecter des opportunités immobilières\nPappers Immobilier\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nINVIMMO\n849 330 501\n·\nActive\nUne alerte enregistrée\nAdresse :\n100-101 - TOUR FRANKLIN, 100 TERRASSE BOIELDIEU, 92800 PUTEAUX\nActivit"
+}

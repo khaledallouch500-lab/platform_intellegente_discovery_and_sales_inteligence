@@ -1,0 +1,226 @@
+2026-04-24 02:35:21,576 [INFO] Initialisation du scorer LLM (Ollama)...
+2026-04-24 02:35:21,576 [INFO] Scorer LLM prêt — modèle : llama3.1:8b
+2026-04-24 02:35:21,576 [INFO] Pipeline démarré (Stratégie B) — 1 URL(s)
+2026-04-24 02:35:21,577 [INFO]   HTML welcome → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html
+2026-04-24 02:35:21,577 [INFO]   Markdown     → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md
+2026-04-24 02:35:21,577 [INFO]   JSON final   → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\final
+2026-04-24 02:35:21,579 [INFO] [1/1] https://www.devoteam.com
+2026-04-24 02:35:21,579 [INFO] 
+2026-04-24 02:35:21,580 [INFO] ============================================================
+2026-04-24 02:35:21,580 [INFO] TRAITEMENT : https://www.devoteam.com
+2026-04-24 02:35:21,581 [INFO] ============================================================
+2026-04-24 02:35:21,581 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 02:35:21,581 [INFO] Scrapper 1 → https://www.devoteam.com
+2026-04-24 02:35:21,644 [INFO]   Crawl4AI : https://www.devoteam.com
+2026-04-24 02:35:36,284 [INFO]   Contenu valide (crawl4ai)
+2026-04-24 02:35:36,288 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_devoteam_com.md
+2026-04-24 02:35:36,288 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_devoteam_com.md  [méthode: crawl4ai]
+2026-04-24 02:35:36,288 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-24 02:35:51,731 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_devoteam_com.html
+2026-04-24 02:35:51,983 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-24 02:35:52,047 [INFO]   LLM scorer — 128 liens à classifier (modèle: llama3.1:8b)
+2026-04-24 02:35:52,049 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/services/ai-ml
+2026-04-24 02:35:52,050 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/services/cloud-managed-services
+2026-04-24 02:35:52,050 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/services/cloud-native-architecture
+2026-04-24 02:35:52,051 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/services/cloud-native-apps-development
+2026-04-24 02:35:52,051 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/services/cybersecurity
+2026-04-24 02:35:52,051 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/services/data
+2026-04-24 02:35:52,051 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/services/digital-transformation-consulting
+2026-04-24 02:35:52,052 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/services/digital-workplace
+2026-04-24 02:35:52,052 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/services/sustainable-it
+2026-04-24 02:35:52,052 [INFO]   [skip] domaine différent : https://training.devoteam.com
+2026-04-24 02:35:52,052 [INFO]   [regex] [services] (score=1.08) https://www.devoteam.com/amazon-web-services
+2026-04-24 02:35:52,052 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/amazon-web-services/start-with-aws
+2026-04-24 02:35:52,053 [INFO]   [regex] [services] (score=1.08) https://www.devoteam.com/amazon-web-services-cloud-adoption
+2026-04-24 02:35:52,053 [INFO]   [regex] [services] (score=1.00) https://www.devoteam.com/amazon-web-services/amazon-web-services-machine-learning-ai/data-analytics
+2026-04-24 02:35:52,053 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/amazon-web-services/aws-generative-ai
+2026-04-24 02:35:52,054 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/amazon-web-services/transformation
+2026-04-24 02:35:52,054 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/amazon-web-services/security
+2026-04-24 02:35:52,055 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/amazon-web-services/cloud-native-development-app-modernization
+2026-04-24 02:35:52,056 [INFO]   [regex] [technology] (score=1.08) https://www.devoteam.com/google-cloud
+2026-04-24 02:35:52,057 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/google-cloud/accelerators
+2026-04-24 02:35:52,057 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/google-cloud/ml-ai
+2026-04-24 02:35:52,058 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/google-cloud/data-solutions
+2026-04-24 02:35:52,058 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/google-cloud/security
+2026-04-24 02:35:52,058 [INFO]   [regex] [services] (score=1.08) https://www.devoteam.com/google-cloud-support
+2026-04-24 02:35:52,059 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/google-cloud/it-infrastructure-modernisation
+2026-04-24 02:35:52,059 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/google-cloud/app-modernisation
+2026-04-24 02:35:52,059 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/google-cloud/digital-workplace
+2026-04-24 02:35:52,060 [INFO]   [regex] [services] (score=1.08) https://www.devoteam.com/google-chrome-os-solutions
+2026-04-24 02:35:52,060 [INFO]   [regex] [technology] (score=1.08) https://www.devoteam.com/google-cloud-training
+2026-04-24 02:35:52,061 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/microsoft/intelligent-cloud
+2026-04-24 02:35:52,061 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/microsoft/microsoft-azure-ai-services
+2026-04-24 02:35:52,062 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/microsoft/cloud-native-applications
+2026-04-24 02:35:52,063 [INFO]   [regex] [services] (score=1.08) https://www.devoteam.com/servicenow
+2026-04-24 02:35:52,064 [INFO]   [regex] [clients] (score=1.08) https://www.devoteam.com/customer-workflows
+2026-04-24 02:35:52,064 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/servicenow/employee-workflows
+2026-04-24 02:35:52,065 [INFO]   [regex] [team] (score=1.03) https://www.devoteam.com/servicenow/esm-workflows
+2026-04-24 02:35:52,065 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/servicenow/governance-risk-and-compliance-workflows
+2026-04-24 02:35:52,065 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/servicenow/managed-shared-services
+2026-04-24 02:35:52,066 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/servicenow/technology-workflows
+2026-04-24 02:35:52,066 [INFO]   [regex] [services] (score=1.08) https://www.devoteam.com/atlassian-consulting-services
+2026-04-24 02:35:52,066 [INFO]   [regex] [partners] (score=1.08) https://www.devoteam.com/databricks-elite-partner
+2026-04-24 02:35:52,067 [INFO]   [regex] [partners] (score=1.08) https://www.devoteam.com/official-mulesoft-partner-consultancy
+2026-04-24 02:35:52,067 [INFO]   [regex] [partners] (score=1.08) https://www.devoteam.com/snowflake-premier-partner
+2026-04-24 02:35:52,067 [INFO]   [regex] [partners] (score=1.08) https://www.devoteam.com/partners
+2026-04-24 02:35:52,068 [INFO]   [regex] [about] (score=1.08) https://www.devoteam.com/about-us
+2026-04-24 02:35:52,068 [INFO]   [skip] article/news : https://www.devoteam.com/event
+2026-04-24 02:35:52,070 [INFO]   [regex] [team] (score=1.08) https://www.devoteam.com/devoteam-foundation
+2026-04-24 02:35:52,071 [INFO]   [regex] [team] (score=1.03) https://www.devoteam.com/join-us/aws-team
+2026-04-24 02:35:52,071 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/join-us/cybersecurity
+2026-04-24 02:35:52,072 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/join-us/google-cloud
+2026-04-24 02:35:52,072 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/join-us/multi-cloud
+2026-04-24 02:35:52,072 [INFO]   [regex] [services] (score=1.03) https://www.devoteam.com/join-us/servicenow
+2026-04-24 02:35:52,073 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/join-us/tech-business-leader
+2026-04-24 02:35:52,074 [INFO]   [regex] [partners] (score=1.08) https://www.devoteam.com/strategic-partnerships
+2026-04-24 02:35:52,076 [INFO]   [regex] [technology] (score=1.08) https://www.devoteam.com/download-the-techradar
+2026-04-24 02:35:52,077 [INFO]   [regex] [services] (score=1.08) https://www.devoteam.com/services
+2026-04-24 02:35:52,078 [INFO]   [regex] [technology] (score=1.03) https://www.devoteam.com/whitepaper/techradar-2026-edition
+2026-04-24 02:35:52,079 [INFO]   [regex] [about] (score=1.08) https://www.devoteam.com/success-story
+2026-04-24 02:35:52,079 [INFO]   [regex] [about] (score=1.03) https://www.devoteam.com/success-story/how-collibra-added-three-new-automation-features-to-their-data-intelligence-platform-through-a-gen-ai-hackathon
+2026-04-24 02:35:52,080 [INFO]   [regex] [about] (score=1.03) https://www.devoteam.com/success-story/from-generative-ai-to-your-screen-bouygues-telecom
+2026-04-24 02:35:52,080 [INFO]   [regex] [about] (score=1.03) https://www.devoteam.com/success-story/coca-cola-hbc-gains-visibility-into-its-entire-project-universe
+2026-04-24 02:35:52,081 [INFO]   [regex] [about] (score=1.03) https://www.devoteam.com/success-story/sede-veolia-aws-cloud-iot-efficiency
+2026-04-24 02:35:52,081 [INFO]   [regex] [about] (score=1.03) https://www.devoteam.com/success-story/andstad-belgium-google-cloud-data-analytics
+2026-04-24 02:35:52,081 [INFO]   [regex] [about] (score=1.03) https://www.devoteam.com/success-story/sg-societe-generale-takes-on-the-challenge-of-cloud-transformation
+2026-04-24 02:35:52,082 [INFO]   [regex] [about] (score=1.03) https://www.devoteam.com/success-story/strawberrys-knowledge-revolution-with-the-scout-ai-chatbot
+2026-04-24 02:35:52,083 [INFO]   [regex] [technology] (score=1.08) https://www.devoteam.com/tech2tech
+2026-04-24 02:35:52,084 [INFO]   [skip] article/news : https://www.devoteam.com/personal-data
+2026-04-24 02:35:52,085 [INFO]   [skip] article/news : https://www.devoteam.com/digital-accessibility
+2026-04-24 02:35:52,085 [INFO]   64 classifiés par regex, 60 envoyés à Ollama
+2026-04-24 02:36:48,255 [INFO]   [llm]   [services] https://www.devoteam.com/microsoft
+2026-04-24 02:36:48,256 [INFO]   [llm]   [services] https://www.devoteam.com/microsoft/data
+2026-04-24 02:36:48,256 [INFO]   [llm]   [technology] https://www.devoteam.com/microsoft/security
+2026-04-24 02:36:48,256 [INFO]   [llm]   [technology] https://www.devoteam.com/microsoft/modern-work
+2026-04-24 02:36:48,256 [INFO]   [llm]   [services] https://www.devoteam.com/microsoft/businessapp
+2026-04-24 02:36:48,257 [INFO]   [llm]   [about] https://www.devoteam.com/microsoft/sustainability
+2026-04-24 02:36:48,258 [INFO]   [llm]   [team] https://www.devoteam.com/creator-workflows
+2026-04-24 02:36:48,258 [INFO]   [llm]   [about] https://www.devoteam.com/magazine
+2026-04-24 02:36:48,258 [INFO]   [llm]   [about] https://www.devoteam.com/awards-recognition
+2026-04-24 02:36:48,259 [INFO]   [llm]   [contact] https://www.devoteam.com/our-offices
+2026-04-24 02:36:48,259 [INFO]   [llm]   [contact] https://www.devoteam.com/investors
+2026-04-24 02:36:48,260 [INFO]   [llm]   [about] https://www.devoteam.com/corporate-social-responsibility
+2026-04-24 02:36:48,260 [INFO]   [llm]   [about] https://www.devoteam.com/corporate-social-responsibility/value-initiatives
+2026-04-24 02:36:48,260 [INFO]   [llm]   [about] https://www.devoteam.com/corporate-social-responsibility/environment
+2026-04-24 02:36:48,261 [INFO]   [llm]   [about] https://www.devoteam.com/corporate-social-responsibility/ethics
+2026-04-24 02:36:48,261 [INFO]   [llm]   [team] https://www.devoteam.com/corporate-social-responsibility/people
+2026-04-24 02:36:48,263 [INFO]   [llm]   [team] https://www.devoteam.com/join-us
+2026-04-24 02:36:48,263 [INFO]   [llm]   [team] https://www.devoteam.com/join-us/our-values
+2026-04-24 02:36:48,264 [INFO]   [llm]   [team] https://www.devoteam.com/join-us/perks
+2026-04-24 02:36:48,264 [INFO]   [llm]   [team] https://www.devoteam.com/people
+2026-04-24 02:36:48,264 [INFO]   [llm]   [team] https://www.devoteam.com/jobs
+2026-04-24 02:36:48,264 [INFO]   [llm]   [services] https://www.devoteam.com/join-us/business-consulting
+2026-04-24 02:36:48,265 [INFO]   [llm]   [technology] https://www.devoteam.com/join-us/data
+2026-04-24 02:36:48,265 [INFO]   [llm]   [technology] https://www.devoteam.com/join-us/microsoft
+2026-04-24 02:36:48,265 [INFO]   [llm]   [services] https://www.devoteam.com/join-us/product-design
+2026-04-24 02:36:48,266 [INFO]   [llm]   [team] https://www.devoteam.com/join-us/experienced-talent
+2026-04-24 02:36:48,266 [INFO]   [llm]   [team] https://www.devoteam.com/join-us/promising-talent
+2026-04-24 02:36:48,266 [INFO]   [llm]   [team] https://www.devoteam.com/join-us/students
+2026-04-24 02:36:48,267 [INFO]   [llm]   [contact] https://www.devoteam.com/get-in-touch
+2026-04-24 02:37:14,449 [INFO]   [llm]   [services] https://www.devoteam.com/en-nl
+2026-04-24 02:37:14,449 [INFO]   [llm]   [technology] https://www.devoteam.com/no
+2026-04-24 02:37:14,450 [INFO]   [llm]   [services] https://www.devoteam.com/en-pt
+2026-04-24 02:37:14,450 [INFO]   [llm]   [partners] https://www.devoteam.com/pt
+2026-04-24 02:37:14,450 [INFO]   [llm]   [partners] https://www.devoteam.com/sr
+2026-04-24 02:37:14,451 [INFO]   [llm]   [services] https://www.devoteam.com/sk
+2026-04-24 02:37:14,451 [INFO]   [llm]   [services] https://www.devoteam.com/es
+2026-04-24 02:37:14,452 [INFO]   [llm]   [services] https://www.devoteam.com/en-se
+2026-04-24 02:37:14,452 [INFO]   [llm]   [technology] https://www.devoteam.com/se
+2026-04-24 02:37:14,453 [INFO]   [llm]   [about] https://www.devoteam.com/ch
+2026-04-24 02:37:14,453 [INFO]   [llm]   [about] https://www.devoteam.com/uk
+2026-04-24 02:37:14,453 [INFO]   [llm]   [clients] https://www.devoteam.com/insights
+2026-04-24 02:37:14,454 [INFO]   [llm]   [services] https://www.devoteam.com/whitepaper/enterprise-ai-agents
+2026-04-24 02:37:14,454 [INFO]   [llm]   [services] https://www.devoteam.com/whitepaper/ai-implementations-across-industries
+2026-04-24 02:37:14,454 [INFO]   [llm]   [services] https://www.devoteam.com/whitepaper/ai-strategy-playbook
+2026-04-24 02:37:14,455 [INFO]   [llm]   [team] https://www.devoteam.com/cto-perspective
+2026-04-24 02:37:14,455 [INFO]   [llm]   [partners] https://www.devoteam.com/corporate-social-responsibility/ethics/ethics-alert-system
+2026-04-24 02:37:14,455 [INFO]   [llm]   [contact] https://www.devoteam.com/temporary-accessibility-statement
+2026-04-24 02:37:14,456 [INFO]   9 pages sélectionnées (contact=2, autres=7) : ['contact', 'contact', 'about', 'about', 'team', 'team', 'services', 'services', 'clients']
+2026-04-24 02:37:14,456 [INFO]   9 pages sélectionnées :
+2026-04-24 02:37:14,457 [INFO]     [about] score=1.08  https://www.devoteam.com/about-us
+2026-04-24 02:37:14,457 [INFO]     [team] score=1.08  https://www.devoteam.com/devoteam-foundation
+2026-04-24 02:37:14,458 [INFO]     [clients] score=1.08  https://www.devoteam.com/customer-workflows
+2026-04-24 02:37:14,458 [INFO]     [services] score=1.03  https://www.devoteam.com/services/ai-ml
+2026-04-24 02:37:14,459 [INFO]     [contact] score=0.92  https://www.devoteam.com/our-offices
+2026-04-24 02:37:14,459 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-04-24 02:37:14,459 [INFO]   ? — 5 pages internes — methode: crawl4ai
+2026-04-24 02:37:14,460 [INFO]   [about] https://www.devoteam.com/about-us
+2026-04-24 02:37:14,461 [INFO]     Crawl4AI : https://www.devoteam.com/about-us
+2026-04-24 02:37:29,568 [INFO]     Contenu valide (valid)
+2026-04-24 02:37:29,569 [INFO]     Pause 2.3s
+2026-04-24 02:37:31,823 [INFO]   [team] https://www.devoteam.com/devoteam-foundation
+2026-04-24 02:37:31,834 [INFO]     Crawl4AI : https://www.devoteam.com/devoteam-foundation
+2026-04-24 02:37:46,423 [INFO]     Contenu valide (valid)
+2026-04-24 02:37:46,424 [INFO]     Pause 3.7s
+2026-04-24 02:37:50,092 [INFO]   [clients] https://www.devoteam.com/customer-workflows
+2026-04-24 02:37:50,101 [INFO]     Crawl4AI : https://www.devoteam.com/customer-workflows
+2026-04-24 02:38:04,840 [INFO]     Contenu valide (valid)
+2026-04-24 02:38:04,840 [INFO]     Pause 4.0s
+2026-04-24 02:38:08,862 [INFO]   [services] https://www.devoteam.com/services/ai-ml
+2026-04-24 02:38:08,877 [INFO]     Crawl4AI : https://www.devoteam.com/services/ai-ml
+2026-04-24 02:38:25,867 [INFO]     Contenu valide (valid)
+2026-04-24 02:38:25,868 [INFO]     Pause 5.0s
+2026-04-24 02:38:30,856 [INFO]   [contact] https://www.devoteam.com/our-offices
+2026-04-24 02:38:30,869 [INFO]     Crawl4AI contact (networkidle) : https://www.devoteam.com/our-offices
+2026-04-24 02:38:40,125 [INFO]     Contenu valide (valid)
+2026-04-24 02:38:40,126 [INFO]     Pause 3.0s
+2026-04-24 02:38:43,178 [INFO]   5/5 pages scrapees
+2026-04-24 02:38:43,179 [INFO]   OK : 5/5 pages scrapées
+2026-04-24 02:38:43,183 [INFO]   Sauvegardé : www_devoteam_com_about.md
+2026-04-24 02:38:43,185 [INFO]   Sauvegardé : www_devoteam_com_team.md
+2026-04-24 02:38:43,188 [INFO]   Sauvegardé : www_devoteam_com_clients.md
+2026-04-24 02:38:43,192 [INFO]   Sauvegardé : www_devoteam_com_services.md
+2026-04-24 02:38:43,195 [INFO]   Sauvegardé : www_devoteam_com_contact.md
+2026-04-24 02:38:43,196 [INFO]   Scraping terminé : 6 fichier(s) markdown
+2026-04-24 02:38:43,206 [INFO] EXTRACTION — Phase unique (regex + Ollama + validation)
+2026-04-24 02:38:43,207 [INFO]   [extract] Page [welcome] : www_devoteam_com.md
+2026-04-24 02:38:43,387 [INFO]     [regex] email=None | phone=None
+2026-04-24 02:38:43,388 [INFO]     [Ollama] appel sur 28552 chars...
+2026-04-24 02:39:09,901 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 02:39:09,902 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 02:39:09,905 [INFO]     [extract] company_name=None | services=4 | clients=9
+2026-04-24 02:39:09,906 [INFO]   [extract] Page [about] : www_devoteam_com_about.md
+2026-04-24 02:39:10,149 [INFO]     [regex] email=None | phone=None
+2026-04-24 02:39:10,149 [INFO]     [Ollama] appel sur 29051 chars...
+2026-04-24 02:39:36,546 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 02:39:36,547 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 02:39:36,550 [INFO]     [extract] company_name=None | services=4 | clients=9
+2026-04-24 02:39:36,550 [INFO]   [extract] Page [team] : www_devoteam_com_team.md
+2026-04-24 02:39:36,716 [INFO]     [regex] email=None | phone=None
+2026-04-24 02:39:36,716 [INFO]     [Ollama] appel sur 24922 chars...
+2026-04-24 02:40:12,556 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 02:40:12,557 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 02:40:12,560 [INFO]     [extract] company_name=None | services=4 | clients=9
+2026-04-24 02:40:12,560 [INFO]   [extract] Page [clients] : www_devoteam_com_clients.md
+2026-04-24 02:40:12,670 [INFO]     [regex] email=None | phone=None
+2026-04-24 02:40:12,670 [INFO]     [Ollama] appel sur 22853 chars...
+2026-04-24 02:40:48,675 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 02:40:48,675 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 02:40:48,677 [INFO]     [extract] company_name=None | services=4 | clients=9
+2026-04-24 02:40:48,677 [INFO]   [extract] Page [services] : www_devoteam_com_services.md
+2026-04-24 02:40:48,847 [INFO]     [regex] email=None | phone=None
+2026-04-24 02:40:48,848 [INFO]     [Ollama] appel sur 54722 chars...
+2026-04-24 02:41:14,088 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 02:41:14,088 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 02:41:14,095 [INFO]     [extract] company_name=None | services=4 | clients=9
+2026-04-24 02:41:14,095 [INFO]   [extract] Page [contact] : www_devoteam_com_contact.md
+2026-04-24 02:41:14,132 [INFO]     [regex] email=id.dt.sales@devoteam.com | phone=+33 1 41 49 48 48
+2026-04-24 02:41:14,132 [INFO]     [Ollama] appel sur 26988 chars...
+2026-04-24 02:41:39,291 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 02:41:39,291 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 02:41:39,293 [WARNING]   [validate] HALLUCINATION détectée — champ 'address' : '73 rue Anatole France, 92300 Levallois Perret, France' absent du markdown → null
+2026-04-24 02:41:39,294 [INFO]     [extract] company_name=None | services=4 | clients=9
+2026-04-24 02:41:39,294 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-04-24 02:41:39,294 [INFO]   [fallback] company_name depuis URL : DEVOTEAM
+2026-04-24 02:41:39,297 [INFO]   Extraction OK : company_name=DEVOTEAM
+2026-04-24 02:41:39,298 [WARNING]   [post-processing] champs vides : ['address']
+2026-04-24 02:41:39,299 [INFO]   ✅ SUCCÈS : https://www.devoteam.com
+2026-04-24 02:41:39,300 [INFO] Dataset final : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\final\sales_intelligence_20260424_024139.json
+2026-04-24 02:41:39,300 [INFO] 
+2026-04-24 02:41:39,300 [INFO] ============================================================
+2026-04-24 02:41:39,300 [INFO] PIPELINE TERMINÉ — Stratégie B
+2026-04-24 02:41:39,300 [INFO] Succès  : 1/1
+2026-04-24 02:41:39,300 [INFO] Échecs  : 0
+2026-04-24 02:41:39,300 [INFO] Skipped : 0
+2026-04-24 02:41:39,301 [INFO] HTML sauvegardés dans : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html
+2026-04-24 02:41:39,301 [INFO] ============================================================

@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_spendesk_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_spendesk_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_spendesk_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_spendesk_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_spendesk_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_spendesk_com_team.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://www.spendesk.com/fr/contact-us",
+        "about": "https://www.spendesk.com/fr/about",
+        "services": "https://www.spendesk.com/fr/solutions",
+        "clients": "https://www.spendesk.com/fr/customers",
+        "team": "https://www.spendesk.com/fr/platform/subscription-management"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.spendesk.com/fr/contact-us",
+            "text": "Nous contacter",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.spendesk.com/fr/about",
+            "text": "À propos de Spendesk",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.spendesk.com/fr/solutions",
+            "text": "Nos solutions",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.spendesk.com/fr/customers",
+            "text": "Témoignages clients",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.spendesk.com/fr/platform/subscription-management",
+            "text": "Abonnements",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_spendesk_com.html"
+}

@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_linedata_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_linedata_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_linedata_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_linedata_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_linedata_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_linedata_com_services.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://www.linedata.com/our-locations",
+        "team": "https://www.linedata.com/careers-Linedata",
+        "clients": "https://www.linedata.com/listen-now-ibor-edge-mastering-portfolio-data-complex-world",
+        "about": "https://www.linedata.com/why-linedata/about-linedata",
+        "services": "https://www.linedata.com/asset-services/linedata-navquest-digitize-and-automate-your-fund-oversight-greater"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.linedata.com/our-locations",
+            "text": "",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.linedata.com/careers-Linedata",
+            "text": "Careers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.linedata.com/listen-now-ibor-edge-mastering-portfolio-data-complex-world",
+            "text": "Listen Now: The IBOR edge - mastering portfolio data in a complex…",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.linedata.com/why-linedata/about-linedata",
+            "text": "",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.linedata.com/asset-services/linedata-navquest-digitize-and-automate-your-fund-oversight-greater",
+            "text": "",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_linedata_com.html"
+}

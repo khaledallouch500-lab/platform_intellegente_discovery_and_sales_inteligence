@@ -1,0 +1,169 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\appaloosa_technology_801364258_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T16:24:46.797953+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/appaloosa-technology-801364258",
+      "scraped_at": "2026-03-31T16:24:44.421411+00:00",
+      "match_score": 47,
+      "match_level": "❌ Faible"
+    },
+    "identite": {
+      "company_name": "APPALOOSA TECHNOLOGY",
+      "siren": "801364258",
+      "siret": "80136425800021",
+      "vat_number": "FR69801364258",
+      "naf_code": null,
+      "legal_form": "SASU, société par actions simplifiée unipersonnelle",
+      "capital_raw": "250 000,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "34 AV DE L OPERA, 75002 PARIS 2",
+      "code_postal": "75002",
+      "ville": "PARIS",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Programmation informatique",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "0 salarié",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [
+      {
+        "nom": "OCTO-TECHNOLOGY",
+        "titre": "Président",
+        "age": null,
+        "naissance": "4181",
+        "is_pdg": false,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "html_table",
+      "annees_disponibles": [
+        "2021",
+        "2020",
+        "2019",
+        "2018"
+      ],
+      "historique": {
+        "2021": {
+          "ca": {
+            "value": 89000,
+            "unit": "EUR",
+            "raw": "89K"
+          },
+          "ebitda": {
+            "value": -367000,
+            "unit": "EUR",
+            "raw": "-367K"
+          },
+          "dettes_financieres": {
+            "value": 0,
+            "unit": "EUR",
+            "raw": "0"
+          },
+          "capitaux_propres": {
+            "value": -2330000,
+            "unit": "EUR",
+            "raw": "-2,33M"
+          }
+        },
+        "2020": {
+          "ca": {
+            "value": 608000,
+            "unit": "EUR",
+            "raw": "608K"
+          },
+          "ebitda": {
+            "value": -818000,
+            "unit": "EUR",
+            "raw": "-818K"
+          },
+          "dettes_financieres": {
+            "value": 0,
+            "unit": "EUR",
+            "raw": "0"
+          },
+          "capitaux_propres": {
+            "value": -2040000,
+            "unit": "EUR",
+            "raw": "-2,04M"
+          },
+          "effectif": {
+            "value": 12,
+            "unit": "EUR",
+            "raw": "12"
+          }
+        },
+        "2019": {
+          "ca": {
+            "value": 876000,
+            "unit": "EUR",
+            "raw": "876K"
+          },
+          "ebitda": {
+            "value": -587000,
+            "unit": "EUR",
+            "raw": "-587K"
+          },
+          "dettes_financieres": {
+            "value": 0.1,
+            "unit": "EUR",
+            "raw": "0,1"
+          },
+          "capitaux_propres": {
+            "value": -1030000,
+            "unit": "EUR",
+            "raw": "-1,03M"
+          },
+          "effectif": {
+            "value": 14,
+            "unit": "EUR",
+            "raw": "14"
+          }
+        },
+        "2018": {
+          "ca": {
+            "value": 592000,
+            "unit": "EUR",
+            "raw": "592K"
+          },
+          "ebitda": {
+            "value": -325000,
+            "unit": "EUR",
+            "raw": "-325K"
+          },
+          "dettes_financieres": {
+            "value": 867000,
+            "unit": "EUR",
+            "raw": "867K"
+          },
+          "capitaux_propres": {
+            "value": -222000,
+            "unit": "EUR",
+            "raw": "-222K"
+          },
+          "effectif": {
+            "value": 14,
+            "unit": "EUR",
+            "raw": "14"
+          }
+        }
+      },
+      "derniere_annee": "2021",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 50.1
+}

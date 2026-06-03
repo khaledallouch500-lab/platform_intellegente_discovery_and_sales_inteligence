@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_monday_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_monday_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_monday_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_monday_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_monday_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_monday_com_clients.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://www.monday.com/sales/contact-us?from=header&source=Website%20-%20Contact%20Sales",
+        "about": "https://www.monday.com/p/about",
+        "team": "https://www.monday.com/lang/fr/work-management/marketing",
+        "services": "https://www.monday.com/lang/fr/dev",
+        "clients": "https://monday.com/w/customer-stories/mcdonalds"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.monday.com/sales/contact-us?from=header&source=Website%20-%20Contact%20Sales",
+            "text": "Contact commercial",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.monday.com/p/about",
+            "text": "À propos de nous",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.monday.com/lang/fr/work-management/marketing",
+            "text": "Marketing",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.monday.com/lang/fr/dev",
+            "text": "Produit",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://monday.com/w/customer-stories/mcdonalds",
+            "text": "Voir l'étude de cas",
+            "score": 1.0,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_monday_com.html"
+}

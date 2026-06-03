@@ -1,0 +1,53 @@
+[
+    {
+        "company_id": "cfe6cddb-2477-42fc-88dd-51463a7f2154",
+        "company_name": "Devoteam",
+        "website_url": "https://www.devoteam.com",
+        "logo_url": "https://www.devoteam.com/wp-content/themes/lsac-devoteam/assets/images/logo-white.svg",
+        "linkedin_url": null,
+        "email": "id.dt.sales@devoteam.com",
+        "phone": "+33 1 41 49 48 48",
+        "address": "73 rue Anatole France, 92300 Levallois Perret, France",
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Artificial Intelligence (AI)",
+            "Cloud Managed Services",
+            "Cloud Native Architecture",
+            "Cloud Native App Development",
+            "Cybersecurity",
+            "Digital Transformation Consulting",
+            "Digital Workplace",
+            "Sustainable IT"
+        ],
+        "partners": [
+            "AWS",
+            "Google Cloud",
+            "Microsoft",
+            "ServiceNow",
+            "Atlassian",
+            "Databricks",
+            "MuleSoft",
+            "Outsystems",
+            "Snowflake"
+        ],
+        "clients": [
+            "Husqvarna Group"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": "25",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "AWS",
+            "Google Cloud",
+            "Microsoft"
+        ]
+    }
+]

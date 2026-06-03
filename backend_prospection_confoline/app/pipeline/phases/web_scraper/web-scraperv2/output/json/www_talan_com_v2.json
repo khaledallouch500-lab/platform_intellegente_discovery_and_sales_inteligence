@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_talan_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_talan_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_talan_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_talan_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_talan_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_talan_com_clients.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://www.talan.com/global/fr/contactez-nous-groupe",
+        "about": "https://www.talan.com/global/fr/expertises/conseil/transformation-de-la-gouvernance-et-de-la-prise-de-decision",
+        "team": "https://www.talan.com/global/fr/nous-rejoindre/nos-offres-demploi",
+        "services": "https://www.talan.com/global/fr/expertises/conseil/integrer-la-technologie-dans-votre-strategie",
+        "clients": "https://www.talan.com/global/fr/tous-nos-cas-clients"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.talan.com/global/fr/contactez-nous-groupe",
+            "text": "Contactez-nous",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.talan.com/global/fr/expertises/conseil/transformation-de-la-gouvernance-et-de-la-prise-de-decision",
+            "text": "Transformer votre gouvernance et votre prise de décision",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.talan.com/global/fr/nous-rejoindre/nos-offres-demploi",
+            "text": "Offres d'emploi",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.talan.com/global/fr/expertises/conseil/integrer-la-technologie-dans-votre-strategie",
+            "text": "Intégrer la technologie dans votre stratégie",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.talan.com/global/fr/tous-nos-cas-clients",
+            "text": "Voir tous les cas clients",
+            "score": 1.0,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_talan_com.html"
+}

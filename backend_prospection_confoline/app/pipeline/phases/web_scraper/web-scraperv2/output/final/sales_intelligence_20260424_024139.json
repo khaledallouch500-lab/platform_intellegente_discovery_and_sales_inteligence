@@ -1,0 +1,52 @@
+[
+    {
+        "company_id": null,
+        "company_name": "DEVOTEAM",
+        "website_url": "https://www.devoteam.com",
+        "logo_url": "https://www.devoteam.com/wp-content/themes/lsac-devoteam/assets/images/logo-white.svg",
+        "linkedin_url": null,
+        "email": "id.dt.sales@devoteam.com",
+        "phone": "+33 1 41 49 48 48",
+        "address": null,
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Cloud Managed Services",
+            "Cloud Native Architecture",
+            "Cloud Native App Development",
+            "Digital Transformation Consulting"
+        ],
+        "partners": null,
+        "clients": [
+            "Google Cloud",
+            "Microsoft",
+            "ServiceNow",
+            "Atlassian",
+            "Databricks",
+            "MuleSoft",
+            "Outsystems",
+            "Snowflake"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "AWS",
+            "Google Cloud",
+            "Microsoft",
+            "ServiceNow",
+            "Atlassian",
+            "Databricks",
+            "MuleSoft",
+            "Outsystems",
+            "Snowflake"
+        ]
+    }
+]

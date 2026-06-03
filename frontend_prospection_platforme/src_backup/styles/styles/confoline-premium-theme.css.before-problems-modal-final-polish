@@ -1,0 +1,317 @@
+﻿
+/* CompanyReport - Premium Problems Modal */
+.cr2-problem-item-premium {
+  border: 1px solid rgba(15, 23, 42, 0.10) !important;
+  border-radius: 18px !important;
+  overflow: hidden !important;
+  background: #FFFFFF !important;
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.06) !important;
+}
+
+.cr2-problem-detail-premium {
+  display: grid !important;
+  gap: 14px !important;
+  padding: 18px 20px 20px !important;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FAFBFF 100%) !important;
+}
+
+.cr2-service-mini-tag {
+  display: inline-flex !important;
+  align-items: center !important;
+  padding: 5px 9px !important;
+  border-radius: 999px !important;
+  background: #F5F3FF !important;
+  color: #5B21B6 !important;
+  font-size: 11px !important;
+  font-weight: 800 !important;
+  border: 1px solid rgba(91, 33, 182, 0.14) !important;
+}
+
+.cr2-problem-section {
+  border: 1px solid rgba(15, 23, 42, 0.08) !important;
+  border-radius: 14px !important;
+  background: #FFFFFF !important;
+  padding: 14px 16px !important;
+}
+
+.cr2-problem-observed {
+  border-left: 4px solid #5B6CF7 !important;
+}
+
+.cr2-problem-confoline {
+  background: linear-gradient(135deg, #F5F3FF 0%, #FFFFFF 100%) !important;
+  border-left: 4px solid #7C3AED !important;
+}
+
+.cr2-problem-section-label {
+  display: block !important;
+  margin-bottom: 8px !important;
+  font-size: 11px !important;
+  font-weight: 900 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.08em !important;
+  color: #6254E8 !important;
+}
+
+.cr2-problem-section p,
+.cr2-question-block-premium p {
+  margin: 0 !important;
+  color: #374151 !important;
+  font-size: 14px !important;
+  line-height: 1.65 !important;
+  font-weight: 550 !important;
+}
+
+.cr2-source-justification-list {
+  display: grid !important;
+  gap: 10px !important;
+}
+
+.cr2-source-justification-card {
+  border: 1px solid rgba(15, 23, 42, 0.08) !important;
+  border-radius: 13px !important;
+  background: #FAFBFF !important;
+  padding: 13px 14px !important;
+}
+
+.cr2-source-justification-top {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin-bottom: 8px !important;
+}
+
+.cr2-source-kind {
+  display: inline-flex !important;
+  padding: 4px 8px !important;
+  border-radius: 999px !important;
+  background: #EEF2FF !important;
+  color: #4F46E5 !important;
+  font-size: 10px !important;
+  font-weight: 900 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+}
+
+.cr2-source-strength {
+  color: #64748B !important;
+  font-size: 11px !important;
+  font-weight: 750 !important;
+}
+
+.cr2-source-justification-title {
+  color: #111827 !important;
+  font-size: 14px !important;
+  font-weight: 900 !important;
+  margin-bottom: 5px !important;
+}
+
+.cr2-source-meaning {
+  margin-top: 9px !important;
+  padding: 10px 12px !important;
+  border-radius: 11px !important;
+  background: #FFFFFF !important;
+  color: #475569 !important;
+  font-size: 12.5px !important;
+  line-height: 1.5 !important;
+  border: 1px solid rgba(15, 23, 42, 0.07) !important;
+}
+
+.cr2-no-proof-box {
+  padding: 14px 16px !important;
+  border-radius: 14px !important;
+  background: #FFF7ED !important;
+  color: #9A3412 !important;
+  border: 1px solid #FED7AA !important;
+  font-size: 13.5px !important;
+  line-height: 1.55 !important;
+  font-weight: 650 !important;
+}
+
+.cr2-question-block-premium {
+  background: #EEF2FF !important;
+  border-left: 4px solid #5B6CF7 !important;
+}
+
+
+/* CompanyReport - problem alert and source presentation */
+.cr2-problem-item-alert {
+  border: 1px solid rgba(220, 38, 38, 0.14) !important;
+  border-radius: 18px !important;
+  overflow: hidden !important;
+  background: #FFFFFF !important;
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.06) !important;
+}
+
+.cr2-problem-alert-num {
+  background: #DC2626 !important;
+  color: #FFFFFF !important;
+  font-weight: 950 !important;
+}
+
+.cr2-problem-detail-premium {
+  display: grid !important;
+  gap: 14px !important;
+  padding: 18px 20px 20px !important;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FAFBFF 100%) !important;
+}
+
+.cr2-alert-red-box {
+  display: grid !important;
+  grid-template-columns: 42px 1fr !important;
+  gap: 13px !important;
+  align-items: flex-start !important;
+  padding: 15px 16px !important;
+  border-radius: 16px !important;
+  background: linear-gradient(135deg, #FEF2F2 0%, #FFFFFF 100%) !important;
+  border: 1px solid #FECACA !important;
+  border-left: 5px solid #DC2626 !important;
+}
+
+.cr2-alert-red-icon {
+  width: 34px !important;
+  height: 34px !important;
+  border-radius: 999px !important;
+  background: #DC2626 !important;
+  color: #FFFFFF !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 18px !important;
+  font-weight: 950 !important;
+}
+
+.cr2-alert-red-label,
+.cr2-problem-section-label {
+  display: block !important;
+  margin-bottom: 7px !important;
+  font-size: 11px !important;
+  font-weight: 900 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.08em !important;
+  color: #6254E8 !important;
+}
+
+.cr2-alert-red-label {
+  color: #DC2626 !important;
+}
+
+.cr2-alert-red-box p {
+  margin: 0 !important;
+  color: #7F1D1D !important;
+  font-size: 14px !important;
+  line-height: 1.6 !important;
+  font-weight: 650 !important;
+}
+
+.cr2-service-mini-tag {
+  display: inline-flex !important;
+  align-items: center !important;
+  padding: 5px 9px !important;
+  border-radius: 999px !important;
+  background: #F5F3FF !important;
+  color: #5B21B6 !important;
+  font-size: 11px !important;
+  font-weight: 800 !important;
+  border: 1px solid rgba(91, 33, 182, 0.14) !important;
+}
+
+.cr2-problem-section {
+  border: 1px solid rgba(15, 23, 42, 0.08) !important;
+  border-radius: 14px !important;
+  background: #FFFFFF !important;
+  padding: 14px 16px !important;
+}
+
+.cr2-problem-interpret {
+  border-left: 4px solid #F97316 !important;
+  background: #FFF7ED !important;
+}
+
+.cr2-problem-confoline {
+  background: linear-gradient(135deg, #F5F3FF 0%, #FFFFFF 100%) !important;
+  border-left: 4px solid #7C3AED !important;
+}
+
+.cr2-problem-section p,
+.cr2-question-block-premium p {
+  margin: 0 !important;
+  color: #374151 !important;
+  font-size: 14px !important;
+  line-height: 1.65 !important;
+  font-weight: 550 !important;
+}
+
+.cr2-source-justification-list {
+  display: grid !important;
+  gap: 10px !important;
+}
+
+.cr2-source-justification-card {
+  border: 1px solid rgba(15, 23, 42, 0.08) !important;
+  border-radius: 13px !important;
+  background: #FAFBFF !important;
+  padding: 13px 14px !important;
+}
+
+.cr2-source-justification-top {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  gap: 10px !important;
+  margin-bottom: 8px !important;
+}
+
+.cr2-source-kind {
+  display: inline-flex !important;
+  padding: 4px 8px !important;
+  border-radius: 999px !important;
+  background: #EEF2FF !important;
+  color: #4F46E5 !important;
+  font-size: 10px !important;
+  font-weight: 900 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+}
+
+.cr2-source-strength {
+  color: #64748B !important;
+  font-size: 11px !important;
+  font-weight: 750 !important;
+}
+
+.cr2-source-justification-title {
+  color: #111827 !important;
+  font-size: 14px !important;
+  font-weight: 900 !important;
+  margin-bottom: 5px !important;
+}
+
+.cr2-source-meaning {
+  margin-top: 9px !important;
+  padding: 10px 12px !important;
+  border-radius: 11px !important;
+  background: #FFFFFF !important;
+  color: #475569 !important;
+  font-size: 12.5px !important;
+  line-height: 1.5 !important;
+  border: 1px solid rgba(15, 23, 42, 0.07) !important;
+}
+
+.cr2-no-proof-box {
+  padding: 14px 16px !important;
+  border-radius: 14px !important;
+  background: #FFF7ED !important;
+  color: #9A3412 !important;
+  border: 1px solid #FED7AA !important;
+  font-size: 13.5px !important;
+  line-height: 1.55 !important;
+  font-weight: 650 !important;
+}
+
+.cr2-question-block-premium {
+  background: #EEF2FF !important;
+  border-left: 4px solid #5B6CF7 !important;
+}
+

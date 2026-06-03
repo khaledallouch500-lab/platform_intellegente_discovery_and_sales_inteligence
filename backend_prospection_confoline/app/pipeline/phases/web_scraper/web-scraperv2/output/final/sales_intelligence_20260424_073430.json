@@ -1,0 +1,69 @@
+[
+    {
+        "company_id": null,
+        "company_name": "VERMEG",
+        "website_url": "https://www.vermeg.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/vermeg",
+        "email": "communication@vermeg.com",
+        "phone": "+216 71 160 600",
+        "address": "Rue du Lac Biwa, Tunis 1053",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Collateral management",
+            "Post Trade Cash & Securities Settlement & asset Servicing",
+            "Optimization",
+            "Capital Markets Overview",
+            "Insurance Overview",
+            "Digital Commercial Agreement",
+            "Group Insurance Member Enrolment",
+            "Individual Health & Protection Insurance",
+            "Individual Life Insurance",
+            "Collective Health & Protection Insurance"
+        ],
+        "partners": null,
+        "clients": [
+            "suravenir",
+            "zurich",
+            "general",
+            "national",
+            "cardif",
+            "stateStreet",
+            "Caceis",
+            "France",
+            "La parisienne",
+            "assurone",
+            "Nordea",
+            "Societe Generale",
+            "one bank",
+            "ageas",
+            "northernTrust"
+        ],
+        "team_members": null,
+        "founded_year": 2016,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Megara",
+            "Colline",
+            "Optimizer",
+            "Solife",
+            "Soliam",
+            "Xchanger",
+            "Easy Agreement",
+            "Default Management",
+            "Digital Commercial Agreement",
+            "Easy Collateral for ECB",
+            "Easy Collateral for CB & CCP",
+            "Easy Collateral Platform",
+            "Fast Track"
+        ]
+    }
+]

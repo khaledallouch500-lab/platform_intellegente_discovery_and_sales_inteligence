@@ -1,0 +1,59 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_jcmbusinesssolutions_co_uk.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_jcmbusinesssolutions_co_uk_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_jcmbusinesssolutions_co_uk_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_jcmbusinesssolutions_co_uk_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_jcmbusinesssolutions_co_uk_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_jcmbusinesssolutions_co_uk_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_jcmbusinesssolutions_co_uk_technology.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://www.jcmbusinesssolutions.co.uk/contact-us",
+        "about": "https://www.jcmbusinesssolutions.co.uk/about-us",
+        "team": "https://www.jcmbusinesssolutions.co.uk/meet-the-team",
+        "services": "https://www.jcmbusinesssolutions.co.uk/jcm-approach",
+        "clients": "https://www.jcmbusinesssolutions.co.uk/case-studies",
+        "technology": "https://www.jcmbusinesssolutions.co.uk/jcm-zoho-support"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.jcmbusinesssolutions.co.uk/contact-us",
+            "text": "Contact Us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.jcmbusinesssolutions.co.uk/about-us",
+            "text": "About Us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.jcmbusinesssolutions.co.uk/meet-the-team",
+            "text": "Meet The Team",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.jcmbusinesssolutions.co.uk/jcm-approach",
+            "text": "JCM Approach",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.jcmbusinesssolutions.co.uk/case-studies",
+            "text": "Case Studies",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://www.jcmbusinesssolutions.co.uk/jcm-zoho-support",
+            "text": "Zoho Support",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_jcmbusinesssolutions_co_uk.html"
+}

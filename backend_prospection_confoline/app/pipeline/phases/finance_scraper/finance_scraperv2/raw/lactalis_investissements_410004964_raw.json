@@ -1,0 +1,728 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/lactalis-investissements-410004964",
+    "scraped_at": "2026-03-31T17:18:55.034102+00:00",
+    "match_score": 65,
+    "match_detail": "nom partiel +25 | code postal exact (53000) +40",
+    "match_level": "⚠️ Moyen"
+  },
+  "identite": {
+    "company_name_raw": "LACTALIS INVESTISSEMENTS",
+    "main_bloc_pairs": {
+      "Adresse ": "10 A, 20 RUE ADOLPHE BECK, 53000 LAVAL",
+      "Activité ": "Location de terrains et d'autres biens immobiliers",
+      "Effectif ": "0 salarié",
+      "Création ": "12/11/1996",
+      "Dirigeants ": "B.S.A."
+    },
+    "siren_raw": "410 004 964",
+    "siret_raw": "410 004 964 00012",
+    "vat_raw": "FR02410004964",
+    "capital_raw": "538 515 000,00 €",
+    "legal_form_raw": "Société en nom collectif",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "10 A, 20 RUE ADOLPHE BECK, 53000 LAVAL",
+    "activite_raw": "Location de terrains et d'autres biens immobiliers"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "RSM FRANCE",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "800709891",
+        "Depuis le 05/08/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"rsm-france-800709891\"> RSM FRANCE </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"rsm-france-800709891\">800709891</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 05/08/2025 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top:"
+    },
+    {
+      "parts_raw": [
+        "B.S.A.",
+        "Associé indéfiniment et solidairement responsable",
+        "SIREN :",
+        "557350253",
+        "Depuis le 08/03/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"bsa-557350253\"> B.S.A. </a></div><span class=\"qualite\"> Associé indéfiniment et solidairement responsable </span><div class=\"age-siren\"><span>SIREN : <a href=\"bsa-557350253\">557350253</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 08/03/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1"
+    },
+    {
+      "parts_raw": [
+        "GROUPE LACTALIS",
+        "Gérant et associé indéfiniment responsable",
+        "SIREN :",
+        "331142554",
+        "Depuis le 08/03/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"groupe-lactalis-331142554\"> GROUPE LACTALIS </a></div><span class=\"qualite\"> Gérant et associé indéfiniment responsable </span><div class=\"age-siren\"><span>SIREN : <a href=\"groupe-lactalis-331142554\">331142554</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 08/03/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin"
+    },
+    {
+      "parts_raw": [
+        "CIFRALEX",
+        "Ancien commissaire aux comptes titulaire",
+        "SIREN :",
+        "392097226",
+        "Du 09/10/2019 au 01/08/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"cifralex-392097226\"> CIFRALEX </a></div><span class=\"qualite\"> Ancien commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"cifralex-392097226\">392097226</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 09/10/2019 au 01/08/2025 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7"
+    },
+    {
+      "parts_raw": [
+        "LEGUIDE Charles",
+        "Ancien commissaire aux comptes suppléant",
+        "85 ans - 05/1940",
+        "Du 08/03/2017 au 09/10/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/charles_leguide_1940-05\"> LEGUIDE Charles </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span> 85 ans - 05/1940 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 08/03/2017 au 09/10/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; marg"
+    },
+    {
+      "parts_raw": [
+        "L.N.A.",
+        "Ancien commissaire aux comptes titulaire",
+        "SIREN :",
+        "382378263",
+        "Du 08/03/2017 au 09/10/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"lna-382378263\"> L.N.A. </a></div><span class=\"qualite\"> Ancien commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"lna-382378263\">382378263</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 08/03/2017 au 09/10/2019 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-t"
+    },
+    {
+      "parts_raw": [
+        "LES CATELIERS",
+        "Président",
+        "SIREN :",
+        "383082815",
+        "Depuis le 21/08/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"les-cateliers-383082815\" rel=\"nofollow\" title=\"LES CATELIERS\"> LES CATELIERS </a></div><span class=\"qualite\">Président</span><div class=\"age-siren\"><span>SIREN : <a href=\"les-cateliers-383082815\">383082815</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 21/08/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-rig"
+    },
+    {
+      "parts_raw": [
+        "SCI DU PLANIL",
+        "Associé indéfiniment responsable",
+        "SIREN :",
+        "482093630",
+        "Depuis le 15/12/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"sci-du-planil-482093630\" rel=\"nofollow\" title=\"SCI DU PLANIL\"> SCI DU PLANIL </a></div><span class=\"qualite\">Associé indéfiniment responsable</span><div class=\"age-siren\"><span>SIREN : <a href=\"sci-du-planil-482093630\">482093630</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 15/12/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nPerformance",
+      "Chiffre d'affaires (€)\n149M",
+      "CA (%)\n8,9",
+      "CA)\n390",
+      "CA)\n39",
+      "CA)\n351",
+      "CA (j)\n7,3",
+      "CA (%)\n69,2",
+      "CA (%)\n84,1"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n120M",
+      "EBITDA (%)\n80,4",
+      "EBITDA)\n0"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n792M",
+      "fonds propres (%)\n0"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n0",
+      "endettement (Gearing)\n0"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "LACTALIS INVESTISSEMENTS"
+      },
+      {
+        "year": "2026",
+        "context": "Création :"
+      },
+      {
+        "year": "2026",
+        "context": "Découvrir Pappers Immobilier, toutes les données immobilières centralisées sur une plateforme unique"
+      },
+      {
+        "year": "2020",
+        "context": "Nom commercial :"
+      },
+      {
+        "year": "2016",
+        "context": "Nom commercial :"
+      },
+      {
+        "year": "2011",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2008",
+        "context": "Enseigne :"
+      },
+      {
+        "year": "2004",
+        "context": "Enseigne :"
+      },
+      {
+        "year": "2004",
+        "context": "Enseigne :"
+      },
+      {
+        "year": "2004",
+        "context": "Enseigne :"
+      },
+      {
+        "year": "2004",
+        "context": "Enseigne :"
+      },
+      {
+        "year": "2004",
+        "context": "Enseigne :"
+      },
+      {
+        "year": "2004",
+        "context": "Enseigne :"
+      },
+      {
+        "year": "2004",
+        "context": "Enseigne :"
+      },
+      {
+        "year": "2004",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2009",
+        "context": "Enseigne :"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "10 A, 20 RUE ADOLPHE BECK, 53000 LAVAL"
+        ],
+        [
+          "Activité :",
+          "Location de terrains et d'autres biens immobiliers"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2026)"
+        ],
+        [
+          "Création :",
+          "12/11/1996"
+        ],
+        [
+          "Dirigeants :",
+          "B.S.A.,GROUPE LACTALIS"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "410 004 964"
+        ],
+        [
+          "SIRET (siège) :",
+          "410 004 964 00012"
+        ],
+        [
+          "Forme juridique :",
+          "Société en nom collectif"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR02410004964"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de LAVAL , le 03/12/1996 )"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 03/12/1996)"
+        ],
+        [
+          "Numéro RCS :",
+          "410 004 964 R.C.S. Laval"
+        ],
+        [
+          "Capital social :",
+          "538 515 000,00 €"
+        ]
+      ],
+      "row_count": 8
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Construction,achat,vente de tous immeubles et meubles;Gestion de son propre patrimoine tant immobilier que mobilier;Achat,vente de toute société civile et/ou commerciale;Prise de participations dans toutes...Voir plus"
+        ],
+        [
+          "Code NAF ou APE :",
+          "68.20B(Location de terrains et d'autres biens immobiliers)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités immobilières"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que LACTALIS INVESTISSEMENTS applique soit différente.:",
+          "Immobilier - IDCC 1527"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "149M",
+          "137M",
+          "124M",
+          "116M"
+        ],
+        [
+          "Marge brute (€)",
+          "131M",
+          "123M",
+          "116M",
+          "112M"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "120M",
+          "110M",
+          "105M",
+          "102M"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "20,7M",
+          "12,3M",
+          "14,5M",
+          "17,9M"
+        ],
+        [
+          "Croissance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "8,9",
+          "10,5",
+          "6,8",
+          "-4,8"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "87,5",
+          "89,7",
+          "93,8",
+          "96,7"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "80,4",
+          "80",
+          "84,3",
+          "87,3"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "13,9",
+          "9",
+          "11,6",
+          "15,4"
+        ],
+        [
+          "Gestion BFR",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "BFR (€)",
+          "160M",
+          "183M",
+          "205M",
+          "225M"
+        ],
+        [
+          "BFR exploitation (€)",
+          "16M",
+          "13,7M",
+          "14,9M",
+          "13,7M"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "144M",
+          "169M",
+          "190M",
+          "212M"
+        ],
+        [
+          "BFR (j de CA)",
+          "390",
+          "487",
+          "602",
+          "707"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "39",
+          "36,4",
+          "43,8",
+          "42,9"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "351",
+          "451",
+          "558",
+          "664"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "56,4",
+          "59,2",
+          "59,6",
+          "58,2"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "179",
+          "214",
+          "182",
+          "197"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "7,3",
+          "16,5",
+          "9,7",
+          "2,3"
+        ],
+        [
+          "Autonomie financière",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "103M",
+          "104M",
+          "96,8M",
+          "84,1M"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "69,2",
+          "75,7",
+          "77,9",
+          "72,3"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "160M",
+          "183M",
+          "205M",
+          "225M"
+        ],
+        [
+          "Couverture du BFR",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "Trésorerie (€)",
+          "0",
+          "20",
+          "0",
+          "8,96K"
+        ],
+        [
+          "Dettes financières (€)",
+          "0",
+          "41,7K",
+          "97,2K",
+          "153K"
+        ],
+        [
+          "Capacité de remboursement",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Autonomie financière (%)",
+          "92,1",
+          "92,5",
+          "93,4",
+          "93,2"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Solvabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "68,1M",
+          "64,8M",
+          "",
+          ""
+        ],
+        [
+          "Liquidité générale",
+          "3,3",
+          "3,8",
+          "",
+          ""
+        ],
+        [
+          "Couverture des dettes",
+          "",
+          "14,8K",
+          "6,09K",
+          "3,89K"
+        ],
+        [
+          "Fonds propres (€)",
+          "792M",
+          "794M",
+          "794M",
+          "783M"
+        ],
+        [
+          "Rentabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Marge nette (%)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "126M",
+          "115M",
+          "109M",
+          "106M"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "84,1",
+          "83,7",
+          "88,1",
+          "91,2"
+        ],
+        [
+          "Structure d'activité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Salaires / CA (%)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "5,57M",
+          "5,06M",
+          "4,7M",
+          "4,48M"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "18,5M",
+          "13,6M",
+          "8,04M",
+          "3,58M"
+        ]
+      ],
+      "row_count": 46
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "10 A20 RUE ADOLPHE BECK53000 LAVAL"
+        ]
+      ],
+      "row_count": 5
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n149M\n137M\n124M\n116M\nMarge brute (€)\n131M\n123M\n116M\n112M\nEBITDA - EBE (€)\n120M\n110M\n105M\n102M\nRésultat d'exploitation (€)\n20,7M\n12,3M\n14,5M\n17,9M\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n8,9\n10,5\n6,8\n-4,8\nTaux de marge brute (%)\n87,5\n89,7\n93,8\n96,7\nTaux de marge d'EBITDA (%)\n80,4\n80\n84,3\n87,3\nTaux de marge opérationnelle (%)\n13,9\n9\n11,6\n15,4\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n160M\n183M\n205M\n225M\nBFR exploitation (€)\n16M\n13,7M\n14,9M\n13,7M\nBFR hors exploitation (€)\n144M\n169M\n190M\n212M\nBFR (j de CA)\n390\n487\n602\n707\nBFR exploitation (j de CA)\n39\n36,4\n43,8\n42,9\nBFR hors exploitation (j de CA)\n351\n451\n558\n664\nDélai de paiement clients (j)\n56,4\n59,2\n59,6\n58,2\nDélai de paiement fournisseurs (j)\n179\n214\n182\n197\nRatio des stocks / CA (j)\n7,3\n16,5\n9,7\n2,3\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n103M\n104M\n96,8M\n84,1M\nCapacité d'autofinancement / CA (%)\n69,2\n75,7\n77,9\n72,3\nFonds de roulement net global (€)\n160M\n183M\n205M\n225M\nCouverture du BFR\n1\n1\n1\n1\nTrésorerie (€)\n0\n20\n0\n8,96K\nDettes financières (€)\n0\n41,7K\n97,2K\n153K\nCapacité de remboursement\n0\n0\n0\n0\nRatio d'endettement (Gearing)\n0\n0\n0\n0\nAutonomie financière (%)\n92,1\n92,5\n93,4\n93,2\nTaux de levier (DFN/EBITDA)\n0\n0\n0\n0\nSolvabilité\n2024\n2023\n2022\n2021\nÉtat des dettes à 1 an au plus (€)\n68,1M\n64,8M\nLiquidité générale\n3,3\n3,8\nCouverture des dettes\n14,8K\n6,09K\n3,89K\nFonds propres (€)\n792M\n794M\n794M\n783M\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n0\n0\n0\n0\nRentabilité sur fonds propres (%)\n0\n0\n0\n0\nRentabilité économique (%)\n0\n0\n0\n0\nValeur ajoutée (€)\n126M\n115M\n109M\n106M\nValeur ajoutée / CA (%)\n84,1\n83,7\n88,1\n91,2\nStructure d'activité\n2024\n2023\n2022\n2021\nSalaires / CA (%)\n0\n0\n0\n0\nImpôts et taxes (€)\n5,57M\n5,06M\n4,7M\n4,48M\nChiffre d'affaires à l'export (€)\n18,5M\n13,6M\n8,04M\n3,58M"
+    ],
+    "id_finances": "Finances de LACTALIS INVESTISSEMENTS\nChiffre d'affaires\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n149M\n137M\n124M\n116M\nMarge brute (€)\n131M\n123M\n116M\n112M\nEBITDA - EBE (€)\n120M\n110M\n105M\n102M\nRésultat d'exploitation (€)\n20,7M\n12,3M\n14,5M\n17,9M\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n8,9\n10,5\n6,8\n-4,8\nTaux de marge brute (%)\n87,5\n89,7\n93,8\n96,7\nTaux de marge d'EBITDA (%)\n80,4\n80\n84,3\n87,3\nTaux de marge opérationnelle (%)\n13,9\n9\n11,6\n15,4\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n160M\n183M\n205M\n225M\nBFR exploitation (€)\n16M\n13,7M\n14,9M\n13,7M\nBFR hors exploitation (€)\n144M\n169M\n190M\n212M\nBFR (j de CA)\n390\n487\n602\n707\nBFR exploitation (j de CA)\n39\n36,4\n43,8\n42,9\nBFR hors exploitation (j de CA)\n351\n451\n558\n664\nDélai de paiement clients (j)\n56,4\n59,2\n59,6\n58,2\nDélai de paiement fournisseurs (j)\n179\n214\n182\n197\nRatio des stocks / CA (j)\n7,3\n16,5\n9,7\n2,3\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n103M\n104M\n96,8M\n84,1M\nCapacité d'autofinancement / CA (%)\n69,2\n75,7\n77,9\n72,3\nFonds de roulement net global (€)\n160M\n183M\n205M\n225M\nCouverture du BFR\n1\n1\n1\n1\nTrésorerie (€)\n0\n20\n0\n8,96K\nDettes financières (€)\n0\n41,7K\n97,2K\n153K\nCapacité de remboursement\n0\n0\n0\n0\nRatio d'endettement (Gearing)\n0\n0\n0\n0\nAutonomie financière (%)\n92,1\n92,5\n93,4\n93,2\nTaux de levier (DFN/EBITDA)\n0\n0\n0\n0\nSolvabilité\n2024\n2023\n2022\n2021\nÉtat des dettes à 1 an au plus (€)\n68,1M\n64,8M\nLiquidité générale\n3,3\n3,8\nCouverture des dettes\n14,8K\n6,09K\n3,89K\nFonds propres (€)\n792M\n794M\n794M\n783M\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n0\n0\n0\n0\nRentabilité sur fonds propres (%)\n0\n0\n0\n0\nRentabilité économique (%)\n0\n0\n0\n0\nValeur ajoutée (€)\n126M\n115M\n109M\n106M\nValeur ajoutée / CA (%)\n84,1\n83,7\n88,1\n91,2\nStructure d'activité\n2024\n2023\n2022\n2021\nSalaires / CA (%)\n0\n0\n0\n0\nImpôts et taxes (€)\n5,57M\n5,06M\n4,7M\n4,48M\nChiffre d'affaires à l'export (€)\n18,5M\n13,6M\n8,04M\n3,58M"
+  },
+  "full_text_length": 41407,
+  "full_text_preview": "Société LACTALIS INVESTISSEMENTS : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nLACTALIS INVESTISSEMENTS\n410 004 964\n·\nActive\nAdresse :\n10 A, 20 RUE ADOLPHE BECK, 53000 LAVAL\nActivité :\nLocation de terrains et d'autres biens immobiliers\nEffectif :\n0 salarié\n(donnée 2026)\nCréation :\n12/11/1996\nDirigeants :\nB.S.A.\n,\nGROUPE LACTALIS\nSuivre cette entreprise\nVoir les statuts\nVoir les comptes\nSolvabilité\nInformations juridiques de LACTALIS INVESTISSEMENTS\nSIREN :\n410 004 964\nSIRET (siège) :\n410 004 964 00012\nForme juridique :\nSociété en nom collectif\nNuméro de TVA :\nFR02410004964\nInscription au RCS :\nINSCRIT\n(au greffe de LAVAL , le 03/12/1996 )\nInscription au RNE :\nINSCRIT\n(le 03/12/1996)\nNu"
+}

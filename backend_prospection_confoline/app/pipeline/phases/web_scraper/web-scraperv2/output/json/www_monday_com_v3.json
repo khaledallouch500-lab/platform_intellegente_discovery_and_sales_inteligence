@@ -1,0 +1,106 @@
+{
+    "company_name": "monday.com",
+    "services": [
+        "projets commerciaux",
+        "marketing",
+        "informatiques",
+        "opérationnels",
+        "projets",
+        "tâches",
+        "gestion des ressources",
+        "détection proactive des risques par l'IA",
+        "analyse par IA",
+        "automatisations sans code",
+        "campagnes marketing",
+        "briefs",
+        "retards",
+        "impact de chaque campagne",
+        "parcours client"
+    ],
+    "clients": [
+        "HOLT CAT",
+        "KC Petroleum",
+        "Canva",
+        "Zopa Bank",
+        "Vistra Platform",
+        "VML",
+        "McDonald's",
+        "Blur FRnew",
+        "projects FRnew",
+        "Task FRnew",
+        "Marketing FRnew",
+        "Design FRnew",
+        "CRM firstfold AI FRnew",
+        "Product FRnew",
+        "IT FRnew"
+    ],
+    "technologies": [
+        "monday work management",
+        "monday CRM",
+        "monday dev",
+        "monday service",
+        "monday sidekick",
+        "IA",
+        "monday.com",
+        "AI",
+        "Kanban",
+        "Docs",
+        "Gantt",
+        "Forms",
+        "Dashboards",
+        "Integrations",
+        "Automations"
+    ],
+    "founded_year": 2019,
+    "company_size": 12345678900,
+    "linkedin_url": "https://www.linkedin.com/company/2525169",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "logo_url": null,
+    "address": "## September 2022",
+    "country": "France",
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_monday_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_monday_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_monday_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_monday_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_monday_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_monday_com_clients.md"
+    ],
+    "region": "Europe",
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.monday.com/sales/contact-us?from=header&source=Website%20-%20Contact%20Sales",
+            "text": "Contact commercial",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.monday.com/p/about",
+            "text": "À propos de nous",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.monday.com/lang/fr/work-management/marketing",
+            "text": "Marketing",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.monday.com/lang/fr/dev",
+            "text": "Produit",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://monday.com/w/customer-stories/mcdonalds",
+            "text": "Voir l'étude de cas",
+            "score": 1.0,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.monday.com"
+}

@@ -1,0 +1,39 @@
+[
+    {
+        "company_id": "b8f61384-091f-4315-8f22-065ffa3f5339",
+        "company_name": "Ingenius IT",
+        "website_url": "https://ingeniusit.com",
+        "logo_url": null,
+        "linkedin_url": null,
+        "email": "contact@ingeniusit.com",
+        "phone": "+216 92 682 923",
+        "address": "Tunisie : IM L'ALCAZAR AP D5-2, ENNASR II ariana 2037",
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "[ TN: +216 92 682 923 ](tel:92682923)",
+            "[ TN: +216 50 678 456 ](tel:50678456)",
+            "[ FR : 04 65 01 14 38 ](tel:0465011438)",
+            "Email : contact@ingeniusit.com"
+        ],
+        "partners": null,
+        "clients": [
+            "Maintenance Informatique Tunisie",
+            "Firewall",
+            "Clients Satisfaits"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Ekahau Sidekick"
+        ]
+    }
+]

@@ -1,0 +1,61 @@
+[
+    {
+        "company_id": null,
+        "company_name": "ASM",
+        "website_url": "https://www.asm-tunisie.com",
+        "logo_url": "https://asm-tunisie.com/wp-content/uploads/2023/07/logo-asm-2020.png",
+        "linkedin_url": "https://www.linkedin.com/company/asm-tunisie",
+        "email": "contact@asm.com.tn",
+        "phone": "+216 92 022 808",
+        "address": "7, rue du Lac Come, Imm. Nessima, 1er étage, App 1, 2 et 3 Et Les Berges du Lac, 1053]",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "ingénierie logicielle",
+            "création de sites Web",
+            "systèmes de points de vente",
+            "Comptable et expert comptable",
+            "Société de service et négoce",
+            "Industrie de béton",
+            "Abattage industriels",
+            "Cabinet médical",
+            "Gestion des RDVs",
+            "Gestion des fiches patients"
+        ],
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": "2007",
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "DUX – Logiciel ERP",
+            "Pro Paie – Gestion de paie",
+            "PRO-IMMO – Logiciel Immobilisations",
+            "PRO Déclaration Achat En Suspension",
+            "PRO Déclaration Vente En Suspension",
+            "Procheque",
+            "Web 2.0 (Ajax, HTML, RSS, etc.)",
+            "PHP/MySQL",
+            "CMS : WordPress, Joomla, Typo3, Typolight",
+            "MS Sharepoint",
+            "ASP.Net",
+            "Framework JQuerey, Laravel, Symfony, extJS, Zend Framework",
+            "J2EE (hibernate, struts, spring, JSF)",
+            "J2ME (applications mobiles)",
+            "iPhone Objectif-C",
+            "dotNet C#",
+            "Oracle",
+            "SQL Server",
+            "DB2",
+            "MySQL",
+            "Postgres"
+        ]
+    }
+]

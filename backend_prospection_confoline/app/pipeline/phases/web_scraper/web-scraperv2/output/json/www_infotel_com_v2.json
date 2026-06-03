@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_infotel_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_infotel_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_infotel_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_infotel_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_infotel_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_infotel_com_clients.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://infotel.com/contact",
+        "about": "https://infotel.com/groupe-identite",
+        "team": "https://infotel.com/carriere",
+        "services": "https://infotel.com/services",
+        "clients": "https://infotel.com/rapports-et-documents-de-reference"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://infotel.com/contact",
+            "text": "Contactez-nous",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://infotel.com/groupe-identite",
+            "text": "Identité & vision",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://infotel.com/carriere",
+            "text": "Carrière",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://infotel.com/services",
+            "text": "Services",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://infotel.com/rapports-et-documents-de-reference",
+            "text": "Rapports et documents de référence",
+            "score": 1.08,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_infotel_com.html"
+}

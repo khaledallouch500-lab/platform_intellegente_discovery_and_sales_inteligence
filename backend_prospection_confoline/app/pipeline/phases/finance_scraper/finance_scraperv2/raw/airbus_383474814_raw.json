@@ -1,0 +1,1115 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/airbus-383474814",
+    "scraped_at": "2026-03-31T17:12:17.380716+00:00",
+    "match_score": 60,
+    "match_detail": "nom exact +40",
+    "match_level": "⚠️ Moyen"
+  },
+  "identite": {
+    "company_name_raw": "AIRBUS",
+    "main_bloc_pairs": {
+      "Adresse ": "2 ROND-POINT DEWOITINE, 31700 BLAGNAC",
+      "Activité ": "Construction aéronautique et spatiale",
+      "Effectif ": "Entre 5 000 et 9 999 salariés",
+      "Création ": "18/10/1991",
+      "Dirigeants ": "Wagner Lars"
+    },
+    "siren_raw": "383 474 814",
+    "siret_raw": "383 474 814 00100",
+    "vat_raw": "FR89383474814",
+    "naf_raw": "9900F",
+    "capital_raw": "3 581 336,00 €",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Entre 5 000 et 9 999 salariés",
+    "adresse_raw": "2 ROND-POINT DEWOITINE, 31700 BLAGNAC",
+    "activite_raw": "Construction aéronautique et spatiale"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Wagner Lars",
+        "Directeur général",
+        "50 ans - 07/1975",
+        "Depuis le 01/01/2026",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/lars_wagner_1975-07\"> Wagner Lars </a></div><span class=\"qualite\"> Directeur général </span><div class=\"age-siren\"><span> 50 ans - 07/1975 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/01/2026 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div"
+    },
+    {
+      "parts_raw": [
+        "Rex Carmen-Maja",
+        "Directeur général",
+        "54 ans - 11/1971",
+        "Depuis le 01/04/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/carmen-maja_rex_1971-11\"> Rex Carmen-Maja </a></div><span class=\"qualite\"> Directeur général </span><div class=\"age-siren\"><span> 54 ans - 11/1971 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/04/2025 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span>"
+    },
+    {
+      "parts_raw": [
+        "Toepfer Thomas",
+        "Directeur général",
+        "53 ans - 06/1972",
+        "Depuis le 01/09/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/thomas_toepfer_1972-06\"> Toepfer Thomas </a></div><span class=\"qualite\"> Directeur général </span><div class=\"age-siren\"><span> 53 ans - 06/1972 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/09/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></"
+    },
+    {
+      "parts_raw": [
+        "Faury Guillaume",
+        "Président",
+        "58 ans - 02/1968",
+        "Depuis le 24/04/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/guillaume_faury_1968-02\"> Faury Guillaume </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span> 58 ans - 02/1968 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 24/04/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div"
+    },
+    {
+      "parts_raw": [
+        "KPMG S.A",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "775726417",
+        "Depuis le 26/06/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"kpmg-sa-775726417\"> KPMG S.A </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"kpmg-sa-775726417\">775726417</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 26/06/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"><"
+    },
+    {
+      "parts_raw": [
+        "ERNST & YOUNG et autres",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "438476913",
+        "Depuis le 17/06/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"ernst-young-et-autres-438476913\"> ERNST &amp; YOUNG et autres </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"ernst-young-et-autres-438476913\">438476913</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 17/06/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell"
+    },
+    {
+      "parts_raw": [
+        "Scherer Christian",
+        "Ancien directeur général",
+        "64 ans - 03/1962",
+        "Du 19/03/2025 au 29/04/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/christian_scherer_1962-03\"> Scherer Christian </a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"><span> 64 ans - 03/1962 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 19/03/2025 au 29/04/2025 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;"
+    },
+    {
+      "parts_raw": [
+        "Baril Thierry",
+        "Ancien directeur général",
+        "61 ans - 02/1965",
+        "Du 03/07/2017 au 25/03/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/thierry_baril_1965-02\"> Baril Thierry </a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"><span> 61 ans - 02/1965 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 03/07/2017 au 25/03/2025 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><s"
+    },
+    {
+      "parts_raw": [
+        "Harrison John",
+        "Ancien directeur général",
+        "58 ans - 07/1967",
+        "Du 03/07/2017 au 19/03/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/john_harrison_1967-07\"> Harrison John </a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"><span> 58 ans - 07/1967 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 03/07/2017 au 19/03/2025 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><s"
+    },
+    {
+      "parts_raw": [
+        "Gutierrez Moreno Alberto",
+        "Ancien directeur général",
+        "63 ans - 06/1962",
+        "Du 08/07/2021 au 19/05/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/alberto_gutierrez moreno_1962-06\"> Gutierrez Moreno Alberto </a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"><span> 63 ans - 06/1962 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 08/07/2021 au 19/05/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; ma"
+    },
+    {
+      "parts_raw": [
+        "ASAM Dominik",
+        "Ancien directeur général",
+        "57 ans - 03/1969",
+        "Du 24/04/2019 au 05/05/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/dominik_asam_1969-03\"> ASAM Dominik </a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"><span> 57 ans - 03/1969 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 24/04/2019 au 05/05/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><spa"
+    },
+    {
+      "parts_raw": [
+        "SCHÖLLHORN Michael",
+        "Ancien directeur général",
+        "60 ans - 04/1965",
+        "Du 24/04/2019 au 08/07/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/michael_schollhorn_1965-04\"> SCHÖLLHORN Michael </a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"><span> 60 ans - 04/1965 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 24/04/2019 au 08/07/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1p"
+    },
+    {
+      "parts_raw": [
+        "ENDERS Thomas",
+        "Ancien président",
+        "67 ans - 12/1958",
+        "Du 03/07/2017 au 24/04/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/thomas_enders_1958-12\"> ENDERS Thomas </a></div><span class=\"qualite\"> Ancien président </span><div class=\"age-siren\"><span> 67 ans - 12/1958 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 03/07/2017 au 24/04/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suiv"
+    },
+    {
+      "parts_raw": [
+        "WILHELM Harald",
+        "Ancien directeur général",
+        "59 ans - 04/1966",
+        "Du 03/07/2017 au 24/04/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/harald_wilhelm_1966-04\"> WILHELM Harald </a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"><span> 59 ans - 04/1966 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 03/07/2017 au 24/04/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i>"
+    },
+    {
+      "parts_raw": [
+        "KPMG AUDIT ID",
+        "Ancien commissaire aux comptes titulaire",
+        "SIREN :",
+        "512802489",
+        "Du 17/06/2016 au 08/06/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"kpmg-audit-id-512802489\"> KPMG AUDIT ID </a></div><span class=\"qualite\"> Ancien commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"kpmg-audit-id-512802489\">512802489</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 17/06/2016 au 08/06/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\""
+    },
+    {
+      "parts_raw": [
+        "KPMG AUDIT IS",
+        "Ancien commissaire aux comptes suppléant",
+        "SIREN :",
+        "512802653",
+        "Du 17/06/2016 au 08/06/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"kpmg-audit-is-512802653\"> KPMG AUDIT IS </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"kpmg-audit-is-512802653\">512802653</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 17/06/2016 au 08/06/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\""
+    },
+    {
+      "parts_raw": [
+        "AUDITEX",
+        "Ancien commissaire aux comptes suppléant",
+        "SIREN :",
+        "377652938",
+        "Du 17/06/2016 au 08/06/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"auditex-377652938\"> AUDITEX </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"auditex-377652938\">377652938</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 17/06/2016 au 08/06/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px;"
+    },
+    {
+      "parts_raw": [
+        "BREGIER Fabrice",
+        "Ancien président, Directeur général",
+        "64 ans - 07/1961",
+        "Du 03/07/2017 au 12/03/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/fabrice_bregier_1961-07\"> BREGIER Fabrice </a></div><span class=\"qualite\"> Ancien président, Directeur général </span><div class=\"age-siren\"><span> 64 ans - 07/1961 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 03/07/2017 au 12/03/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-to"
+    },
+    {
+      "parts_raw": [
+        "WILLIAMS Thomas",
+        "Ancien directeur général",
+        "73 ans - 07/1952",
+        "Du 17/06/2016 au 03/07/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/thomas_williams_1952-07\"> WILLIAMS Thomas </a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"><span> 73 ans - 07/1952 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 17/06/2016 au 03/07/2017 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></"
+    },
+    {
+      "parts_raw": [
+        "AIRBUS AEROASSURANCES",
+        "Autre",
+        "SIREN :",
+        "329479794",
+        "Depuis le 02/10/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"airbus-aeroassurances-329479794\" rel=\"nofollow\" title=\"AIRBUS AEROASSURANCES\"> AIRBUS AEROASSURANCES </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"airbus-aeroassurances-329479794\">329479794</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 02/10/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"fa"
+    },
+    {
+      "parts_raw": [
+        "EADS FRANCE AIRBUS GROUP SAS",
+        "Président",
+        "SIREN :",
+        "341535094",
+        "Depuis le 05/08/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"eads-france-airbus-group-sas-341535094\" rel=\"nofollow\" title=\"EADS FRANCE AIRBUS GROUP SAS\"> EADS FRANCE AIRBUS GROUP SAS </a></div><span class=\"qualite\">Président</span><div class=\"age-siren\"><span>SIREN : <a href=\"eads-france-airbus-group-sas-341535094\">341535094</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 05/08/2016 </span><div class=\"notification\"><a class=\"short-label button-w"
+    },
+    {
+      "parts_raw": [
+        "SEMIDIAS SOCIETE D'ECONOMIE MIXTE POUR L'INNOVATION LE DEVELOPPEMENT INDUSTRIEL ET L'ANIMATION SCIENTIFIQUE",
+        "Membre du conseil de surveillance",
+        "SIREN :",
+        "398394320",
+        "Depuis le 27/06/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"semidias-societe-deconomie-mixte-pour-linnovation-le-developpement-industriel-et-lanimation-scientifique-398394320\" rel=\"nofollow\" title=\"SEMIDIAS SOCIETE D'ECONOMIE MIXTE POUR L'INNOVATION  LE DEVELOPPEMENT INDUSTRIEL ET L'ANIMATION SCIENTIFIQUE\"> SEMIDIAS SOCIETE D'ECONOMIE MIXTE POUR L'INNOVATION LE DEVELOPPEMENT INDUSTRIEL ET L'ANIMATION SCIENTIFIQUE </a></div><span class=\"qualite\">Membre du conseil de surveillance<"
+    },
+    {
+      "parts_raw": [
+        "STADE TOULOUSAIN RUGBY",
+        "Membre du conseil de surveillance",
+        "SIREN :",
+        "418436002",
+        "Depuis le 26/09/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"stade-toulousain-rugby-418436002\" rel=\"nofollow\" title=\"STADE TOULOUSAIN RUGBY\"> STADE TOULOUSAIN RUGBY </a></div><span class=\"qualite\">Membre du conseil de surveillance</span><div class=\"age-siren\"><span>SIREN : <a href=\"stade-toulousain-rugby-418436002\">418436002</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 26/09/2017 </span><div class=\"notification\"><a class=\"short-label button-w"
+    },
+    {
+      "parts_raw": [
+        "ANITA",
+        "Autre",
+        "SIREN :",
+        "487789455",
+        "Depuis le 07/07/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"anita-487789455\" rel=\"nofollow\" title=\"ANITA\"> ANITA </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"anita-487789455\">487789455</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 07/07/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span"
+    },
+    {
+      "parts_raw": [
+        "ODAS",
+        "Administrateur",
+        "SIREN :",
+        "491608642",
+        "Depuis le 25/10/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"odas-491608642\" rel=\"nofollow\" title=\"ODAS\"> ODAS </a></div><span class=\"qualite\">Administrateur</span><div class=\"age-siren\"><span>SIREN : <a href=\"odas-491608642\">491608642</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 25/10/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i>"
+    },
+    {
+      "parts_raw": [
+        "CMII COMPOSITES - MOYENS POUR L'INNOVATION INDUSTRIELLE",
+        "Membre",
+        "SIREN :",
+        "499515096",
+        "Depuis le 01/07/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"cmii-composites-moyens-pour-linnovation-industrielle-499515096\" rel=\"nofollow\" title=\"CMII COMPOSITES - MOYENS POUR L'INNOVATION INDUSTRIELLE\"> CMII COMPOSITES - MOYENS POUR L'INNOVATION INDUSTRIELLE </a></div><span class=\"qualite\">Membre</span><div class=\"age-siren\"><span>SIREN : <a href=\"cmii-composites-moyens-pour-linnovation-industrielle-499515096\">499515096</a></span></div></span><span class=\"dirigeant-right\"><span"
+    },
+    {
+      "parts_raw": [
+        "ANITA 2",
+        "Autre",
+        "SIREN :",
+        "504645961",
+        "Depuis le 28/05/2008",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"anita-2-504645961\" rel=\"nofollow\" title=\"ANITA 2\"> ANITA 2 </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"anita-2-504645961\">504645961</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 28/05/2008 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"><"
+    },
+    {
+      "parts_raw": [
+        "IMMOBILIERE AIR NEST",
+        "Associé unique",
+        "SIREN :",
+        "537916058",
+        "Depuis le 06/10/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"immobiliere-air-nest-537916058\" rel=\"nofollow\" title=\"IMMOBILIERE AIR NEST\"> IMMOBILIERE AIR NEST </a></div><span class=\"qualite\">Associé unique</span><div class=\"age-siren\"><span>SIREN : <a href=\"immobiliere-air-nest-537916058\">537916058</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 06/10/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i clas"
+    },
+    {
+      "parts_raw": [
+        "SERAT SOC ETUDE REALISATION APPLICATION TECHNI",
+        "Administrateur",
+        "SIREN :",
+        "692051428",
+        "Depuis le 31/05/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"serat-soc-etude-realisation-application-techni-692051428\" rel=\"nofollow\" title=\"SERAT SOC ETUDE REALISATION APPLICATION TECHNI\"> SERAT SOC ETUDE REALISATION APPLICATION TECHNI </a></div><span class=\"qualite\">Administrateur</span><div class=\"age-siren\"><span>SIREN : <a href=\"serat-soc-etude-realisation-application-techni-692051428\">692051428</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis "
+    },
+    {
+      "parts_raw": [
+        "MPCROISSANCE IRDI CAPITAL CROISSANCE",
+        "Administrateur",
+        "SIREN :",
+        "408171601",
+        "Depuis le 07/03/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"mpcroissance-irdi-capital-croissance-408171601\" rel=\"nofollow\" title=\"MPCROISSANCE IRDI CAPITAL CROISSANCE\"> MPCROISSANCE IRDI CAPITAL CROISSANCE </a></div><span class=\"qualite\">Administrateur</span><div class=\"age-siren\"><span>SIREN : <a href=\"mpcroissance-irdi-capital-croissance-408171601\">408171601</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 07/03/2025 </span><div class=\"notific"
+    },
+    {
+      "parts_raw": [
+        "GIE RANGIROA BAIL",
+        "Autre",
+        "SIREN :",
+        "444571806",
+        "Depuis le 29/10/2008",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-rangiroa-bail-444571806\" rel=\"nofollow\" title=\"GIE RANGIROA BAIL\"> GIE RANGIROA BAIL </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-rangiroa-bail-444571806\">444571806</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 29/10/2008 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style"
+    },
+    {
+      "parts_raw": [
+        "GIE PAUILLAC",
+        "Autre",
+        "SIREN :",
+        "448081257",
+        "Depuis le 17/12/2009",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"gie-pauillac-448081257\" rel=\"nofollow\" title=\"GIE PAUILLAC\"> GIE PAUILLAC </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"gie-pauillac-448081257\">448081257</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 17/12/2009 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px;"
+    },
+    {
+      "parts_raw": [
+        "ASS AIRBUS SIMULATORS SERVICES",
+        "Associé",
+        "SIREN :",
+        "399293091",
+        "Depuis le 16/07/2010",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"ass-airbus-simulators-services-399293091\" rel=\"nofollow\" title=\"ASS AIRBUS SIMULATORS SERVICES\"> ASS AIRBUS SIMULATORS SERVICES </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"ass-airbus-simulators-services-399293091\">399293091</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 16/07/2010 </span><div class=\"notification\"><a class=\"short-label bu"
+    },
+    {
+      "parts_raw": [
+        "SCI HERBAGES AIR LIQUIDE AEROSPATIALE",
+        "Associé indéfiniment responsable",
+        "SIREN :",
+        "379014491",
+        "Du 03/09/2019 au 23/03/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"sci-herbages-air-liquide-aerospatiale-379014491\" rel=\"nofollow\" title=\"SCI HERBAGES AIR LIQUIDE AEROSPATIALE\"> SCI HERBAGES AIR LIQUIDE AEROSPATIALE </a></div><span class=\"qualite\">Associé indéfiniment responsable</span><div class=\"age-siren\"><span>SIREN : <a href=\"sci-herbages-air-liquide-aerospatiale-379014491\">379014491</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 03/09/2019 au 2"
+    },
+    {
+      "parts_raw": [
+        "CERFACS (CENTRE EUROPEEN DE RECHERCHE ET DE FORMATION AVANCEE EN CALCUL SCIENTIFIQUE)",
+        "Associé",
+        "SIREN :",
+        "407875434",
+        "Du 21/10/2019 au 30/03/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"cerfacs-centre-europeen-de-recherche-et-de-formation-avancee-en-calcul-scientifique-407875434\" rel=\"nofollow\" title=\"CERFACS (CENTRE EUROPEEN DE RECHERCHE ET DE FORMATION AVANCEE EN CALCUL SCIENTIFIQUE)\"> CERFACS (CENTRE EUROPEEN DE RECHERCHE ET DE FORMATION AVANCEE EN CALCUL SCIENTIFIQUE) </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"cerfacs-centre-europeen-de-recher"
+    },
+    {
+      "parts_raw": [
+        "AIRBUS TRANSPORT INTERNATIONAL",
+        "Associé",
+        "SIREN :",
+        "408772234",
+        "Du 07/07/2016 au 15/06/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"airbus-transport-international-408772234\" rel=\"nofollow\" title=\"AIRBUS TRANSPORT INTERNATIONAL\"> AIRBUS TRANSPORT INTERNATIONAL </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"airbus-transport-international-408772234\">408772234</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 07/07/2016 au 15/06/2023 </span><div class=\"notification\"><a class=\""
+    },
+    {
+      "parts_raw": [
+        "EUROTRADIA INTERNATIONAL",
+        "Administrateur",
+        "SIREN :",
+        "682039896",
+        "Du 31/10/2019 au 13/10/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"eurotradia-international-682039896\" rel=\"nofollow\" title=\"EUROTRADIA INTERNATIONAL\"> EUROTRADIA INTERNATIONAL </a></div><span class=\"qualite\">Administrateur</span><div class=\"age-siren\"><span>SIREN : <a href=\"eurotradia-international-682039896\">682039896</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 31/10/2019 au 13/10/2020 </span><div class=\"notification\"><a class=\"short-label butto"
+    },
+    {
+      "parts_raw": [
+        "AIRBUS BELUGA TRANSPORT",
+        "Associé",
+        "SIREN :",
+        "917508798",
+        "Du 13/07/2022 au 30/06/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"airbus-beluga-transport-917508798\" rel=\"nofollow\" title=\"AIRBUS BELUGA TRANSPORT\"> AIRBUS BELUGA TRANSPORT </a></div><span class=\"qualite\">Associé</span><div class=\"age-siren\"><span>SIREN : <a href=\"airbus-beluga-transport-917508798\">917508798</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 13/07/2022 au 30/06/2023 </span><div class=\"notification\"><a class=\"short-label button-white-blu"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n57,4Mds",
+      "CA (%)\n6,2",
+      "CA)\n-448",
+      "CA)\n-132",
+      "CA)\n-317",
+      "CA (j)\n94,2",
+      "CA (%)\n7,5",
+      "CA (%)\n3,4"
+    ],
+    "resultat_lines": [
+      "Résultat net\nEffectif",
+      "Résultat net (€)\n2,21Mds",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n420M",
+      "EBITDA (%)\n0,7",
+      "EBITDA)\n-38,9"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n3,96Mds",
+      "fonds propres (%)\n55,7"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n1,97Mds",
+      "endettement (Gearing)\n-4,1"
+    ],
+    "effectif_hist": [
+      "2023"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "AIRBUS"
+      },
+      {
+        "year": "2022",
+        "context": "Création :"
+      },
+      {
+        "year": "2001",
+        "context": "Voir 6 observations du greffe"
+      },
+      {
+        "year": "2001",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2017",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2008",
+        "context": "Enseigne :"
+      },
+      {
+        "year": "2002",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2002",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2002",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2000",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2017",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2019",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2002",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2008",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2001",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "2 ROND-POINT DEWOITINE, 31700 BLAGNAC"
+        ],
+        [
+          "Activité :",
+          "Construction aéronautique et spatiale"
+        ],
+        [
+          "Effectif :",
+          "Entre 5 000 et 9 999 salariés(donnée 2022)"
+        ],
+        [
+          "Création :",
+          "18/10/1991"
+        ],
+        [
+          "Dirigeants :",
+          "Wagner Lars,Rex Carmen-Maja,Toepfer Thomas,Faury Guillaume"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "383 474 814"
+        ],
+        [
+          "SIRET (siège) :",
+          "383 474 814 00100"
+        ],
+        [
+          "Numéro LEI :",
+          "529900FCMZ4LKXFD0R69"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR89383474814"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de TOULOUSE , le 03/08/2001 )"
+        ],
+        [
+          "",
+          "Voir 6 observations du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 03/08/2001)"
+        ],
+        [
+          "Numéro RCS :",
+          "383 474 814 R.C.S. Toulouse"
+        ],
+        [
+          "Capital social :",
+          "3 581 336,00 €"
+        ]
+      ],
+      "row_count": 10
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "La Société a pour objet, en France et dans tout pays étranger : a) la recherche, la conception, le dessin, le développement, la certification, l'ingénierie, l'approvisionnement, la fabrication, l'assemblage,...Voir plus"
+        ],
+        [
+          "Code NAF ou APE :",
+          "30.30Z(Construction aéronautique et spatiale)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Fabrication d'autres matériels de transport"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collective :",
+          "Métallurgie - IDCC 3248"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "57,4Mds",
+          "54,1Mds",
+          "47,1Mds",
+          "40Mds"
+        ],
+        [
+          "Marge brute (€)",
+          "18,1Mds",
+          "17,8Mds",
+          "17,8Mds",
+          "15,3Mds"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "420M",
+          "71M",
+          "-126M",
+          "1,8Mds"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "503M",
+          "792M",
+          "580M",
+          "322M"
+        ],
+        [
+          "Résultat net (€)",
+          "2,21Mds",
+          "1,29Mds",
+          "1,53Mds",
+          "1,15Mds"
+        ],
+        [
+          "Croissance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "6,2",
+          "14,9",
+          "17,6",
+          "2,5"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "31,6",
+          "32,9",
+          "37,8",
+          "38,3"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "0,7",
+          "0,1",
+          "-0,3",
+          "4,5"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "0,9",
+          "1,5",
+          "1,2",
+          "0,8"
+        ],
+        [
+          "Gestion BFR",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "BFR (€)",
+          "-70,5Mds",
+          "-9,44Mds",
+          "-23,7Mds",
+          "-19,9Mds"
+        ],
+        [
+          "BFR exploitation (€)",
+          "-20,7Mds",
+          "-19Mds",
+          "-28,1Mds",
+          "-14,1Mds"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-49,8Mds",
+          "9,53Mds",
+          "4,39Mds",
+          "-5,82Mds"
+        ],
+        [
+          "BFR (j de CA)",
+          "-448",
+          "-63,7",
+          "-184",
+          "-181"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "-132",
+          "-128",
+          "-218",
+          "-128"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-317",
+          "64,3",
+          "34,1",
+          "-53,1"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "11,5",
+          "0",
+          "0",
+          "18,2"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "0",
+          "0",
+          "84,9",
+          "0"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "94,2",
+          "101",
+          "123",
+          "147"
+        ],
+        [
+          "Autonomie financière",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "4,29Mds",
+          "2,92Mds",
+          "3,91Mds",
+          "2,63Mds"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "7,5",
+          "5,4",
+          "8,3",
+          "6,6"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "-10,8Mds",
+          "-11,8Mds",
+          "-5,44Mds",
+          "-2,85Mds"
+        ],
+        [
+          "Couverture du BFR",
+          "0,2",
+          "1,3",
+          "0,2",
+          "0,1"
+        ],
+        [
+          "Trésorerie (€)",
+          "18,3Mds",
+          "16,6Mds",
+          "21,7Mds",
+          "17Mds"
+        ],
+        [
+          "Dettes financières (€)",
+          "1,97Mds",
+          "1,9Mds",
+          "1,82Mds",
+          "1,84Mds"
+        ],
+        [
+          "Capacité de remboursement",
+          "-3,8",
+          "-5",
+          "-5,1",
+          "-5,8"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "-4,1",
+          "-2,7",
+          "-1,7",
+          "-1,6"
+        ],
+        [
+          "Autonomie financière (%)",
+          "6,3",
+          "8,8",
+          "17,6",
+          "16,4"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "-38,9",
+          "-207",
+          "158",
+          "-8,4"
+        ],
+        [
+          "Solvabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "26,6Mds",
+          "26,7Mds",
+          "24,4Mds",
+          ""
+        ],
+        [
+          "Liquidité générale",
+          "1,7",
+          "1,5",
+          "1,9",
+          ""
+        ],
+        [
+          "Couverture des dettes",
+          "-2,1",
+          "-2,3",
+          "-1,7",
+          "-2,3"
+        ],
+        [
+          "Fonds propres (€)",
+          "3,96Mds",
+          "5,34Mds",
+          "11,5Mds",
+          "9,74Mds"
+        ],
+        [
+          "Rentabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Marge nette (%)",
+          "3,8",
+          "2,4",
+          "3,3",
+          "2,9"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "55,7",
+          "24,1",
+          "13,3",
+          "11,8"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "3,5",
+          "2,1",
+          "2,3",
+          "1,9"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "1,93Mds",
+          "1,72Mds",
+          "-664M",
+          "625M"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "3,4",
+          "3,2",
+          "-1,4",
+          "1,6"
+        ],
+        [
+          "Structure d'activité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Effectif",
+          "10,1K",
+          "9,74K",
+          "",
+          ""
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "1,5Mds",
+          "1,42Mds",
+          "1,2Mds",
+          "1,33Mds"
+        ],
+        [
+          "Salaires / CA (%)",
+          "2,6",
+          "2,6",
+          "2,6",
+          "3,3"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "127M",
+          "116M",
+          "115M",
+          "122M"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "0",
+          "0",
+          "0",
+          ""
+        ]
+      ],
+      "row_count": 49
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Sites internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "2 ROND-POINT DEWOITINE31700 BLAGNAC"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n57,4Mds\n54,1Mds\n47,1Mds\n40Mds\nMarge brute (€)\n18,1Mds\n17,8Mds\n17,8Mds\n15,3Mds\nEBITDA - EBE (€)\n420M\n71M\n-126M\n1,8Mds\nRésultat d'exploitation (€)\n503M\n792M\n580M\n322M\nRésultat net (€)\n2,21Mds\n1,29Mds\n1,53Mds\n1,15Mds\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n6,2\n14,9\n17,6\n2,5\nTaux de marge brute (%)\n31,6\n32,9\n37,8\n38,3\nTaux de marge d'EBITDA (%)\n0,7\n0,1\n-0,3\n4,5\nTaux de marge opérationnelle (%)\n0,9\n1,5\n1,2\n0,8\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n-70,5Mds\n-9,44Mds\n-23,7Mds\n-19,9Mds\nBFR exploitation (€)\n-20,7Mds\n-19Mds\n-28,1Mds\n-14,1Mds\nBFR hors exploitation (€)\n-49,8Mds\n9,53Mds\n4,39Mds\n-5,82Mds\nBFR (j de CA)\n-448\n-63,7\n-184\n-181\nBFR exploitation (j de CA)\n-132\n-128\n-218\n-128\nBFR hors exploitation (j de CA)\n-317\n64,3\n34,1\n-53,1\nDélai de paiement clients (j)\n11,5\n0\n0\n18,2\nDélai de paiement fournisseurs (j)\n0\n0\n84,9\n0\nRatio des stocks / CA (j)\n94,2\n101\n123\n147\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n4,29Mds\n2,92Mds\n3,91Mds\n2,63Mds\nCapacité d'autofinancement / CA (%)\n7,5\n5,4\n8,3\n6,6\nFonds de roulement net global (€)\n-10,8Mds\n-11,8Mds\n-5,44Mds\n-2,85Mds\nCouverture du BFR\n0,2\n1,3\n0,2\n0,1\nTrésorerie (€)\n18,3Mds\n16,6Mds\n21,7Mds\n17Mds\nDettes financières (€)\n1,97Mds\n1,9Mds\n1,82Mds\n1,84Mds\nCapacité de remboursement\n-3,8\n-5\n-5,1\n-5,8\nRatio d'endettement (Gearing)\n-4,1\n-2,7\n-1,7\n-1,6\nAutonomie financière (%)\n6,3\n8,8\n17,6\n16,4\nTaux de levier (DFN/EBITDA)\n-38,9\n-207\n158\n-8,4\nSolvabilité\n2024\n2023\n2022\n2021\nÉtat des dettes à 1 an au plus (€)\n26,6Mds\n26,7Mds\n24,4Mds\nLiquidité générale\n1,7\n1,5\n1,9\nCouverture des dettes\n-2,1\n-2,3\n-1,7\n-2,3\nFonds propres (€)\n3,96Mds\n5,34Mds\n11,5Mds\n9,74Mds\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n3,8\n2,4\n3,3\n2,9\nRentabilité sur fonds propres (%)\n55,7\n24,1\n13,3\n11,8\nRentabilité économique (%)\n3,5\n2,1\n2,3\n1,9\nValeur ajoutée (€)\n1,93Mds\n1,72Mds\n-664M\n625M\nValeur ajoutée / CA (%)\n3,4\n3,2\n-1,4\n1,6\nStructure d'activité\n2024\n2023\n2022\n2021\nEffectif\n10,1K\n9,74K\nSalaires et charges sociales (€)\n1,5Mds\n1,42Mds\n1,2Mds\n1,33Mds\nSalaires / CA (%)\n2,6\n2,6\n2,6\n3,3\nImpôts et taxes (€)\n127M\n116M\n115M\n122M\nChiffre d'affaires à l'export (€)\n0\n0\n0"
+    ],
+    "id_finances": "Finances de AIRBUS\nChiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n57,4Mds\n54,1Mds\n47,1Mds\n40Mds\nMarge brute (€)\n18,1Mds\n17,8Mds\n17,8Mds\n15,3Mds\nEBITDA - EBE (€)\n420M\n71M\n-126M\n1,8Mds\nRésultat d'exploitation (€)\n503M\n792M\n580M\n322M\nRésultat net (€)\n2,21Mds\n1,29Mds\n1,53Mds\n1,15Mds\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n6,2\n14,9\n17,6\n2,5\nTaux de marge brute (%)\n31,6\n32,9\n37,8\n38,3\nTaux de marge d'EBITDA (%)\n0,7\n0,1\n-0,3\n4,5\nTaux de marge opérationnelle (%)\n0,9\n1,5\n1,2\n0,8\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n-70,5Mds\n-9,44Mds\n-23,7Mds\n-19,9Mds\nBFR exploitation (€)\n-20,7Mds\n-19Mds\n-28,1Mds\n-14,1Mds\nBFR hors exploitation (€)\n-49,8Mds\n9,53Mds\n4,39Mds\n-5,82Mds\nBFR (j de CA)\n-448\n-63,7\n-184\n-181\nBFR exploitation (j de CA)\n-132\n-128\n-218\n-128\nBFR hors exploitation (j de CA)\n-317\n64,3\n34,1\n-53,1\nDélai de paiement clients (j)\n11,5\n0\n0\n18,2\nDélai de paiement fournisseurs (j)\n0\n0\n84,9\n0\nRatio des stocks / CA (j)\n94,2\n101\n123\n147\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n4,29Mds\n2,92Mds\n3,91Mds\n2,63Mds\nCapacité d'autofinancement / CA (%)\n7,5\n5,4\n8,3\n6,6\nFonds de roulement net global (€)\n-10,8Mds\n-11,8Mds\n-5,44Mds\n-2,85Mds\nCouverture du BFR\n0,2\n1,3\n0,2\n0,1\nTrésorerie (€)\n18,3Mds\n16,6Mds\n21,7Mds\n17Mds\nDettes financières (€)\n1,97Mds\n1,9Mds\n1,82Mds\n1,84Mds\nCapacité de remboursement\n-3,8\n-5\n-5,1\n-5,8\nRatio d'endettement (Gearing)\n-4,1\n-2,7\n-1,7\n-1,6\nAutonomie financière (%)\n6,3\n8,8\n17,6\n16,4\nTaux de levier (DFN/EBITDA)\n-38,9\n-207\n158\n-8,4\nSolvabilité\n2024\n2023\n2022\n2021\nÉtat des dettes à 1 an au plus (€)\n26,6Mds\n26,7Mds\n24,4Mds\nLiquidité générale\n1,7\n1,5\n1,9\nCouverture des dettes\n-2,1\n-2,3\n-1,7\n-2,3\nFonds propres (€)\n3,96Mds\n5,34Mds\n11,5Mds\n9,74Mds\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n3,8\n2,4\n3,3\n2,9\nRentabilité sur fonds propres (%)\n55,7\n24,1\n13,3\n11,8\nRentabilité économique (%)\n3,5\n2,1\n2,3\n1,9\nValeur ajoutée (€)\n1,93Mds\n1,72Mds\n-664M\n625M\nValeur ajoutée / CA (%)\n3,4\n3,2\n-1,4\n1,6\nStructure d'activité\n2024\n2023\n2022\n2021\nEffectif\n10,1K\n9,74K\nSalaires et charges sociales (€)\n1,5Mds\n1,42Mds\n1,2Mds\n1,33Mds\nSalaires / CA (%)\n2,6\n2,6\n2,6\n3,3\nImpôts et taxes (€)\n127M\n116M\n115M\n122M\nChiffre d'affaires à l'export (€)\n0\n0\n0"
+  },
+  "full_text_length": 158171,
+  "full_text_preview": "Société AIRBUS (383474814) : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nAIRBUS\n383 474 814\n·\nActive\nAdresse :\n2 ROND-POINT DEWOITINE, 31700 BLAGNAC\nActivité :\nConstruction aéronautique et spatiale\nEffectif :\nEntre 5 000 et 9 999 salariés\n(donnée 2022)\nCréation :\n18/10/1991\nDirigeants :\nWagner Lars\n,\nRex Carmen-Maja\n,\nToepfer Thomas\n,\nFaury Guillaume\nSuivre cette entreprise\nVoir les statuts\nVoir les comptes\nSolvabilité\nInformations juridiques de AIRBUS\nSIREN :\n383 474 814\nSIRET (siège) :\n383 474 814 00100\nNuméro LEI :\n529900FCMZ4LKXFD0R69\nForme juridique :\nSAS, société par actions simplifiée\nNuméro de TVA :\nFR89383474814\nInscription au RCS :\nINSCRIT\n(au greffe de TOULOUSE , le 03/08/20"
+}

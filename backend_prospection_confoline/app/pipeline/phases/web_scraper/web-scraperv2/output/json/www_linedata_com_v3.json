@@ -1,0 +1,67 @@
+{
+    "company_name": "LINEDATA",
+    "services": [
+        "Asset Managers",
+        "AI & Analytics",
+        "Services",
+        "Lenders and lessors",
+        "Front Office",
+        "Middle & Back Office",
+        "Tech & Infrastructure",
+        "Asset Servicers",
+        "digitize and automate your fund oversight",
+        "digitalization",
+        "marketplace",
+        "remarketing"
+    ],
+    "clients": null,
+    "founded_year": 2022,
+    "technologies": [
+        "AI & Analytics",
+        "AWS"
+    ],
+    "company_size": "1350  employees",
+    "linkedin_url": "https://www.linkedin.com/company/7341",
+    "_source_page": "welcome",
+    "email": "getinfo@linedata.com",
+    "phone": "+1 212 485 8580",
+    "linkedin": null,
+    "logo_url": null,
+    "address": null,
+    "country": "Tunisia",
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.linedata.com/our-locations",
+            "text": "",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.linedata.com/careers-Linedata",
+            "text": "Careers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.linedata.com/listen-now-ibor-edge-mastering-portfolio-data-complex-world",
+            "text": "Listen Now: The IBOR edge - mastering portfolio data in a complex…",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.linedata.com/why-linedata/about-linedata",
+            "text": "",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.linedata.com/asset-services/linedata-navquest-digitize-and-automate-your-fund-oversight-greater",
+            "text": "",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.linedata.com",
+    "region": "MENA"
+}

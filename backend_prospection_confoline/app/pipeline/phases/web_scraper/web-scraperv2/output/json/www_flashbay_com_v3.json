@@ -1,0 +1,102 @@
+{
+    "company_name": "FLASHBAY",
+    "services": [
+        "USB Flash Drives",
+        "Drinkware",
+        "Gadgets",
+        "Power & Audio",
+        "Pens",
+        "Notebooks",
+        "Bags",
+        "Apparel",
+        "Lanyards & Keyrings",
+        "Fun",
+        "customised promotional technology products",
+        "Training Courses",
+        "Bonuses and Commissions",
+        "Great Locations",
+        "Modern Offices"
+    ],
+    "clients": [
+        "USB Flash Drives",
+        "Drinkware",
+        "Gadgets",
+        "Power",
+        "Pens",
+        "Notebooks",
+        "Tote Bags",
+        "Apparel",
+        "Lanyards",
+        "Audio",
+        "Merch Packs",
+        "Eco Friendly",
+        "Keyrings",
+        "Umbrellas",
+        "Enamel Products"
+    ],
+    "technologies": [
+        "REST",
+        "SWIFT"
+    ],
+    "founded_year": 2003,
+    "company_size": 800,
+    "phone": "+44 (0) 207 371 7333",
+    "linkedin_url": "https://www.linkedin.com/company/flashbay",
+    "_source_page": "welcome",
+    "email": "contact@flashbay.com",
+    "logo_url": null,
+    "address": null,
+    "country": "France",
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_flashbay_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_flashbay_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_flashbay_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_flashbay_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_flashbay_com_about.md"
+    ],
+    "team_members": [
+        {
+            "name": "Patrick",
+            "title": "Director"
+        },
+        {
+            "name": "Camille",
+            "title": "Director"
+        }
+    ],
+    "region": "Europe",
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.flashbay.com/contact",
+            "text": "Contact Us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.flashbay.com/careers",
+            "text": "Careers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.flashbay.com/services",
+            "text": "Services We have a wide range of Services for your order, including Pantone® Matching, USB Data Preloading, Individual Naming & more.  Your browser does not support the video tag.",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.flashbay.com/about/about-us",
+            "text": "About Us",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.flashbay.com/support/customer-center",
+            "text": "Customer Center",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.flashbay.com"
+}

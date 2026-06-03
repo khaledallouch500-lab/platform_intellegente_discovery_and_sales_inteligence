@@ -1,0 +1,102 @@
+{
+    "company_name": "JCM Business Solutions",
+    "services": [
+        "Zoho for Sales",
+        "Zoho for Marketing",
+        "Zoho for Finance",
+        "Software solution unique to your business",
+        "CRM software solutions",
+        "Business Analysis",
+        "Zoho Implementation",
+        "Training",
+        "Support",
+        "Zoho Support"
+    ],
+    "clients": [
+        "Your Support Team Ltd",
+        "Cardea Solutions (UK) Ltd",
+        "LDS Sales Guarantees",
+        "Pink Aubergine Branded Bakes",
+        "HDK Events Ltd",
+        "Ideiio",
+        "XCellR8",
+        "star"
+    ],
+    "technologies": [
+        "Zoho",
+        "Zoho for Sales",
+        "Zoho for Marketing",
+        "Zoho for Finance",
+        "Zoho Support",
+        "CRM system"
+    ],
+    "founded_year": 2011,
+    "company_size": null,
+    "email": "julie@jcmbusinesssolutions.co.uk",
+    "linkedin_url": "https://www.linkedin.com/company/1480951?trk=vsrp_companies_res_name&trkInfo=VSRPsearchId%3A1668310891408396854479%2CVSRPtargetId%3A1480951%2CVSRPcmpt%3Aprimary",
+    "logo_url": "https://www.jcmbusinesssolutions.co.uk/site/uploads/logo.svg",
+    "_source_page": "welcome",
+    "phone": null,
+    "address": null,
+    "country": "Mexico",
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_jcmbusinesssolutions_co_uk.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_jcmbusinesssolutions_co_uk_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_jcmbusinesssolutions_co_uk_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_jcmbusinesssolutions_co_uk_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_jcmbusinesssolutions_co_uk_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_jcmbusinesssolutions_co_uk_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_jcmbusinesssolutions_co_uk_technology.md"
+    ],
+    "team_members": [
+        {
+            "name": "Sara Moran",
+            "title": "Managing Director"
+        },
+        {
+            "name": "Elle Moran Marketing",
+            "title": "Director"
+        }
+    ],
+    "region": "North America",
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.jcmbusinesssolutions.co.uk/contact-us",
+            "text": "Contact Us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.jcmbusinesssolutions.co.uk/about-us",
+            "text": "About Us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.jcmbusinesssolutions.co.uk/meet-the-team",
+            "text": "Meet The Team",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.jcmbusinesssolutions.co.uk/jcm-approach",
+            "text": "JCM Approach",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.jcmbusinesssolutions.co.uk/case-studies",
+            "text": "Case Studies",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://www.jcmbusinesssolutions.co.uk/jcm-zoho-support",
+            "text": "Zoho Support",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.jcmbusinesssolutions.co.uk"
+}

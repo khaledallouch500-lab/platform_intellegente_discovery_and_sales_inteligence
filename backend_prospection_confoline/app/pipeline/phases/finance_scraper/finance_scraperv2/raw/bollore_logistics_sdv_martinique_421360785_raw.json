@@ -1,0 +1,313 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/bollore-logistics-sdv-martinique-421360785",
+    "scraped_at": "2026-03-31T17:23:15.629524+00:00",
+    "match_score": 3,
+    "match_detail": "mots communs +3",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "BOLLORE LOGISTICS SDV MARTINIQUE",
+    "main_bloc_pairs": {
+      "Adresse ": "ZONE INDUSTRIELLE PORTUAIRE, ZIP POINTE DES GRIVES, 97200 FORT-DE-FRANCE",
+      "Activité ": "Affrètement et organisation des transports",
+      "Effectif ": "0 salarié",
+      "Création ": "10/12/1998",
+      "Dirigeant ": "GUILLAUMIN Michel"
+    },
+    "siren_raw": "421 360 785",
+    "siret_raw": "421 360 785 00032",
+    "vat_raw": "FR95421360785",
+    "capital_raw": "37 500,00 €",
+    "legal_form_raw": "SA à conseil d'administration (s.a.i.)",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "ZONE INDUSTRIELLE PORTUAIRE, ZIP POINTE DES GRIVES, 97200 FORT-DE-FRANCE",
+    "activite_raw": "Affrètement et organisation des transports"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "CONSTANTIN ASSOCIES",
+        "Commissaire aux comptes titulaire",
+        "Depuis le 31/05/2011"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"#\"> CONSTANTIN ASSOCIES </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 31/05/2011 </span></span></li>"
+    },
+    {
+      "parts_raw": [
+        "CISANE",
+        "Commissaire aux comptes suppléant",
+        "SIREN :",
+        "398478750",
+        "Depuis le 31/05/2011",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"cisane-398478750\"> CISANE </a></div><span class=\"qualite\"> Commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"cisane-398478750\">398478750</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 31/05/2011 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><"
+    },
+    {
+      "parts_raw": [
+        "GUILLAUMIN Michel",
+        "Président",
+        "70 ans - 05/1955",
+        "Depuis le 30/12/2010",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/michel_guillaumin_1955-05\"> GUILLAUMIN Michel </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span> 70 ans - 05/1955 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 30/12/2010 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a>"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "BOLLORE LOGISTICS SDV MARTINIQUE"
+      },
+      {
+        "year": "2016",
+        "context": "Adresse :"
+      },
+      {
+        "year": "2016",
+        "context": "Création :"
+      },
+      {
+        "year": "2016",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2016",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2005",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2016",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2007",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2016",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2000",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2005",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2000",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2011",
+        "context": "CISANE"
+      },
+      {
+        "year": "2011",
+        "context": "Suivre"
+      },
+      {
+        "year": "2010",
+        "context": "Suivre"
+      },
+      {
+        "year": "2016",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2016",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2016",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2016",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2015",
+        "context": "AA"
+      },
+      {
+        "year": "2011",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2011",
+        "context": "AA"
+      },
+      {
+        "year": "2011",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2011",
+        "context": "06"
+      },
+      {
+        "year": "2005",
+        "context": "AA"
+      },
+      {
+        "year": "2005",
+        "context": "06"
+      },
+      {
+        "year": "2004",
+        "context": "06"
+      },
+      {
+        "year": "2003",
+        "context": "AD"
+      },
+      {
+        "year": "2002",
+        "context": "06"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "ZONE INDUSTRIELLE PORTUAIRE, ZIP POINTE DES GRIVES, 97200 FORT-DE-FRANCE"
+        ],
+        [
+          "Activité :",
+          "Affrètement et organisation des transports"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2016)"
+        ],
+        [
+          "Création :",
+          "10/12/1998"
+        ],
+        [
+          "Dirigeant :",
+          "GUILLAUMIN Michel"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "421 360 785"
+        ],
+        [
+          "SIRET (siège) :",
+          "421 360 785 00032"
+        ],
+        [
+          "Forme juridique :",
+          "SA à conseil d'administration (s.a.i.)"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR95421360785"
+        ],
+        [
+          "Inscription au RCS :",
+          "RADIÉ(du greffe de FORT-DE-FRANCE, le 08/11/2016)"
+        ],
+        [
+          "Inscription au RNE :",
+          "RADIÉ(le 08/11/2016)"
+        ],
+        [
+          "Numéro RCS :",
+          "421 360 785 R.C.S. Fort-de-france"
+        ],
+        [
+          "Capital social :",
+          "37 500,00 €"
+        ]
+      ],
+      "row_count": 8
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Code NAF ou APE :",
+          "52.29B(Affrètement et organisation des transports)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Entreposage et services auxiliaires des transports"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que BOLLORE LOGISTICS SDV MARTINIQUE applique soit différente.:",
+          "Transports routiers et activités auxiliaires du transport - IDCC 16"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31 Décembre"
+        ]
+      ],
+      "row_count": 4
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "ZONE INDUSTRIELLE PORTUAIREZIP POINTE DES GRIVES97200 FORT-DE-FRANCE"
+        ]
+      ],
+      "row_count": 5
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de BOLLORE LOGISTICS SDV MARTINIQUE\nAucune information financière disponible."
+  },
+  "full_text_length": 16002,
+  "full_text_preview": "Société BOLLORE LOGISTICS SDV MARTINIQUE : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos différentes solutions selon vos besoins\nDécouvrez les autres services Pappers\nFormalités d’entreprise\nAnnonces légales, création d'entreprise, registres dématérialisés\nPappers Services\nL'actualité institutionnelle\nTextes de lois, amendements, questions et députés\nPappers Politique\nVotre\nveille juridique\nConsultez la jurisprudence et activez une veille personnalisée\nPappers Justice\nToute la donnée immobilière\nProspectez et détecter des opportunités immobilières\nPappers Immobilier\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nBOLLORE LOGISTICS SDV MARTINIQUE\n421 360 785\n·\nRadiée depuis le 08/11/2016\nAdresse :\nZONE INDUSTRIELLE PORTUAIRE, ZIP P"
+}

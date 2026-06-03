@@ -1,0 +1,49 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_stripe_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_stripe_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_stripe_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_stripe_com_clients.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "services": "https://stripe.com/professional-services",
+        "contact": "https://stripe.com/contact/sales",
+        "about": "https://stripe.com/customers/hertz",
+        "team": "https://stripe.com/guides/introduction-to-risk-management",
+        "clients": "https://stripe.com/customers/amazon"
+    },
+    "scored_navigation": {
+        "services": {
+            "url": "https://stripe.com/professional-services",
+            "text": "View services",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://stripe.com/contact/sales",
+            "text": "Contact sales",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://stripe.com/customers/hertz",
+            "text": "Read the story",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://stripe.com/guides/introduction-to-risk-management",
+            "text": "Read the guide",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://stripe.com/customers/amazon",
+            "text": "",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_stripe_com.html"
+}

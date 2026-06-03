@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_axonaut_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_axonaut_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_axonaut_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_axonaut_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_axonaut_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_axonaut_com_technology.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "services": "https://axonaut.com/integration",
+        "clients": "https://axonaut.com/espace-client",
+        "about": "https://axonaut.com/content/prix",
+        "team": "https://axonaut.com/content/logiciel-gestion-rh",
+        "technology": "https://axonaut.com/content/logiciel-gestion-ticket"
+    },
+    "scored_navigation": {
+        "services": {
+            "url": "https://axonaut.com/integration",
+            "text": "Solutions connectées & partenaires",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://axonaut.com/espace-client",
+            "text": "Portail client",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://axonaut.com/content/prix",
+            "text": "Tarifs",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://axonaut.com/content/logiciel-gestion-rh",
+            "text": "Ressources Humaines",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://axonaut.com/content/logiciel-gestion-ticket",
+            "text": "Ticketing (SAV)",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_axonaut_com.html"
+}

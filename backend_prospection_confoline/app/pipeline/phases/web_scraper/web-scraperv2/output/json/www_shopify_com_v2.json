@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_shopify_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_shopify_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_shopify_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_shopify_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_shopify_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_shopify_com_technology.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "team": "https://www.shopify.com/careers",
+        "clients": "https://www.shopify.com/customer-accounts",
+        "services": "https://www.shopify.com/plus/solutions/b2b-ecommerce",
+        "about": "https://www.shopify.com/international",
+        "technology": "https://www.shopify.com/online"
+    },
+    "scored_navigation": {
+        "team": {
+            "url": "https://www.shopify.com/careers",
+            "text": "Carrières",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.shopify.com/customer-accounts",
+            "text": "Comptes clients",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.shopify.com/plus/solutions/b2b-ecommerce",
+            "text": "B2B",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.shopify.com/international",
+            "text": "International",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://www.shopify.com/online",
+            "text": "En ligne",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_shopify_com.html"
+}

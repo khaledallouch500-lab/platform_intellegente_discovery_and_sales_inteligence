@@ -1,0 +1,638 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/elcurator-809501679",
+    "scraped_at": "2026-03-31T16:24:33.413788+00:00",
+    "match_score": 40,
+    "match_detail": "code postal exact (75002) +40",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "ELCURATOR",
+    "main_bloc_pairs": {
+      "Adresse ": "34 AV DE L OPERA, 75002 PARIS 2",
+      "Activité ": "Programmation informatique",
+      "Effectif ": "0 salarié",
+      "Création ": "23/01/2015",
+      "Dirigeant ": "OCTO-TECHNOLOGY"
+    },
+    "siren_raw": "809 501 679",
+    "siret_raw": "809 501 679 00025",
+    "vat_raw": "FR51809501679",
+    "capital_raw": "10 000,00 €",
+    "legal_form_raw": "SASU, société par actions simplifiée unipersonnelle",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "34 AV DE L OPERA, 75002 PARIS 2",
+    "activite_raw": "Programmation informatique"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "OCTO-TECHNOLOGY",
+        "Président",
+        "SIREN :",
+        "418166096",
+        "Depuis le 23/01/2015",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"octo-technology-418166096\"> OCTO-TECHNOLOGY </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span>SIREN : <a href=\"octo-technology-418166096\">418166096</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 23/01/2015 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></"
+    },
+    {
+      "parts_raw": [
+        "SAADA & DU REAU ASSOCIES",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "525205779",
+        "Depuis le 23/01/2015",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"saada-du-reau-associes-525205779\"> SAADA &amp; DU REAU ASSOCIES </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"saada-du-reau-associes-525205779\">525205779</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 23/01/2015 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-b"
+    },
+    {
+      "parts_raw": [
+        "Saada Gary",
+        "Commissaire aux comptes suppléant",
+        "47 ans - 07/1978",
+        "Depuis le 23/01/2015",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/gary_saada_1978-07\"> Saada Gary </a></div><span class=\"qualite\"> Commissaire aux comptes suppléant </span><div class=\"age-siren\"><span> 47 ans - 07/1978 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 23/01/2015 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre<"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n92,2K",
+      "CA (%)\n-36,8",
+      "CA)\n-2,48K",
+      "CA)\n169",
+      "CA)\n-2,65K",
+      "CA (j)\n0",
+      "CA (%)\n-57,1",
+      "CA (%)\n33,4"
+    ],
+    "resultat_lines": [
+      "Résultat net\nEffectif",
+      "Résultat net (€)\n-90,2K",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n-46,5K",
+      "EBITDA (%)\n-50,5",
+      "EBITDA)\n0,4"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n-581K",
+      "fonds propres (%)\n15,5",
+      "Capitaux propres inférieurs à la moitié du capital social\nDate :"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n612K",
+      "endettement (Gearing)\n0"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "ELCURATOR"
+      },
+      {
+        "year": "2018",
+        "context": "Une alerte enregistrée"
+      },
+      {
+        "year": "2018",
+        "context": "Création :"
+      },
+      {
+        "year": "2015",
+        "context": "Dirigeant :"
+      },
+      {
+        "year": "2018",
+        "context": "Voir 4 observations du greffe"
+      },
+      {
+        "year": "2018",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2016",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2018",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2015",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2016",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2017",
+        "context": "2016"
+      },
+      {
+        "year": "2017",
+        "context": "2016"
+      },
+      {
+        "year": "2017",
+        "context": "2016"
+      },
+      {
+        "year": "2017",
+        "context": "2016"
+      },
+      {
+        "year": "2017",
+        "context": "2016"
+      },
+      {
+        "year": "2017",
+        "context": "2016"
+      },
+      {
+        "year": "2017",
+        "context": "2016"
+      },
+      {
+        "year": "2015",
+        "context": "Suivre"
+      },
+      {
+        "year": "2057",
+        "context": "Depuis le 23/01/2015"
+      },
+      {
+        "year": "2015",
+        "context": "Suivre"
+      },
+      {
+        "year": "2018",
+        "context": "Procès-verbal d'assemblée générale extraordinaire"
+      },
+      {
+        "year": "2017",
+        "context": "Décision(s) du président"
+      },
+      {
+        "year": "2017",
+        "context": "Acte"
+      },
+      {
+        "year": "2015",
+        "context": "Rechercher dans les documents"
+      },
+      {
+        "year": "2017",
+        "context": "02/08/2018"
+      },
+      {
+        "year": "2016",
+        "context": "21/07/2017"
+      },
+      {
+        "year": "2016",
+        "context": "Source :"
+      },
+      {
+        "year": "2018",
+        "context": "RCS de Paris"
+      },
+      {
+        "year": "2018",
+        "context": "MODIFICATION"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "34 AV DE L OPERA, 75002 PARIS 2"
+        ],
+        [
+          "Activité :",
+          "Programmation informatique"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2018)"
+        ],
+        [
+          "Création :",
+          "23/01/2015"
+        ],
+        [
+          "Dirigeant :",
+          "OCTO-TECHNOLOGY"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "809 501 679"
+        ],
+        [
+          "SIRET (siège) :",
+          "809 501 679 00025"
+        ],
+        [
+          "Forme juridique :",
+          "SASU, société par actions simplifiée unipersonnelle"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR51809501679"
+        ],
+        [
+          "Inscription au RCS :",
+          "RADIÉ(du greffe de PARIS, le 01/10/2018)"
+        ],
+        [
+          "",
+          "Voir 4 observations du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "RADIÉ(le 01/10/2018)"
+        ],
+        [
+          "Numéro RCS :",
+          "809 501 679 R.C.S. Paris"
+        ],
+        [
+          "Capital social :",
+          "10 000,00 €"
+        ]
+      ],
+      "row_count": 9
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "L'élaboration (conception), le développement, la commercialisation, l'installation et la mise à jour de logiciels et de systèmes informatiques, la recherche, le développement et la commercialisation de...Voir plus"
+        ],
+        [
+          "Code NAF ou APE :",
+          "62.01Z(Programmation informatique)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Programmation, conseil et autres activités informatiques"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que ELCURATOR applique soit différente.:",
+          "Bureaux d'études techniques et sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31 Décembre"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2017",
+          "2016"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "92,2K",
+          "146K"
+        ],
+        [
+          "Marge brute (€)",
+          "92,2K",
+          "146K"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "-46,5K",
+          "-305K"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "-84,1K",
+          "-363K"
+        ],
+        [
+          "Résultat net (€)",
+          "-90,2K",
+          "-371K"
+        ],
+        [
+          "Croissance",
+          "2017",
+          "2016"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "-36,8",
+          "1,34K"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "100",
+          "100"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "-50,5",
+          "-209"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "-91,2",
+          "-249"
+        ],
+        [
+          "Gestion BFR",
+          "2017",
+          "2016"
+        ],
+        [
+          "BFR (€)",
+          "-626K",
+          "-163K"
+        ],
+        [
+          "BFR exploitation (€)",
+          "42,8K",
+          "-31,7K"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-668K",
+          "-131K"
+        ],
+        [
+          "BFR (j de CA)",
+          "-2,48K",
+          "-408"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "169",
+          "-79,3"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-2,65K",
+          "-328"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "293",
+          "0"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "185",
+          "80,8"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "0",
+          "0"
+        ],
+        [
+          "Autonomie financière",
+          "2017",
+          "2016"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "-52,7K",
+          "-313K"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "-57,1",
+          "-214"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "-609K",
+          "56K"
+        ],
+        [
+          "Couverture du BFR",
+          "1",
+          "-0,3"
+        ],
+        [
+          "Trésorerie (€)",
+          "17,1K",
+          "149K"
+        ],
+        [
+          "Dettes financières (€)",
+          "",
+          "612K"
+        ],
+        [
+          "Capacité de remboursement",
+          "0,3",
+          "-1,5"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "0",
+          "-0,9"
+        ],
+        [
+          "Autonomie financière (%)",
+          "-427",
+          "-173"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "0,4",
+          "-1,5"
+        ],
+        [
+          "Solvabilité",
+          "2017",
+          "2016"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "",
+          "775K"
+        ],
+        [
+          "Liquidité générale",
+          "",
+          "0,3"
+        ],
+        [
+          "Couverture des dettes",
+          "-1,6",
+          "0,1"
+        ],
+        [
+          "Fonds propres (€)",
+          "-581K",
+          "-490K"
+        ],
+        [
+          "Rentabilité",
+          "2017",
+          "2016"
+        ],
+        [
+          "Marge nette (%)",
+          "-97,9",
+          "-254"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "15,5",
+          "75,7"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "-66,3",
+          "-131"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "30,8K",
+          "2,79K"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "33,4",
+          "1,9"
+        ],
+        [
+          "Structure d'activité",
+          "2017",
+          "2016"
+        ],
+        [
+          "Effectif",
+          "1",
+          ""
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "75,5K",
+          "305K"
+        ],
+        [
+          "Salaires / CA (%)",
+          "81,9",
+          "209"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "1,96K",
+          "2,9K"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "",
+          "0"
+        ]
+      ],
+      "row_count": 49
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "34 AV DE L OPERA75002 PARIS 2"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Formalités juridiques",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Commissaire aux comptes",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2017\n2016\nChiffre d'affaires (€)\n92,2K\n146K\nMarge brute (€)\n92,2K\n146K\nEBITDA - EBE (€)\n-46,5K\n-305K\nRésultat d'exploitation (€)\n-84,1K\n-363K\nRésultat net (€)\n-90,2K\n-371K\nCroissance\n2017\n2016\nTaux de croissance du CA (%)\n-36,8\n1,34K\nTaux de marge brute (%)\n100\n100\nTaux de marge d'EBITDA (%)\n-50,5\n-209\nTaux de marge opérationnelle (%)\n-91,2\n-249\nGestion BFR\n2017\n2016\nBFR (€)\n-626K\n-163K\nBFR exploitation (€)\n42,8K\n-31,7K\nBFR hors exploitation (€)\n-668K\n-131K\nBFR (j de CA)\n-2,48K\n-408\nBFR exploitation (j de CA)\n169\n-79,3\nBFR hors exploitation (j de CA)\n-2,65K\n-328\nDélai de paiement clients (j)\n293\n0\nDélai de paiement fournisseurs (j)\n185\n80,8\nRatio des stocks / CA (j)\n0\n0\nAutonomie financière\n2017\n2016\nCapacité d'autofinancement (€)\n-52,7K\n-313K\nCapacité d'autofinancement / CA (%)\n-57,1\n-214\nFonds de roulement net global (€)\n-609K\n56K\nCouverture du BFR\n1\n-0,3\nTrésorerie (€)\n17,1K\n149K\nDettes financières (€)\n612K\nCapacité de remboursement\n0,3\n-1,5\nRatio d'endettement (Gearing)\n0\n-0,9\nAutonomie financière (%)\n-427\n-173\nTaux de levier (DFN/EBITDA)\n0,4\n-1,5\nSolvabilité\n2017\n2016\nÉtat des dettes à 1 an au plus (€)\n775K\nLiquidité générale\n0,3\nCouverture des dettes\n-1,6\n0,1\nFonds propres (€)\n-581K\n-490K\nRentabilité\n2017\n2016\nMarge nette (%)\n-97,9\n-254\nRentabilité sur fonds propres (%)\n15,5\n75,7\nRentabilité économique (%)\n-66,3\n-131\nValeur ajoutée (€)\n30,8K\n2,79K\nValeur ajoutée / CA (%)\n33,4\n1,9\nStructure d'activité\n2017\n2016\nEffectif\n1\nSalaires et charges sociales (€)\n75,5K\n305K\nSalaires / CA (%)\n81,9\n209\nImpôts et taxes (€)\n1,96K\n2,9K\nChiffre d'affaires à l'export (€)\n0"
+    ],
+    "id_finances": "Finances de ELCURATOR\nChiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2017\n2016\nChiffre d'affaires (€)\n92,2K\n146K\nMarge brute (€)\n92,2K\n146K\nEBITDA - EBE (€)\n-46,5K\n-305K\nRésultat d'exploitation (€)\n-84,1K\n-363K\nRésultat net (€)\n-90,2K\n-371K\nCroissance\n2017\n2016\nTaux de croissance du CA (%)\n-36,8\n1,34K\nTaux de marge brute (%)\n100\n100\nTaux de marge d'EBITDA (%)\n-50,5\n-209\nTaux de marge opérationnelle (%)\n-91,2\n-249\nGestion BFR\n2017\n2016\nBFR (€)\n-626K\n-163K\nBFR exploitation (€)\n42,8K\n-31,7K\nBFR hors exploitation (€)\n-668K\n-131K\nBFR (j de CA)\n-2,48K\n-408\nBFR exploitation (j de CA)\n169\n-79,3\nBFR hors exploitation (j de CA)\n-2,65K\n-328\nDélai de paiement clients (j)\n293\n0\nDélai de paiement fournisseurs (j)\n185\n80,8\nRatio des stocks / CA (j)\n0\n0\nAutonomie financière\n2017\n2016\nCapacité d'autofinancement (€)\n-52,7K\n-313K\nCapacité d'autofinancement / CA (%)\n-57,1\n-214\nFonds de roulement net global (€)\n-609K\n56K\nCouverture du BFR\n1\n-0,3\nTrésorerie (€)\n17,1K\n149K\nDettes financières (€)\n612K\nCapacité de remboursement\n0,3\n-1,5\nRatio d'endettement (Gearing)\n0\n-0,9\nAutonomie financière (%)\n-427\n-173\nTaux de levier (DFN/EBITDA)\n0,4\n-1,5\nSolvabilité\n2017\n2016\nÉtat des dettes à 1 an au plus (€)\n775K\nLiquidité générale\n0,3\nCouverture des dettes\n-1,6\n0,1\nFonds propres (€)\n-581K\n-490K\nRentabilité\n2017\n2016\nMarge nette (%)\n-97,9\n-254\nRentabilité sur fonds propres (%)\n15,5\n75,7\nRentabilité économique (%)\n-66,3\n-131\nValeur ajoutée (€)\n30,8K\n2,79K\nValeur ajoutée / CA (%)\n33,4\n1,9\nStructure d'activité\n2017\n2016\nEffectif\n1\nSalaires et charges sociales (€)\n75,5K\n305K\nSalaires / CA (%)\n81,9\n209\nImpôts et taxes (€)\n1,96K\n2,9K\nChiffre d'affaires à l'export (€)\n0"
+  },
+  "full_text_length": 12813,
+  "full_text_preview": "Société ELCURATOR : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nELCURATOR\n809 501 679\n·\nRadiée depuis le 01/10/2018\nUne alerte enregistrée\nAdresse :\n34 AV DE L OPERA, 75002 PARIS 2\nActivité :\nProgrammation informatique\nEffectif :\n0 salarié\n(donnée 2018)\nCréation :\n23/01/2015\nDirigeant :\nOCTO-TECHNOLOGY\nSuivre cette entreprise\nVoir les statuts\nVoir les comptes\nInformations juridiques de ELCURATOR\nSIREN :\n809 501 679\nSIRET (siège) :\n809 501 679 00025\nForme juridique :\nSASU, société par actions simplifiée unipersonnelle\nNuméro de TVA :\nFR51809501679\nInscription au RCS :\nRADIÉ\n(du greffe de PARIS, le 01/10/2018)\nVoir 4 observations du greffe\nInscription au RNE :\nRADIÉ\n(le 01/10/2018)\nNumér"
+}

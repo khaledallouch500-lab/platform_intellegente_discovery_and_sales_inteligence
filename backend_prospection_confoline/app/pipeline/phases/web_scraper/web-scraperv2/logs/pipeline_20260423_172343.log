@@ -1,0 +1,43 @@
+2026-04-23 17:23:43,451 [INFO] Initialisation du scorer LLM (Ollama)...
+2026-04-23 17:23:43,451 [INFO] Scorer LLM prêt — modèle : llama3.1:8b
+2026-04-23 17:23:43,451 [INFO] Pipeline démarré (Stratégie B) — 1 URL(s)
+2026-04-23 17:23:43,452 [INFO]   HTML welcome → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html
+2026-04-23 17:23:43,452 [INFO]   Markdown     → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md
+2026-04-23 17:23:43,452 [INFO]   JSON final   → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\final
+2026-04-23 17:23:43,454 [INFO] [1/1] www.olivesoft.fr
+2026-04-23 17:23:43,454 [INFO] 
+2026-04-23 17:23:43,454 [INFO] ============================================================
+2026-04-23 17:23:43,454 [INFO] TRAITEMENT : www.olivesoft.fr
+2026-04-23 17:23:43,454 [INFO] ============================================================
+2026-04-23 17:23:43,455 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-23 17:23:43,455 [INFO] Scrapper 1 → https://www.olivesoft.fr
+2026-04-23 17:23:43,462 [INFO]   Crawl4AI : https://www.olivesoft.fr
+2026-04-23 17:23:59,053 [INFO]   Contenu valide (crawl4ai)
+2026-04-23 17:23:59,054 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_olivesoft_fr.md
+2026-04-23 17:23:59,054 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_olivesoft_fr.md  [méthode: crawl4ai]
+2026-04-23 17:23:59,054 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-23 17:23:59,799 [WARNING]   HTML non disponible via Crawl4AI — skip
+2026-04-23 17:23:59,990 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-23 17:24:00,009 [INFO]   LLM scorer — 10 liens à classifier (modèle: llama3.1:8b)
+2026-04-23 17:24:00,009 [ERROR]   ÉCHEC scraping : list index out of range
+2026-04-23 17:24:00,010 [ERROR] Traceback (most recent call last):
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 739, in process_company
+    md_paths, metadata = await scrape_all(url, logger)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\Pipeline2.py", line 484, in scrape_all
+    results = scorer.score_links(
+              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\navigation\llm_scorer.py", line 262, in score_links
+    base_domain = base_url.split("/")[2].replace("www.", "") if base_url else ""
+                  ~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+
+2026-04-23 17:24:00,010 [ERROR]   ❌ ÉCHEC : www.olivesoft.fr
+2026-04-23 17:24:00,013 [INFO] 
+2026-04-23 17:24:00,014 [INFO] ============================================================
+2026-04-23 17:24:00,014 [INFO] PIPELINE TERMINÉ — Stratégie B
+2026-04-23 17:24:00,014 [INFO] Succès  : 0/1
+2026-04-23 17:24:00,015 [INFO] Échecs  : 1
+2026-04-23 17:24:00,015 [INFO] Skipped : 0
+2026-04-23 17:24:00,016 [INFO] HTML sauvegardés dans : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html
+2026-04-23 17:24:00,016 [INFO] ============================================================

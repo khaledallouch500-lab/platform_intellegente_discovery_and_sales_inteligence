@@ -1,0 +1,104 @@
+{
+    "company_name": "Iterate.ai",
+    "services": [
+        "Private AI",
+        "Agentic AI",
+        "AI Code Editing",
+        "AI Consulting",
+        "AI Development",
+        "AI Powered Newsletters",
+        "AI Roadmapping",
+        "Curated AI Research",
+        "Tour of the Possible",
+        "UX Design",
+        "Enterprise AI platform",
+        "AI model management",
+        "Custom solutions",
+        "Low-code platform",
+        "Professional services team"
+    ],
+    "clients": [
+        "Intel",
+        "Fujifilm Enterprise",
+        "Qualcomm",
+        "AMD",
+        "NetApp",
+        "Hughes",
+        "TD SYNNEX",
+        "World Wide Technology",
+        "IBM",
+        "NVIDIA",
+        "Google Cloud",
+        "Qualcomm Embedded LLMs for IoT",
+        "AMD Powering modern business with AI, CPUs, and GPUs",
+        "NetApp Driving business with intelligent data infrastructure",
+        "Hughes Reseller of Iterate.ai apps and edge solutions"
+    ],
+    "technologies": [
+        "Interplay Runtime",
+        "Generate",
+        "Extract",
+        "AgentWatch",
+        "AgentOne",
+        "OpenAI",
+        "AWS",
+        "GCP",
+        "Interplay",
+        "ChatGPT",
+        "GitHub",
+        "Oracle",
+        "SAP",
+        "Salesforce",
+        "NVIDIA"
+    ],
+    "founded_year": null,
+    "company_size": "100",
+    "linkedin_url": "https://www.linkedin.com/company/iterateai/posts/?feedView=all",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "logo_url": null,
+    "address": null,
+    "country": null,
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_iterate_ai_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_iterate_ai__about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_iterate_ai__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_iterate_ai__services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_iterate_ai__clients.md"
+    ],
+    "scored_navigation": {
+        "contact": {
+            "url": "https://iterate.ai/contact",
+            "text": "Contact Us Drop us a note!",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://iterate.ai/company/about-us",
+            "text": "About us A quick overview of Iterate.ai",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://iterate.ai/applications/frontline",
+            "text": "Frontline Agentic AI that streamlines frontline operations with smart tasks, real-time insights, and seamless team communication.",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://iterate.ai/services/ai-code-editing",
+            "text": "AI Code Editing Improve Code. Reduce Errors. Boost Velocity.",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://iterate.ai/use-cases?filter=agentone",
+            "text": "AgentOne Use Cases",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.iterate.ai"
+}

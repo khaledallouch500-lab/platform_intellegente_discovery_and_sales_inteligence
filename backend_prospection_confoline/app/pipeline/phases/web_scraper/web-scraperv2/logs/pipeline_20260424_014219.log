@@ -1,0 +1,141 @@
+2026-04-24 01:42:19,953 [INFO] Initialisation du scorer LLM (Ollama)...
+2026-04-24 01:42:19,956 [INFO] Scorer LLM prêt — modèle : llama3.1:8b
+2026-04-24 01:42:19,957 [INFO] Pipeline démarré (Stratégie B) — 1 URL(s)
+2026-04-24 01:42:19,958 [INFO]   HTML welcome → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html
+2026-04-24 01:42:19,958 [INFO]   Markdown     → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md
+2026-04-24 01:42:19,958 [INFO]   JSON final   → C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\final
+2026-04-24 01:42:19,959 [INFO] [1/1] https://www.asm-tunisie.com
+2026-04-24 01:42:19,959 [INFO] 
+2026-04-24 01:42:19,959 [INFO] ============================================================
+2026-04-24 01:42:19,959 [INFO] TRAITEMENT : https://www.asm-tunisie.com
+2026-04-24 01:42:19,960 [INFO] ============================================================
+2026-04-24 01:42:19,960 [INFO] PHASE 1 — Scraper1 (welcome page + HTML)
+2026-04-24 01:42:19,960 [INFO] Scrapper 1 → https://www.asm-tunisie.com
+2026-04-24 01:42:19,966 [INFO]   Crawl4AI : https://www.asm-tunisie.com
+2026-04-24 01:42:33,543 [INFO]   Contenu valide (crawl4ai)
+2026-04-24 01:42:33,545 [INFO]   Sauvegarde : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_asm-tunisie_com.md
+2026-04-24 01:42:33,545 [INFO]   OK markdown : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\md\www_asm-tunisie_com.md  [méthode: crawl4ai]
+2026-04-24 01:42:33,545 [INFO] PHASE 1b — Sauvegarde HTML welcome page
+2026-04-24 01:42:46,895 [INFO]   OK HTML sauvegardé : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html\www_asm-tunisie_com.html
+2026-04-24 01:42:47,139 [INFO] PHASE 2 — Navigation (link_extractor + LLM scorer)
+2026-04-24 01:42:47,175 [INFO]   LLM scorer — 11 liens à classifier (modèle: llama3.1:8b)
+2026-04-24 01:42:47,177 [INFO]   [regex] [services] (score=1.05) https://asm-tunisie.com
+2026-04-24 01:42:47,177 [INFO]   [regex] [services] (score=1.08) https://asm-tunisie.com/societe-de-service-negoce
+2026-04-24 01:42:47,178 [INFO]   [regex] [contact] (score=1.08) https://asm-tunisie.com/contacts
+2026-04-24 01:42:47,179 [INFO]   [regex] [partners] (score=1.08) https://asm-tunisie.com/certification-iso-90012015
+2026-04-24 01:42:47,179 [INFO]   4 classifiés par regex, 7 envoyés à Ollama
+2026-04-24 01:42:56,542 [INFO]   [llm]   [about] https://asm-tunisie.com/a-propos
+2026-04-24 01:42:56,542 [INFO]   [llm]   [services] https://asm-tunisie.com/comptable
+2026-04-24 01:42:56,543 [INFO]   [llm]   [services] https://asm-tunisie.com/menuiserie-aluminium
+2026-04-24 01:42:56,544 [INFO]   [llm]   [services] https://asm-tunisie.com/production-beton-prefa
+2026-04-24 01:42:56,544 [INFO]   [llm]   [team] https://asm-tunisie.com/promed
+2026-04-24 01:42:56,544 [INFO]   [llm]   [technology] https://asm-tunisie.com/our-values
+2026-04-24 01:42:56,564 [INFO]   7 pages sélectionnées (contact=1, autres=6) : ['contact', 'about', 'team', 'services', 'services', 'technology', 'partners']
+2026-04-24 01:42:56,565 [INFO]   7 pages sélectionnées :
+2026-04-24 01:42:56,565 [INFO]     [contact] score=1.08  https://asm-tunisie.com/contacts
+2026-04-24 01:42:56,566 [INFO]     [services] score=1.08  https://asm-tunisie.com/societe-de-service-negoce
+2026-04-24 01:42:56,566 [INFO]     [partners] score=1.08  https://asm-tunisie.com/certification-iso-90012015
+2026-04-24 01:42:56,566 [INFO]     [about] score=0.92  https://asm-tunisie.com/a-propos
+2026-04-24 01:42:56,567 [INFO]     [team] score=0.92  https://asm-tunisie.com/promed
+2026-04-24 01:42:56,567 [INFO]     [technology] score=0.92  https://asm-tunisie.com/our-values
+2026-04-24 01:42:56,567 [INFO] PHASE 3 — Scraper2 (pages internes | méthode: crawl4ai)
+2026-04-24 01:42:56,568 [INFO]   ? — 6 pages internes — methode: crawl4ai
+2026-04-24 01:42:56,568 [INFO]   [contact] https://asm-tunisie.com/contacts
+2026-04-24 01:42:56,569 [INFO]     Crawl4AI contact (networkidle) : https://asm-tunisie.com/contacts
+2026-04-24 01:43:02,920 [INFO]     Contenu valide (valid)
+2026-04-24 01:43:02,920 [INFO]     Pause 3.6s
+2026-04-24 01:43:06,488 [INFO]   [services] https://asm-tunisie.com/societe-de-service-negoce
+2026-04-24 01:43:06,490 [INFO]     Crawl4AI : https://asm-tunisie.com/societe-de-service-negoce
+2026-04-24 01:43:19,128 [INFO]     Contenu valide (valid)
+2026-04-24 01:43:19,128 [INFO]     Pause 2.1s
+2026-04-24 01:43:21,240 [INFO]   [partners] https://asm-tunisie.com/certification-iso-90012015
+2026-04-24 01:43:21,242 [INFO]     Crawl4AI : https://asm-tunisie.com/certification-iso-90012015
+2026-04-24 01:43:33,791 [INFO]     Contenu valide (valid)
+2026-04-24 01:43:33,791 [INFO]     Pause 5.0s
+2026-04-24 01:43:38,772 [INFO]   [about] https://asm-tunisie.com/a-propos
+2026-04-24 01:43:38,774 [INFO]     Crawl4AI : https://asm-tunisie.com/a-propos
+2026-04-24 01:43:52,084 [INFO]     Contenu valide (valid)
+2026-04-24 01:43:52,084 [INFO]     Pause 4.5s
+2026-04-24 01:43:56,559 [INFO]   [team] https://asm-tunisie.com/promed
+2026-04-24 01:43:56,560 [INFO]     Crawl4AI : https://asm-tunisie.com/promed
+2026-04-24 01:44:09,227 [INFO]     Contenu valide (valid)
+2026-04-24 01:44:09,227 [INFO]     Pause 3.7s
+2026-04-24 01:44:12,973 [INFO]   [technology] https://asm-tunisie.com/our-values
+2026-04-24 01:44:12,978 [INFO]     Crawl4AI : https://asm-tunisie.com/our-values
+2026-04-24 01:44:26,016 [INFO]     Contenu valide (valid)
+2026-04-24 01:44:26,016 [INFO]     Pause 3.8s
+2026-04-24 01:44:29,816 [INFO]   6/6 pages scrapees
+2026-04-24 01:44:29,817 [INFO]   OK : 6/6 pages scrapées
+2026-04-24 01:44:29,824 [INFO]   Sauvegardé : www_asm-tunisie_com_contact.md
+2026-04-24 01:44:29,829 [INFO]   Sauvegardé : www_asm-tunisie_com_services.md
+2026-04-24 01:44:29,833 [INFO]   Sauvegardé : www_asm-tunisie_com_partners.md
+2026-04-24 01:44:29,837 [INFO]   Sauvegardé : www_asm-tunisie_com_about.md
+2026-04-24 01:44:29,840 [INFO]   Sauvegardé : www_asm-tunisie_com_team.md
+2026-04-24 01:44:29,842 [INFO]   Sauvegardé : www_asm-tunisie_com_technology.md
+2026-04-24 01:44:29,843 [INFO]   Scraping terminé : 7 fichier(s) markdown
+2026-04-24 01:44:29,846 [INFO] EXTRACTION — Phase unique (regex + Ollama + validation)
+2026-04-24 01:44:29,847 [INFO]   [extract] Page [welcome] : www_asm-tunisie_com.md
+2026-04-24 01:44:29,874 [INFO]     [regex] email=contact@asm.com.tn | phone=+216 92 022 808
+2026-04-24 01:44:29,875 [INFO]     [Ollama] appel sur 18155 chars...
+2026-04-24 01:44:53,397 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 01:44:53,398 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 01:44:53,398 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'développement d'applications mobile' absent → supprimé
+2026-04-24 01:44:53,401 [WARNING]   [validate] HALLUCINATION détectée — champ 'country' : 'Tunisia' absent du markdown → null
+2026-04-24 01:44:53,401 [INFO]     [extract] company_name=ASM (All Soft Multimédia) | services=3 | clients=0
+2026-04-24 01:44:53,401 [INFO]   [extract] Page [contact] : www_asm-tunisie_com_contact.md
+2026-04-24 01:44:53,469 [INFO]     [regex] email=contact@asm.com.tn | phone=+216 92 022 808
+2026-04-24 01:44:53,470 [INFO]     [Ollama] appel sur 5140 chars...
+2026-04-24 01:45:13,290 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 01:45:13,290 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 01:45:13,291 [WARNING]   [validate] HALLUCINATION détectée — champ 'country' : 'Tunisia' absent du markdown → null
+2026-04-24 01:45:13,292 [INFO]     [extract] company_name=ASM | services=6 | clients=0
+2026-04-24 01:45:13,292 [INFO]   [extract] Page [services] : www_asm-tunisie_com_services.md
+2026-04-24 01:45:13,295 [INFO]     [regex] email=contact@asm.com.tn | phone=+216 92 022 808
+2026-04-24 01:45:13,295 [INFO]     [Ollama] appel sur 5543 chars...
+2026-04-24 01:45:32,193 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 01:45:32,194 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 01:45:32,194 [WARNING]   [validate] HALLUCINATION détectée — champ 'country' : 'Tunisia' absent du markdown → null
+2026-04-24 01:45:32,195 [INFO]     [extract] company_name=None | services=6 | clients=0
+2026-04-24 01:45:32,195 [INFO]   [extract] Page [partners] : www_asm-tunisie_com_partners.md
+2026-04-24 01:45:32,197 [INFO]     [regex] email=contact@asm.com.tn | phone=+216 92 022 808
+2026-04-24 01:45:32,197 [INFO]     [Ollama] appel sur 5022 chars...
+2026-04-24 01:45:50,564 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 01:45:50,565 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 01:45:50,566 [WARNING]   [validate] HALLUCINATION détectée — champ 'country' : 'Tunisia' absent du markdown → null
+2026-04-24 01:45:50,566 [INFO]     [extract] company_name=None | services=6 | clients=0
+2026-04-24 01:45:50,566 [INFO]   [extract] Page [about] : www_asm-tunisie_com_about.md
+2026-04-24 01:45:50,595 [INFO]     [regex] email=contact@asm.com.tn | phone=+216 92 022 808
+2026-04-24 01:45:50,595 [INFO]     [Ollama] appel sur 10755 chars...
+2026-04-24 01:46:11,022 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 01:46:11,023 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 01:46:11,023 [WARNING]   [validate] HALLUCINATION détectée — 'services' item 'développement d'applications mobile' absent → supprimé
+2026-04-24 01:46:11,024 [WARNING]   [validate] HALLUCINATION détectée — champ 'country' : 'Tunisia' absent du markdown → null
+2026-04-24 01:46:11,036 [INFO]     [extract] company_name=ASM (All Soft Multimédia) | services=3 | clients=0
+2026-04-24 01:46:11,036 [INFO]   [extract] Page [team] : www_asm-tunisie_com_team.md
+2026-04-24 01:46:11,039 [INFO]     [regex] email=contact@asm.com.tn | phone=+216 92 022 808
+2026-04-24 01:46:11,040 [INFO]     [Ollama] appel sur 5911 chars...
+2026-04-24 01:46:26,560 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 01:46:26,561 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 01:46:26,562 [WARNING]   [validate] HALLUCINATION détectée — champ 'country' : 'Tunisia' absent du markdown → null
+2026-04-24 01:46:26,562 [INFO]     [extract] company_name=ASM | services=3 | clients=0
+2026-04-24 01:46:26,563 [INFO]   [extract] Page [technology] : www_asm-tunisie_com_technology.md
+2026-04-24 01:46:26,585 [INFO]     [regex] email=contact@asm.com.tn | phone=+216 92 022 808
+2026-04-24 01:46:26,585 [INFO]     [Ollama] appel sur 10610 chars...
+2026-04-24 01:47:17,061 [INFO]   [Ollama] extraction OK : ['company_name', 'services', 'clients', 'technologies', 'founded_year', 'company_size']
+2026-04-24 01:47:17,062 [INFO]     [validate] Vérification anti-hallucination...
+2026-04-24 01:47:17,063 [WARNING]   [validate] HALLUCINATION détectée — champ 'country' : 'Tunisia' absent du markdown → null
+2026-04-24 01:47:17,064 [INFO]     [extract] company_name=None | services=12 | clients=0
+2026-04-24 01:47:17,064 [INFO]   [consolidate] Fusion de toutes les pages...
+2026-04-24 01:47:17,065 [INFO]   [country] détecté via TLD/texte → Tunisie
+2026-04-24 01:47:17,066 [INFO]   Extraction OK : company_name=ASM (All Soft Multimédia)
+2026-04-24 01:47:17,067 [WARNING]   [post-processing] champs vides : ['address']
+2026-04-24 01:47:17,068 [INFO]   ✅ SUCCÈS : https://www.asm-tunisie.com
+2026-04-24 01:47:17,069 [INFO] Dataset final : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\final\sales_intelligence_20260424_014717.json
+2026-04-24 01:47:17,069 [INFO] 
+2026-04-24 01:47:17,069 [INFO] ============================================================
+2026-04-24 01:47:17,069 [INFO] PIPELINE TERMINÉ — Stratégie B
+2026-04-24 01:47:17,070 [INFO] Succès  : 1/1
+2026-04-24 01:47:17,070 [INFO] Échecs  : 0
+2026-04-24 01:47:17,070 [INFO] Skipped : 0
+2026-04-24 01:47:17,070 [INFO] HTML sauvegardés dans : C:\Users\khaled\Contacts Script\scarper\scraping\web-scraperv2\output\html
+2026-04-24 01:47:17,070 [INFO] ============================================================

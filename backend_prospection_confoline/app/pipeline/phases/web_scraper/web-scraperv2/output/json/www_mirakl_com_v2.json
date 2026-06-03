@@ -1,0 +1,50 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_mirakl_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_mirakl_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_mirakl_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_mirakl_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_mirakl_com_clients.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "team": "https://www.mirakl.com/careers",
+        "contact": "https://www.mirakl.com/b2b/unified-inventory",
+        "about": "https://www.mirakl.com/why-mirakl/technology",
+        "services": "https://www.mirakl.com/distributors/product-data-ingestion",
+        "clients": "https://www.mirakl.com/customers/b2c-marketplace-customers"
+    },
+    "scored_navigation": {
+        "team": {
+            "url": "https://www.mirakl.com/careers",
+            "text": "Careers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://www.mirakl.com/b2b/unified-inventory",
+            "text": "Unified inventory Centralize inventory visibility across all locations and sales channels",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.mirakl.com/why-mirakl/technology",
+            "text": "Learn about Mirakl's technology",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.mirakl.com/distributors/product-data-ingestion",
+            "text": "Product data ingestion Automate supplier catalog integration with AI-powered data transformation",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.mirakl.com/customers/b2c-marketplace-customers",
+            "text": "Retail Customers",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_mirakl_com.html"
+}

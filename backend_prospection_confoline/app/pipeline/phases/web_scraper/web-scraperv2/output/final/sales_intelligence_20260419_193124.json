@@ -1,0 +1,189 @@
+[
+    {
+        "company_id": "6900c657-1741-4b0a-b823-ddb7d9cb2a15",
+        "company_name": null,
+        "website_url": "https://www.sqli.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/sqli",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": null,
+        "country": null,
+        "services": null,
+        "partners": [
+            "SGS",
+            "Nestle",
+            "Miele",
+            "L'Oréal",
+            "LVMH",
+            "Carrefour",
+            "Diesel",
+            "ArcelorMittal"
+        ],
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": null
+    },
+    {
+        "company_id": "019ef818-2b5c-42d7-87d8-30e0c1f8826c",
+        "company_name": "OCTO TECHNOLOGY",
+        "website_url": "https://www.octo.com",
+        "logo_url": "https://www.octo.com/assets/logo.svg",
+        "linkedin_url": "https://www.linkedin.com/company/octo-technology",
+        "email": "nom@exemple.fr",
+        "phone": null,
+        "address": null,
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "CONSEIL",
+            "STRATÉGIE",
+            "DELIVERY"
+        ],
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": null
+    },
+    {
+        "company_id": "96971c90-8c11-43b3-be14-847f92d2ffbd",
+        "company_name": "Accenture",
+        "website_url": "https://www.accenture.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/accenture",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "Europe",
+        "country": "Germany",
+        "services": [
+            "Cloud",
+            "Kundenservice",
+            "Cybersicherheit",
+            "Daten und Künstliche Intelligenz",
+            "Digital Engineering and Manufacturing",
+            "Ökosystem-Partner",
+            "Zukunftstechnologie",
+            "Finanzen und Risikomanagement",
+            "Infrastruktur- und Kapitalprojekte",
+            "Lernen",
+            "Managed Services",
+            "Marketing and Experience",
+            "Metaverse",
+            "Vertrieb und Handel",
+            "Strategie",
+            "Supply Chain",
+            "Nachhaltigkeit",
+            "Talente und Organisation",
+            "Technologietransformation"
+        ],
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": null
+    },
+    {
+        "company_id": "83f48f3b-1ba2-4e0e-9b41-b9c121c6f8f7",
+        "company_name": "Devoteam",
+        "website_url": "https://www.devoteam.com",
+        "logo_url": "https://www.devoteam.com/wp-content/themes/lsac-devoteam/assets/images/logo-white.svg",
+        "linkedin_url": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "Europe",
+        "country": null,
+        "services": [
+            "Artificial Intelligence (AI)",
+            "Cloud Managed Services",
+            "Cloud Native Architecture",
+            "Cloud Native App Development",
+            "Cybersecurity",
+            "Data",
+            "Digital Transformation Consulting",
+            "Digital Workplace",
+            "Sustainable IT"
+        ],
+        "partners": [
+            "AWS",
+            "Google Cloud",
+            "Microsoft",
+            "ServiceNow",
+            "Atlassian",
+            "Databricks",
+            "MuleSoft",
+            "Outsystems",
+            "Snowflake"
+        ],
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "AWS",
+            "Google Cloud",
+            "Microsoft"
+        ]
+    },
+    {
+        "company_id": "39c7bf6d-b496-4053-bd27-dbf07ac43269",
+        "company_name": null,
+        "website_url": "https://www.talan.com",
+        "logo_url": "https://www.talan.com/images/talan-logo.svg",
+        "linkedin_url": "https://www.linkedin.com/company/talan",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "Europe",
+        "country": null,
+        "services": null,
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": null
+    }
+]

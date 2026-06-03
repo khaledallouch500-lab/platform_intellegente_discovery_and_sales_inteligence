@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_keyrus_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_keyrus_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_keyrus_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_keyrus_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_keyrus_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_keyrus_com_partners.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://keyrus.com/mea/en/contact-us",
+        "about": "https://keyrus.com/mea/en/about-us",
+        "services": "https://keyrus.com/mea/en/services",
+        "clients": "https://keyrus.com/mea/en/playbook/predict-customer-churn",
+        "partners": "https://keyrus.com/mea/en/partners"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://keyrus.com/mea/en/contact-us",
+            "text": "Contact Us",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://keyrus.com/mea/en/about-us",
+            "text": "About us",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://keyrus.com/mea/en/services",
+            "text": "Services",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://keyrus.com/mea/en/playbook/predict-customer-churn",
+            "text": "Explore the playbook",
+            "score": 1.0,
+            "source": "regex"
+        },
+        "partners": {
+            "url": "https://keyrus.com/mea/en/partners",
+            "text": "Partners",
+            "score": 1.0,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_keyrus_com.html"
+}

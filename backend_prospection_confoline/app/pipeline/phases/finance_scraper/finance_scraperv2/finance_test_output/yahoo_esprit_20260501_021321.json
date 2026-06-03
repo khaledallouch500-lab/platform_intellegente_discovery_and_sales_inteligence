@@ -1,0 +1,31 @@
+{
+  "source": "yahoo",
+  "data": {
+    "exchange": "STU",
+    "shortname": "Draper Esprit PLC",
+    "quoteType": "EQUITY",
+    "symbol": "GB00BY7QYJ50.SG",
+    "index": "quotes",
+    "score": 20001.0,
+    "typeDisp": "equity",
+    "longname": "Molten Ventures Ord",
+    "exchDisp": "Stuttgart",
+    "isYahooFinance": true,
+    "longName": "Molten Ventures Ord",
+    "shortName": "Draper Esprit PLC",
+    "currency": "EUR",
+    "regularMarketPrice": 6.15,
+    "fiftyTwoWeekHigh": 6.35,
+    "fiftyTwoWeekLow": 3.0,
+    "regularMarketVolume": 0,
+    "averageVolume": 0,
+    "_match_score": 0.735,
+    "_match_method": "domain",
+    "_match_level": "bon",
+    "_domain": "esprit.tn",
+    "_website_url": "https://www.esprit.tn",
+    "_cached_at": 1777598001.8363676
+  },
+  "error": null,
+  "_elapsed_s": 5.0
+}

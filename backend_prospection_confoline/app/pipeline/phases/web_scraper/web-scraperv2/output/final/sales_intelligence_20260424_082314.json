@@ -1,0 +1,404 @@
+[
+    {
+        "company_id": null,
+        "company_name": "Sopra Steria",
+        "website_url": "https://www.soprasteria.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/soprasteria",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": "Tunisie",
+        "services": [
+            "Consulting - Sopra Steria Next",
+            "Artificial Intelligence",
+            "Technology Services",
+            "Systems Integration",
+            "Software",
+            "Business Process Services",
+            "Infrastructure Management",
+            "Cybersecurity",
+            "consulting",
+            "digital services"
+        ],
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": 2022,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Artificial Intelligence",
+            "OREKIT",
+            "predictive AI",
+            "Sopra HR Software",
+            "CIMPA"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "Wavestone",
+        "website_url": "https://www.wavestone.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/wavestone",
+        "email": "jane.smith@xxx.com",
+        "phone": null,
+        "address": null,
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Personalised advertising and content",
+            "advertising and content measurement",
+            "audience research and services development",
+            "Precise geolocation data",
+            "identification through device scanning",
+            "Store and/or access information on a device",
+            "consulting",
+            "cybersecurity"
+        ],
+        "partners": null,
+        "clients": [
+            "Accor"
+        ],
+        "team_members": null,
+        "founded_year": 2000,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Artificial Intelligence & Data",
+            "Cybersecurity",
+            "Industry 5.0 & IoT",
+            "IT Strategy & CTO Advisory",
+            "SAP Consulting",
+            "Software & Application Development & Integration"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "Extia",
+        "website_url": "https://www.extia.fr",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/extia",
+        "email": null,
+        "phone": "0123456789",
+        "address": null,
+        "region": "Europe",
+        "country": "France",
+        "services": null,
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": null
+    },
+    {
+        "company_id": null,
+        "company_name": "Scalian",
+        "website_url": "https://www.scalian.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/scaliangroup",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Cloud & Infrastructure Performance",
+            "Cybersécurité",
+            "Digital Solutions",
+            "IA & Data",
+            "Mission Critical Software",
+            "Mission Critical Systems",
+            "Project Management",
+            "ServiceNow",
+            "Simulation",
+            "Supervision"
+        ],
+        "partners": null,
+        "clients": [
+            "MBDA",
+            "NATO OTAN",
+            "Ministère des Armées",
+            "Naval Group",
+            "Ministère de l'Intérieur",
+            "Nexter",
+            "FN Herstal"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Axeptio consent",
+            "Plateforme de Gestion du Consentement",
+            "Expertises",
+            "Personnalisez vos Options",
+            "IA explicable (XAI)",
+            "numérisation des systèmes",
+            "cybersécurité des systèmes embarqués",
+            "DO-178C",
+            "ECSS",
+            "IEC 61508",
+            "EN 50128"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "Hardis Group",
+        "website_url": "https://www.hardis-group.com",
+        "logo_url": null,
+        "linkedin_url": null,
+        "email": "nom@example.com",
+        "phone": "+33612345678",
+        "address": null,
+        "region": "MENA",
+        "country": "Tunisie",
+        "services": [
+            "Cookies nécessaires",
+            "Cookies statistiques",
+            "Cookies tiers",
+            "Gérer le consentement aux cookies"
+        ],
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Facebook",
+            "LinkedIn",
+            "Youtube",
+            "cookies",
+            "Salesforce",
+            "Azure",
+            "Power Platform",
+            "Microsoft 365",
+            "Exchange Online",
+            "Teams",
+            "SharePoint",
+            "Entra ID",
+            "Intune",
+            "Defender",
+            "Copilot Studio"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "DEVOTEAM",
+        "website_url": "https://www.devoteam.com",
+        "logo_url": "https://www.devoteam.com/wp-content/themes/lsac-devoteam/assets/images/logo-white.svg",
+        "linkedin_url": null,
+        "email": "id.dt.sales@devoteam.com",
+        "phone": "+33 1 41 49 48 48",
+        "address": null,
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Cloud Managed Services",
+            "Cloud Native Architecture",
+            "Cloud Native App Development",
+            "Digital Transformation Consulting"
+        ],
+        "partners": null,
+        "clients": [
+            "Google Cloud",
+            "Microsoft",
+            "ServiceNow",
+            "Atlassian",
+            "Databricks",
+            "MuleSoft",
+            "Outsystems",
+            "Snowflake"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "AWS",
+            "Google Cloud",
+            "Microsoft",
+            "ServiceNow",
+            "Atlassian",
+            "Databricks",
+            "MuleSoft",
+            "Outsystems",
+            "Snowflake"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "Aubay",
+        "website_url": "https://www.aubay.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/aubay/mycompany/verification/?viewAsMember=true",
+        "email": "aubayuk@aubay.com",
+        "phone": "+33 01 46 10 67 67",
+        "address": "13, rue Louis Pasteur",
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Consulting",
+            "Digital Experience",
+            "Automatisation intelligente",
+            "Agile",
+            "Services applicatifs",
+            "Data & AI",
+            "Cybersécurité",
+            "Infrastuctures Cloud",
+            "Test et automatisation",
+            "Découvrir Aubay"
+        ],
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Intelligence Artificielle",
+            "Numérique Responsable",
+            "Automatisation Intelligente",
+            "Nouvelles Pratiques de Développement"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "Infotel",
+        "website_url": "https://www.infotel.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/infotel",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Conception Produit & Architecture Logicielle",
+            "Ingénierie logicielle, Maintenance & Services d’infrastructure",
+            "Services managés & Opérations",
+            "Méthodes Pilotage & Organisation",
+            "Services Managés & Opérations massifiées"
+        ],
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "IA",
+            "IBM",
+            "Infotel Augmented Solutions",
+            "Gestion documentaire",
+            "Aerospace et Défense",
+            "Produits IBM",
+            "Conformité, sûreté, sécurité"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "Claranet",
+        "website_url": "https://www.claranet.com",
+        "logo_url": null,
+        "linkedin_url": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Cloud",
+            "Cybersecurity",
+            "Connectivity",
+            "Workplace productivity",
+            "Applications",
+            "Data & AI",
+            "data",
+            "networks",
+            "workplace solutions"
+        ],
+        "partners": null,
+        "clients": [
+            "Salvation Army Trading Company Ltd (SATCoL)",
+            "Super Bock Group (SBG)",
+            "Kier Group",
+            "Airbus",
+            "Veolia Environnement SA",
+            "Microsoft",
+            "Vmware",
+            "Cisco",
+            "pastille nutanix",
+            "SentinelOne",
+            "pastille fortinet",
+            "pastille veeam"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "AWS",
+            "Microsoft",
+            "Kubernetes"
+        ]
+    }
+]

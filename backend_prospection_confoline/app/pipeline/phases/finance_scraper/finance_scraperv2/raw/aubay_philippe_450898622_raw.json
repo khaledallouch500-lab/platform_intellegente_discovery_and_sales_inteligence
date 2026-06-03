@@ -1,0 +1,243 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/aubay-philippe-450898622",
+    "scraped_at": "2026-03-31T16:33:04.394980+00:00",
+    "match_score": 25,
+    "match_detail": "nom partiel +25",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "AUBAY PHILIPPE",
+    "main_bloc_pairs": {
+      "Adresse ": "9 RUE CASIMIR PINEL, 92200 NEUILLY-SUR-SEINE",
+      "Activité ": "Recherche-développement en biotechnologie",
+      "Effectif ": "0 salarié",
+      "Première création ": "02/01/2004",
+      "Réouverture ": "01/07/2018",
+      "Dirigeant ": "AUBAY PHILIPPE"
+    },
+    "siren_raw": "450 898 622",
+    "siret_raw": "450 898 622 00029",
+    "vat_raw": "FR32450898622",
+    "legal_form_raw": "Entrepreneur individuel",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "9 RUE CASIMIR PINEL, 92200 NEUILLY-SUR-SEINE",
+    "activite_raw": "Recherche-développement en biotechnologie"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "AUBAY PHILIPPE",
+        "Chef d'entreprise",
+        "Depuis le 02/01/2004"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/recherche-dirigeants?q=PHILIPPE+AUBAY\"> AUBAY PHILIPPE </a></div><span class=\"qualite\"> Chef d'entreprise </span><div class=\"age-siren\"></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 02/01/2004 </span><!-- --></span></li>"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour INSEE : le 31/03/2026"
+      },
+      {
+        "year": "2021",
+        "context": "Adresse :"
+      },
+      {
+        "year": "2021",
+        "context": "Première création :"
+      },
+      {
+        "year": "2004",
+        "context": "Réouverture :"
+      },
+      {
+        "year": "2018",
+        "context": "Dirigeant :"
+      },
+      {
+        "year": "2021",
+        "context": "Avis situation SIRENE"
+      },
+      {
+        "year": "2018",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2021",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2004",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2010",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2004",
+        "context": "Actionnaires et bénéficiaires effectifs de AUBAY PHILIPPE"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "9 RUE CASIMIR PINEL, 92200 NEUILLY-SUR-SEINE"
+        ],
+        [
+          "Activité :",
+          "Recherche-développement en biotechnologie"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2021)"
+        ],
+        [
+          "Première création :",
+          "02/01/2004"
+        ],
+        [
+          "Réouverture :",
+          "01/07/2018"
+        ],
+        [
+          "Dirigeant :",
+          "AUBAY PHILIPPE"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "450 898 622"
+        ],
+        [
+          "SIRET (siège) :",
+          "450 898 622 00029"
+        ],
+        [
+          "Forme juridique :",
+          "Entrepreneur individuel"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR32450898622"
+        ],
+        [
+          "Inscription au RCS :",
+          "Non inscrit"
+        ],
+        [
+          "Inscription au RNE :",
+          "RADIÉ(le 31/12/2021)"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Recherche-développement en biotechnologie"
+        ],
+        [
+          "Code NAF ou APE :",
+          "72.11Z(Recherche-développement en biotechnologie)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Recherche-développement scientifique"
+        ]
+      ],
+      "row_count": 3
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "9 RUE CASIMIR PINEL92200 NEUILLY-SUR-SEINE"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Revente LMNP",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Commissaires apports/fusion/transfo",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Assurance",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de AUBAY PHILIPPE\nAucune information financière disponible."
+  },
+  "full_text_length": 7572,
+  "full_text_preview": "AUBAY PHILIPPE (450898622) : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos différentes solutions selon vos besoins\nDécouvrez les autres services Pappers\nFormalités d’entreprise\nAnnonces légales, création d'entreprise, registres dématérialisés\nPappers Services\nL'actualité institutionnelle\nTextes de lois, amendements, questions et députés\nPappers Politique\nVotre\nveille juridique\nConsultez la jurisprudence et activez une veille personnalisée\nPappers Justice\nToute la donnée immobilière\nProspectez et détecter des opportunités immobilières\nPappers Immobilier\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nAUBAY PHILIPPE\n450 898 622\n·\nInactive depuis le 31/12/2021\nAdresse :\n9 RUE CASIMIR PINEL, 92200 NEUILLY-SUR-SEINE\nActivité :\nRecherche-développement en biotechnologi"
+}

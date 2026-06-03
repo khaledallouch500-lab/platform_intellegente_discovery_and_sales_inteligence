@@ -1,0 +1,349 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/schneider-electric-holding-europe-444578256",
+    "scraped_at": "2026-03-31T17:26:15.352524+00:00",
+    "match_score": 65,
+    "match_detail": "nom partiel +25 | code postal exact (92500) +40",
+    "match_level": "⚠️ Moyen"
+  },
+  "identite": {
+    "company_name_raw": "SCHNEIDER ELECTRIC HOLDING EUROPE",
+    "main_bloc_pairs": {
+      "Adresse ": "35 RUE JOSEPH MONIER, 92500 RUEIL-MALMAISON",
+      "Activité ": "Fonds de placement et entités financières similaires",
+      "Effectif ": "0 salarié",
+      "Création ": "11/12/2002",
+      "Dirigeant ": "SCHNEIDER ELECTRIC INDUSTRIES SAS"
+    },
+    "siren_raw": "444 578 256",
+    "siret_raw": "444 578 256 00026",
+    "vat_raw": "FR09444578256",
+    "naf_raw": "9500Z",
+    "capital_raw": "64.30",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "35 RUE JOSEPH MONIER, 92500 RUEIL-MALMAISON",
+    "activite_raw": "Fonds de placement et entités financières similaires"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "BLANCHETIER Thierry",
+        "Commissaire aux comptes suppléant",
+        "68 ans - 07/1957",
+        "Depuis le 11/05/2014",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/thierry_blanchetier_1957-07\"> BLANCHETIER Thierry </a></div><span class=\"qualite\"> Commissaire aux comptes suppléant </span><div class=\"age-siren\"><span> 68 ans - 07/1957 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 11/05/2014 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\""
+    },
+    {
+      "parts_raw": [
+        "SCHNEIDER ELECTRIC INDUSTRIES SAS",
+        "Associé unique",
+        "SIREN :",
+        "954503439",
+        "Depuis le 11/05/2014",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"schneider-electric-industries-sas-954503439\"> SCHNEIDER ELECTRIC INDUSTRIES SAS </a></div><span class=\"qualite\"> Associé unique </span><div class=\"age-siren\"><span>SIREN : <a href=\"schneider-electric-industries-sas-954503439\">954503439</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 11/05/2014 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\""
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "SCHNEIDER ELECTRIC HOLDING EUROPE"
+      },
+      {
+        "year": "2014",
+        "context": "Adresse :"
+      },
+      {
+        "year": "2014",
+        "context": "Création :"
+      },
+      {
+        "year": "2002",
+        "context": "Dirigeant :"
+      },
+      {
+        "year": "2014",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2014",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2008",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2014",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2002",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2008",
+        "context": "Finances de SCHNEIDER ELECTRIC HOLDING EUROPE"
+      },
+      {
+        "year": "2014",
+        "context": "Suivre"
+      },
+      {
+        "year": "2014",
+        "context": "Suivre"
+      },
+      {
+        "year": "2014",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2012",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2012",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2011",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2011",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2010",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2010",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2009",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2008",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2008",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2008",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2007",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2007",
+        "context": "Document inconnu"
+      },
+      {
+        "year": "2002",
+        "context": "Comptes annuels de SCHNEIDER ELECTRIC HOLDING EUROPE"
+      },
+      {
+        "year": "2014",
+        "context": "RCS de Nanterre"
+      },
+      {
+        "year": "2014",
+        "context": "MODIFICATION"
+      },
+      {
+        "year": "2014",
+        "context": "RCS de Nanterre"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "35 RUE JOSEPH MONIER, 92500 RUEIL-MALMAISON"
+        ],
+        [
+          "Activité :",
+          "Fonds de placement et entités financières similaires"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2014)"
+        ],
+        [
+          "Création :",
+          "11/12/2002"
+        ],
+        [
+          "Dirigeant :",
+          "SCHNEIDER ELECTRIC INDUSTRIES SAS"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "444 578 256"
+        ],
+        [
+          "SIRET (siège) :",
+          "444 578 256 00026"
+        ],
+        [
+          "Numéro LEI :",
+          "969500ZRON8TEADOAA36"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR09444578256"
+        ],
+        [
+          "Inscription au RCS :",
+          "RADIÉ(du greffe de NANTERRE, le 30/04/2014)"
+        ],
+        [
+          "Inscription au RNE :",
+          "RADIÉ(le 30/04/2014)"
+        ],
+        [
+          "Numéro RCS :",
+          "444 578 256 R.C.S. Nanterre"
+        ],
+        [
+          "Capital social :",
+          "Inconnu"
+        ]
+      ],
+      "row_count": 9
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Code NAF ou APE :",
+          "64.30Z(Fonds de placement et entités financières similaires)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités des services financiers, hors assurance et caisses de retraite"
+        ],
+        [
+          "Forme d'exercice :",
+          "Agent commercial"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que SCHNEIDER ELECTRIC HOLDING EUROPE applique soit différente.:",
+          "Établissements financiers - IDCC 478"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31 Décembre"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "35 RUE JOSEPH MONIER92500 RUEIL-MALMAISON"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de SCHNEIDER ELECTRIC HOLDING EUROPE\nAucune information financière disponible."
+  },
+  "full_text_length": 14757,
+  "full_text_preview": "Société SCHNEIDER ELECTRIC HOLDING EUROPE : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nSCHNEIDER ELECTRIC HOLDING EUROPE\n444 578 256\n·\nRadiée depuis le 30/04/2014\nAdresse :\n35 RUE JOSEPH MONIER, 92500 RUEIL-MALMAISON\nActivité :\nFonds de placement et entités financières similaires\nEffectif :\n0 salarié\n(donnée 2014)\nCréation :\n11/12/2002\nDirigeant :\nSCHNEIDER ELECTRIC INDUSTRIES SAS\nSuivre cette entreprise\nInformations juridiques de SCHNEIDER ELECTRIC HOLDING EUROPE\nSIREN :\n444 578 256\nSIRET (siège) :\n444 578 256 00026\nNuméro LEI :\n969500ZRON8TEADOAA36\nForme juridique :\nSAS, société par actions simplifiée\nNuméro de TVA :\nFR09444578256\nInscription au RCS :\nRADIÉ\n(du greffe de NANTERRE, l"
+}

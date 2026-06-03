@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_devoteam_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_devoteam_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_devoteam_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_devoteam_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_devoteam_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_devoteam_com_contact.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "about": "https://www.devoteam.com/about-us",
+        "team": "https://www.devoteam.com/devoteam-foundation",
+        "clients": "https://www.devoteam.com/customer-workflows",
+        "services": "https://www.devoteam.com/services/ai-ml",
+        "contact": "https://www.devoteam.com/our-offices"
+    },
+    "scored_navigation": {
+        "about": {
+            "url": "https://www.devoteam.com/about-us",
+            "text": "Read more about us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.devoteam.com/devoteam-foundation",
+            "text": "Devoteam Foundation",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.devoteam.com/customer-workflows",
+            "text": "Customer workflows",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.devoteam.com/services/ai-ml",
+            "text": "Artificial Intelligence (AI)",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://www.devoteam.com/our-offices",
+            "text": "Our offices",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_devoteam_com.html"
+}

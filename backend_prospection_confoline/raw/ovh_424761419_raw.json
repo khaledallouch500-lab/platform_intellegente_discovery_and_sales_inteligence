@@ -1,0 +1,859 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/ovh-424761419",
+    "scraped_at": "2026-05-04T21:19:58.543695+00:00",
+    "match_score": 25,
+    "match_detail": "nom partiel +25",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "OVH(OVHCLOUD)",
+    "main_bloc_pairs": {
+      "Adresse ": "2 RUE KELLERMANN, 59100 ROUBAIX",
+      "Activité ": "Traitement de données, hébergement et activités connexes",
+      "Effectif ": "Entre 1 000 et 1 999 salariés",
+      "Création ": "15/10/1999",
+      "Dirigeant ": "Klaba Octave"
+    },
+    "siren_raw": "424 761 419",
+    "siret_raw": "424 761 419 00045",
+    "vat_raw": "FR22424761419",
+    "naf_raw": "7586G",
+    "capital_raw": "50 000 000,00 €",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Découvrez Pappers IA, votre as",
+    "effectif_raw": "Entre 1 000 et 1 999 salariés",
+    "adresse_raw": "2 RUE KELLERMANN, 59100 ROUBAIX",
+    "activite_raw": "Traitement de données, hébergement et activités connexes"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "KPMG S.A.",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "775726417",
+        "Depuis le 26/02/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"kpmg-sa-775726417\"> KPMG S.A. </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"kpmg-sa-775726417\">775726417</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 26/02/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\">"
+    },
+    {
+      "parts_raw": [
+        "Klaba Octave",
+        "Président",
+        "51 ans - 01/1975",
+        "Depuis le 05/04/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/octave_klaba_1975-01\"> Klaba Octave </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span> 51 ans - 01/1975 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 05/04/2017 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div class"
+    },
+    {
+      "parts_raw": [
+        "GRANT THORNTON",
+        "Commissaire aux comptes titulaire",
+        "Depuis le 02/11/1999"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"#\"> GRANT THORNTON </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 02/11/1999 </span></span></li>"
+    },
+    {
+      "parts_raw": [
+        "Paulin Michel",
+        "Ancien président",
+        "65 ans - 06/1960",
+        "Du 11/10/2021 au 02/11/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/michel_paulin_1960-06\"> Paulin Michel </a></div><span class=\"qualite\"> Ancien président </span><div class=\"age-siren\"><span> 65 ans - 06/1960 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 11/10/2021 au 02/11/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suiv"
+    },
+    {
+      "parts_raw": [
+        "Klaba Miroslaw",
+        "Ancien directeur général",
+        "44 ans - 12/1981",
+        "Du 01/09/2017 au 01/07/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/miroslaw_klaba_1981-12\"> Klaba Miroslaw </a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"><span> 44 ans - 12/1981 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 01/09/2017 au 01/07/2024 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i>"
+    },
+    {
+      "parts_raw": [
+        "KLABA Henryk",
+        "(Klaba)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien président",
+        "77 ans - 02/1949",
+        "Du 05/04/2017 au 01/07/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/henryk_klaba_1949-02\"> KLABA Henryk <span class=\"personne-nom-usage\"> (Klaba) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien président </span><div class=\"age-siren\"><span> 77 ans - 02/1949 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 05/04/2017 au 01/07/2024 </span><div class=\"notification\"><a class=\"short-l"
+    },
+    {
+      "parts_raw": [
+        "KLABA Halina",
+        "(Wachel)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien directeur général délégué",
+        "74 ans - 04/1952",
+        "Du 05/04/2017 au 01/07/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/halina_wachel_1952-04\"> KLABA Halina <span class=\"personne-nom-usage\"> (Wachel) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien directeur général délégué </span><div class=\"age-siren\"><span> 74 ans - 04/1952 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 05/04/2017 au 01/07/2024 </span><div class=\"notification\""
+    },
+    {
+      "parts_raw": [
+        "INSTITUT DE GESTION ET D'EXPERTISE COMPTABLE - IGEC",
+        "Ancien commissaire aux comptes suppléant",
+        "SIREN :",
+        "662000512",
+        "Du 05/04/2017 au 01/07/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"institut-de-gestion-et-dexpertise-comptable-igec-662000512\"> INSTITUT DE GESTION ET D'EXPERTISE COMPTABLE - IGEC </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"institut-de-gestion-et-dexpertise-comptable-igec-662000512\">662000512</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 05/04/2017 au 01/07/2024 </spa"
+    },
+    {
+      "parts_raw": [
+        "ALLARD Laurent",
+        "(Allard)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien directeur général",
+        "64 ans - 11/1961",
+        "Du 05/04/2017 au 18/06/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/laurent_allard_1961-11\"> ALLARD Laurent <span class=\"personne-nom-usage\"> (Allard) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"><span> 64 ans - 11/1961 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 05/04/2017 au 18/06/2017 </span><div class=\"notification\"><a c"
+    },
+    {
+      "parts_raw": [
+        "SJA AUDIT ET CONSEIL",
+        "Ancien commissaire aux comptes suppléant",
+        "SIREN :",
+        "520500182",
+        "Du 05/04/2017 au 07/06/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"sja-audit-et-conseil-520500182\"> SJA AUDIT ET CONSEIL </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"sja-audit-et-conseil-520500182\">520500182</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 05/04/2017 au 07/06/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class="
+    },
+    {
+      "parts_raw": [
+        "DILIGENTIA AUDIT SARL",
+        "Ancien commissaire aux comptes titulaire",
+        "SIREN :",
+        "402994412",
+        "Du 05/04/2017 au 07/06/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"diligentia-audit-sarl-402994412\"> DILIGENTIA AUDIT SARL </a></div><span class=\"qualite\"> Ancien commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"diligentia-audit-sarl-402994412\">402994412</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 05/04/2017 au 07/06/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i cla"
+    },
+    {
+      "parts_raw": [
+        "SCI OVH",
+        "Associé indéfiniment responsable",
+        "SIREN :",
+        "809769953",
+        "Depuis le 19/02/2015",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"sci-ovh-809769953\" rel=\"nofollow\" title=\"SCI OVH\"> SCI OVH </a></div><span class=\"qualite\">Associé indéfiniment responsable</span><div class=\"age-siren\"><span>SIREN : <a href=\"sci-ovh-809769953\">809769953</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 19/02/2015 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-righ"
+    },
+    {
+      "parts_raw": [
+        "OPENIO",
+        "Président",
+        "SIREN :",
+        "812304798",
+        "Depuis le 22/07/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"openio-812304798\" rel=\"nofollow\" title=\"OPENIO\"> OPENIO </a></div><span class=\"qualite\">Président</span><div class=\"age-siren\"><span>SIREN : <a href=\"openio-812304798\">812304798</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 22/07/2020 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"><"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nDécouvrez Pappers IA, votre assistant entraîné sur les données Pappers",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n976M",
+      "CA (%)\n10,9",
+      "CA)\n-7,6",
+      "CA)\n6,7",
+      "CA)\n-14,3",
+      "CA (j)\n13,9",
+      "CA (%)\n25",
+      "CA (%)\n46,1"
+    ],
+    "resultat_lines": [
+      "Résultat net\nEffectif",
+      "Résultat net (€)\n23,6M",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBERGEMENTS,EQUIP PERIPHERIQUES\nCode NAF ou APE :",
+      "EBITDA - EBE (€)\n231M",
+      "EBITDA (%)\n23,6",
+      "EBITDA)\n2,8",
+      "EBE (898 266 432)\nCité 1 fois en 2021",
+      "EBE\nde la relation :",
+      "EBECQUE\nEn savoir plus",
+      "EBEERGEMENT EN CLOUD PRIVE D UN SERVICE DE IAAS ET DE DAAS\nMontant :",
+      "ebergement et infogerance des serveurs dedies a la datavisualisation collaborative Qlik\nMontant :",
+      "EBEERGEMENT EN CLOUD PRIVE D UN SERVICE DE IAAS ET DE DAAS\nMontant :"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n127M",
+      "fonds propres (%)\n18,5"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n648M",
+      "endettement (Gearing)\n5,1"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 04/05/2026"
+      },
+      {
+        "year": "2026",
+        "context": "OVH"
+      },
+      {
+        "year": "2023",
+        "context": "Création :"
+      },
+      {
+        "year": "2026",
+        "context": "Domiciliez votre entreprise dès 14,90 € ht/mois."
+      },
+      {
+        "year": "2008",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2024",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2023",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2022",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2022",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2022",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2022",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2022",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2022",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2021",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2021",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2020",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2019",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2018",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2017",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2017",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2017",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2015",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2013",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2012",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2006",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2018",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2024",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2017",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2019",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2016",
+        "context": "Date de clôture :"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "2 RUE KELLERMANN, 59100 ROUBAIX"
+        ],
+        [
+          "Activité :",
+          "Traitement de données, hébergement et activités connexes"
+        ],
+        [
+          "Effectif :",
+          "Entre 1 000 et 1 999 salariés(donnée 2023)"
+        ],
+        [
+          "Création :",
+          "15/10/1999"
+        ],
+        [
+          "Dirigeant :",
+          "Klaba Octave"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "424 761 419"
+        ],
+        [
+          "SIRET (siège) :",
+          "424 761 419 00045"
+        ],
+        [
+          "Numéro LEI :",
+          "9695007586GCAKPYJ703"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR22424761419"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de LILLEMETROPOLE , le 02/11/1999 )"
+        ],
+        [
+          "",
+          "Voir 5 observations du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT"
+        ],
+        [
+          "Numéro RCS :",
+          "424 761 419 R.C.S. Lillemetropole"
+        ],
+        [
+          "Capital social :",
+          "50 000 000,00 €"
+        ]
+      ],
+      "row_count": 10
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "La fabrication de serveurs informatiques, de centrales d'hébergement, d'ordinateurs et d'équipements périphériques, la réparation et l'entretien de serveurs informatiques, de centrales d'hébergement, d'ordinateurs...Voir plus"
+        ],
+        [
+          "Autres activités :",
+          "FABRICATION SERVEURS INFORMATIQUES,CENTRALES HEBERGEMENTS,EQUIP PERIPHERIQUES"
+        ],
+        [
+          "Code NAF ou APE :",
+          "63.11Z(Traitement de données, hébergement et activités connexes)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Services d'information"
+        ],
+        [
+          "Forme d'exercice :",
+          "Artisanale non réglementée"
+        ],
+        [
+          "Conventions collectives :",
+          "5 branches industries alimentaires diverses - IDCC 3109Métallurgie - IDCC 3248"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/08/2026"
+        ]
+      ],
+      "row_count": 7
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2025",
+          "2024",
+          "2023",
+          "2022"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "976M",
+          "880M",
+          "790M",
+          "655M"
+        ],
+        [
+          "Marge brute (€)",
+          "1,01Mds",
+          "942M",
+          "811M",
+          "622M"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "231M",
+          "187M",
+          "144M",
+          "142M"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "31,1M",
+          "11M",
+          "-16,6M",
+          "-9,4M"
+        ],
+        [
+          "Résultat net (€)",
+          "23,6M",
+          "-20,9M",
+          "-70,4M",
+          "-43,3M"
+        ],
+        [
+          "Croissance",
+          "2025",
+          "2024",
+          "2023",
+          "2022"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "10,9",
+          "11,5",
+          "20,6",
+          "17,7"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "103",
+          "107",
+          "103",
+          "95"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "23,6",
+          "21,2",
+          "18,2",
+          "21,7"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "3,2",
+          "1,3",
+          "-2,1",
+          "-1,4"
+        ],
+        [
+          "Gestion BFR",
+          "2025",
+          "2024",
+          "2023",
+          "2022"
+        ],
+        [
+          "BFR (€)",
+          "-20,3M",
+          "-98,6M",
+          "-80,6M",
+          "-24M"
+        ],
+        [
+          "BFR exploitation (€)",
+          "17,9M",
+          "-26,2M",
+          "-16,3M",
+          "62,2M"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-38,3M",
+          "-72,4M",
+          "-64,3M",
+          "-86,2M"
+        ],
+        [
+          "BFR (j de CA)",
+          "-7,6",
+          "-40,9",
+          "-37,2",
+          "-13,4"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "6,7",
+          "-10,9",
+          "-7,5",
+          "34,7"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-14,3",
+          "-30",
+          "-29,7",
+          "-48,1"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "43,8",
+          "35,1",
+          "39,9",
+          "72,5"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "65",
+          "84,3",
+          "90,6",
+          "87,8"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "13,9",
+          "19,7",
+          "24,2",
+          "35,2"
+        ],
+        [
+          "Autonomie financière",
+          "2025",
+          "2024",
+          "2023",
+          "2022"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "244M",
+          "182M",
+          "115M",
+          "118M"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "25",
+          "20,7",
+          "14,5",
+          "18"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "-18,1M",
+          "-84M",
+          "-76,6M",
+          "-20,4M"
+        ],
+        [
+          "Couverture du BFR",
+          "0,9",
+          "0,9",
+          "1",
+          "0,8"
+        ],
+        [
+          "Trésorerie (€)",
+          "2,59M",
+          "3,51M",
+          "2,3M",
+          "2,64M"
+        ],
+        [
+          "Dettes financières (€)",
+          "648M",
+          "569M",
+          "687M",
+          "598M"
+        ],
+        [
+          "Capacité de remboursement",
+          "2,6",
+          "3,1",
+          "6",
+          "5"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "5,1",
+          "5,4",
+          "-23,3",
+          "14,5"
+        ],
+        [
+          "Autonomie financière (%)",
+          "12,1",
+          "10,8",
+          "-3,1",
+          "4,4"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "2,8",
+          "3",
+          "4,8",
+          "4,2"
+        ],
+        [
+          "Solvabilité",
+          "2025",
+          "2024",
+          "2023",
+          "2022"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "271M",
+          "",
+          "",
+          "264M"
+        ],
+        [
+          "Liquidité générale",
+          "0,9",
+          "",
+          "",
+          "0,9"
+        ],
+        [
+          "Couverture des dettes",
+          "1,3",
+          "1,5",
+          "1,2",
+          "1,3"
+        ],
+        [
+          "Fonds propres (€)",
+          "127M",
+          "104M",
+          "-29,4M",
+          "41M"
+        ],
+        [
+          "Rentabilité",
+          "2025",
+          "2024",
+          "2023",
+          "2022"
+        ],
+        [
+          "Marge nette (%)",
+          "2,4",
+          "-2,4",
+          "-8,9",
+          "-6,6"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "18,5",
+          "-20,1",
+          "240",
+          "-105"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "2,2",
+          "-2,2",
+          "-7,4",
+          "-4,7"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "450M",
+          "393M",
+          "336M",
+          "305M"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "46,1",
+          "44,6",
+          "42,6",
+          "46,6"
+        ],
+        [
+          "Structure d'activité",
+          "2025",
+          "2024",
+          "2023",
+          "2022"
+        ],
+        [
+          "Effectif",
+          "",
+          "",
+          "",
+          "1,86K"
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "206M",
+          "192M",
+          "180M",
+          "154M"
+        ],
+        [
+          "Salaires / CA (%)",
+          "21,1",
+          "21,8",
+          "22,7",
+          "23,5"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "8,64M",
+          "7,24M",
+          "7,01M",
+          "8,02M"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "361M",
+          "",
+          "",
+          "270M"
+        ]
+      ],
+      "row_count": 49
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "2 RUE KELLERMANN59100 ROUBAIX"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2025\n2024\n2023\n2022\nChiffre d'affaires (€)\n976M\n880M\n790M\n655M\nMarge brute (€)\n1,01Mds\n942M\n811M\n622M\nEBITDA - EBE (€)\n231M\n187M\n144M\n142M\nRésultat d'exploitation (€)\n31,1M\n11M\n-16,6M\n-9,4M\nRésultat net (€)\n23,6M\n-20,9M\n-70,4M\n-43,3M\nCroissance\n2025\n2024\n2023\n2022\nTaux de croissance du CA (%)\n10,9\n11,5\n20,6\n17,7\nTaux de marge brute (%)\n103\n107\n103\n95\nTaux de marge d'EBITDA (%)\n23,6\n21,2\n18,2\n21,7\nTaux de marge opérationnelle (%)\n3,2\n1,3\n-2,1\n-1,4\nGestion BFR\n2025\n2024\n2023\n2022\nBFR (€)\n-20,3M\n-98,6M\n-80,6M\n-24M\nBFR exploitation (€)\n17,9M\n-26,2M\n-16,3M\n62,2M\nBFR hors exploitation (€)\n-38,3M\n-72,4M\n-64,3M\n-86,2M\nBFR (j de CA)\n-7,6\n-40,9\n-37,2\n-13,4\nBFR exploitation (j de CA)\n6,7\n-10,9\n-7,5\n34,7\nBFR hors exploitation (j de CA)\n-14,3\n-30\n-29,7\n-48,1\nDélai de paiement clients (j)\n43,8\n35,1\n39,9\n72,5\nDélai de paiement fournisseurs (j)\n65\n84,3\n90,6\n87,8\nRatio des stocks / CA (j)\n13,9\n19,7\n24,2\n35,2\nAutonomie financière\n2025\n2024\n2023\n2022\nCapacité d'autofinancement (€)\n244M\n182M\n115M\n118M\nCapacité d'autofinancement / CA (%)\n25\n20,7\n14,5\n18\nFonds de roulement net global (€)\n-18,1M\n-84M\n-76,6M\n-20,4M\nCouverture du BFR\n0,9\n0,9\n1\n0,8\nTrésorerie (€)\n2,59M\n3,51M\n2,3M\n2,64M\nDettes financières (€)\n648M\n569M\n687M\n598M\nCapacité de remboursement\n2,6\n3,1\n6\n5\nRatio d'endettement (Gearing)\n5,1\n5,4\n-23,3\n14,5\nAutonomie financière (%)\n12,1\n10,8\n-3,1\n4,4\nTaux de levier (DFN/EBITDA)\n2,8\n3\n4,8\n4,2\nSolvabilité\n2025\n2024\n2023\n2022\nÉtat des dettes à 1 an au plus (€)\n271M\n264M\nLiquidité générale\n0,9\n0,9\nCouverture des dettes\n1,3\n1,5\n1,2\n1,3\nFonds propres (€)\n127M\n104M\n-29,4M\n41M\nRentabilité\n2025\n2024\n2023\n2022\nMarge nette (%)\n2,4\n-2,4\n-8,9\n-6,6\nRentabilité sur fonds propres (%)\n18,5\n-20,1\n240\n-105\nRentabilité économique (%)\n2,2\n-2,2\n-7,4\n-4,7\nValeur ajoutée (€)\n450M\n393M\n336M\n305M\nValeur ajoutée / CA (%)\n46,1\n44,6\n42,6\n46,6\nStructure d'activité\n2025\n2024\n2023\n2022\nEffectif\n1,86K\nSalaires et charges sociales (€)\n206M\n192M\n180M\n154M\nSalaires / CA (%)\n21,1\n21,8\n22,7\n23,5\nImpôts et taxes (€)\n8,64M\n7,24M\n7,01M\n8,02M\nChiffre d'affaires à l'export (€)\n361M\n270M"
+    ],
+    "id_finances": "Finances de OVH\nChiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2025\n2024\n2023\n2022\nChiffre d'affaires (€)\n976M\n880M\n790M\n655M\nMarge brute (€)\n1,01Mds\n942M\n811M\n622M\nEBITDA - EBE (€)\n231M\n187M\n144M\n142M\nRésultat d'exploitation (€)\n31,1M\n11M\n-16,6M\n-9,4M\nRésultat net (€)\n23,6M\n-20,9M\n-70,4M\n-43,3M\nCroissance\n2025\n2024\n2023\n2022\nTaux de croissance du CA (%)\n10,9\n11,5\n20,6\n17,7\nTaux de marge brute (%)\n103\n107\n103\n95\nTaux de marge d'EBITDA (%)\n23,6\n21,2\n18,2\n21,7\nTaux de marge opérationnelle (%)\n3,2\n1,3\n-2,1\n-1,4\nGestion BFR\n2025\n2024\n2023\n2022\nBFR (€)\n-20,3M\n-98,6M\n-80,6M\n-24M\nBFR exploitation (€)\n17,9M\n-26,2M\n-16,3M\n62,2M\nBFR hors exploitation (€)\n-38,3M\n-72,4M\n-64,3M\n-86,2M\nBFR (j de CA)\n-7,6\n-40,9\n-37,2\n-13,4\nBFR exploitation (j de CA)\n6,7\n-10,9\n-7,5\n34,7\nBFR hors exploitation (j de CA)\n-14,3\n-30\n-29,7\n-48,1\nDélai de paiement clients (j)\n43,8\n35,1\n39,9\n72,5\nDélai de paiement fournisseurs (j)\n65\n84,3\n90,6\n87,8\nRatio des stocks / CA (j)\n13,9\n19,7\n24,2\n35,2\nAutonomie financière\n2025\n2024\n2023\n2022\nCapacité d'autofinancement (€)\n244M\n182M\n115M\n118M\nCapacité d'autofinancement / CA (%)\n25\n20,7\n14,5\n18\nFonds de roulement net global (€)\n-18,1M\n-84M\n-76,6M\n-20,4M\nCouverture du BFR\n0,9\n0,9\n1\n0,8\nTrésorerie (€)\n2,59M\n3,51M\n2,3M\n2,64M\nDettes financières (€)\n648M\n569M\n687M\n598M\nCapacité de remboursement\n2,6\n3,1\n6\n5\nRatio d'endettement (Gearing)\n5,1\n5,4\n-23,3\n14,5\nAutonomie financière (%)\n12,1\n10,8\n-3,1\n4,4\nTaux de levier (DFN/EBITDA)\n2,8\n3\n4,8\n4,2\nSolvabilité\n2025\n2024\n2023\n2022\nÉtat des dettes à 1 an au plus (€)\n271M\n264M\nLiquidité générale\n0,9\n0,9\nCouverture des dettes\n1,3\n1,5\n1,2\n1,3\nFonds propres (€)\n127M\n104M\n-29,4M\n41M\nRentabilité\n2025\n2024\n2023\n2022\nMarge nette (%)\n2,4\n-2,4\n-8,9\n-6,6\nRentabilité sur fonds propres (%)\n18,5\n-20,1\n240\n-105\nRentabilité économique (%)\n2,2\n-2,2\n-7,4\n-4,7\nValeur ajoutée (€)\n450M\n393M\n336M\n305M\nValeur ajoutée / CA (%)\n46,1\n44,6\n42,6\n46,6\nStructure d'activité\n2025\n2024\n2023\n2022\nEffectif\n1,86K\nSalaires et charges sociales (€)\n206M\n192M\n180M\n154M\nSalaires / CA (%)\n21,1\n21,8\n22,7\n23,5\nImpôts et taxes (€)\n8,64M\n7,24M\n7,01M\n8,02M\nChiffre d'affaires à l'export (€)\n361M\n270M"
+  },
+  "full_text_length": 70935,
+  "full_text_preview": "Société OVH (424761419) : Chiffre d'affaires, statuts, extrait d'immatriculation\nDécouvrez Pappers IA, votre assistant entraîné sur les données Pappers\nInterrogez en langage naturel nos bases de données entreprise, justice, immobilier et politique. La fiabilité des données Pappers, la puissance de l’IA.\nEn savoir plus\nDécouvir les meilleurs cas d’usage\nNos différentes solutions selon vos besoins\nDécouvrez les autres services Pappers\nFormalités d’entreprise\nAnnonces légales, création d'entreprise, registres dématérialisés\nPappers Services\nL'actualité institutionnelle\nTextes de lois, amendements, questions et députés\nPappers Politique\nVotre\nveille juridique\nConsultez la jurisprudence et activez une veille personnalisée\nPappers Justice\nToute la donnée immobilière\nProspectez et détecter des opportunités immobilières\nPappers Immobilier\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 04/05/2026\nMise à jour RNE : le 04/05/2026\nMise à jour INSEE : le 04/05/2026\nOVH\n(OVHCLOUD)\n424 761 419\n·\nActive\nAdresse :\n2 RUE KELLERMANN, 59100 ROUBAIX\nActivité :\nTraitement de données, hébergement et activités connexes\nEffectif :\nEntre 1 000 e"
+}

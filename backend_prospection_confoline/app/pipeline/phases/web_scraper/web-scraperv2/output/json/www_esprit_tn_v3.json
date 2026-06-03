@@ -1,0 +1,88 @@
+{
+    "company_name": "ESPRIT",
+    "services": [
+        "Admission",
+        "Espace étudiant",
+        "Contactez-nous",
+        "Ingénieur - Tunis",
+        "ESPRIT PREPA - Tunis",
+        "ESPRIM - Monastir",
+        "BAC+3 : Bachelor",
+        "BAC+5 : Masters professionnels",
+        "Admissions",
+        "Cours du jour",
+        "Cours du soir",
+        "Alternance",
+        "Mobilité Internationale",
+        "Informations pratiques",
+        "Paiement en ligne"
+    ],
+    "clients": [
+        "Vector",
+        "Une grande mobilité à l'international"
+    ],
+    "technologies": [
+        "EUR-ACE",
+        "CTI",
+        "IA",
+        "Big Data",
+        "Huawei",
+        "NVIDIA",
+        "Orange",
+        "APP/PBL",
+        "nouvelles technologies",
+        "SAP"
+    ],
+    "founded_year": 2003,
+    "company_size": null,
+    "email": "contact@esprit.tn",
+    "phone": null,
+    "linkedin_url": "https://www.linkedin.com/company/esprit_2",
+    "country": "Tunisia",
+    "_source_page": "welcome",
+    "logo_url": null,
+    "address": "2 rue André Ampère - 2083 - Pôle Technologique - El Ghazala",
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_esprit_tn.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_esprit_tn_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_esprit_tn_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_esprit_tn_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_esprit_tn_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_esprit_tn_clients.md"
+    ],
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.esprit.tn/contact",
+            "text": "Contactez-nous",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.esprit.tn/admissions",
+            "text": "Admission",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.esprit.tn/groupe-esprit/centre-de-carriere",
+            "text": "Career Center",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "services": {
+            "url": "http://www.esprit.tn/nos-programmes",
+            "text": "Nos Programmes",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.esprit.tn/nos-programmes/classe-internationale-2",
+            "text": "Classe Internationale",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.esprit.tn",
+    "region": "MENA"
+}

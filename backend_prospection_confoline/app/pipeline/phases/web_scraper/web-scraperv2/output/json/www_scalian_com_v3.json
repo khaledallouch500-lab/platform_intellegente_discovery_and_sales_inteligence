@@ -1,0 +1,90 @@
+{
+    "company_name": "SCALIAN",
+    "services": [
+        "Business Security Tool",
+        "SWING",
+        "Simulation",
+        "Supervision",
+        "Supply Chain & Manufacturing",
+        "Sustainability",
+        "Mission Critical Software",
+        "Logiciels embarqués sur mesure",
+        "Bootloaders",
+        "drivers",
+        "Systèmes d’exploitation temps réel (MRTOS)",
+        "Solutions de maintien en conditions opérationnelles (MCO/MCS)",
+        "Cybersécurité"
+    ],
+    "clients": [
+        "Thales",
+        "Naval Group",
+        "Safran",
+        "Airbus",
+        "MBDA",
+        "NATO OTAN",
+        "Ministère des Armées",
+        "Ministère de l'Intérieur",
+        "Nexter",
+        "FN Herstal"
+    ],
+    "technologies": [
+        "IA explicable (XAI)",
+        "numérisation des systèmes",
+        "cybersécurité des systèmes embarqués",
+        "Axeptio",
+        "Plateforme de Gestion du Consentement",
+        "Scalian Consulting",
+        "Business Security Tool"
+    ],
+    "founded_year": null,
+    "company_size": 6000,
+    "linkedin_url": "https://www.linkedin.com/company/scaliangroup",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "logo_url": null,
+    "address": null,
+    "country": null,
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_scalian_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_scalian_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_scalian_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_scalian_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_scalian_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_scalian_com_technology.md"
+    ],
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.scalian.com/contact",
+            "text": "Contact",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.scalian.com/expertises",
+            "text": "Expertises",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.scalian.com/expertise/mission-critical-software",
+            "text": "Mission Critical Software",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.scalian.com/expertise/project-management",
+            "text": "Project Management",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://www.scalian.com/secteurs/defense-securite",
+            "text": "Défense et sécurité",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.scalian.com"
+}

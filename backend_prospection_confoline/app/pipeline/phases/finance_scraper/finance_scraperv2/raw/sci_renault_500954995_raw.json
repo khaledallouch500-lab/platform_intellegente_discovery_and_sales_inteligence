@@ -1,0 +1,273 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/sci-renault-500954995",
+    "scraped_at": "2026-03-31T17:46:21.069921+00:00",
+    "match_score": 25,
+    "match_detail": "nom partiel +25",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "SCI RENAULT",
+    "main_bloc_pairs": {
+      "Adresse ": "11 RUE DE LA SOMME, 49300 CHOLET",
+      "Activité ": "Location de terrains et d'autres biens immobiliers",
+      "Effectif ": "0 salarié",
+      "Création ": "12/11/2007",
+      "Dirigeants ": "Renault Samuel"
+    },
+    "siren_raw": "500 954 995",
+    "siret_raw": "500 954 995 00014",
+    "vat_raw": "FR56500954995",
+    "capital_raw": "1 000,00 €",
+    "legal_form_raw": "SCI, société civile immobilière",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "11 RUE DE LA SOMME, 49300 CHOLET",
+    "activite_raw": "Location de terrains et d'autres biens immobiliers"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Renault Samuel",
+        "Gérant et associé indéfiniment responsable",
+        "49 ans - 06/1976",
+        "Depuis le 12/11/2007",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/samuel_renault_1976-06\"> Renault Samuel </a></div><span class=\"qualite\"> Gérant et associé indéfiniment responsable </span><div class=\"age-siren\"><span> 49 ans - 06/1976 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 12/11/2007 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\">"
+    },
+    {
+      "parts_raw": [
+        "RENAULT Stephanie",
+        "(Galichet)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Gérant et associé indéfiniment responsable",
+        "48 ans - 02/1978",
+        "Depuis le 12/11/2007",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/stephanie_galichet_1978-02\"> RENAULT Stephanie <span class=\"personne-nom-usage\"> (Galichet) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Gérant et associé indéfiniment responsable </span><div class=\"age-siren\"><span> 48 ans - 02/1978 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 12/11/2007 </span><div class=\"notif"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "SCI RENAULT"
+      },
+      {
+        "year": "2026",
+        "context": "Création :"
+      },
+      {
+        "year": "2007",
+        "context": "Dirigeants :"
+      },
+      {
+        "year": "2007",
+        "context": "Inscription au RNE :"
+      },
+      {
+        "year": "2007",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2007",
+        "context": "Etablissements de l'entreprise SCI RENAULT"
+      },
+      {
+        "year": "2007",
+        "context": "Suivre"
+      },
+      {
+        "year": "2007",
+        "context": "Suivre"
+      },
+      {
+        "year": "2007",
+        "context": "Ouvrez et tenez vos registres dématérialisés sur Pappers Services"
+      },
+      {
+        "year": "2008",
+        "context": "RCS d'Angers"
+      },
+      {
+        "year": "2008",
+        "context": "Cartographie de SCI RENAULT"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "11 RUE DE LA SOMME, 49300 CHOLET"
+        ],
+        [
+          "Activité :",
+          "Location de terrains et d'autres biens immobiliers"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2026)"
+        ],
+        [
+          "Création :",
+          "12/11/2007"
+        ],
+        [
+          "Dirigeants :",
+          "Renault Samuel,RENAULT Stephanie"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "500 954 995"
+        ],
+        [
+          "SIRET (siège) :",
+          "500 954 995 00014"
+        ],
+        [
+          "Forme juridique :",
+          "SCI, société civile immobilière"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR56500954995"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe d'ANGERS , le 14/11/2007 )"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 14/11/2007)"
+        ],
+        [
+          "Numéro RCS :",
+          "500 954 995 R.C.S. Angers"
+        ],
+        [
+          "Capital social :",
+          "1 000,00 €"
+        ]
+      ],
+      "row_count": 8
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Location immeuble"
+        ],
+        [
+          "Code NAF ou APE :",
+          "68.20B(Location de terrains et d'autres biens immobiliers)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités immobilières"
+        ],
+        [
+          "Formes d'exercice :",
+          "Gestion de biens, Commerciale"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que SCI RENAULT applique soit différente.:",
+          "Immobilier - IDCC 1527"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "11 RUE DE LA SOMME49300 CHOLET"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Expert-comptable immobilier",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Gestion locative",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Assurance",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de SCI RENAULT\nAucune information financière disponible."
+  },
+  "full_text_length": 7523,
+  "full_text_preview": "Société SCI RENAULT : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nSCI RENAULT\n500 954 995\n·\nActive\nAdresse :\n11 RUE DE LA SOMME, 49300 CHOLET\nActivité :\nLocation de terrains et d'autres biens immobiliers\nEffectif :\n0 salarié\n(donnée 2026)\nCréation :\n12/11/2007\nDirigeants :\nRenault Samuel\n,\nRENAULT Stephanie\nSuivre cette entreprise\nInformations juridiques de SCI RENAULT\nSIREN :\n500 954 995\nSIRET (siège) :\n500 954 995 00014\nForme juridique :\nSCI, société civile immobilière\nNuméro de TVA :\nFR56500954995\nInscription au RCS :\nINSCRIT\n(au greffe d'ANGERS , le 14/11/2007 )\nInscription au RNE :\nINSCRIT\n(le 14/11/2007)\nNuméro RCS :\n500 954 995 R.C.S. Angers\nCapital social :\n1 000,00 €\nAvis situ"
+}

@@ -1,0 +1,175 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\extia_499379923_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T16:35:18.774684+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/extia-499379923",
+      "scraped_at": "2026-03-31T16:35:18.323223+00:00",
+      "match_score": 60,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "EXTIA",
+      "siren": "499379923",
+      "siret": "49937992300042",
+      "vat_number": "FR01499379923",
+      "naf_code": "9500R",
+      "legal_form": "SAS, société par actions simplifiée",
+      "capital_raw": "63 600,00 €"
+    },
+    "localisation": {
+      "adresse_raw": "1 AVENUE DE LA CRISTALLERIE, 92310 SEVRES",
+      "code_postal": "92310",
+      "ville": "SEVRES",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Ingénierie, études techniques",
+      "naf_code": "9500R",
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "Entre 1 000 et 1 999 salariés",
+      "min": 999,
+      "max": 999,
+      "label": "ETI"
+    },
+    "dirigeants": [
+      {
+        "nom": "CUBEX",
+        "titre": "Président",
+        "age": null,
+        "naissance": "8815",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "EXTIA R&D",
+        "titre": "Président",
+        "age": null,
+        "naissance": "8012",
+        "is_pdg": false,
+        "is_dg": false
+      },
+      {
+        "nom": "APINI",
+        "titre": "Président",
+        "age": null,
+        "naissance": "8183",
+        "is_pdg": false,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "html_table",
+      "annees_disponibles": [
+        "2023",
+        "2022",
+        "2021",
+        "2020"
+      ],
+      "historique": {
+        "2023": {
+          "ca": {
+            "value": 193000000,
+            "unit": "EUR",
+            "raw": "193M"
+          },
+          "ebitda": {
+            "value": 25200000,
+            "unit": "EUR",
+            "raw": "25,2M"
+          },
+          "dettes_financieres": {
+            "value": 1320000,
+            "unit": "EUR",
+            "raw": "1,32M"
+          },
+          "capitaux_propres": {
+            "value": 145000000,
+            "unit": "EUR",
+            "raw": "145M"
+          }
+        },
+        "2022": {
+          "ca": {
+            "value": 173000000,
+            "unit": "EUR",
+            "raw": "173M"
+          },
+          "ebitda": {
+            "value": 26300000,
+            "unit": "EUR",
+            "raw": "26,3M"
+          },
+          "dettes_financieres": {
+            "value": 0,
+            "unit": "EUR",
+            "raw": "0"
+          },
+          "capitaux_propres": {
+            "value": 127000000,
+            "unit": "EUR",
+            "raw": "127M"
+          }
+        },
+        "2021": {
+          "ca": {
+            "value": 166000000,
+            "unit": "EUR",
+            "raw": "166M"
+          },
+          "ebitda": {
+            "value": 25900000,
+            "unit": "EUR",
+            "raw": "25,9M"
+          },
+          "dettes_financieres": {
+            "value": 28100,
+            "unit": "EUR",
+            "raw": "28,1K"
+          },
+          "capitaux_propres": {
+            "value": 118000000,
+            "unit": "EUR",
+            "raw": "118M"
+          }
+        },
+        "2020": {
+          "ca": {
+            "value": 145000000,
+            "unit": "EUR",
+            "raw": "145M"
+          },
+          "ebitda": {
+            "value": 21600000,
+            "unit": "EUR",
+            "raw": "21,6M"
+          },
+          "dettes_financieres": {
+            "value": 28000,
+            "unit": "EUR",
+            "raw": "28K"
+          },
+          "capitaux_propres": {
+            "value": 101000000,
+            "unit": "EUR",
+            "raw": "101M"
+          },
+          "effectif": {
+            "value": 1620,
+            "unit": "EUR",
+            "raw": "1,62K"
+          }
+        }
+      },
+      "derniere_annee": "2023",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 37.9
+}

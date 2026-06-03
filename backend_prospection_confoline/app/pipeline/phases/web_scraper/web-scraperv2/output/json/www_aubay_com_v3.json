@@ -1,0 +1,65 @@
+{
+    "company_name": "Aubay",
+    "services": [
+        "Consulting",
+        "Digital Experience",
+        "Automatisation intelligente",
+        "Agile",
+        "Services applicatifs",
+        "Data & AI",
+        "Cybersécurité",
+        "Infrastuctures",
+        "Cloud",
+        "Test et automatisation",
+        "Assurance",
+        "Consulting digital",
+        "Data & Analytics",
+        "Digital expérience",
+        "Infrastructure cloud"
+    ],
+    "clients": null,
+    "technologies": [
+        "Intelligence Artificielle",
+        "Numérique Responsable",
+        "Automatisation Intelligente",
+        "Nouvelles Pratiques de Développement"
+    ],
+    "founded_year": 2016,
+    "company_size": null,
+    "email": "aubayuk@aubay.com",
+    "phone": "+33 (0)1 46 10 67 67",
+    "linkedin_url": "https://www.linkedin.com/company/aubay",
+    "address": "13, rue Louis Pasteur",
+    "country": "France",
+    "_source_page": "welcome",
+    "logo_url": null,
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_aubay_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_aubay_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_aubay_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_aubay_com_technology.md"
+    ],
+    "scored_navigation": {
+        "about": {
+            "url": "https://aubay.com/investisseurs/gouvernance",
+            "text": "3-Gouvernance",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://aubay.com/aubay-x-0",
+            "text": "Aubay Life",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://aubay.com/declaration-accessibilite",
+            "text": "Déclaration d’accessibilité",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.aubay.com",
+    "region": "Europe"
+}

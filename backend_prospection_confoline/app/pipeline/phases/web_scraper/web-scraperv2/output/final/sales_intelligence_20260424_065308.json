@@ -1,0 +1,287 @@
+[
+    {
+        "company_id": null,
+        "company_name": "Cynoia",
+        "website_url": "https://www.cynoia.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/cynoia",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Espace de travail",
+            "espace de travail unifiée, efficace et rentable",
+            "Planifiez des campagnes",
+            "Partagez des retours",
+            "Tenez des réunions",
+            "Suivez les calendriers",
+            "Organisez les actifs créatifs",
+            "Plateforme",
+            "Planification de programmes",
+            "Chat des bénévoles"
+        ],
+        "partners": null,
+        "clients": [
+            "Ooredoo"
+        ],
+        "team_members": null,
+        "founded_year": 2022,
+        "company_size": "300 personnes",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "IA",
+            "Google Calendar",
+            "Slack",
+            "Zoom",
+            "Monday",
+            "Notion"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "LINEDATA",
+        "website_url": "https://www.linedata.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/7341",
+        "email": "getinfo@linedata.com",
+        "phone": "+1 212 485 8580",
+        "address": null,
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Asset Managers",
+            "AI & Analytics",
+            "Services",
+            "Lenders and lessors",
+            "Front Office",
+            "Middle & Back Office",
+            "Tech & Infrastructure",
+            "Asset Servicers",
+            "digitize and automate your fund oversight",
+            "digitalization"
+        ],
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": 2022,
+        "company_size": "1350  employees",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "AI & Analytics",
+            "AWS"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "AVEMPACE",
+        "website_url": "https://www.avempace.com",
+        "logo_url": "https://avempace.com/wp-content/uploads/2021/01/logo-brit.png",
+        "linkedin_url": null,
+        "email": "avempace@avempace.com",
+        "phone": null,
+        "address": null,
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Admisión",
+            "Matrícula",
+            "Becas",
+            "Certificados",
+            "Impresos – Solicitudes",
+            "Pruebas libres (POT)",
+            "Pago seguro",
+            "Contacto",
+            "Justificantes",
+            "Atención a familias"
+        ],
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": null
+    },
+    {
+        "company_id": null,
+        "company_name": "B2M-IT",
+        "website_url": "https://www.b2m-it.com",
+        "logo_url": null,
+        "linkedin_url": null,
+        "email": "info@b2m-it.com",
+        "phone": "+225 0767056038",
+        "address": null,
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "ERP D365 BC",
+            "DMS (Dealer Management System)",
+            "AgriConnect",
+            "Mobile Sales",
+            "Business Analytics",
+            "Modern workplace",
+            "Infrastructure et sécurité",
+            "Développement logiciel et outsourcing",
+            "MS DYNAMICS 365 BUSINESS CENTRAL",
+            "AgriConnect​"
+        ],
+        "partners": null,
+        "clients": [
+            "FASO COTON",
+            "SN SOSUCO",
+            "IVOIRE COTON"
+        ],
+        "team_members": null,
+        "founded_year": 2008,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Power BI",
+            "Microsoft Dynamics 365 Business Central",
+            "Cloud solutions",
+            "Microsoft",
+            "DMS (Dealer Management System)",
+            "AgriConnect",
+            "Mobile Sales",
+            "WMS",
+            "Business Analytics",
+            "Modern workplace"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "KEYRUS",
+        "website_url": "https://www.keyrus.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/keyrus",
+        "email": null,
+        "phone": "+212 5 22 987234",
+        "address": "37 Boulevard Abdelatif Benkadour 3éme étage Casablanca",
+        "region": "MENA",
+        "country": "Tunisie",
+        "services": [
+            "Data advisory & consulting",
+            "Data & analytics solutions",
+            "Artificial Intelligence (AI)",
+            "Enterprise Performance Management (EPM)",
+            "Digital & multi-experience"
+        ],
+        "partners": null,
+        "clients": [
+            "decoration",
+            "Alteryx"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Alteryx",
+            "Axon Technologies",
+            "Dassault Systèmes",
+            "Dataiku",
+            "Denodo",
+            "Google",
+            "IBM",
+            "Informatica",
+            "Liferay",
+            "Microsoft",
+            "Omniflow",
+            "OneCloud",
+            "OneSignal",
+            "Qlik",
+            "Salesforce"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "Talan",
+        "website_url": "https://www.talan.com",
+        "logo_url": "https://www.talan.com/images/talan-logo.svg",
+        "linkedin_url": "https://www.linkedin.com/company/talan",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Expertises",
+            "Conseil",
+            "Data et IA",
+            "Technologies",
+            "Réinventer la stratégie pour accélérer",
+            "Transformer votre gouvernance et votre prise de décision",
+            "Intégrer la technologie dans votre stratégie",
+            "Réinventer votre business model",
+            "Renforcer votre résilience et excellence opérationnelle",
+            "Supply Chain & Logistique"
+        ],
+        "partners": null,
+        "clients": [
+            "airbus",
+            "ratp",
+            "engie",
+            "sncf",
+            "santander"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": "6000\nCollaborateurs",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "IA Générative",
+            "Smart Automation & RPA",
+            "Cybersécurité",
+            "Ecosystème Cloud",
+            "Stratégie et mise en place de plateforme CRM",
+            "Microsoft x Talan",
+            "SAP x Talan",
+            "Oracle x Talan",
+            "Salesforce x Talan",
+            "Data x IA",
+            "Stratégie Data et architecture associée",
+            "Démocratiser vos Datas",
+            "Go green (with Data)",
+            "Capter la richesse de vos données",
+            "Partenaires éditeurs et plateformes logicielles"
+        ]
+    }
+]

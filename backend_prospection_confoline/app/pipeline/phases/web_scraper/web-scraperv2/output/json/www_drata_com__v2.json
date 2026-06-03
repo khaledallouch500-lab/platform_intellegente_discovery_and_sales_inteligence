@@ -1,0 +1,50 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_drata_com_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_drata_com__contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_drata_com__clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_drata_com__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_drata_com__services.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://drata.com/contact-sales",
+        "clients": "https://drata.com/customers",
+        "about": "https://drata.com/_next/image?url=https%3A%2F%2Fcdn.builder.io%2Fapi%2Fv1%2Fimage%2Fassets%252F8245869222a5472eb60b3801c6f43179%252F8c08da29046345469e437e0a5adc1622&w=256&q=75",
+        "team": "https://drata.com/products/third-party-risk-management",
+        "services": "https://drata.com/solutions/size/startup"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://drata.com/contact-sales",
+            "text": "Contact Sales",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://drata.com/customers",
+            "text": "Customers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://drata.com/_next/image?url=https%3A%2F%2Fcdn.builder.io%2Fapi%2Fv1%2Fimage%2Fassets%252F8245869222a5472eb60b3801c6f43179%252F8c08da29046345469e437e0a5adc1622&w=256&q=75",
+            "text": "Saeed Elahi company logo",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://drata.com/products/third-party-risk-management",
+            "text": "Scan Vendor Risk",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://drata.com/solutions/size/startup",
+            "text": "Launch Fast",
+            "score": 1.0,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_drata_com_.html"
+}

@@ -1,0 +1,157 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/comite-social-et-economique-de-scaleway-sa-924688500",
+    "scraped_at": "2026-03-31T16:37:48.857841+00:00",
+    "match_score": 45,
+    "match_detail": "nom partiel +25 | ville commune +20",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "COMITE SOCIAL ET ECONOMIQUE DE SCALEWAY SA",
+    "main_bloc_pairs": {
+      "Adresse ": "8 RUE DE LA VILLE L'EVEQUE, 75008 PARIS",
+      "Activité ": "Activités des syndicats de salariés",
+      "Effectif ": "0 salarié",
+      "Création ": "07/10/2022"
+    },
+    "siren_raw": "924 688 500",
+    "siret_raw": "924 688 500 00017",
+    "vat_raw": "FR51924688500",
+    "legal_form_raw": "Comité social économique d’entreprise",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Effectif :",
+    "adresse_raw": "8 RUE DE LA VILLE L'EVEQUE, 75008 PARIS",
+    "activite_raw": "Activités des syndicats de salariés"
+  },
+  "dirigeants": [],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "COMITE SOCIAL ET ECONOMIQUE DE SCALEWAY SA"
+      },
+      {
+        "year": "2025",
+        "context": "Création :"
+      },
+      {
+        "year": "2022",
+        "context": "Suivre cette entreprise"
+      },
+      {
+        "year": "2022",
+        "context": "Etablissements de l'entreprise COMITE SOCIAL ET ECONOMIQUE DE SCALEWAY SA"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "8 RUE DE LA VILLE L'EVEQUE, 75008 PARIS"
+        ],
+        [
+          "Activité :",
+          "Activités des syndicats de salariés"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2025)"
+        ],
+        [
+          "Création :",
+          "07/10/2022"
+        ]
+      ],
+      "row_count": 4
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "924 688 500"
+        ],
+        [
+          "SIRET (siège) :",
+          "924 688 500 00017"
+        ],
+        [
+          "Forme juridique :",
+          "Comité social économique d’entreprise"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR51924688500"
+        ],
+        [
+          "Inscription au RCS :",
+          "Non inscrit"
+        ],
+        [
+          "Inscription au RNE :",
+          "Non inscrit"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Code NAF ou APE :",
+          "94.20Z(Activités des syndicats de salariés)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités des organisations associatives"
+        ]
+      ],
+      "row_count": 2
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "8 RUE DE LA VILLE L'EVEQUE75008 PARIS"
+        ]
+      ],
+      "row_count": 5
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de COMITE SOCIAL ET ECONOMIQUE DE SCALEWAY SA\nAucune information financière disponible."
+  },
+  "full_text_length": 6847,
+  "full_text_preview": "COMITE SOCIAL ET ECONOMIQUE DE SCALEWAY SA : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour INSEE : le 31/03/2026\nCOMITE SOCIAL ET ECONOMIQUE DE SCALEWAY SA\n924 688 500\n·\nActive\nAdresse :\n8 RUE DE LA VILLE L'EVEQUE, 75008 PARIS\nActivité :\nActivités des syndicats de salariés\nEffectif :\n0 salarié\n(donnée 2025)\nCréation :\n07/10/2022\nSuivre cette entreprise\nInformations juridiques de COMITE SOCIAL ET ECONOMIQUE DE SCALEWAY SA\nSIREN :\n924 688 500\nSIRET (siège) :\n924 688 500 00017\nForme juridique :\nComité social économique d’entreprise\nNuméro de TVA :\nFR51924688500\nInscription au RCS :\nNon inscrit\nInscription au RNE :\nNon inscrit\nAvis situation SIRENE\nActivité de COMITE SOCIAL ET ECONOMIQUE DE SCALEWAY SA\nCode NAF ou APE :\n94.20Z\n(Activités des syndicats de salariés)\nDomaine d’a"
+}

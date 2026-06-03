@@ -1,0 +1,58 @@
+{
+    "company_name": "Schneider Electric",
+    "services": [
+        "AI unifies energy, power, and building intelligence",
+        "automatisation"
+    ],
+    "clients": [
+        "NVIDIA",
+        "Henkel",
+        "Partnership",
+        "EcoStruxure™ Foresight Operation",
+        "Building AI",
+        "Global Autonomous Maturity",
+        "Global Innovation Hubs Engage",
+        "Accessibility Newsroom Financial",
+        "Automation AI",
+        "Votre Confidentialité Votre Confidentialité",
+        "Première",
+        "Partie Cookies Statistiques Cookies",
+        "Bienvenue sur le",
+        "Assemblée Générale",
+        "Notre histoire Plus",
+        "Nos Innovation Hubs Découvrez",
+        "Découvrez",
+        "Aéroport international de Vancouver",
+        "Notre",
+        "Global - EN"
+    ],
+    "technologies": [
+        "AI",
+        "logiciels de supervision",
+        "services de conseil"
+    ],
+    "founded_year": null,
+    "company_size": 0,
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "linkedin_url": null,
+    "logo_url": null,
+    "address": null,
+    "country": "France",
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_se_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_se_com_services.md"
+    ],
+    "region": "Europe",
+    "scored_navigation": {
+        "services": {
+            "url": "https://www.se.com/ww/fr",
+            "text": "FRENCH",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.se.com"
+}

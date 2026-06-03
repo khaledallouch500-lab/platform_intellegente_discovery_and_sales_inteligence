@@ -1,0 +1,137 @@
+[
+    {
+        "company_id": "a885fa00-cecd-4800-9516-c96362532e70",
+        "company_name": "Vermeg",
+        "website_url": "https://www.vermeg.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/vermeg",
+        "email": "communication@vermeg.com",
+        "phone": "+216 71 160 600",
+        "address": "10 Avenue de l'Arche Courbevoie, 92400 Paris",
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Capital Markets solutions",
+            "Insurance solutions",
+            "Collateral Management",
+            "Post-Trade Automation",
+            "Settlement Accuracy",
+            "Regulatory Compliance",
+            "Cash and Securities Settlement",
+            "Corporate Actions",
+            "Colline",
+            "Megara"
+        ],
+        "partners": null,
+        "clients": [
+            "Processing",
+            "KYC requirements to contract issuance",
+            "A major G7 central bank",
+            "A European central bank"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": "160+",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Colline",
+            "Common Domain Model (CDM)",
+            "SWIFT Certification label"
+        ]
+    },
+    {
+        "company_id": "64d92370-7cee-430c-8450-97dea4665aa9",
+        "company_name": null,
+        "website_url": "https://www.satoripop.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/satoripop",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Retail",
+            "Insurance",
+            "Hospitality",
+            "AI & Advanced Technologies",
+            "Data Management & ETL",
+            "Custom Software Development",
+            "App Management & Support",
+            "Consulting & Strategy",
+            "Microsoft Cloud Licensing (CSP)",
+            "Microsoft Infrastructure Products"
+        ],
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Agentic AI & Autonomous Workflows",
+            "Generative AI & Virtual Assistants",
+            "Machine Learning",
+            "Generative AI",
+            "Virtual Assistants"
+        ]
+    },
+    {
+        "company_id": "dd5fc41c-dff2-4ef7-9967-8dc366778d2f",
+        "company_name": "BIAT",
+        "website_url": "https://www.biat.com.tn",
+        "logo_url": "https://www.biat.com.tn/sites/default/files/logobiat_0_0.png",
+        "linkedin_url": "https://www.linkedin.com/company/biat",
+        "email": "cmybiatcorporate@biat.com.tn",
+        "phone": "+216 71 13 10 00 - 31 31 10 00",
+        "address": "70-72 Av Habib Bourghiba, TUNIS",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "La BIAT s'engage",
+            "Banque universelle",
+            "Assurance",
+            "Gestion d'actifs",
+            "Capital-investissement",
+            "Intermédiation boursière",
+            "Conseil",
+            "MyBIAT Corporate",
+            "MyBIAT Retail"
+        ],
+        "partners": null,
+        "clients": [
+            "Meubles Int",
+            "Rainbow Horticulture",
+            "Meubles Intérieurs",
+            "DMS",
+            "Eden Tours",
+            "Ahmini",
+            "WaterSpirit",
+            "Afric Froid",
+            "Groupe MAS"
+        ],
+        "team_members": null,
+        "founded_year": 1976,
+        "company_size": "206",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": null
+    }
+]

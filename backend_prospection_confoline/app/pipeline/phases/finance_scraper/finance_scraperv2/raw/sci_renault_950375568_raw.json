@@ -1,0 +1,300 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/sci-renault-950375568",
+    "scraped_at": "2026-03-31T17:46:46.312401+00:00",
+    "match_score": 25,
+    "match_detail": "nom partiel +25",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "SCI RENAULT",
+    "main_bloc_pairs": {
+      "Adresse ": "12 RUE DES ARGENTIERES, 21000 DIJON",
+      "Activité ": "Location de terrains et d'autres biens immobiliers",
+      "Effectif ": "0 salarié",
+      "Création ": "12/09/1989",
+      "Dirigeants ": "Renault Xavier"
+    },
+    "siren_raw": "950 375 568",
+    "siret_raw": "950 375 568 00017",
+    "vat_raw": "FR90950375568",
+    "capital_raw": "152,45 €",
+    "legal_form_raw": "SCI, société civile immobilière",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "12 RUE DES ARGENTIERES, 21000 DIJON",
+    "activite_raw": "Location de terrains et d'autres biens immobiliers"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Renault Xavier",
+        "Associé indéfiniment responsable",
+        "53 ans - 09/1972",
+        "Depuis le 19/03/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/xavier_renault_1972-09\"> Renault Xavier </a></div><span class=\"qualite\"> Associé indéfiniment responsable </span><div class=\"age-siren\"><span> 53 ans - 09/1972 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 19/03/2025 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>"
+    },
+    {
+      "parts_raw": [
+        "Renault Pierre-Emmanuel",
+        "Associé indéfiniment responsable",
+        "47 ans - 09/1978",
+        "Depuis le 19/03/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/pierre-emmanuel_renault_1978-09\"> Renault Pierre-Emmanuel </a></div><span class=\"qualite\"> Associé indéfiniment responsable </span><div class=\"age-siren\"><span> 47 ans - 09/1978 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 19/03/2025 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top"
+    },
+    {
+      "parts_raw": [
+        "Renault Jean-Francois",
+        "Gérant et associé indéfiniment responsable",
+        "78 ans - 07/1947",
+        "Depuis le 06/10/1989",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jean-francois_renault_1947-07\"> Renault Jean-Francois </a></div><span class=\"qualite\"> Gérant et associé indéfiniment responsable </span><div class=\"age-siren\"><span> 78 ans - 07/1947 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 06/10/1989 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; marg"
+    },
+    {
+      "parts_raw": [
+        "SCI PROMO POUILLY",
+        "Associé indéfiniment responsable",
+        "SIREN :",
+        "349101923",
+        "Depuis le 15/11/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"sci-promo-pouilly-349101923\" rel=\"nofollow\" title=\"SCI PROMO POUILLY\"> SCI PROMO POUILLY </a></div><span class=\"qualite\">Associé indéfiniment responsable</span><div class=\"age-siren\"><span>SIREN : <a href=\"sci-promo-pouilly-349101923\">349101923</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 15/11/2019 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "SCI RENAULT"
+      },
+      {
+        "year": "2026",
+        "context": "Création :"
+      },
+      {
+        "year": "2024",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2024",
+        "context": "Etablissements de l'entreprise SCI RENAULT"
+      },
+      {
+        "year": "2025",
+        "context": "Suivre"
+      },
+      {
+        "year": "2025",
+        "context": "Suivre"
+      },
+      {
+        "year": "2019",
+        "context": "Suivre"
+      },
+      {
+        "year": "2024",
+        "context": "Acte sous seing privé"
+      },
+      {
+        "year": "2024",
+        "context": "RCS de Dijon"
+      },
+      {
+        "year": "2024",
+        "context": "Cartographie de SCI RENAULT"
+      },
+      {
+        "year": "2022",
+        "context": "Nature"
+      },
+      {
+        "year": "2014",
+        "context": "Nature"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "12 RUE DES ARGENTIERES, 21000 DIJON"
+        ],
+        [
+          "Activité :",
+          "Location de terrains et d'autres biens immobiliers"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2026)"
+        ],
+        [
+          "Création :",
+          "12/09/1989"
+        ],
+        [
+          "Dirigeants :",
+          "Renault Xavier,Renault Pierre-Emmanuel,Renault Jean-Francois"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "950 375 568"
+        ],
+        [
+          "SIRET (siège) :",
+          "950 375 568 00017"
+        ],
+        [
+          "Forme juridique :",
+          "SCI, société civile immobilière"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR90950375568"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de DIJON , le 06/10/1989 )"
+        ],
+        [
+          "",
+          "Voir 1 observation du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 06/10/1989)"
+        ],
+        [
+          "Numéro RCS :",
+          "950 375 568 R.C.S. Dijon"
+        ],
+        [
+          "Capital social :",
+          "152,45 €"
+        ]
+      ],
+      "row_count": 9
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Location de terrains et d'autres biens immobiliers"
+        ],
+        [
+          "Code NAF ou APE :",
+          "68.20B(Location de terrains et d'autres biens immobiliers)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités immobilières"
+        ],
+        [
+          "Forme d'exercice :",
+          "Gestion de biens"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que SCI RENAULT applique soit différente.:",
+          "Immobilier - IDCC 1527"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "12 RUE DES ARGENTIERES21000 DIJON"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Expert-comptable immobilier",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Gestion locative",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Assurance",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de SCI RENAULT\nAucune information financière disponible."
+  },
+  "full_text_length": 9262,
+  "full_text_preview": "Société SCI RENAULT : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos différentes solutions selon vos besoins\nDécouvrez les autres services Pappers\nFormalités d’entreprise\nAnnonces légales, création d'entreprise, registres dématérialisés\nPappers Services\nL'actualité institutionnelle\nTextes de lois, amendements, questions et députés\nPappers Politique\nVotre\nveille juridique\nConsultez la jurisprudence et activez une veille personnalisée\nPappers Justice\nToute la donnée immobilière\nProspectez et détecter des opportunités immobilières\nPappers Immobilier\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nSCI RENAULT\n950 375 568\n·\nActive\nAdresse :\n12 RUE DES ARGENTIERES, 21000 DIJON\nActivité :\nLocation de terrains et d'autres biens immobiliers"
+}

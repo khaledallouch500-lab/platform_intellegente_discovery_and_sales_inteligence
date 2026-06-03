@@ -1,0 +1,104 @@
+{
+    "company_name": "DRATA",
+    "services": [
+        "Enterprise GRC",
+        "Compliance Automation",
+        "Trust Center",
+        "AI Questionnaire Assistance",
+        "Third-Party Risk Management",
+        "AI Questionnaire Automation",
+        "Agentic Platform",
+        "Risk Outcomes You Can Measure",
+        "Manage All Third-Party Risk in a Central Location",
+        "Monitor Risk Continuously and Proactively",
+        "Collect Documents, Flag Gaps, and Follow Up with Agentic AI",
+        "Drata AI",
+        "Integrations",
+        "Drata Help Center",
+        "SafeBase Help Center"
+    ],
+    "clients": [
+        "Timeless Medical Systems",
+        "Mural",
+        "Asana",
+        "Brex",
+        "Instacart",
+        "EAB",
+        "PCBB",
+        "Connective",
+        "GitLab",
+        "Okta",
+        "Syncron",
+        "Jitterbit",
+        "Fortinet",
+        "DailyPay",
+        "Seenons"
+    ],
+    "technologies": [
+        "Drata AI",
+        "Slack",
+        "Jira",
+        "Agentic TPRM Assessment",
+        "AI Criteria Generation",
+        "Vendor Source Sync",
+        "AI Risk Summaries",
+        "Risk Register",
+        "Third-Party Directory",
+        "Executive Reporting",
+        "SOC 2",
+        "ISO 27001",
+        "GDPR",
+        "HIPAA",
+        "ISO 42001"
+    ],
+    "founded_year": null,
+    "company_size": null,
+    "linkedin_url": "https://www.linkedin.com/company/drata",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "logo_url": null,
+    "address": null,
+    "country": null,
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_drata_com_.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_drata_com__contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_drata_com__clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_drata_com__team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_drata_com__services.md"
+    ],
+    "scored_navigation": {
+        "contact": {
+            "url": "https://drata.com/contact-sales",
+            "text": "Contact Sales",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://drata.com/customers",
+            "text": "Customers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://drata.com/_next/image?url=https%3A%2F%2Fcdn.builder.io%2Fapi%2Fv1%2Fimage%2Fassets%252F8245869222a5472eb60b3801c6f43179%252F8c08da29046345469e437e0a5adc1622&w=256&q=75",
+            "text": "Saeed Elahi company logo",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://drata.com/products/third-party-risk-management",
+            "text": "Scan Vendor Risk",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://drata.com/solutions/size/startup",
+            "text": "Launch Fast",
+            "score": 1.0,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.drata.com"
+}

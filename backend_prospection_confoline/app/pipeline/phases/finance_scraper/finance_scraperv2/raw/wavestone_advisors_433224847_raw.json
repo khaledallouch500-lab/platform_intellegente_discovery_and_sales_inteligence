@@ -1,0 +1,778 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/wavestone-advisors-433224847",
+    "scraped_at": "2026-03-31T16:30:09.005685+00:00",
+    "match_score": 25,
+    "match_detail": "nom partiel +25",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "WAVESTONE ADVISORS",
+    "main_bloc_pairs": {
+      "Adresse ": "100-101-TOUR FRANKLIN, 100 TERRASSE BOIELDIEU, 92800 PUTEAUX",
+      "Activité ": "Conseil en systèmes et logiciels informatiques",
+      "Effectif ": "Entre 500 et 999 salariés",
+      "Création ": "09/10/2000",
+      "Dirigeants ": "Hirigoyen Patrick"
+    },
+    "siren_raw": "433 224 847",
+    "siret_raw": "433 224 847 00114",
+    "vat_raw": "FR71433224847",
+    "naf_raw": "9500T",
+    "capital_raw": "12 303 487,00 €",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Entre 500 et 999 salariés",
+    "adresse_raw": "100-101-TOUR FRANKLIN, 100 TERRASSE BOIELDIEU, 92800 PUTEAUX",
+    "activite_raw": "Conseil en systèmes et logiciels informatiques"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Hirigoyen Patrick",
+        "Directeur général",
+        "62 ans - 08/1963",
+        "Depuis le 15/05/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/patrick_hirigoyen_1963-08\"> Hirigoyen Patrick </a></div><span class=\"qualite\"> Directeur général </span><div class=\"age-siren\"><span> 62 ans - 08/1963 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 15/05/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</s"
+    },
+    {
+      "parts_raw": [
+        "MAZARS",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "784824153",
+        "Depuis le 06/08/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"mazars-784824153\"> MAZARS </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"mazars-784824153\">784824153</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 06/08/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><"
+    },
+    {
+      "parts_raw": [
+        "Imbert Pascal",
+        "Président",
+        "67 ans - 08/1958",
+        "Depuis le 29/09/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/pascal_imbert_1958-08\"> Imbert Pascal </a></div><span class=\"qualite\"> Président </span><div class=\"age-siren\"><span> 67 ans - 08/1958 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 29/09/2017 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div cla"
+    },
+    {
+      "parts_raw": [
+        "DESPREZ Bernard",
+        "Ancien directeur général",
+        "60 ans - 09/1965",
+        "Du 26/12/2016 au 14/05/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/bernard_desprez_1965-09\"> DESPREZ Bernard </a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"><span> 60 ans - 09/1965 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 26/12/2016 au 14/05/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></"
+    },
+    {
+      "parts_raw": [
+        "BEAS",
+        "Ancien commissaire aux comptes suppléant",
+        "SIREN :",
+        "315172445",
+        "Du 26/12/2016 au 10/08/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"beas-315172445\"> BEAS </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"beas-315172445\">315172445</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 26/12/2016 au 10/08/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-t"
+    },
+    {
+      "parts_raw": [
+        "DELOITTE & ASSOCIES",
+        "Ancien commissaire aux comptes titulaire",
+        "SIREN :",
+        "572028041",
+        "Du 26/12/2016 au 06/08/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"deloitte-associes-572028041\"> DELOITTE &amp; ASSOCIES </a></div><span class=\"qualite\"> Ancien commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"deloitte-associes-572028041\">572028041</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 26/12/2016 au 06/08/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"fa"
+    },
+    {
+      "parts_raw": [
+        "Wavestone",
+        "Ancien président",
+        "SIREN :",
+        "377550249",
+        "Du 26/12/2016 au 29/09/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"wavestone-377550249\"> Wavestone </a></div><span class=\"qualite\"> Ancien président </span><div class=\"age-siren\"><span>SIREN : <a href=\"wavestone-377550249\">377550249</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 26/12/2016 au 29/09/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\""
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n131M",
+      "CA (%)\n19,7",
+      "CA)\n41,7",
+      "CA)\n107",
+      "CA)\n-65",
+      "CA (j)\n0",
+      "CA (%)\n9,3",
+      "CA (%)\n68,9"
+    ],
+    "resultat_lines": [
+      "Résultat net\nEffectif",
+      "Résultat net (€)\n11,3M",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n16,6M",
+      "EBITDA (%)\n12,7",
+      "EBITDA)\n-1,3"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n35,1M",
+      "fonds propres (%)\n32,1"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n318",
+      "endettement (Gearing)\n-0,6"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "WAVESTONE ADVISORS"
+      },
+      {
+        "year": "2023",
+        "context": "Adresse :"
+      },
+      {
+        "year": "2022",
+        "context": "Création :"
+      },
+      {
+        "year": "2000",
+        "context": "Dirigeants :"
+      },
+      {
+        "year": "2023",
+        "context": "Voir 12 observations du greffe"
+      },
+      {
+        "year": "2023",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2016",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2022",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2016",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2022",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2009",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2016",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2009",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2013",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2006",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2007",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2005",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2016",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2003",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2005",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2003",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2022",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2003",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2009",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2003",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2016",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2000",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2003",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "100-101-TOUR FRANKLIN, 100 TERRASSE BOIELDIEU, 92800 PUTEAUX"
+        ],
+        [
+          "Activité :",
+          "Conseil en systèmes et logiciels informatiques"
+        ],
+        [
+          "Effectif :",
+          "Entre 500 et 999 salariés(donnée 2022)"
+        ],
+        [
+          "Création :",
+          "09/10/2000"
+        ],
+        [
+          "Dirigeants :",
+          "Hirigoyen Patrick,Imbert Pascal"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "433 224 847"
+        ],
+        [
+          "SIRET (siège) :",
+          "433 224 847 00114"
+        ],
+        [
+          "Numéro LEI :",
+          "969500TTY293IJT17Y96"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR71433224847"
+        ],
+        [
+          "Inscription au RCS :",
+          "RADIÉ(du greffe de NANTERRE, le 02/02/2023)"
+        ],
+        [
+          "",
+          "Voir 12 observations du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "RADIÉ(le 02/02/2023)"
+        ],
+        [
+          "Numéro RCS :",
+          "433 224 847 R.C.S. Nanterre"
+        ],
+        [
+          "Capital social :",
+          "12 303 487,00 €"
+        ]
+      ],
+      "row_count": 10
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Code NAF ou APE :",
+          "62.02A(Conseil en systèmes et logiciels informatiques)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Programmation, conseil et autres activités informatiques"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que WAVESTONE ADVISORS applique soit différente.:",
+          "Bureaux d'études techniques et sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31 Mars"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "131M",
+          "109M",
+          "112M",
+          "109M"
+        ],
+        [
+          "Marge brute (€)",
+          "137M",
+          "115M",
+          "116M",
+          "110M"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "16,6M",
+          "5,58M",
+          "5,3M",
+          "5,92M"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "17,1M",
+          "6,07M",
+          "5,41M",
+          "5,83M"
+        ],
+        [
+          "Résultat net (€)",
+          "11,3M",
+          "6,63M",
+          "4,06M",
+          "3,63M"
+        ],
+        [
+          "Croissance",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "19,7",
+          "-2,6",
+          "2,9",
+          "11,3"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "105",
+          "105",
+          "103",
+          "101"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "12,7",
+          "5,1",
+          "4,7",
+          "5,4"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "13,1",
+          "5,6",
+          "4,8",
+          "5,4"
+        ],
+        [
+          "Gestion BFR",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "BFR (€)",
+          "14,9M",
+          "24,8M",
+          "18,1M",
+          "4,54M"
+        ],
+        [
+          "BFR exploitation (€)",
+          "38,2M",
+          "35M",
+          "30,5M",
+          "30,2M"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-23,3M",
+          "-10,2M",
+          "-12,4M",
+          "-25,6M"
+        ],
+        [
+          "BFR (j de CA)",
+          "41,7",
+          "83",
+          "59,1",
+          "15,2"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "107",
+          "117",
+          "99,5",
+          "101"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-65",
+          "-34,1",
+          "-40,4",
+          "-85,9"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "149",
+          "161",
+          "147",
+          "144"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "128",
+          "132",
+          "131",
+          "120"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Autonomie financière",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "12,2M",
+          "7,4M",
+          "4,89M",
+          "4,51M"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "9,3",
+          "6,8",
+          "4,4",
+          "4,1"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "36M",
+          "24,9M",
+          "18,3M",
+          "7,56M"
+        ],
+        [
+          "Couverture du BFR",
+          "2,4",
+          "1",
+          "1",
+          "1,7"
+        ],
+        [
+          "Trésorerie (€)",
+          "21M",
+          "118K",
+          "99K",
+          "3M"
+        ],
+        [
+          "Dettes financières (€)",
+          "318",
+          "318",
+          "318",
+          "75,3M"
+        ],
+        [
+          "Capacité de remboursement",
+          "-1,7",
+          "0",
+          "0",
+          "16"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "-0,6",
+          "0",
+          "0",
+          "-1,1"
+        ],
+        [
+          "Autonomie financière (%)",
+          "41,2",
+          "35,4",
+          "28,4",
+          "-129"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "-1,3",
+          "0",
+          "0",
+          "12,2"
+        ],
+        [
+          "Solvabilité",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "46,5M",
+          "40,4M",
+          "40,3M",
+          "59,3M"
+        ],
+        [
+          "Liquidité générale",
+          "1,8",
+          "1,6",
+          "1,5",
+          "0,8"
+        ],
+        [
+          "Couverture des dettes",
+          "-0,1",
+          "-16,4",
+          "-19,6",
+          "0"
+        ],
+        [
+          "Fonds propres (€)",
+          "35,1M",
+          "23,8M",
+          "17,2M",
+          "-67,8M"
+        ],
+        [
+          "Rentabilité",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "Marge nette (%)",
+          "8,6",
+          "6,1",
+          "3,6",
+          "3,3"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "32,1",
+          "27,8",
+          "23,6",
+          "-5,4"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "13,2",
+          "9,8",
+          "6,7",
+          "6,9"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "90,1M",
+          "73M",
+          "71,3M",
+          "70,9M"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "68,9",
+          "66,9",
+          "63,6",
+          "65,1"
+        ],
+        [
+          "Structure d'activité",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "Effectif",
+          "833",
+          "752",
+          "770",
+          "624"
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "75,3M",
+          "69M",
+          "65M",
+          "62,4M"
+        ],
+        [
+          "Salaires / CA (%)",
+          "57,6",
+          "63,2",
+          "58",
+          "57,2"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "2,5M",
+          "2,62M",
+          "2,51M",
+          "2,53M"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "3,45M",
+          "5,37M",
+          "2,82M",
+          "2,61M"
+        ]
+      ],
+      "row_count": 49
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "100-101-TOUR FRANKLIN100 TERRASSE BOIELDIEU92800 PUTEAUX"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2022\n2021\n2020\n2019\nChiffre d'affaires (€)\n131M\n109M\n112M\n109M\nMarge brute (€)\n137M\n115M\n116M\n110M\nEBITDA - EBE (€)\n16,6M\n5,58M\n5,3M\n5,92M\nRésultat d'exploitation (€)\n17,1M\n6,07M\n5,41M\n5,83M\nRésultat net (€)\n11,3M\n6,63M\n4,06M\n3,63M\nCroissance\n2022\n2021\n2020\n2019\nTaux de croissance du CA (%)\n19,7\n-2,6\n2,9\n11,3\nTaux de marge brute (%)\n105\n105\n103\n101\nTaux de marge d'EBITDA (%)\n12,7\n5,1\n4,7\n5,4\nTaux de marge opérationnelle (%)\n13,1\n5,6\n4,8\n5,4\nGestion BFR\n2022\n2021\n2020\n2019\nBFR (€)\n14,9M\n24,8M\n18,1M\n4,54M\nBFR exploitation (€)\n38,2M\n35M\n30,5M\n30,2M\nBFR hors exploitation (€)\n-23,3M\n-10,2M\n-12,4M\n-25,6M\nBFR (j de CA)\n41,7\n83\n59,1\n15,2\nBFR exploitation (j de CA)\n107\n117\n99,5\n101\nBFR hors exploitation (j de CA)\n-65\n-34,1\n-40,4\n-85,9\nDélai de paiement clients (j)\n149\n161\n147\n144\nDélai de paiement fournisseurs (j)\n128\n132\n131\n120\nRatio des stocks / CA (j)\n0\n0\n0\n0\nAutonomie financière\n2022\n2021\n2020\n2019\nCapacité d'autofinancement (€)\n12,2M\n7,4M\n4,89M\n4,51M\nCapacité d'autofinancement / CA (%)\n9,3\n6,8\n4,4\n4,1\nFonds de roulement net global (€)\n36M\n24,9M\n18,3M\n7,56M\nCouverture du BFR\n2,4\n1\n1\n1,7\nTrésorerie (€)\n21M\n118K\n99K\n3M\nDettes financières (€)\n318\n318\n318\n75,3M\nCapacité de remboursement\n-1,7\n0\n0\n16\nRatio d'endettement (Gearing)\n-0,6\n0\n0\n-1,1\nAutonomie financière (%)\n41,2\n35,4\n28,4\n-129\nTaux de levier (DFN/EBITDA)\n-1,3\n0\n0\n12,2\nSolvabilité\n2022\n2021\n2020\n2019\nÉtat des dettes à 1 an au plus (€)\n46,5M\n40,4M\n40,3M\n59,3M\nLiquidité générale\n1,8\n1,6\n1,5\n0,8\nCouverture des dettes\n-0,1\n-16,4\n-19,6\n0\nFonds propres (€)\n35,1M\n23,8M\n17,2M\n-67,8M\nRentabilité\n2022\n2021\n2020\n2019\nMarge nette (%)\n8,6\n6,1\n3,6\n3,3\nRentabilité sur fonds propres (%)\n32,1\n27,8\n23,6\n-5,4\nRentabilité économique (%)\n13,2\n9,8\n6,7\n6,9\nValeur ajoutée (€)\n90,1M\n73M\n71,3M\n70,9M\nValeur ajoutée / CA (%)\n68,9\n66,9\n63,6\n65,1\nStructure d'activité\n2022\n2021\n2020\n2019\nEffectif\n833\n752\n770\n624\nSalaires et charges sociales (€)\n75,3M\n69M\n65M\n62,4M\nSalaires / CA (%)\n57,6\n63,2\n58\n57,2\nImpôts et taxes (€)\n2,5M\n2,62M\n2,51M\n2,53M\nChiffre d'affaires à l'export (€)\n3,45M\n5,37M\n2,82M\n2,61M"
+    ],
+    "id_finances": "Finances de WAVESTONE ADVISORS\nChiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2022\n2021\n2020\n2019\nChiffre d'affaires (€)\n131M\n109M\n112M\n109M\nMarge brute (€)\n137M\n115M\n116M\n110M\nEBITDA - EBE (€)\n16,6M\n5,58M\n5,3M\n5,92M\nRésultat d'exploitation (€)\n17,1M\n6,07M\n5,41M\n5,83M\nRésultat net (€)\n11,3M\n6,63M\n4,06M\n3,63M\nCroissance\n2022\n2021\n2020\n2019\nTaux de croissance du CA (%)\n19,7\n-2,6\n2,9\n11,3\nTaux de marge brute (%)\n105\n105\n103\n101\nTaux de marge d'EBITDA (%)\n12,7\n5,1\n4,7\n5,4\nTaux de marge opérationnelle (%)\n13,1\n5,6\n4,8\n5,4\nGestion BFR\n2022\n2021\n2020\n2019\nBFR (€)\n14,9M\n24,8M\n18,1M\n4,54M\nBFR exploitation (€)\n38,2M\n35M\n30,5M\n30,2M\nBFR hors exploitation (€)\n-23,3M\n-10,2M\n-12,4M\n-25,6M\nBFR (j de CA)\n41,7\n83\n59,1\n15,2\nBFR exploitation (j de CA)\n107\n117\n99,5\n101\nBFR hors exploitation (j de CA)\n-65\n-34,1\n-40,4\n-85,9\nDélai de paiement clients (j)\n149\n161\n147\n144\nDélai de paiement fournisseurs (j)\n128\n132\n131\n120\nRatio des stocks / CA (j)\n0\n0\n0\n0\nAutonomie financière\n2022\n2021\n2020\n2019\nCapacité d'autofinancement (€)\n12,2M\n7,4M\n4,89M\n4,51M\nCapacité d'autofinancement / CA (%)\n9,3\n6,8\n4,4\n4,1\nFonds de roulement net global (€)\n36M\n24,9M\n18,3M\n7,56M\nCouverture du BFR\n2,4\n1\n1\n1,7\nTrésorerie (€)\n21M\n118K\n99K\n3M\nDettes financières (€)\n318\n318\n318\n75,3M\nCapacité de remboursement\n-1,7\n0\n0\n16\nRatio d'endettement (Gearing)\n-0,6\n0\n0\n-1,1\nAutonomie financière (%)\n41,2\n35,4\n28,4\n-129\nTaux de levier (DFN/EBITDA)\n-1,3\n0\n0\n12,2\nSolvabilité\n2022\n2021\n2020\n2019\nÉtat des dettes à 1 an au plus (€)\n46,5M\n40,4M\n40,3M\n59,3M\nLiquidité générale\n1,8\n1,6\n1,5\n0,8\nCouverture des dettes\n-0,1\n-16,4\n-19,6\n0\nFonds propres (€)\n35,1M\n23,8M\n17,2M\n-67,8M\nRentabilité\n2022\n2021\n2020\n2019\nMarge nette (%)\n8,6\n6,1\n3,6\n3,3\nRentabilité sur fonds propres (%)\n32,1\n27,8\n23,6\n-5,4\nRentabilité économique (%)\n13,2\n9,8\n6,7\n6,9\nValeur ajoutée (€)\n90,1M\n73M\n71,3M\n70,9M\nValeur ajoutée / CA (%)\n68,9\n66,9\n63,6\n65,1\nStructure d'activité\n2022\n2021\n2020\n2019\nEffectif\n833\n752\n770\n624\nSalaires et charges sociales (€)\n75,3M\n69M\n65M\n62,4M\nSalaires / CA (%)\n57,6\n63,2\n58\n57,2\nImpôts et taxes (€)\n2,5M\n2,62M\n2,51M\n2,53M\nChiffre d'affaires à l'export (€)\n3,45M\n5,37M\n2,82M\n2,61M"
+  },
+  "full_text_length": 76443,
+  "full_text_preview": "Société WAVESTONE ADVISORS : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos différentes solutions selon vos besoins\nDécouvrez les autres services Pappers\nFormalités d’entreprise\nAnnonces légales, création d'entreprise, registres dématérialisés\nPappers Services\nL'actualité institutionnelle\nTextes de lois, amendements, questions et députés\nPappers Politique\nVotre\nveille juridique\nConsultez la jurisprudence et activez une veille personnalisée\nPappers Justice\nToute la donnée immobilière\nProspectez et détecter des opportunités immobilières\nPappers Immobilier\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nWAVESTONE ADVISORS\n433 224 847\n·\nRadiée depuis le 02/02/2023\nAdresse :\n100-101-TOUR FRANKLIN, 100 TERRASSE BOIELDIEU, 92800 PUTEAUX\nA"
+}

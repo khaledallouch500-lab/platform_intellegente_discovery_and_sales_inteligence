@@ -1,0 +1,21 @@
+import type { ProspectSignals } from "../types/Prospect";
+
+export function clamp01to100(n: number) {
+  return Math.max(0, Math.min(100, Math.round(n)));
+}
+
+export function calculateScore(s: ProspectSignals): number {
+  // pondération "pro" (tu peux expliquer à ton encadrant)
+  const wTech = 0.30;
+  const wIntent = 0.30;
+  const wBudget = 0.20;
+  const wEng = 0.20;
+
+  const raw =
+    s.techFit * wTech +
+    s.buyingIntent * wIntent +
+    s.budgetSignal * wBudget +
+    s.engagement * wEng;
+
+  return clamp01to100(raw);
+}

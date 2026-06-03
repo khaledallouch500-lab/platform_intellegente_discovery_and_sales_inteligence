@@ -1,0 +1,43 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_satoripop_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_satoripop_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_satoripop_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_satoripop_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_satoripop_com_services.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://www.satoripop.com/contact",
+        "about": "https://www.satoripop.com/empowering-your-business-through-ai-augmented-innovation",
+        "team": "https://www.satoripop.com/services/security-compliance-and-endpoint-management-ems-defender",
+        "services": "https://www.satoripop.com/services/windows-server-sql-server-exchange-and-more"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.satoripop.com/contact",
+            "text": "Contact",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.satoripop.com/empowering-your-business-through-ai-augmented-innovation",
+            "text": "AI Augmented Company",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.satoripop.com/services/security-compliance-and-endpoint-management-ems-defender",
+            "text": "Security, Compliance & Endpoint Management (EMS, Defender)  Advanced security and device control across your Microsoft ecosystem.",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.satoripop.com/services/windows-server-sql-server-exchange-and-more",
+            "text": "Windows Server, SQL Server, Exchange & More  Reliable infrastructure licensing for core workloads and apps.",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_satoripop_com.html"
+}

@@ -1,0 +1,59 @@
+[
+    {
+        "company_id": "aed39648-eebf-4a07-bd09-584bb17bb5a8",
+        "company_name": "Fogits",
+        "website_url": "https://www.fogits.com",
+        "logo_url": "https://www.fogits.com/wp-content/uploads/2020/02/logo-01-50x15.png",
+        "linkedin_url": "https://www.linkedin.com/company/fogits-solutions",
+        "email": "helpdesk@fogits.com",
+        "phone": "+216 70 29 60 61",
+        "address": "1, Rue Jameleddine Afghani, 3002 Sfax, Tunisie",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Transformation Digitale",
+            "Gestion des services IT",
+            "Intelligence Artificielle",
+            "Sous-traitance",
+            "Gestion des services informatiques",
+            "Sous-traitance IT"
+        ],
+        "partners": null,
+        "clients": [
+            "Société TECNUSI",
+            "Arche TI"
+        ],
+        "team_members": null,
+        "founded_year": 2011,
+        "company_size": "80",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "GLPI",
+            "Zimbra",
+            "Proxmox VE",
+            "pfSense",
+            "Asterisk",
+            "Odoo",
+            "vTiger CRM",
+            "Alfresco",
+            "Bonitasoft",
+            "Drupal",
+            "WordPress",
+            "Prestashop",
+            "Open Stack",
+            "Ansible",
+            "Docker",
+            "Kubernetes",
+            "Jenkins",
+            "GLPI / Fusion Inventory",
+            "OpenStack",
+            "Fusion Inventory"
+        ]
+    }
+]

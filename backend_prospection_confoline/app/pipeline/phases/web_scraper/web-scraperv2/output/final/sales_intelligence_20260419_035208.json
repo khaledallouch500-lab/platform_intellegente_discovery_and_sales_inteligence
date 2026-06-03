@@ -1,0 +1,62 @@
+[
+    {
+        "company_id": "d8d8867e-c8e6-4ea9-aa16-8b21ba495347",
+        "company_name": "DevXperts",
+        "website_url": "https://devxperts.tn",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/devexperts-tunisie",
+        "email": "contact@devxperts.tn",
+        "phone": "+21650346313",
+        "address": "5600, rue Hochelaga, Suite 200, Montréal (Québec) H1N 3L7, [gps systems](https://www.gps.ie/)",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Logistique et transport",
+            "BTP et industrie",
+            "Éducation et formation",
+            "Technologies et IT",
+            "E-commerce et retail",
+            "Écoute active",
+            "Expertise de haut niveau",
+            "Respect des délais & gestion proactive",
+            "Méthode agile",
+            "Support continu et réactivité",
+            "Satisfaction garantie",
+            "Tests & Optimisation",
+            "Application web",
+            "Application mobile",
+            "UX / UI design",
+            "Site vitrine",
+            "Une application qui évolue avec vous",
+            "Des solutions puissantes pour vos besoins métier",
+            "Un site web qui attire et convertit"
+        ],
+        "partners": null,
+        "clients": [
+            "DevXperts",
+            "Groupe industriel",
+            "Marque de prêt-à-porter",
+            "Entreprise de logistique",
+            "Marie"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": "5",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Logiciels personnalisés",
+            "Applications mobiles",
+            "Application web",
+            "Solution e-commerce",
+            "Site vitrine",
+            "API",
+            "RGPD"
+        ]
+    }
+]

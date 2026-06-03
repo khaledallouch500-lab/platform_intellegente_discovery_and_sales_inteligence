@@ -1,0 +1,90 @@
+{
+    "linkedin_url": "https://www.linkedin.com/company/scaleway",
+    "logo_url": "https://www.scaleway.com/_next/static/media/logo.0___bgwq5tr67.svg",
+    "_source_page": "welcome",
+    "company_name": "SCALEWAY",
+    "email": null,
+    "phone": null,
+    "address": null,
+    "country": "France",
+    "founded_year": 2012,
+    "company_size": null,
+    "services": [
+        "Compute",
+        "Storage",
+        "Network",
+        "Containers",
+        "Serverless Compute",
+        "Databases",
+        "Data & Analytics",
+        "Integration Services",
+        "Domains & Web Hosting",
+        "Transactional Emails",
+        "Monitoring",
+        "Security & Identity"
+    ],
+    "technologies": [
+        "NVIDIA",
+        "Apache Spark",
+        "Apache Kafka",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Redis",
+        "ClickHouse"
+    ],
+    "clients": [
+        "Aternos",
+        "France TV",
+        "Golem",
+        "Hugging Face",
+        "Ministère de l'Education Nationale",
+        "Veepee",
+        "Photoroom",
+        "Université Paris 8",
+        "Turbo VPN",
+        "Qubit"
+    ],
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_scaleway_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_scaleway_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_scaleway_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_scaleway_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_scaleway_com_about.md"
+    ],
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.scaleway.com/en/contact",
+            "text": "ContactEastShortIconEastShortIcon",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.scaleway.com/en/file-storage",
+            "text": "File StorageEmpower your teams to collaborate and share files with a fully managed, scalable file system. ArrowRightIcon",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.scaleway.com/en/model-as-a-service",
+            "text": "Discover Model-as-a-ServiceEastShortIconEastShortIcon",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.scaleway.com/en/customer-testimonials",
+            "text": "Customer Testimonials ArrowRightIcon",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.scaleway.com/en/dedibox/core",
+            "text": "CoreThe high performance backbone of your mission-critical infrastructure ArrowRightIcon",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.scaleway.com",
+    "region": "Europe"
+}

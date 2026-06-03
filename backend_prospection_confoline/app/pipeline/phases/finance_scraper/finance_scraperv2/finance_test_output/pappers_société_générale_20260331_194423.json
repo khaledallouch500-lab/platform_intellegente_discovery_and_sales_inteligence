@@ -1,0 +1,170 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\sg_societe_generale_552120222_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T17:44:23.765134+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/sg-societe-generale-552120222",
+      "scraped_at": "2026-03-31T17:43:23.929183+00:00",
+      "match_score": 40,
+      "match_level": "❌ Faible"
+    },
+    "identite": {
+      "company_name": "SG SOCIETE GENERALE(SOCIETE GENERALE - AGENCE CENTRALE)",
+      "siren": "552120222",
+      "siret": "55212022200013",
+      "vat_number": "FR27552120222",
+      "naf_code": "1140M",
+      "legal_form": "SA à conseil d'administration (s.a.i.)",
+      "capital_raw": "1 003 724 927,50 €"
+    },
+    "localisation": {
+      "adresse_raw": "29 BOULEVARD HAUSSMANN, 75009 PARIS",
+      "code_postal": "75009",
+      "ville": "PARIS",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Autres intermédiations monétaires",
+      "naf_code": "1140M",
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "Plus de 10 000 salariés",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [
+      {
+        "nom": "Palmieri Pierre",
+        "titre": "Directeur général délégué",
+        "age": 63,
+        "naissance": "05/2023",
+        "is_pdg": false,
+        "is_dg": true
+      },
+      {
+        "nom": "Bini Smaghi Lorenzo",
+        "titre": "Président du conseil d'administration",
+        "age": 69,
+        "naissance": null,
+        "is_pdg": true,
+        "is_dg": false
+      },
+      {
+        "nom": "GFA LA TANDONNE",
+        "titre": "Gérant",
+        "age": null,
+        "naissance": "3884",
+        "is_pdg": false,
+        "is_dg": false
+      }
+    ],
+    "finances": {
+      "source": "html_table",
+      "annees_disponibles": [
+        "2024",
+        "2023",
+        "2022",
+        "2021"
+      ],
+      "historique": {
+        "2024": {
+          "ca": {
+            "value": 26.8,
+            "unit": "EUR",
+            "raw": "26,8Mds"
+          },
+          "ebitda": {
+            "value": 9.97,
+            "unit": "EUR",
+            "raw": "9,97Mds"
+          },
+          "dettes_financieres": {
+            "value": 0,
+            "unit": "EUR",
+            "raw": "0"
+          },
+          "capitaux_propres": {
+            "value": 69.2,
+            "unit": "EUR",
+            "raw": "69,2Mds"
+          }
+        },
+        "2023": {
+          "ca": {
+            "value": 25.1,
+            "unit": "EUR",
+            "raw": "25,1Mds"
+          },
+          "ebitda": {
+            "value": -24.2,
+            "unit": "EUR",
+            "raw": "-24,2Mds"
+          },
+          "dettes_financieres": {
+            "value": 0,
+            "unit": "EUR",
+            "raw": "0"
+          },
+          "capitaux_propres": {
+            "value": 76.2,
+            "unit": "EUR",
+            "raw": "76,2Mds"
+          }
+        },
+        "2022": {
+          "ca": {
+            "value": 28.1,
+            "unit": "EUR",
+            "raw": "28,1Mds"
+          },
+          "ebitda": {
+            "value": 11,
+            "unit": "EUR",
+            "raw": "11Mds"
+          },
+          "dettes_financieres": {
+            "value": 1150,
+            "unit": "EUR",
+            "raw": "1150Mds"
+          },
+          "capitaux_propres": {
+            "value": 66.7,
+            "unit": "EUR",
+            "raw": "66,7Mds"
+          }
+        },
+        "2021": {
+          "ca": {
+            "value": 25800000,
+            "unit": "EUR",
+            "raw": "25,8M"
+          },
+          "ebitda": {
+            "value": 7510000,
+            "unit": "EUR",
+            "raw": "7,51M"
+          },
+          "dettes_financieres": {
+            "value": 0,
+            "unit": "EUR",
+            "raw": "0"
+          },
+          "capitaux_propres": {
+            "value": 70900000,
+            "unit": "EUR",
+            "raw": "70,9M"
+          }
+        }
+      },
+      "derniere_annee": "2024",
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 123.4
+}

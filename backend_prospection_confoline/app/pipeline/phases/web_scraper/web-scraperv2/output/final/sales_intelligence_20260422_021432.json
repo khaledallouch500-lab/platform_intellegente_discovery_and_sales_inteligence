@@ -1,0 +1,28 @@
+[
+    {
+        "company_id": "9b8eb36a-bb43-4a8a-a0b9-66171c1f4a01",
+        "company_name": null,
+        "website_url": "https://www.novatek.com.tn",
+        "logo_url": "https://www.novatek.com.tn/__ovh/common/img/logo-white.png",
+        "linkedin_url": null,
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": "Tunisie",
+        "services": null,
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": null
+    }
+]

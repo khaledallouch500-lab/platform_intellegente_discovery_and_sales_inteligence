@@ -1,0 +1,108 @@
+{
+    "company_name": "Bitwarden",
+    "services": [
+        "Password Manager",
+        "Secrets Manager",
+        "Access Intelligence",
+        "Bitwarden Authenticator",
+        "Passwordless.dev and Passkeys",
+        "Passwordless.dev",
+        "Pricing",
+        "Downloads",
+        "Full enterprise access",
+        "SSO",
+        "SCIM provisioning"
+    ],
+    "clients": [
+        "NASA",
+        "AccuRanker",
+        "Glovo",
+        "University of Toronto Press",
+        "Bitdefender"
+    ],
+    "technologies": [
+        "Open Source",
+        "Bug Bounty Program",
+        "Passkey features",
+        "end-to-end encryption",
+        "Bitwarden cloud",
+        "End-to-end encrypted secrets management for development, DevOps, and IT teams.",
+        "Passwordless.dev and passkeys"
+    ],
+    "founded_year": 2016,
+    "company_size": 220,
+    "linkedin_url": "https://www.linkedin.com/company/bitwarden1",
+    "_source_page": "welcome",
+    "email": null,
+    "phone": null,
+    "logo_url": null,
+    "address": null,
+    "country": null,
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bitwarden_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bitwarden_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bitwarden_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bitwarden_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_bitwarden_com_services.md"
+    ],
+    "team_members": [
+        {
+            "name": "Solutions LLC",
+            "title": "Contact Us Management team Kyle Spearrin, Founder & CTO |"
+        },
+        {
+            "name": "Kyle Spearrin",
+            "title": "CTO"
+        },
+        {
+            "name": "LinkedIn Gary Orenstein",
+            "title": "CTO"
+        },
+        {
+            "name": "Stephen Morrison",
+            "title": "CTO"
+        },
+        {
+            "name": "LinkedIn Matt Cillis",
+            "title": "CFO"
+        },
+        {
+            "name": "LinkedIn Boilerplates",
+            "title": "CFO"
+        }
+    ],
+    "scored_navigation": {
+        "contact": {
+            "url": "https://bitwarden.com/contact-sales",
+            "text": "Talk to Sales",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://bitwarden.com/about",
+            "text": "About",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://bitwarden.com/case-studies",
+            "text": "Success Stories",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://bitwarden.com/go/start-enterprise-trial",
+            "text": "Enterprise For businesses needing advanced protection and control. $6 per month / per user billed annually Start Free Trial Maximum protectionAll Premium and Teams features, plus enterprise-level capabilities like:\n  *  Granular access control\n  *  Passwordless SSO integration\n  *  Easy account recovery\n  *  Flexibility to self-host\n  *  Access Intelligence risk remediationnew\n  *  Free Families plan for all users",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://bitwarden.com/products/business-support",
+            "text": "Enterprise Services",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.bitwarden.com"
+}

@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_proxym-group_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_proxym-group_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_proxym-group_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_proxym-group_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_proxym-group_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_proxym-group_com_contact.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "about": "https://www.proxym-group.com/about-us",
+        "team": "https://www.proxym-group.com/contact-us",
+        "services": "https://www.proxym-group.com/corporate-banking",
+        "clients": "https://www.proxym-group.com/retail-banking",
+        "contact": "https://www.proxym-group.com/request-demo"
+    },
+    "scored_navigation": {
+        "about": {
+            "url": "https://www.proxym-group.com/about-us",
+            "text": "Our Story We support our customers to transform their digital ambitions into reality",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.proxym-group.com/contact-us",
+            "text": "How we can help ? Multidisciplinary teams covering all your end-to-end needs",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.proxym-group.com/corporate-banking",
+            "text": "Corporate Banking Deliver banking solution for you business users from SME to corporations",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.proxym-group.com/retail-banking",
+            "text": "Retail Banking Deliver excellence for your banking app for your valued customers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "contact": {
+            "url": "https://www.proxym-group.com/request-demo",
+            "text": "Request a demo",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_proxym-group_com.html"
+}

@@ -1,0 +1,680 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/compagnie-gervais-danone-552067092",
+    "scraped_at": "2026-03-31T17:24:55.083713+00:00",
+    "match_score": 25,
+    "match_detail": "nom partiel +25",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "COMPAGNIE GERVAIS DANONE",
+    "main_bloc_pairs": {
+      "Adresse ": "16 ROUTE 128, 91190 GIF-SUR-YVETTE",
+      "Activité ": "Activités des sociétés holding",
+      "Effectif ": "Au moins 1 salarié",
+      "Création ": "01/01/1977",
+      "Dirigeants ": "Graf Von Krockow Erik"
+    },
+    "siren_raw": "552 067 092",
+    "siret_raw": "552 067 092 00056",
+    "vat_raw": "FR08552067092",
+    "naf_raw": "3800O",
+    "capital_raw": "9 338 495 115,60 €",
+    "legal_form_raw": "SA à conseil d'administration (s.a.i.)",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Au moins 1 salarié",
+    "adresse_raw": "16 ROUTE 128, 91190 GIF-SUR-YVETTE",
+    "activite_raw": "Activités des sociétés holding"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Graf Von Krockow Erik",
+        "Administrateur",
+        "52 ans - 10/1973",
+        "Depuis le 03/12/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/erik_graf von krockow_1973-10\"> Graf Von Krockow Erik </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 52 ans - 10/1973 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 03/12/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suiv"
+    },
+    {
+      "parts_raw": [
+        "Pellegrino Yves",
+        "Président du conseil d'administration et directeur général",
+        "60 ans - 05/1965",
+        "Depuis le 22/02/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/yves_pellegrino_1965-05\"> Pellegrino Yves </a></div><span class=\"qualite\"> Président du conseil d'administration et directeur général </span><div class=\"age-siren\"><span> 60 ans - 05/1965 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 22/02/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; "
+    },
+    {
+      "parts_raw": [
+        "Guttinger Antoine",
+        "Directeur général délégué, Administrateur",
+        "52 ans - 01/1974",
+        "Depuis le 22/02/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/antoine_guttinger_1974-01\"> Guttinger Antoine </a></div><span class=\"qualite\"> Directeur général délégué, Administrateur </span><div class=\"age-siren\"><span> 52 ans - 01/1974 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 22/02/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1"
+    },
+    {
+      "parts_raw": [
+        "ERNST & YOUNG ET AUTRES",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "438476913",
+        "Depuis le 03/08/2010",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"ernst-young-et-autres-438476913\"> ERNST &amp; YOUNG ET AUTRES </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"ernst-young-et-autres-438476913\">438476913</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 03/08/2010 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell"
+    },
+    {
+      "parts_raw": [
+        "DANONE",
+        "Administrateur",
+        "SIREN :",
+        "552032534",
+        "Depuis le 22/03/2006",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"danone-552032534\"> DANONE </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span>SIREN : <a href=\"danone-552032534\">552032534</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 22/03/2006 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span><"
+    },
+    {
+      "parts_raw": [
+        "AUDITEX",
+        "Ancien commissaire aux comptes suppléant",
+        "SIREN :",
+        "377652938",
+        "Du 06/01/2017 au 13/01/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"auditex-377652938\"> AUDITEX </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"auditex-377652938\">377652938</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 06/01/2017 au 13/01/2024 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px;"
+    },
+    {
+      "parts_raw": [
+        "Nicolas Nadia",
+        "(Ben Salem)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien administrateur",
+        "46 ans - 06/1979",
+        "Du 28/09/2017 au 03/12/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/nadia_ben salem_1979-06\"> Nicolas Nadia <span class=\"personne-nom-usage\"> (Ben Salem) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 46 ans - 06/1979 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 28/09/2017 au 03/12/2021 </span><div class=\"notification\"><a c"
+    },
+    {
+      "parts_raw": [
+        "Massuyeau Régis",
+        "Ancien président du conseil d'administration et directeur général",
+        "53 ans - 05/1972",
+        "Du 30/10/2019 au 18/03/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/regis_massuyeau_1972-05\"> Massuyeau Régis </a></div><span class=\"qualite\"> Ancien président du conseil d'administration et directeur général </span><div class=\"age-siren\"><span> 53 ans - 05/1972 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 30/10/2019 au 18/03/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style"
+    },
+    {
+      "parts_raw": [
+        "Boulay Olivier",
+        "Ancien président du conseil d'administration et directeur général",
+        "57 ans - 11/1968",
+        "1 alerte detectée",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/olivier_boulay_1968-11\"> Boulay Olivier </a></div><span class=\"qualite\"> Ancien président du conseil d'administration et directeur général </span><div class=\"age-siren\"><span> 57 ans - 11/1968 </span></div><span><span data-v-41ca5c38=\"\" plain=\"\"> 1 alerte detectée </span><div class=\"el-overlay\" style=\"z-index: 2024; display: none;\"><div aria-describedby=\"el-id-8501-56\" aria-labelledby=\"el-id-8501-55\" a"
+    },
+    {
+      "parts_raw": [
+        "PRODUITS LAITIERS FRAIS NORD EUROPE",
+        "Associé unique",
+        "SIREN :",
+        "384632469",
+        "Depuis le 27/10/2014",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"produits-laitiers-frais-nord-europe-384632469\" rel=\"nofollow\" title=\"PRODUITS LAITIERS FRAIS NORD EUROPE\"> PRODUITS LAITIERS FRAIS NORD EUROPE </a></div><span class=\"qualite\">Associé unique</span><div class=\"age-siren\"><span>SIREN : <a href=\"produits-laitiers-frais-nord-europe-384632469\">384632469</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 27/10/2014 </span><div class=\"notificatio"
+    },
+    {
+      "parts_raw": [
+        "DANONE DAIRY AMERICAS",
+        "Associé unique",
+        "SIREN :",
+        "402517221",
+        "Depuis le 26/11/2012",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"danone-dairy-americas-402517221\" rel=\"nofollow\" title=\"DANONE DAIRY AMERICAS\"> DANONE DAIRY AMERICAS </a></div><span class=\"qualite\">Associé unique</span><div class=\"age-siren\"><span>SIREN : <a href=\"danone-dairy-americas-402517221\">402517221</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 26/11/2012 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i "
+    },
+    {
+      "parts_raw": [
+        "ET VOTRE CORPS SOURIT - EVCS",
+        "Associé unique",
+        "SIREN :",
+        "451170427",
+        "Depuis le 28/09/2012",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"et-votre-corps-sourit-evcs-451170427\" rel=\"nofollow\" title=\"ET VOTRE CORPS SOURIT - EVCS\"> ET VOTRE CORPS SOURIT - EVCS </a></div><span class=\"qualite\">Associé unique</span><div class=\"age-siren\"><span>SIREN : <a href=\"et-votre-corps-sourit-evcs-451170427\">451170427</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 28/09/2012 </span><div class=\"notification\"><a class=\"short-label button-"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\nMarge brute (€)",
+      "CA, EuroDNS\nLire sur Pappers Justice",
+      "CA & OVERSEAS (517 441 820)\nCité 1 fois en 2009",
+      "CA & OVERSEAS\nde la relation :",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "Résultat net\nPerformance",
+      "Résultat net (€)\n590M",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n71,1M",
+      "EBITDA)\n56,5",
+      "EBE\nNOURRIR LE LIEN AVEC VOTRE BEBE",
+      "EBE\nEnregistrée le 22/12/2016"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n9,89Mds",
+      "fonds propres (%)\n6"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n4,02Mds",
+      "endettement (Gearing)\n0,4"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "COMPAGNIE GERVAIS DANONE"
+      },
+      {
+        "year": "2067",
+        "context": "Inscription au RCS :"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2025",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2006",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2025",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2006",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2003",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2006",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2024",
+        "context": "2023"
+      },
+      {
+        "year": "2022",
+        "context": "2021"
+      },
+      {
+        "year": "2021",
+        "context": "Suivre"
+      },
+      {
+        "year": "2021",
+        "context": "Suivre"
+      },
+      {
+        "year": "2021",
+        "context": "Suivre"
+      },
+      {
+        "year": "2010",
+        "context": "Suivre"
+      },
+      {
+        "year": "2032",
+        "context": "Depuis le 22/03/2006"
+      },
+      {
+        "year": "2017",
+        "context": "Suivre"
+      },
+      {
+        "year": "2017",
+        "context": "Suivre"
+      },
+      {
+        "year": "2019",
+        "context": "Suivre"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "16 ROUTE 128, 91190 GIF-SUR-YVETTE"
+        ],
+        [
+          "Activité :",
+          "Activités des sociétés holding"
+        ],
+        [
+          "Effectif :",
+          "Au moins 1 salarié"
+        ],
+        [
+          "Création :",
+          "01/01/1977"
+        ],
+        [
+          "Dirigeants :",
+          "Graf Von Krockow Erik,Pellegrino Yves,Guttinger Antoine,DANONE"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "552 067 092"
+        ],
+        [
+          "SIRET (siège) :",
+          "552 067 092 00056"
+        ],
+        [
+          "Numéro LEI :",
+          "213800OVLCOV4SKH1W62"
+        ],
+        [
+          "Forme juridique :",
+          "SA à conseil d'administration (s.a.i.)"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR08552067092"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe d'EVRY , le 14/10/1948 )"
+        ],
+        [
+          "",
+          "Voir 3 observations du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 14/10/1948)"
+        ],
+        [
+          "Numéro RCS :",
+          "552 067 092 R.C.S. Evry"
+        ],
+        [
+          "Capital social :",
+          "9 338 495 115,60 €"
+        ]
+      ],
+      "row_count": 10
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "TOUTES OPERATIONS INDUSTRIELLES ET COMMERCIALES PORTANT NOTAMMENT SUR LES PRODUITS ET MATERIELS SE RAPPORTANT DIRECTEMENT OU INDIRECTEMENT A L'ALIMENTATION"
+        ],
+        [
+          "Code NAF ou APE :",
+          "64.20Z(Activités des sociétés holding)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités des services financiers, hors assurance et caisses de retraite"
+        ],
+        [
+          "Forme d'exercice :",
+          "Gestion de biens"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que COMPAGNIE GERVAIS DANONE applique soit différente.:",
+          "Bureaux d'études techniques et sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Marge brute (€)",
+          "419M",
+          "344M",
+          "366M",
+          "320M"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "71,1M",
+          "31,9M",
+          "69,1M",
+          "15,5M"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "72M",
+          "30,1M",
+          "69,7M",
+          "9,74M"
+        ],
+        [
+          "Résultat net (€)",
+          "590M",
+          "131M",
+          "-861M",
+          "182M"
+        ],
+        [
+          "Gestion BFR",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "BFR (€)",
+          "994M",
+          "531M",
+          "311M",
+          "88,5M"
+        ],
+        [
+          "BFR exploitation (€)",
+          "1,83M",
+          "-3,25M",
+          "956K",
+          "-11,5M"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "992M",
+          "534M",
+          "310M",
+          "100M"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "42,5",
+          "53,8",
+          "122",
+          "86,1"
+        ],
+        [
+          "Autonomie financière",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "393M",
+          "351M",
+          "319M",
+          "115M"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "1Mds",
+          "547M",
+          "312M",
+          "97,6M"
+        ],
+        [
+          "Couverture du BFR",
+          "1",
+          "1",
+          "1",
+          "1,1"
+        ],
+        [
+          "Trésorerie (€)",
+          "9,5M",
+          "9,15M",
+          "9,29M",
+          "9,54M"
+        ],
+        [
+          "Dettes financières (€)",
+          "4,02Mds",
+          "4,02Mds",
+          "4,02Mds",
+          "4,02Mds"
+        ],
+        [
+          "Capacité de remboursement",
+          "10,2",
+          "11,4",
+          "12,6",
+          "35"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "0,4",
+          "0,4",
+          "0,4",
+          "0,4"
+        ],
+        [
+          "Autonomie financière (%)",
+          "70,8",
+          "69,5",
+          "69",
+          "71"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "56,5",
+          "126",
+          "58,1",
+          "259"
+        ],
+        [
+          "Solvabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "60,5M",
+          "",
+          "115M",
+          "92,5M"
+        ],
+        [
+          "Liquidité générale",
+          "17,2",
+          "",
+          "3,6",
+          "1,8"
+        ],
+        [
+          "Couverture des dettes",
+          "3,2",
+          "3,2",
+          "3,2",
+          "3,5"
+        ],
+        [
+          "Fonds propres (€)",
+          "9,89Mds",
+          "9,3Mds",
+          "9,17Mds",
+          "10Mds"
+        ],
+        [
+          "Rentabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "6",
+          "1,4",
+          "-9,4",
+          "1,8"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "4,2",
+          "1",
+          "-6,5",
+          "1,3"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "-307M",
+          "-264M",
+          "-268M",
+          "-283M"
+        ],
+        [
+          "Structure d'activité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "21,9M",
+          "13,7M",
+          "13,1M",
+          "11,6M"
+        ]
+      ],
+      "row_count": 32
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "16 ROUTE 12891190 GIF-SUR-YVETTE"
+        ]
+      ],
+      "row_count": 5
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\nMarge brute (€)\n419M\n344M\n366M\n320M\nEBITDA - EBE (€)\n71,1M\n31,9M\n69,1M\n15,5M\nRésultat d'exploitation (€)\n72M\n30,1M\n69,7M\n9,74M\nRésultat net (€)\n590M\n131M\n-861M\n182M\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n994M\n531M\n311M\n88,5M\nBFR exploitation (€)\n1,83M\n-3,25M\n956K\n-11,5M\nBFR hors exploitation (€)\n992M\n534M\n310M\n100M\nDélai de paiement fournisseurs (j)\n42,5\n53,8\n122\n86,1\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n393M\n351M\n319M\n115M\nFonds de roulement net global (€)\n1Mds\n547M\n312M\n97,6M\nCouverture du BFR\n1\n1\n1\n1,1\nTrésorerie (€)\n9,5M\n9,15M\n9,29M\n9,54M\nDettes financières (€)\n4,02Mds\n4,02Mds\n4,02Mds\n4,02Mds\nCapacité de remboursement\n10,2\n11,4\n12,6\n35\nRatio d'endettement (Gearing)\n0,4\n0,4\n0,4\n0,4\nAutonomie financière (%)\n70,8\n69,5\n69\n71\nTaux de levier (DFN/EBITDA)\n56,5\n126\n58,1\n259\nSolvabilité\n2024\n2023\n2022\n2021\nÉtat des dettes à 1 an au plus (€)\n60,5M\n115M\n92,5M\nLiquidité générale\n17,2\n3,6\n1,8\nCouverture des dettes\n3,2\n3,2\n3,2\n3,5\nFonds propres (€)\n9,89Mds\n9,3Mds\n9,17Mds\n10Mds\nRentabilité\n2024\n2023\n2022\n2021\nRentabilité sur fonds propres (%)\n6\n1,4\n-9,4\n1,8\nRentabilité économique (%)\n4,2\n1\n-6,5\n1,3\nValeur ajoutée (€)\n-307M\n-264M\n-268M\n-283M\nStructure d'activité\n2024\n2023\n2022\n2021\nImpôts et taxes (€)\n21,9M\n13,7M\n13,1M\n11,6M"
+    ],
+    "id_finances": "Finances de COMPAGNIE GERVAIS DANONE\nChiffre d'affaires\nRésultat net\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\nMarge brute (€)\n419M\n344M\n366M\n320M\nEBITDA - EBE (€)\n71,1M\n31,9M\n69,1M\n15,5M\nRésultat d'exploitation (€)\n72M\n30,1M\n69,7M\n9,74M\nRésultat net (€)\n590M\n131M\n-861M\n182M\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n994M\n531M\n311M\n88,5M\nBFR exploitation (€)\n1,83M\n-3,25M\n956K\n-11,5M\nBFR hors exploitation (€)\n992M\n534M\n310M\n100M\nDélai de paiement fournisseurs (j)\n42,5\n53,8\n122\n86,1\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n393M\n351M\n319M\n115M\nFonds de roulement net global (€)\n1Mds\n547M\n312M\n97,6M\nCouverture du BFR\n1\n1\n1\n1,1\nTrésorerie (€)\n9,5M\n9,15M\n9,29M\n9,54M\nDettes financières (€)\n4,02Mds\n4,02Mds\n4,02Mds\n4,02Mds\nCapacité de remboursement\n10,2\n11,4\n12,6\n35\nRatio d'endettement (Gearing)\n0,4\n0,4\n0,4\n0,4\nAutonomie financière (%)\n70,8\n69,5\n69\n71\nTaux de levier (DFN/EBITDA)\n56,5\n126\n58,1\n259\nSolvabilité\n2024\n2023\n2022\n2021\nÉtat des dettes à 1 an au plus (€)\n60,5M\n115M\n92,5M\nLiquidité générale\n17,2\n3,6\n1,8\nCouverture des dettes\n3,2\n3,2\n3,2\n3,5\nFonds propres (€)\n9,89Mds\n9,3Mds\n9,17Mds\n10Mds\nRentabilité\n2024\n2023\n2022\n2021\nRentabilité sur fonds propres (%)\n6\n1,4\n-9,4\n1,8\nRentabilité économique (%)\n4,2\n1\n-6,5\n1,3\nValeur ajoutée (€)\n-307M\n-264M\n-268M\n-283M\nStructure d'activité\n2024\n2023\n2022\n2021\nImpôts et taxes (€)\n21,9M\n13,7M\n13,1M\n11,6M"
+  },
+  "full_text_length": 120802,
+  "full_text_preview": "Société COMPAGNIE GERVAIS DANONE : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nCOMPAGNIE GERVAIS DANONE\n552 067 092\n·\nActive\nAdresse :\n16 ROUTE 128, 91190 GIF-SUR-YVETTE\nActivité :\nActivités des sociétés holding\nEffectif :\nAu moins 1 salarié\nCréation :\n01/01/1977\nDirigeants :\nGraf Von Krockow Erik\n,\nPellegrino Yves\n,\nGuttinger Antoine\n,\nDANONE\nSuivre cette entreprise\nVoir les statuts\nVoir les comptes\nSolvabilité\nInformations juridiques de COMPAGNIE GERVAIS DANONE\nSIREN :\n552 067 092\nSIRET (siège) :\n552 067 092 00056\nNuméro LEI :\n213800OVLCOV4SKH1W62\nForme juridique :\nSA à conseil d'administration (s.a.i.)\nNuméro de TVA :\nFR08552067092\nInscription au RCS :\nINSCRIT\n(au greffe d'EVRY , le"
+}

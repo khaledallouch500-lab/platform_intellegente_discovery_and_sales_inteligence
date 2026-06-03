@@ -1,0 +1,207 @@
+[
+    {
+        "company_id": "036d90bb-f002-493e-9b4d-2793ea531e50",
+        "company_name": "Fogits",
+        "website_url": "https://www.fogits.com",
+        "logo_url": "https://www.fogits.com/wp-content/uploads/2020/02/logo-01-50x15.png",
+        "linkedin_url": "https://www.linkedin.com/company/fogits-solutions",
+        "email": "helpdesk@fogits.com",
+        "phone": "+216 70 29 60 61",
+        "address": "1, Rue Jameleddine Afghani, 3002 Sfax, Tunisie",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Transformation digitale",
+            "Gestion des services IT",
+            "Intelligence Artificielle",
+            "Sous-traitance",
+            "Gestion des services informatiques",
+            "Sous-traitance IT"
+        ],
+        "partners": [
+            "Arche TI",
+            "Tecnusi"
+        ],
+        "clients": null,
+        "team_members": null,
+        "founded_year": 2011,
+        "company_size": "80",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "GLPI",
+            "Zimbra",
+            "Proxmox VE",
+            "pfSense",
+            "Asterisk",
+            "Odoo",
+            "vTiger CRM",
+            "Alfresco",
+            "Bonitasoft",
+            "Drupal",
+            "WordPress",
+            "Prestashop",
+            "OpenStack",
+            "Ansible",
+            "Docker",
+            "Kubernetes",
+            "Jenkins",
+            "GLPI / Fusion Inventory",
+            "Fusion Inventory"
+        ]
+    },
+    {
+        "company_id": "0735974a-8193-4d9a-9ffe-e3ab64f273c7",
+        "company_name": "Vermeg",
+        "website_url": "https://www.vermeg.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/vermeg",
+        "email": "communication@vermeg.com",
+        "phone": "+216 71 160 600",
+        "address": "10 Avenue de l'Arche Courbevoie, 92400 Paris",
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Collateral management",
+            "Post-trade processing",
+            "Optimization",
+            "Capital Markets solutions",
+            "Insurance solutions",
+            "Post-Trade Automation",
+            "Settlement Accuracy",
+            "Regulatory Compliance",
+            "Collateral and Margin Management",
+            "Cash and Securities Settlement"
+        ],
+        "partners": null,
+        "clients": [
+            "Processing",
+            "KYC requirements to contract issuance",
+            "A major G7 central bank",
+            "A European central bank"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": "160+",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Colline",
+            "Megara platform"
+        ]
+    },
+    {
+        "company_id": "a5beb739-6d9d-4e59-a6bc-8f7c1f6e5dce",
+        "company_name": "Confoline",
+        "website_url": "https://www.confoline.com",
+        "logo_url": "https://www.confoline.com/images/confoline-logo.png",
+        "linkedin_url": "https://www.linkedin.com/company/confoline",
+        "email": null,
+        "phone": null,
+        "address": "6 RUE DES BATELIERS, 92110 CLICHY, France",
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "Professional Services",
+            "Managed Services",
+            "AI-Driven Managed Services",
+            "Business Value Assessment",
+            "Next-generation IT services"
+        ],
+        "partners": [
+            "openobserve",
+            "sciencelogic",
+            "broadcom",
+            "manageengine",
+            "netbraintech",
+            "thousandeyes",
+            "centreon",
+            "uipath",
+            "cisco",
+            "ibm",
+            "opentext",
+            "keysight",
+            "splunk",
+            "gitLab",
+            "zabbix",
+            "tricentis",
+            "elastic",
+            "newrelic",
+            "Confoline"
+        ],
+        "clients": [
+            "Ooredoo Group",
+            "MTN Group",
+            "Carrefour",
+            "Vodafone Group",
+            "Zitouna Bank",
+            "Micron",
+            "Djezzy",
+            "Baobab Group"
+        ],
+        "team_members": null,
+        "founded_year": 2019,
+        "company_size": "50+",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Observability",
+            "Intelligent automation"
+        ]
+    },
+    {
+        "company_id": "52ec2858-18ce-4505-937b-e01fccf3e13c",
+        "company_name": "Hexabyte",
+        "website_url": "https://www.hexabyte.tn",
+        "logo_url": "https://hexabyte.tn/wp-content/uploads/2023/06/logo-hexabyte.png",
+        "linkedin_url": "https://www.linkedin.com/company/hexabyte",
+        "email": "info@hexabyte.tn",
+        "phone": "+21671232000",
+        "address": "4 Rue Ibn Bassem, Menzah 4-Tunis, ], Téléphone :",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Offres",
+            "ADSL & VDSL",
+            "Fibre optique",
+            "Paiement en ligne",
+            "Migration en ligne",
+            "Nos points de vente",
+            "Webmail",
+            "HexaPro",
+            "Assistance",
+            "Internet illimité"
+        ],
+        "partners": [
+            "HexaPro",
+            "INTERNET PRO"
+        ],
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": null
+    }
+]

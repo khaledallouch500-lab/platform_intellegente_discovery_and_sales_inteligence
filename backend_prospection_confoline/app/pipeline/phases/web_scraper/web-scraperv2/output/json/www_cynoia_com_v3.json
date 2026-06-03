@@ -1,0 +1,70 @@
+{
+    "company_name": "CYNOIA",
+    "services": [
+        "Espace de travail",
+        "IA",
+        "Réunions instantanées et planifiées",
+        "Partage d'écran et gestion des participants",
+        "Planification intelligente",
+        "Calendriers multiples & coordination d'équipe",
+        "Intégration de Google Calendar",
+        "Messagerie instantanée",
+        "Partage de fichiers intégré",
+        "Accès aux fichiers intégré",
+        "Organisation et autorisations",
+        "Enregistrement d'écran intégré",
+        "Prise de notes collaboratives ",
+        "Organisation des notes et éditeur de texte riche",
+        "Capture vocale en texte"
+    ],
+    "clients": null,
+    "technologies": [
+        "IA",
+        "Google Calendar"
+    ],
+    "founded_year": null,
+    "company_size": "300 personnes",
+    "linkedin_url": "https://www.linkedin.com/company/cynoia",
+    "country": "Tunisia",
+    "_source_page": "welcome",
+    "email": "Contact@cynoia.com",
+    "phone": "+33 9 70 44 09 99",
+    "linkedin": null,
+    "logo_url": null,
+    "address": null,
+    "scored_navigation": {
+        "contact": {
+            "url": "https://cynoia.com/contact",
+            "text": "",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://cynoia.com/about-us",
+            "text": "Entreprise",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://cynoia.com/solutions/marketing-teams",
+            "text": "Équipes Marketing",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://cynoia.com/solutions/ngos",
+            "text": "ONG",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://cynoia.com/platform/calendar",
+            "text": "Apprendre encore plus",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.cynoia.com",
+    "region": "MENA"
+}

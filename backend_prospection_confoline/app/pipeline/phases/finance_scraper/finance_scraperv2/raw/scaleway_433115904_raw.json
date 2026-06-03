@@ -1,0 +1,815 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/scaleway-433115904",
+    "scraped_at": "2026-03-31T16:37:38.054584+00:00",
+    "match_score": 45,
+    "match_detail": "nom partiel +25 | ville commune +20",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "SCALEWAY(BOOKMYNAME - DEDIBOX - SCALEWAY - ONLINE)",
+    "main_bloc_pairs": {
+      "Adresse ": "8 RUE DE LA VILLE L'EVEQUE, 75008 PARIS",
+      "Activité ": "Traitement de données, hébergement et activités connexes",
+      "Effectif ": "Entre 500 et 999 salariés",
+      "Création ": "30/08/2000",
+      "Dirigeants ": "Durand Aude"
+    },
+    "siren_raw": "433 115 904",
+    "siret_raw": "433 115 904 00057",
+    "vat_raw": "FR35433115904",
+    "capital_raw": "142 050,00 €",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Entre 500 et 999 salariés",
+    "adresse_raw": "8 RUE DE LA VILLE L'EVEQUE, 75008 PARIS",
+    "activite_raw": "Traitement de données, hébergement et activités connexes"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "DELOITTE & ASSOCIES",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "572028041",
+        "Depuis le 25/06/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"deloitte-associes-572028041\"> DELOITTE &amp; ASSOCIES </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"deloitte-associes-572028041\">572028041</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 25/06/2025 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"mar"
+    },
+    {
+      "parts_raw": [
+        "Durand Aude",
+        "Autre",
+        "33 ans - 10/1992",
+        "Depuis le 01/09/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/aude_durand_1992-10\"> Durand Aude </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span> 33 ans - 10/1992 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/09/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div class=\"el-o"
+    },
+    {
+      "parts_raw": [
+        "Marchetti Romain",
+        "Autre",
+        "34 ans - 11/1991",
+        "Depuis le 01/09/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/romain_marchetti_1991-11\"> Marchetti Romain </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span> 34 ans - 11/1991 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/09/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div c"
+    },
+    {
+      "parts_raw": [
+        "Lucas Damien",
+        "Directeur général",
+        "46 ans - 10/1979",
+        "Depuis le 05/05/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/damien_lucas_1979-10\"> Lucas Damien </a></div><span class=\"qualite\"> Directeur général </span><div class=\"age-siren\"><span> 46 ans - 10/1979 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 05/05/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><d"
+    },
+    {
+      "parts_raw": [
+        "Brindejonc De Bermingham Arnaud",
+        "Ancien autre",
+        "44 ans - 11/1981",
+        "Du 03/04/2020 au 26/11/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/arnaud_brindejonc de bermingham_1981-11\"> Brindejonc De Bermingham Arnaud </a></div><span class=\"qualite\"> Ancien autre </span><div class=\"age-siren\"><span> 44 ans - 11/1981 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 03/04/2020 au 26/11/2025 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; "
+    },
+    {
+      "parts_raw": [
+        "ND & ASSOCIES",
+        "Ancien commissaire aux comptes titulaire",
+        "SIREN :",
+        "823131321",
+        "Du 08/08/2019 au 30/08/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"nd-associes-823131321\"> ND &amp; ASSOCIES </a></div><span class=\"qualite\"> Ancien commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"nd-associes-823131321\">823131321</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 08/08/2019 au 30/08/2025 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\""
+    },
+    {
+      "parts_raw": [
+        "Lombardini Maxime",
+        "Ancien président",
+        "60 ans - 10/1965",
+        "Du 08/08/2018 au 03/04/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/maxime_lombardini_1965-10\"> Lombardini Maxime </a></div><span class=\"qualite\"> Ancien président </span><div class=\"age-siren\"><span> 60 ans - 10/1965 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 08/08/2018 au 03/04/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><s"
+    },
+    {
+      "parts_raw": [
+        "Van Robais Alban",
+        "Ancien directeur général délégué",
+        "44 ans - 12/1981",
+        "Du 09/08/2011 au 03/04/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/alban_van robais_1981-12\"> Van Robais Alban </a></div><span class=\"qualite\"> Ancien directeur général délégué </span><div class=\"age-siren\"><span> 44 ans - 12/1981 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 09/08/2011 au 03/04/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top"
+    },
+    {
+      "parts_raw": [
+        "BAECKEROOT Guy",
+        "Ancien commissaire aux comptes titulaire",
+        "78 ans - 03/1947",
+        "Du 09/08/2011 au 08/08/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/guy_baeckeroot_1947-03\"> BAECKEROOT Guy </a></div><span class=\"qualite\"> Ancien commissaire aux comptes titulaire </span><div class=\"age-siren\"><span> 78 ans - 03/1947 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 09/08/2011 au 08/08/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin"
+    },
+    {
+      "parts_raw": [
+        "BAECKEROOT Christian",
+        "Ancien commissaire aux comptes suppléant",
+        "86 ans - 08/1939",
+        "Du 09/08/2011 au 08/08/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/christian_baeckeroot_1939-08\"> BAECKEROOT Christian </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span> 86 ans - 08/1939 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 09/08/2011 au 08/08/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right:"
+    },
+    {
+      "parts_raw": [
+        "POIDATZ Cyril",
+        "Ancien président",
+        "64 ans - 05/1961",
+        "Du 09/08/2011 au 08/08/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/cyril_poidatz_1961-05\"> POIDATZ Cyril </a></div><span class=\"qualite\"> Ancien président </span><div class=\"age-siren\"><span> 64 ans - 05/1961 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 09/08/2011 au 08/08/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suiv"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n103M",
+      "CA (%)\n9,7",
+      "CA)\n-340",
+      "CA)\n-314",
+      "CA)\n-25,8",
+      "CA (j)\n0,3",
+      "CA (%)\n11,5",
+      "CA (%)\n60,6"
+    ],
+    "resultat_lines": [
+      "Résultat net\nEffectif",
+      "Résultat net (€)\n-8,83M",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n12M",
+      "EBITDA (%)\n11,6",
+      "EBITDA)\n-0,4"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n-3,37M",
+      "fonds propres (%)\n262"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n23,2K",
+      "endettement (Gearing)\n1,3"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "SCALEWAY"
+      },
+      {
+        "year": "2023",
+        "context": "Création :"
+      },
+      {
+        "year": "2000",
+        "context": "Dirigeants :"
+      },
+      {
+        "year": "2002",
+        "context": "Voir 10 observations du greffe"
+      },
+      {
+        "year": "2002",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2003",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2025",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2025",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2025",
+        "context": "Nom commercial :"
+      },
+      {
+        "year": "2025",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2019",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2017",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2015",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2009",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2013",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2023",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2011",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2023",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2009",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2023",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2002",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2003",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2002",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2002",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2000",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2002",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2000",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2002",
+        "context": "un autre établissement"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "8 RUE DE LA VILLE L'EVEQUE, 75008 PARIS"
+        ],
+        [
+          "Activité :",
+          "Traitement de données, hébergement et activités connexes"
+        ],
+        [
+          "Effectif :",
+          "Entre 500 et 999 salariés(donnée 2023)"
+        ],
+        [
+          "Création :",
+          "30/08/2000"
+        ],
+        [
+          "Dirigeants :",
+          "Durand Aude,Marchetti Romain,Lucas Damien"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "433 115 904"
+        ],
+        [
+          "SIRET (siège) :",
+          "433 115 904 00057"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR35433115904"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de PARIS , le 08/08/2002 )"
+        ],
+        [
+          "",
+          "Voir 10 observations du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 08/08/2002)"
+        ],
+        [
+          "Numéro RCS :",
+          "433 115 904 R.C.S. Paris"
+        ],
+        [
+          "Capital social :",
+          "142 050,00 €"
+        ]
+      ],
+      "row_count": 9
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "conception, fabrication , réparation d'ordinateurs, équipements périphériques, cartes électroniques, matériels de télécommunications, matériel de sécurité anti-intrusion et surveillance d'infrastructure....Voir plus"
+        ],
+        [
+          "Code NAF ou APE :",
+          "63.11Z(Traitement de données, hébergement et activités connexes)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Services d'information"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collective :",
+          "Télécommunications - IDCC 2148"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "103M",
+          "94,1M",
+          "82M",
+          "76,5M"
+        ],
+        [
+          "Marge brute (€)",
+          "116M",
+          "103M",
+          "91,4M",
+          "88,3M"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "12M",
+          "21M",
+          "17,1M",
+          "19,6M"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "-7,7M",
+          "1,24M",
+          "-4,37M",
+          "-10M"
+        ],
+        [
+          "Résultat net (€)",
+          "-8,83M",
+          "-860K",
+          "-1,42M",
+          "-3,12M"
+        ],
+        [
+          "Croissance",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "9,7",
+          "14,8",
+          "7,1",
+          "6,6"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "113",
+          "109",
+          "112",
+          "115"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "11,6",
+          "22,3",
+          "20,9",
+          "25,6"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "-7,5",
+          "1,3",
+          "-5,3",
+          "-13,1"
+        ],
+        [
+          "Gestion BFR",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "BFR (€)",
+          "-96M",
+          "-804K",
+          "1,53M",
+          "6,01M"
+        ],
+        [
+          "BFR exploitation (€)",
+          "-88,7M",
+          "5,14M",
+          "1,98M",
+          "1,44M"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-7,28M",
+          "-5,94M",
+          "-442K",
+          "4,57M"
+        ],
+        [
+          "BFR (j de CA)",
+          "-340",
+          "-3,1",
+          "6,8",
+          "28,7"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "-314",
+          "19,9",
+          "8,8",
+          "6,9"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-25,8",
+          "-23",
+          "-2",
+          "21,8"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "37,8",
+          "43,5",
+          "28,9",
+          "27,9"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "67,6",
+          "52,3",
+          "43,2",
+          "42,3"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "0,3",
+          "0,3",
+          "0,5",
+          "0,5"
+        ],
+        [
+          "Autonomie financière",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "11,8M",
+          "20,2M",
+          "23,6M",
+          "28,7M"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "11,5",
+          "21,5",
+          "28,8",
+          "37,5"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "-91,4M",
+          "-27,4K",
+          "7,65M",
+          "10,4M"
+        ],
+        [
+          "Couverture du BFR",
+          "1",
+          "0",
+          "5",
+          "1,7"
+        ],
+        [
+          "Trésorerie (€)",
+          "4,56M",
+          "772K",
+          "6,09M",
+          "4,35M"
+        ],
+        [
+          "Dettes financières (€)",
+          "23,2K",
+          "66,4M",
+          "65,7M",
+          "67,6M"
+        ],
+        [
+          "Capacité de remboursement",
+          "-0,4",
+          "3,2",
+          "2,5",
+          "2,2"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "1,3",
+          "12",
+          "9,4",
+          "8,2"
+        ],
+        [
+          "Autonomie financière (%)",
+          "-3,1",
+          "6,1",
+          "7,5",
+          "8,8"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "-0,4",
+          "3,1",
+          "3,5",
+          "3,2"
+        ],
+        [
+          "Solvabilité",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "État des dettes à 1 an au plus (€)",
+          "112M",
+          "83,1M",
+          "78M",
+          "78,1M"
+        ],
+        [
+          "Liquidité générale",
+          "0,2",
+          "0,2",
+          "0,3",
+          "0,3"
+        ],
+        [
+          "Couverture des dettes",
+          "-19,7",
+          "1,1",
+          "1,1",
+          "1,1"
+        ],
+        [
+          "Fonds propres (€)",
+          "-3,37M",
+          "5,46M",
+          "6,32M",
+          "7,75M"
+        ],
+        [
+          "Rentabilité",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "Marge nette (%)",
+          "-8,6",
+          "-0,9",
+          "-1,7",
+          "-4,1"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "262",
+          "-15,7",
+          "-22,5",
+          "-40,2"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "-8",
+          "-1",
+          "-1,7",
+          "-3,5"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "62,5M",
+          "57,9M",
+          "44,9M",
+          "42,3M"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "60,6",
+          "61,5",
+          "54,7",
+          "55,3"
+        ],
+        [
+          "Structure d'activité",
+          "2022",
+          "2021",
+          "2020",
+          "2019"
+        ],
+        [
+          "Effectif",
+          "544",
+          "",
+          "311",
+          "245"
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "47,6M",
+          "34,8M",
+          "25M",
+          "21M"
+        ],
+        [
+          "Salaires / CA (%)",
+          "46,1",
+          "37",
+          "30,5",
+          "27,4"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "1,53M",
+          "1,24M",
+          "1,16M",
+          "945K"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "30M",
+          "30,1M",
+          "0",
+          "28,2M"
+        ]
+      ],
+      "row_count": 49
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "8 RUE DE LA VILLE L'EVEQUE75008 PARIS"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2022\n2021\n2020\n2019\nChiffre d'affaires (€)\n103M\n94,1M\n82M\n76,5M\nMarge brute (€)\n116M\n103M\n91,4M\n88,3M\nEBITDA - EBE (€)\n12M\n21M\n17,1M\n19,6M\nRésultat d'exploitation (€)\n-7,7M\n1,24M\n-4,37M\n-10M\nRésultat net (€)\n-8,83M\n-860K\n-1,42M\n-3,12M\nCroissance\n2022\n2021\n2020\n2019\nTaux de croissance du CA (%)\n9,7\n14,8\n7,1\n6,6\nTaux de marge brute (%)\n113\n109\n112\n115\nTaux de marge d'EBITDA (%)\n11,6\n22,3\n20,9\n25,6\nTaux de marge opérationnelle (%)\n-7,5\n1,3\n-5,3\n-13,1\nGestion BFR\n2022\n2021\n2020\n2019\nBFR (€)\n-96M\n-804K\n1,53M\n6,01M\nBFR exploitation (€)\n-88,7M\n5,14M\n1,98M\n1,44M\nBFR hors exploitation (€)\n-7,28M\n-5,94M\n-442K\n4,57M\nBFR (j de CA)\n-340\n-3,1\n6,8\n28,7\nBFR exploitation (j de CA)\n-314\n19,9\n8,8\n6,9\nBFR hors exploitation (j de CA)\n-25,8\n-23\n-2\n21,8\nDélai de paiement clients (j)\n37,8\n43,5\n28,9\n27,9\nDélai de paiement fournisseurs (j)\n67,6\n52,3\n43,2\n42,3\nRatio des stocks / CA (j)\n0,3\n0,3\n0,5\n0,5\nAutonomie financière\n2022\n2021\n2020\n2019\nCapacité d'autofinancement (€)\n11,8M\n20,2M\n23,6M\n28,7M\nCapacité d'autofinancement / CA (%)\n11,5\n21,5\n28,8\n37,5\nFonds de roulement net global (€)\n-91,4M\n-27,4K\n7,65M\n10,4M\nCouverture du BFR\n1\n0\n5\n1,7\nTrésorerie (€)\n4,56M\n772K\n6,09M\n4,35M\nDettes financières (€)\n23,2K\n66,4M\n65,7M\n67,6M\nCapacité de remboursement\n-0,4\n3,2\n2,5\n2,2\nRatio d'endettement (Gearing)\n1,3\n12\n9,4\n8,2\nAutonomie financière (%)\n-3,1\n6,1\n7,5\n8,8\nTaux de levier (DFN/EBITDA)\n-0,4\n3,1\n3,5\n3,2\nSolvabilité\n2022\n2021\n2020\n2019\nÉtat des dettes à 1 an au plus (€)\n112M\n83,1M\n78M\n78,1M\nLiquidité générale\n0,2\n0,2\n0,3\n0,3\nCouverture des dettes\n-19,7\n1,1\n1,1\n1,1\nFonds propres (€)\n-3,37M\n5,46M\n6,32M\n7,75M\nRentabilité\n2022\n2021\n2020\n2019\nMarge nette (%)\n-8,6\n-0,9\n-1,7\n-4,1\nRentabilité sur fonds propres (%)\n262\n-15,7\n-22,5\n-40,2\nRentabilité économique (%)\n-8\n-1\n-1,7\n-3,5\nValeur ajoutée (€)\n62,5M\n57,9M\n44,9M\n42,3M\nValeur ajoutée / CA (%)\n60,6\n61,5\n54,7\n55,3\nStructure d'activité\n2022\n2021\n2020\n2019\nEffectif\n544\n311\n245\nSalaires et charges sociales (€)\n47,6M\n34,8M\n25M\n21M\nSalaires / CA (%)\n46,1\n37\n30,5\n27,4\nImpôts et taxes (€)\n1,53M\n1,24M\n1,16M\n945K\nChiffre d'affaires à l'export (€)\n30M\n30,1M\n0\n28,2M"
+    ],
+    "id_finances": "Finances de SCALEWAY\nChiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2022\n2021\n2020\n2019\nChiffre d'affaires (€)\n103M\n94,1M\n82M\n76,5M\nMarge brute (€)\n116M\n103M\n91,4M\n88,3M\nEBITDA - EBE (€)\n12M\n21M\n17,1M\n19,6M\nRésultat d'exploitation (€)\n-7,7M\n1,24M\n-4,37M\n-10M\nRésultat net (€)\n-8,83M\n-860K\n-1,42M\n-3,12M\nCroissance\n2022\n2021\n2020\n2019\nTaux de croissance du CA (%)\n9,7\n14,8\n7,1\n6,6\nTaux de marge brute (%)\n113\n109\n112\n115\nTaux de marge d'EBITDA (%)\n11,6\n22,3\n20,9\n25,6\nTaux de marge opérationnelle (%)\n-7,5\n1,3\n-5,3\n-13,1\nGestion BFR\n2022\n2021\n2020\n2019\nBFR (€)\n-96M\n-804K\n1,53M\n6,01M\nBFR exploitation (€)\n-88,7M\n5,14M\n1,98M\n1,44M\nBFR hors exploitation (€)\n-7,28M\n-5,94M\n-442K\n4,57M\nBFR (j de CA)\n-340\n-3,1\n6,8\n28,7\nBFR exploitation (j de CA)\n-314\n19,9\n8,8\n6,9\nBFR hors exploitation (j de CA)\n-25,8\n-23\n-2\n21,8\nDélai de paiement clients (j)\n37,8\n43,5\n28,9\n27,9\nDélai de paiement fournisseurs (j)\n67,6\n52,3\n43,2\n42,3\nRatio des stocks / CA (j)\n0,3\n0,3\n0,5\n0,5\nAutonomie financière\n2022\n2021\n2020\n2019\nCapacité d'autofinancement (€)\n11,8M\n20,2M\n23,6M\n28,7M\nCapacité d'autofinancement / CA (%)\n11,5\n21,5\n28,8\n37,5\nFonds de roulement net global (€)\n-91,4M\n-27,4K\n7,65M\n10,4M\nCouverture du BFR\n1\n0\n5\n1,7\nTrésorerie (€)\n4,56M\n772K\n6,09M\n4,35M\nDettes financières (€)\n23,2K\n66,4M\n65,7M\n67,6M\nCapacité de remboursement\n-0,4\n3,2\n2,5\n2,2\nRatio d'endettement (Gearing)\n1,3\n12\n9,4\n8,2\nAutonomie financière (%)\n-3,1\n6,1\n7,5\n8,8\nTaux de levier (DFN/EBITDA)\n-0,4\n3,1\n3,5\n3,2\nSolvabilité\n2022\n2021\n2020\n2019\nÉtat des dettes à 1 an au plus (€)\n112M\n83,1M\n78M\n78,1M\nLiquidité générale\n0,2\n0,2\n0,3\n0,3\nCouverture des dettes\n-19,7\n1,1\n1,1\n1,1\nFonds propres (€)\n-3,37M\n5,46M\n6,32M\n7,75M\nRentabilité\n2022\n2021\n2020\n2019\nMarge nette (%)\n-8,6\n-0,9\n-1,7\n-4,1\nRentabilité sur fonds propres (%)\n262\n-15,7\n-22,5\n-40,2\nRentabilité économique (%)\n-8\n-1\n-1,7\n-3,5\nValeur ajoutée (€)\n62,5M\n57,9M\n44,9M\n42,3M\nValeur ajoutée / CA (%)\n60,6\n61,5\n54,7\n55,3\nStructure d'activité\n2022\n2021\n2020\n2019\nEffectif\n544\n311\n245\nSalaires et charges sociales (€)\n47,6M\n34,8M\n25M\n21M\nSalaires / CA (%)\n46,1\n37\n30,5\n27,4\nImpôts et taxes (€)\n1,53M\n1,24M\n1,16M\n945K\nChiffre d'affaires à l'export (€)\n30M\n30,1M\n0\n28,2M"
+  },
+  "full_text_length": 51130,
+  "full_text_preview": "Société SCALEWAY : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nSCALEWAY\n(BOOKMYNAME - DEDIBOX - SCALEWAY - ONLINE)\n433 115 904\n·\nActive\nAdresse :\n8 RUE DE LA VILLE L'EVEQUE, 75008 PARIS\nActivité :\nTraitement de données, hébergement et activités connexes\nEffectif :\nEntre 500 et 999 salariés\n(donnée 2023)\nCréation :\n30/08/2000\nDirigeants :\nDurand Aude\n,\nMarchetti Romain\n,\nLucas Damien\nSuivre cette entreprise\nVoir les statuts\nVoir les comptes\nSolvabilité\nInformations juridiques de SCALEWAY\nSIREN :\n433 115 904\nSIRET (siège) :\n433 115 904 00057\nForme juridique :\nSAS, société par actions simplifiée\nNuméro de TVA :\nFR35433115904\nInscription au RCS :\nINSCRIT\n(au greffe de PARIS , le 08/08/2002"
+}

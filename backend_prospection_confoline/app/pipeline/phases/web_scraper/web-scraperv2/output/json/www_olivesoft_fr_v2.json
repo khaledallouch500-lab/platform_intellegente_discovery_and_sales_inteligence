@@ -1,0 +1,27 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_olivesoft_fr.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_olivesoft_fr_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_olivesoft_fr_about.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "services": "https://www.olivesoft.fr/fr/services",
+        "about": "https://www.olivesoft.fr/fr/propos-de-nous"
+    },
+    "scored_navigation": {
+        "services": {
+            "url": "https://www.olivesoft.fr/fr/services",
+            "text": "Services",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.olivesoft.fr/fr/propos-de-nous",
+            "text": "a propos",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_olivesoft_fr.html"
+}

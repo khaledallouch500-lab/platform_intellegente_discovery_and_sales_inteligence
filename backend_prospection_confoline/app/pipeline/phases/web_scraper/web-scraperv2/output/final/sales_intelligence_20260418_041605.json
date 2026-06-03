@@ -1,0 +1,68 @@
+[
+    {
+        "company_id": "d56d4e55-3fc6-4a44-835c-bf70d018fb2d",
+        "company_name": "Devoteam",
+        "website_url": "https://www.devoteam.com",
+        "logo_url": "https://www.devoteam.com/wp-content/themes/lsac-devoteam/assets/images/logo-white.svg",
+        "linkedin_url": null,
+        "email": "id.dt.sales@devoteam.com",
+        "phone": "+33 1 41 49 48 48",
+        "address": "73 rue Anatole France, 92300 Levallois Perret, France",
+        "region": "Europe",
+        "country": "France",
+        "services": [
+            "AI Challenges for 2026 and how we solve them.",
+            "1. Design Your AI Journey",
+            "2. Fuel Your Organisation with AI",
+            "3. Intelligent Agents, Smarter Business",
+            "4. Build Your Technological Foundations",
+            "**Strategic Alliances & Sovereignty**",
+            "AI Consulting Experience you can trust.",
+            "Devoteam’s featured insights"
+        ],
+        "partners": [
+            "AWS",
+            "Google Cloud",
+            "Microsoft",
+            "ServiceNow",
+            "Atlassian",
+            "Databricks",
+            "MuleSoft",
+            "Outsystems",
+            "Snowflake"
+        ],
+        "clients": [
+            "Devoteam",
+            "Husqvarna Group"
+        ],
+        "team_members": [
+            {
+                "name": "Cédric Goubet",
+                "title": "CTO"
+            },
+            {
+                "name": "Sophie Leclercq",
+                "title": "CMO"
+            },
+            {
+                "name": "Alexandre Delpuech",
+                "title": "Director of AI-Driven Tech Consulting"
+            }
+        ],
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "AWS",
+            "Google Cloud",
+            "Microsoft",
+            "ServiceNow"
+        ]
+    }
+]

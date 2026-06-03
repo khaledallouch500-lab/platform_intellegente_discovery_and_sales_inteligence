@@ -1,0 +1,59 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_confoline_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_confoline_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_confoline_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_confoline_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_confoline_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_confoline_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_confoline_com_partners.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://www.confoline.com/locations",
+        "about": "https://www.confoline.com/company",
+        "team": "https://www.confoline.com/career",
+        "services": "https://www.confoline.com/services",
+        "clients": "https://www.confoline.com/customers",
+        "partners": "https://www.confoline.com/partners"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.confoline.com/locations",
+            "text": "Locations",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.confoline.com/company",
+            "text": "View all stories",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.confoline.com/career",
+            "text": "Career",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.confoline.com/services",
+            "text": "Services",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.confoline.com/customers",
+            "text": "Customers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "partners": {
+            "url": "https://www.confoline.com/partners",
+            "text": "Partners",
+            "score": 1.08,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_confoline_com.html"
+}

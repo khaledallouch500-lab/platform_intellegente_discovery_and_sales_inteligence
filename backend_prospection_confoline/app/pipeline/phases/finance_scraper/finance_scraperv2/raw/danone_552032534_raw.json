@@ -1,0 +1,1426 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/danone-552032534",
+    "scraped_at": "2026-03-31T17:25:18.987574+00:00",
+    "match_score": 100,
+    "match_detail": "nom exact +40 | code postal exact (75009) +40",
+    "match_level": "✅ Excellent"
+  },
+  "identite": {
+    "company_name_raw": "DANONE",
+    "main_bloc_pairs": {
+      "Adresse ": "59 RUE LA FAYETTE, 75009 PARIS",
+      "Activité ": "Activités des sièges sociaux",
+      "Effectif ": "Entre 1 000 et 1 999 salariés",
+      "Création ": "01/01/1955",
+      "Dirigeants ": "Mehta Sanjiv"
+    },
+    "siren_raw": "552 032 534",
+    "siret_raw": "552 032 534 00703",
+    "vat_raw": "FR27552032534",
+    "naf_raw": "9500K",
+    "capital_raw": "170 348 620,75 €",
+    "legal_form_raw": "SA à conseil d'administration (s.a.i.)",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Entre 1 000 et 1 999 salariés",
+    "adresse_raw": "59 RUE LA FAYETTE, 75009 PARIS",
+    "activite_raw": "Activités des sièges sociaux"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "FORVIS MAZARS SA",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "784824153",
+        "Depuis le 24/07/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"forvis-mazars-sa-784824153\"> FORVIS MAZARS SA </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"forvis-mazars-sa-784824153\">784824153</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 24/07/2025 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right"
+    },
+    {
+      "parts_raw": [
+        "Mehta Sanjiv",
+        "Administrateur",
+        "65 ans - 07/1960",
+        "Depuis le 27/04/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/sanjiv_mehta_1960-07\"> Mehta Sanjiv </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 65 ans - 07/1960 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 27/04/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div "
+    },
+    {
+      "parts_raw": [
+        "Kingo Lise",
+        "Administrateur",
+        "64 ans - 08/1961",
+        "Depuis le 01/12/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/lise_kingo_1961-08\"> Kingo Lise </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 64 ans - 08/1961 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/12/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div clas"
+    },
+    {
+      "parts_raw": [
+        "Ghostine Gilbert",
+        "Administrateur",
+        "66 ans - 02/1960",
+        "Depuis le 15/10/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/gilbert_ghostine_1960-02\"> Ghostine Gilbert </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 66 ans - 02/1960 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 15/10/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span><"
+    },
+    {
+      "parts_raw": [
+        "PICAUD Géraldine",
+        "(Roaux)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Administrateur",
+        "56 ans - 02/1970",
+        "Depuis le 28/04/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/geraldine_roaux_1970-02\"> PICAUD Géraldine <span class=\"personne-nom-usage\"> (Roaux) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 56 ans - 02/1970 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 28/04/2022 </span><div class=\"notification\"><a class=\"short-label butt"
+    },
+    {
+      "parts_raw": [
+        "Roberts Susan-Barbara",
+        "Administrateur",
+        "68 ans - 05/1957",
+        "Depuis le 28/04/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/susan-barbara_roberts_1957-05\"> Roberts Susan-Barbara </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 68 ans - 05/1957 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 28/04/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suiv"
+    },
+    {
+      "parts_raw": [
+        "Louvet Patrice",
+        "Administrateur",
+        "61 ans - 09/1964",
+        "Depuis le 28/04/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/patrice_louvet_1964-09\"> Louvet Patrice </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 61 ans - 09/1964 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 28/04/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><"
+    },
+    {
+      "parts_raw": [
+        "Chapoulaud-Floquet Valerie",
+        "Administrateur",
+        "63 ans - 11/1962",
+        "Depuis le 01/03/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/valerie_chapoulaud-floquet_1962-11\"> Chapoulaud-Floquet Valerie </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 63 ans - 11/1962 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/03/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i>"
+    },
+    {
+      "parts_raw": [
+        "Boutebba Frederic",
+        "Administrateur",
+        "58 ans - 08/1967",
+        "Depuis le 30/06/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/frederic_boutebba_1967-08\"> Boutebba Frederic </a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 58 ans - 08/1967 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 30/06/2016 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span"
+    },
+    {
+      "parts_raw": [
+        "ERNST & YOUNG AUDIT",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "344366315",
+        "Depuis le 28/04/2016",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"ernst-young-audit-344366315\"> ERNST &amp; YOUNG AUDIT </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"ernst-young-audit-344366315\">344366315</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 28/04/2016 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"mar"
+    },
+    {
+      "parts_raw": [
+        "Theissig Bettina",
+        "(Molitor)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Administrateur",
+        "63 ans - 07/1962",
+        "Depuis le 17/10/2014",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/bettina_molitor_1962-07\"> Theissig Bettina <span class=\"personne-nom-usage\"> (Molitor) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Administrateur </span><div class=\"age-siren\"><span> 63 ans - 07/1962 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 17/10/2014 </span><div class=\"notification\"><a class=\"short-label bu"
+    },
+    {
+      "parts_raw": [
+        "Schnepp Gilles",
+        "Président du conseil d'administration, Administrateur",
+        "67 ans - 10/1958",
+        "Depuis le 01/03/1955",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/gilles_schnepp_1958-10\"> Schnepp Gilles </a></div><span class=\"qualite\"> Président du conseil d'administration, Administrateur </span><div class=\"age-siren\"><span> 67 ans - 10/1958 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/03/1955 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-"
+    },
+    {
+      "parts_raw": [
+        "Bernard De Saint Affrique Antoine",
+        "Directeur général, Administrateur",
+        "61 ans - 12/1964",
+        "Depuis le 01/03/1955",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/antoine_bernard de saint affrique_1964-12\"> Bernard De Saint Affrique Antoine </a></div><span class=\"qualite\"> Directeur général, Administrateur </span><div class=\"age-siren\"><span> 61 ans - 12/1964 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 01/03/1955 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-r"
+    },
+    {
+      "parts_raw": [
+        "Mazars et Associés",
+        "Ancien commissaire aux comptes titulaire",
+        "SIREN :",
+        "387953961",
+        "Du 28/04/2022 au 18/06/2025",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"mazars-et-associes-387953961\"> Mazars et Associés </a></div><span class=\"qualite\"> Ancien commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"mazars-et-associes-387953961\">387953961</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 28/04/2022 au 18/06/2025 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far f"
+    },
+    {
+      "parts_raw": [
+        "Landel Michel",
+        "Ancien administrateur",
+        "74 ans - 11/1951",
+        "Du 07/05/2018 au 15/06/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/michel_landel_1951-11\"> Landel Michel </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 74 ans - 11/1951 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 07/05/2018 au 15/06/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span"
+    },
+    {
+      "parts_raw": [
+        "Timuray Serpil",
+        "Ancien administrateur",
+        "56 ans - 07/1969",
+        "Du 08/08/2016 au 15/06/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/serpil_timuray_1969-07\"> Timuray Serpil </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 56 ans - 07/1969 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 08/08/2016 au 15/06/2023 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><sp"
+    },
+    {
+      "parts_raw": [
+        "Barilla Guido",
+        "Ancien administrateur",
+        "67 ans - 07/1958",
+        "Du 07/05/2018 au 27/10/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/guido_barilla_1958-07\"> Barilla Guido </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 67 ans - 07/1958 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 07/05/2018 au 27/10/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span"
+    },
+    {
+      "parts_raw": [
+        "Cabanis Cécile",
+        "Ancien administrateur",
+        "54 ans - 12/1971",
+        "Du 07/05/2018 au 10/08/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/cecile_cabanis_1971-12\"> Cabanis Cécile </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 54 ans - 12/1971 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 07/05/2018 au 10/08/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><sp"
+    },
+    {
+      "parts_raw": [
+        "Georghiou Jean",
+        "Ancien commissaire aux comptes suppléant",
+        "60 ans - 05/1965",
+        "Du 08/08/2016 au 27/05/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jean_georghiou_1965-05\"> Georghiou Jean </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span> 60 ans - 05/1965 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 08/08/2016 au 27/05/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin"
+    },
+    {
+      "parts_raw": [
+        "AUDITEX",
+        "Ancien commissaire aux comptes suppléant",
+        "SIREN :",
+        "377652938",
+        "Du 08/08/2016 au 27/05/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"auditex-377652938\"> AUDITEX </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"auditex-377652938\">377652938</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 08/08/2016 au 27/05/2022 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px;"
+    },
+    {
+      "parts_raw": [
+        "Riboud Franck",
+        "Ancien administrateur",
+        "70 ans - 11/1955",
+        "Du 20/12/2017 au 18/05/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/franck_riboud_1955-11\"> Riboud Franck </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 70 ans - 11/1955 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 20/12/2017 au 18/05/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span"
+    },
+    {
+      "parts_raw": [
+        "Severino Jean",
+        "Ancien administrateur",
+        "68 ans - 09/1957",
+        "Du 08/08/2016 au 18/05/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jean_severino_1957-09\"> Severino Jean </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 68 ans - 09/1957 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 08/08/2016 au 18/05/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span"
+    },
+    {
+      "parts_raw": [
+        "Zinsou-Derlin Lionel",
+        "Ancien administrateur",
+        "71 ans - 10/1954",
+        "1 alerte detectée",
+        "Du 08/08/2016 au 18/05/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/lionel_zinsou-derlin_1954-10\"> Zinsou-Derlin Lionel </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 71 ans - 10/1954 </span></div><span><span data-v-41ca5c38=\"\" plain=\"\"> 1 alerte detectée </span><div class=\"el-overlay\" style=\"z-index: 2052; display: none;\"><div aria-describedby=\"el-id-2081-126\" aria-labelledby=\"el-id-2081-125\" aria-modal=\"true\" class=\"el-ove"
+    },
+    {
+      "parts_raw": [
+        "Gaymard Clara",
+        "(Lejeune)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien administrateur",
+        "66 ans - 01/1960",
+        "1 alerte detectée",
+        "Du 08/08/2016 au 18/05/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/clara_lejeune_1960-01\"> Gaymard Clara <span class=\"personne-nom-usage\"> (Lejeune) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 66 ans - 01/1960 </span></div><span><span data-v-41ca5c38=\"\" plain=\"\"> 1 alerte detectée </span><div class=\"el-overlay\" style=\"z-index: 2055; display: none;"
+    },
+    {
+      "parts_raw": [
+        "Olivier Gaëlle",
+        "Ancien administrateur",
+        "54 ans - 05/1971",
+        "Du 08/08/2016 au 18/05/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/gaelle_olivier_1971-05\"> Olivier Gaëlle </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 54 ans - 05/1971 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 08/08/2016 au 18/05/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><sp"
+    },
+    {
+      "parts_raw": [
+        "PRICEWATERHOUSECOOPERS AUDIT (SA)",
+        "Ancien commissaire aux comptes titulaire",
+        "SIREN :",
+        "672006483",
+        "Du 08/08/2016 au 18/05/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"pricewaterhousecoopers-audit-sa-672006483\"> PRICEWATERHOUSECOOPERS AUDIT (SA) </a></div><span class=\"qualite\"> Ancien commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"pricewaterhousecoopers-audit-sa-672006483\">672006483</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 08/08/2016 au 18/05/2022 </span><div class=\"notification\"><a class=\"short-label bu"
+    },
+    {
+      "parts_raw": [
+        "Seillier Isabelle",
+        "(Ryvol)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien administrateur",
+        "66 ans - 01/1960",
+        "Du 08/08/2016 au 18/01/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/isabelle_ryvol_1960-01\"> Seillier Isabelle <span class=\"personne-nom-usage\"> (Ryvol) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 66 ans - 01/1960 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 08/08/2016 au 18/01/2022 </span><div class=\"notification\"><a cl"
+    },
+    {
+      "parts_raw": [
+        "Bosetta Véronique",
+        "(Penchienati)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien directeur général",
+        "59 ans - 01/1967",
+        "Du 24/03/2021 au 17/09/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/veronique_penchienati_1967-01\"> Bosetta Véronique <span class=\"personne-nom-usage\"> (Penchienati) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"><span> 59 ans - 01/1967 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 24/03/2021 au 17/09/2021 </span><div class=\"not"
+    },
+    {
+      "parts_raw": [
+        "Grant Shane",
+        "Ancien directeur général délégué",
+        "51 ans - 10/1974",
+        "Du 24/03/2021 au 17/09/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/shane_grant_1974-10\"> Grant Shane </a></div><span class=\"qualite\"> Ancien directeur général délégué </span><div class=\"age-siren\"><span> 51 ans - 10/1974 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 24/03/2021 au 17/09/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></"
+    },
+    {
+      "parts_raw": [
+        "Potier Benoit",
+        "Ancien administrateur",
+        "68 ans - 09/1957",
+        "Du 08/08/2016 au 14/05/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/benoit_potier_1957-09\"> Potier Benoit </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 68 ans - 09/1957 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 08/08/2016 au 14/05/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span"
+    },
+    {
+      "parts_raw": [
+        "Stallings Virginia",
+        "Ancien administrateur",
+        "75 ans - 09/1950",
+        "Du 08/08/2016 au 14/05/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/virginia_stallings_1950-09\"> Stallings Virginia </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 75 ans - 09/1950 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 08/08/2016 au 14/05/2021 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\""
+    },
+    {
+      "parts_raw": [
+        "Engles Gregg",
+        "Ancien administrateur",
+        "68 ans - 08/1957",
+        "Du 18/05/2017 au 18/12/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/gregg_engles_1957-08\"> Engles Gregg </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 68 ans - 08/1957 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 18/05/2017 au 18/12/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>S"
+    },
+    {
+      "parts_raw": [
+        "Laurent Jean",
+        "Ancien administrateur",
+        "07/1944 - 01/2023",
+        "Une personne avec le même nom et la même date de naissance est présente dans le fichier des personnes décédées",
+        "Du 08/08/2016 au 07/05/2018"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jean_laurent_1944-07\"> Laurent Jean </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 07/1944 - 01/2023 <span class=\"tooltip\"><i class=\"fa fa-info-circle\" style=\"margin-left: 3px; vertical-align: 1px;\"></i><span class=\"tooltiptext ttt-right ttt-bottom\" style=\"width: 195px;\">Une personne avec le même nom et la même date de naissance est présente dans le fichier "
+    },
+    {
+      "parts_raw": [
+        "Granjon Jacques",
+        "Ancien administrateur",
+        "63 ans - 08/1962",
+        "Du 08/08/2016 au 07/05/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jacques_granjon_1962-08\"> Granjon Jacques </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 63 ans - 08/1962 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 08/08/2016 au 07/05/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><"
+    },
+    {
+      "parts_raw": [
+        "Paquet Patrimouna",
+        "(Sepehri)",
+        "Il s’agit du nom de naissance du dirigeant",
+        "Ancien administrateur",
+        "62 ans - 04/1963",
+        "Du 08/08/2016 au 07/05/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/patrimouna_sepehri_1963-04\"> Paquet Patrimouna <span class=\"personne-nom-usage\"> (Sepehri) <span><span>Il s’agit du nom de naissance du dirigeant</span></span></span></a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 62 ans - 04/1963 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 08/08/2016 au 07/05/2018 </span><div class=\"notification\""
+    },
+    {
+      "parts_raw": [
+        "BONNELL Bruno",
+        "Ancien administrateur",
+        "67 ans - 10/1958",
+        "1 alerte detectée",
+        "Du 08/08/2016 au 18/05/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/bruno_bonnell_1958-10\"> BONNELL Bruno </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 67 ans - 10/1958 </span></div><span><span data-v-41ca5c38=\"\" plain=\"\"> 1 alerte detectée </span><div class=\"el-overlay\" style=\"z-index: 2078; display: none;\"><div aria-describedby=\"el-id-2081-178\" aria-labelledby=\"el-id-2081-177\" aria-modal=\"true\" class=\"el-overlay-dialog\" r"
+    },
+    {
+      "parts_raw": [
+        "Louvet Patrice",
+        "Ancien administrateur",
+        "79 ans - 09/1946",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/patrice_louvet_1946-09\"> Louvet Patrice </a></div><span class=\"qualite\"> Ancien administrateur </span><div class=\"age-siren\"><span> 79 ans - 09/1946 </span></div></span><span class=\"dirigeant-right\"><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div class=\"el-overlay\" style=\"z-in"
+    },
+    {
+      "parts_raw": [
+        "Faber Emmanuel",
+        "Ancien administrateur, Autre",
+        "62 ans - 01/1964",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/emmanuel_faber_1964-01\"> Faber Emmanuel </a></div><span class=\"qualite\"> Ancien administrateur, Autre </span><div class=\"age-siren\"><span> 62 ans - 01/1964 </span></div></span><span class=\"dirigeant-right\"><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div class=\"el-overlay\" styl"
+    },
+    {
+      "parts_raw": [
+        "DANONE. COMMUNITIES",
+        "Administrateur",
+        "SIREN :",
+        "498044932",
+        "Depuis le 08/02/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"danone-communities-498044932\" rel=\"nofollow\" title=\"DANONE. COMMUNITIES\"> DANONE. COMMUNITIES </a></div><span class=\"qualite\">Administrateur</span><div class=\"age-siren\"><span>SIREN : <a href=\"danone-communities-498044932\">498044932</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 08/02/2018 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far"
+    },
+    {
+      "parts_raw": [
+        "COMPAGNIE GERVAIS DANONE",
+        "Administrateur",
+        "SIREN :",
+        "552067092",
+        "Depuis le 22/03/2006",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"compagnie-gervais-danone-552067092\" rel=\"nofollow\" title=\"COMPAGNIE GERVAIS DANONE\"> COMPAGNIE GERVAIS DANONE </a></div><span class=\"qualite\">Administrateur</span><div class=\"age-siren\"><span>SIREN : <a href=\"compagnie-gervais-danone-552067092\">552067092</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 22/03/2006 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" "
+    },
+    {
+      "parts_raw": [
+        "FINAVER DANONE FINANCE",
+        "Associé unique",
+        "SIREN :",
+        "622021848",
+        "Depuis le 26/11/2010",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"finaver-danone-finance-622021848\" rel=\"nofollow\" title=\"FINAVER DANONE FINANCE\"> FINAVER DANONE FINANCE </a></div><span class=\"qualite\">Associé unique</span><div class=\"age-siren\"><span>SIREN : <a href=\"finaver-danone-finance-622021848\">622021848</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 26/11/2010 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\""
+    },
+    {
+      "parts_raw": [
+        "VTP OSTRUM SRI CASH PLUS",
+        "Administrateur",
+        "SIREN :",
+        "350958401",
+        "Du 30/11/2020 au 22/04/2021",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"vtp-ostrum-sri-cash-plus-350958401\" rel=\"nofollow\" title=\"VTP OSTRUM SRI CASH PLUS\"> VTP OSTRUM SRI CASH PLUS </a></div><span class=\"qualite\">Administrateur</span><div class=\"age-siren\"><span>SIREN : <a href=\"vtp-ostrum-sri-cash-plus-350958401\">350958401</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 30/11/2020 au 22/04/2021 </span><div class=\"notification\"><a class=\"short-label butto"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n1,03Mds",
+      "CA (%)\n15,7",
+      "CA)\n-1,86K",
+      "CA)\n-108",
+      "CA)\n-1,75K",
+      "CA (j)\n0",
+      "CA (%)\n57,5",
+      "CA (%)\n100"
+    ],
+    "resultat_lines": [
+      "Résultat net\nEffectif",
+      "Résultat net (€)\n592M",
+      "Résultat net (€)\n1,99Mds",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n-119M",
+      "EBITDA (%)\n-11,6",
+      "EBITDA)\n-96,5",
+      "EBITDA - EBE (€)\n3,38Mds",
+      "EBITDA (%)\n12,3",
+      "EBITDA)\n3,6",
+      "EBER 75116 PARIS DEMPAR 1 38 113,00 421 088 030 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 38 AVENUE KLEBER 75116 PARIS DNCA FINANCE 1 634 319,43 432 518 041 R.C.S. PARIS Société anonyme 19 PLACE VENDOME 75001 PARIS DOCKS DES PETROLES D'AMBES 748 170,00 585 420 078  R.C.S. BORDEAUX Société anonyme 33530 BASSENS DOMIA GROUP 14 329 359,16 349 367 557 R.C.S. PARIS Société anonyme 7 RUE DE LA BAUME 75008 PARIS DOMOFINANCE 53 000 010,00 450 275 490 R.C.S. PARIS Société anonyme 1 BOULEVARD HAUSSMANN 75009 PARIS DON'T NOD ENTERTAINMENT 168 853,52 504 161 902  R.C.S. PARIS Société anonyme PARC DU PONT DE FLANDRE \"LE BEAUVAISIS\" 11 RUE DE CAMBRAI 75019 PARIS DRALUX SA 38 000,00 562 109 983  R.C.S. PARIS Société anonyme à Conseil d'Administration 21 RUE CLÉMENT MAROT 75008 PARIS DRONE VOLT 14 453 559,84 531 970 051 R.C.S. BOBIGNY Société anonyme 14 RUE DE LA PERDRIX 93420 VILLEPINTE EBIZCUSS.COM en liquidation judiciaire 1 504 381,30 388 081 390 R.C.S. PARIS Société anonyme 115 RUE CARDINET 75017 PARIS ECOMIAM 676 337,60 512 944 745  R.C.S. QUIMPER Société anonyme à Conseil d'Administration 161 ROUTE DE BREST 29000 QUIMPER ECRINVEST 12 37 000,00 501 158 935 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 13 37 000,00 501 053 045 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 19 37 000,00 501 081 848 R.C.S.PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 22 37 000,00 823 892 781 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 23 37 000,00 823 892 120 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 24 37 000,00 833 685 241 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 27 37 000,00 904 670 734 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS ECRINVEST 28 37 000,00 904 767 647 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS EDAP TMS 4 818 480,03 316 488 204 R.C.S. LYON Société anonyme 4 RUE DU DAUPHINÉ - PARC D'ACTIVITE LA POUDRETTE LAMARTINE 69120 VAULX EN VELIN EDF 1 942 983 572,50 552 081 317  R.C.S. PARIS Société anonyme 22-30 AVENUE DE WAGRAM 75008 PARIS EDITIONS DU SIGNE 1 425 000,00 343 433 678 R.C.S. STRASBOURG Société anonyme 1 RUE ALFRED KASTLER 67201 ECKBOLSHEIM EGIS PARTENAIRES 121 805 400,00 905 239 687 R.C.S. VERSAILLES Société par actions simplifiée à associé unique (SASU) 15 AVENUE DU CENTRE 78280 GUYANCOURT EIFFAGE 392 000 000,00 709 802 094  R.C.S. VERSAILLES Société anonyme 3/7 PLACE DE L'EUROPE 78140 VÉLIZY-VILLACOUBLAY ELECTRICITE DE STRASBOURG 71 693 860,00 558 501 912  R.C.S. STRASBOURG Société anonyme 26 BOULEVARD DU PRÉSIDENT WILSON 67000 STRASBOURG ELIOR GROUP 1 727 135,07 408 168 003  R.C.S. NANTERRE Société anonyme 9-11 ALLÉE DE L'ARCHE 92032 PARIS LA DÉFENSE CEDEX ELIS 230 147 257,00 499 668 440  R.C.S. NANTERRE Société anonyme 5 BOULEVARD LOUIS LOUCHEUR 92210 SAINT-CLOUD ELITHIS GROUPE 3 711 240,00 885 215 210 R.C.S. DIJON Société par actions simplifiée TOUR ELITHIS 1 C BOULEVARD DE CHAMPAGNE - 21000 DIJON EMERIA EUROPE 54 188 867,20 424 641 066 R.C.S. NANTERRE Société anonyme 13 AVENUE LEBRUN 92160 ANTONY EMPYREE 321 392,00 410 293 492 R.C.S. PARIS Société par actions simplifiée à associé unique 1 BOULEVARD HAUSSMANN 75009 PARIS ENENSYS TECHNOLOGIES 1 942 843,75 452 854 326 R.C.S. RENNES Société anonyme 4A RUE DES BUTTES 35510 CESSON-SEVIGNE ENERGISME 846 732,60 452 659 782 R.C.S. NANTERRE Société anonyme 88 AVENUE DE GENERAL LECLERC 92100 BOULOGNE BILLANCOURT ENTEROME 7 709 392,12 508 580 289  R.C.S. PARIS Société anonyme 94-96 AVENUE LEDRU-ROLLIN 75011 PARIS ENTREPARTICULIERS.COM 354 045,00 433 503 851 R.C.S. PARIS Société anonyme 20 RUE CAMBON 75001 PARIS ENTREPRENDRE 257 801,46 403 216 617 R.C.S. NANTERRE Société anonyme 53 RUE DU CHEMIN VERT 92100 BOULOGNE BILLANCOURT EO2 2 551 209,00 493 169 932 R.C.S. NANTERRE Société anonyme 36 RUE PIERRE BROSSOLETTE 92240 MALAKOFF EOL 4 287 000,00 843 243 361 R.C.S. VANNES Société anonyme KERLUREC - 56450 THEIX-NOYALO EPISKIN 13 608 807,00 412 127 565  R.C.S. LYON Société anonyme à Conseil d'Administration 4 RUE ALEXANDER FLEMING 69366 LYON EQUASENS 3 034 825,00 403 561 137  R.C.S. NANCY Société anonyme TECHNOPOLE DE NANCY BRABOIS-5, ALLÉE DE SAINT-CLOUD 54600 VILLERS-LÈS-NANCY ERAMET 87 702 893,35 632 045 381  R.C.S. PARIS Société anonyme 10 BOULEVARD DE GRENELLE 75015 PARIS ERIM PARTICIPATIONS 112 500,00 387 740 210 R.C.S. NANTERRE Société anonyme TOUR MAJUNGA-LA DÉFENSE 9 - 6 PLACE DE LA PYRAMIDE 92800 PUTEAUX EROLD 614 403,80 412 001 547 R.C.S. PARIS Société anonyme 93 RUE DE LA VICTOIRE 75009 PARIS ESKER 11 971 480,00 331 518 498  R.C.S. LYON Société anonyme à Directoire et Conseil de Surveillance 113 BOULEVARD DE LA BATAILLE DE STALINGRAD 69100 VILLEURBANNE ESSILOR LUXOTTICA 80 576 519,40 712 049 618  R.C.S. CRETEIL Société anonyme 147 RUE DE PARIS 94220 CHARENTON-LE-PONT ETABLISSEMENTS MAUREL & PROM 154 971 408,90 457 202 331 R.C.S. PARIS Société anonyme 51 RUE D'ANJOU 75008 PARIS ETABLISSEMENTS PEUGEOT FRERES 10 839 200,00 875 750 317 R.C.S. NANTERRE Société anonyme 66 AVENUE CHARLES DE GAULLE 92200 NEUILLY-SUR-SEINE ETOILE GESTION 29 000 010,00 784 393 688 R.C.S. PARIS Société anonyme 91-93 BOULEVARD PASTEUR 75015 PARIS ETS PERRET 17 163 319,62 340 596 147 R.C.S. NIMES Société anonyme CHEMIN DES LIMITES L'ETANG NORD - 30330 TRESQUES EULER HERMES GROUP 13 645 323,20 552 040 594  R.C.S. NANTERRE Société par actions simplifiée 1 PLACE DES SAISONS 92048 PARIS LA DÉFENSE CEDEX EURAZEO 241 634 825,21 692 030 992  R.C.S. PARIS Société européenne 1 RUE GEORGES BERGER 75017 PARIS EURO SECURED NOTES ISSUER 300,00 801 199 027 R.C.S. PARIS Société par actions simplifiée à capital variable 3 AVENUE DE L'OPÉRA 75001 PARIS EUROAPI 94 549 488,00 890 974 413  R.C.S. PARIS Société anonyme 15 RUE TRAVERSIÈRE 75012 PARIS EUROFINS-CEREP 75 660,00 353 189 848  R.C.S. POITIERS Société anonyme LE BOIS L'EVÊQUE 86600 CELLE-LÉVESCAULT EUROGERM 431 502,10 349 927 012 R.C.S. DIJON Société anonyme PARC D'ACTIVITÉ DU BOIS GUILLAUME - 2 RUE CHAMP DORÉ 21850 SAINT APOLLINAIRE EUROLAND CORPORATE 634 613,70 422 760 371 R.C.S. PARIS Société anonyme 17 AVENUE GEORGES V 75008 PARIS EUROMEDIS GROUPE 6 017 476,00 407 535 517 R.C.S. BEAUVAIS Société anonyme Z.A de la Tuilerie - ZONE INDUSTRIELLE 60290 NEUILLY sous CLERMONT EUROPACORP 41 862 290,22 384 824 041 R.C.S. BOBIGNY Société anonyme 20 RUE AMPERE 93200 SAINT-DENIS EUROPCAR MOBILITY GROUP 50 156 400,81 489 099 903 R.C.S. PARIS Société anonyme à Conseil d'Administration 13 TER BOULEVARD BERTHIER 75017 PARIS EUROPLASMA 4 087 578,06 384 256 095 R.C.S. MONT DE MARSAN Société anonyme 471 ROUTE DE CANTEGRIT EST - ZONE ARTISANALE DE CANTEGRIT EST 40110 MORCENX LA NOUVELLE EVERITE S.A. 7 333 886,00 542 100 169 R.C.S. NANTERRE Société anonyme 12 PLACE DE L'IRIS TOUR SAINT-GOBAIN 92400 COURBEVOIE EXCLUSIVE NETWORKS 1 001 234,00 401 196 464 R.C.S. NANTERRE Société par actions simplifiée à associé unique 20 QUAI DU POINT DU JOUR 92100 BOULOGNE-BILLANCOURT EXTENDAM PME INVEST 4 999,00 828 879 493 R.C.S PARIS Société par actions simplifiée 79 RUE DE LA BOETIE 75008 PARIS F. MARC DE LACHARRIERE (FIMALAC) 109 651 080,00 542 044 136 R.C.S. PARIS SE - Societas Europaea (Société Européenne) 97 RUE DE LILLE 75007 PARIS F.I.E.B.M 2 913 300,39 069 805 539 R.C.S. AIX-EN-PROVENCE Société anonyme 5 AVENUE DRAÏO DE LA MAR 13620 CARRY LE ROUET FAURECIA 1 379 625 380,00 542 005 376 R.C.S. NANTERRE SE - Societas Europaea (Société Européenne) 23-27 AVENUE DES CHAMPS PIERREUX 92000 NANTERRE FAYENCERIES DE SARREGUEMINES 4 582 625,00 562 047 605 R.C.S. PARIS Société anonyme 5 RUE HELDER 75009 PARIS FD 251 900,00 444 690 465 R.C.S. SAINT-ETIENNE Société anonyme 76 AVENUE ALBERT RAIMOND 42270 SAINT-PRIEST-EN-JAREZ FIGEAC AERO 4 967 165,28 349 357 343 R.C.S. CAHORS Société anonyme ZI DE L'AIGUILLE 46100 FIGEAC FINAMUR 227 221 164,00 340 446 707 R.C.S. NANTERRE Société anonyme 12 PLACES DES ETATS UNIS - CS 30002 92548 MONTROUGE Cedex FINANCIERE DE STRASBOURG 106 755 998,00 842 195 349 R.C.S. NANTERRE Société par actions simplifiée à associé unique (SASU) 109-111 RUE VICTOR HUGO 92300 LEVALLOIS-PERRET FINANCIERE DES ITALIENS 412 040 000,00 422 994 954 R.C.S. PARIS Société par actions simplifiée à associé unique 41 AVENUE DE L'OPÉRA 75002 PARIS FINATIS 84 646 545,00 712 039 163 R.C.S. PARIS Société anonyme GROUPE EURIS - 83, RUE DU FAUBOURG SAINT HONORÉ 75008 PARIS FINAXO ENVIRONNEMENT 362 224,60 398 296 483 R.C.S. REIMS Société anonyme 12 ALLEES DES MISSIONS 51170 FISMES FININVEST 4 650 510,00 672 010 527 R.C.S. NANTERRE Société anonyme 12 PLACE DES ETATS-UNIS - CS 70052 92547 MONTROUGE CEDEX FLANDRES CONTENTIEUX S.A. 119 136,00 885 580 118 R.C.S. PARIS Société anonyme 38 AVENUE KLEBER 75116 PARIS FNAC DARTY 26 871 853,00 055 800 296 R.C.S. CRETEIL Société anonyme 9 RUE DES BATEAUX LAVOIRS - ZAC PORT D'IVRY 94200 IVRY SUR SEINE FOCUS ENTERTAINMENT 7 785 811,20 399 856 277 R.C.S. PARIS Société par actions simplifiée 11 rue Cambrai - Parc de Flandre Le Beauvaisis 75019 PARIS FONCIERE 7 INVESTISSEMENT 1 120 000,00 486 820 152 R.C.S. PARIS Société anonyme 55 RUE PIERRE CHARRON 75008 PARIS FONCIERE ELYSEES 14 043 260,00 712 039 023 R.C.S. PARIS Société par actions simplifiée 38 AVENUE KLEBER 75116 PARIS FONCIERE EURIS 148 699 245,00 702 023 508 R.C.S. PARIS Société anonyme 83 RUE DU FAUBOURG SAINT-HONORÉ - 75008 PARIS FONCIERE INEA 156 003 141,20 420 580 508 R.C.S. NANTERRE Société anonyme 7 RUE DE FOSSE BLANC 92230 GENNEVILLIERS FONCIERE KUPKA 10 000 000,00 351 465 935 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS FONCIERE PARIS OPERA 9 999 904,98 382 268 613 R.C.S. PARIS Société anonyme 42 AVENUE GEORGE V 75008 PARIS FONCIERE WAGRAM 4 306 155,00 562 012 724 R.C.S. NANTERRE Société par actions simplifiée TOUR MAJUNGA-LA DÉFENSE 9 - 6 PLACE DE LA PYRAMIDE 92800 PUTEAUX FORCES MOTRICES DU FORON 80 000,00 605 721 083 R.C.S. ANNECY Société anonyme 20 RUE DU MARTINET - BP 82 74950 SCIONZIER FOUNTAINE PAJOT 1 916 958,00 307 309 898  R.C.S. LA ROCHELLE Société anonyme ZONE INDUSTRIELLE 17290 AIGREFEUILLE-D'AUNIS FRANCLIM 150 000,00 395 354 418 R.C.S. CRETIEL Société par actions simplifiée à associé unique (SASU) 20 AVENUE DE PARIS 94800 VILLEJUIF FREELANCE.COM 4 494 356,32 384 174 348 R.C.S. NANTERRE Société anonyme 1 PARVIS DE LA DEFENSE 92800 PUTEAUX FRENCH BEE 10 960 390,00 520 168 030 R.C.S. LA ROCHE Société par actions simplifiée ACTIPOLE 85 BELLEVILLE-SUR-VIE - 85170 BELLEVIGNY FUCHS LUBRIFIANT FRANCE 12 032 287,50 403 144 355 R.C.S. NANTERRE Société anonyme 1 RUE LAVOISIER 92000 NANTERRE FUNDQUEST ADIVSOR 3 000 000,00 398 663 401 R.C.S. PARIS Société par actions simplifiée à associé unique 1 BOULEVARD HAUSSMANN 75009 PARIS GALIMMO 25 927 356,00 784 364 150  R.C.S. PARIS Société en Commandite par Actions - SCA - 37 RUE DE LA VICTOIRE 75009 PARIS GAUMONT 24 959 384,00 562 018 002  R.C.S. NANTERRE Société anonyme 30 AVENUE CHARLES DE GAULLE 92200 NEUILLY-SUR-SEINE GAZTRANSPORT & TECHNIGAZ 370 783,57 662 001 403  R.C.S. VERSAILLES Société anonyme 1 ROUTE DE VERSAILLES 78470 SAINT-RÉMY-LÈS-CHEVREUSE GECI INTERNATIONAL 1 729 772,97 326 300 969 R.C.S. PARIS Société anonyme 37 - 39 RUE BOISSIERE 75016 PARIS GENERIX GROUP 11 351 931,50 377 619 150 R.C.S LILLE METROPOLE Société anonyme 2 RUE DES PEUPLIERS - L'ARTEPARC DE LILLE-LESQUIN 59810 LESQUIN GENFIT 12 453 872,25 424 341 907  R.C.S. LILLE METROPOLE Société anonyme 885 AVENUE EUGÈNE AVINÉE PARC EURASANTÉ 59120 LOOS GENOWAY 5 451 954,00 422 123 125 R.C.S. LYON Société anonyme 31 RUE SAINT JEAN DE DIEU 69007 LYON GENSIGHT BIOLOGICS 1 158 389,78 751 164 757  R.C.S. PARIS Société anonyme 74 RUE DU FAUBOURG SAINT-ANTOINE 75012 PARIS GÉRARD PERRIER INDUSTRIE 1 986 574,00 349 315 143 R.C.S. LYON Société anonyme 160 RUE DE NORVEGE - AIRPARC - LYON SAINT EXUPERY AEROPORT 69124 COLOMBIER-SAUGNIEU GIAC 2 940 944,00 622 003 267 R.C.S. PARIS Société anonyme 30 AVENUE FRANKLIN D. ROOSEVELT 75008 PARIS GIFI 32 332 470,00 347 410 011 R.C.S. AGEN Société anonyme ZONE INDUSTRIELLE LA BOULBENE - BP 40 47300 VILLENEUVE SUR LOT GIRIC 152 500,00 309 360 477 R.C.S. NANTERRE Société par actions simplifiée 9 QUAI DU PRESIDENT PAUL DOUMER 92400 COURBEVOIE GOLD BY GOLD 269 446,20 384 229 756 R.C.S. PARIS Société anonyme 111 AVENUE VICTOR HUGO 75116 PARIS GRANDE ARMEE INVESTISSEMENT (G.A.I) 553 200,00 388 261 794 R.C.S. PARIS Société anonyme 35 RUE DU LOUVRE 75002 PARIS GRENOBLOISE D ELECTRONIQUE ET D AUTOMATISMES 2 393 694,23 071 501 803 R.C.S. GRENOBLE Société anonyme CHEMIN MALACHER 38240 MEYLAN GROUPE BERKEM 39 791 306,25 820 941 490 R.C.S. BORDEAUX Société anonyme 20 RUE JEAN DUVERT 33290 BLANQUEFORT GROUPE CARNIVOR 8 964 246,13 394 275 028 R.C.S. TOULON Société anonyme MAISON DE LA BOUCHERIE - QTIER LAGOUBRAN 83200 TOULON GROUPE CIOA 1 500 000,00 423 079 540 R.C.S. TOULON Société anonyme AVENUE DE L'UNIVERSITE - IMMEUBLE LE NOBEL 83160 LA VALETTE-DU-VAR GROUPE CONFLUENT 6 707 585,00 814 633 236 R.C.S. NANTES Société par actions simplifiée 4 RUE ERIC TABARLY 44277 NANTES CEDEX GROUPE CRIT 4 050 000,00 622 045 383 R.C.S. PARIS Société anonyme 6 RUE TOULOUSE LAUTREC 75017 PARIS GROUPE FLO 38 257 860,00 349 763 375 R.C.S. NANTERRE Société anonyme 5-6 PLACE DE L'IRIS - TOUR MANHATTAN 92400 COURBEVOIE GROUPE GORGE 17 424 747,00 348 541 186 R.C.S. NANTERRE Société anonyme 30 RUE GRAMONT 75002 PARIS GROUPE GUILLIN 11 487 825,00 349 846 303 R.C.S. BESANCON Société anonyme GROUPE GUILLIN - AV MAL LATTRE TASSIGNY ZI 25290 ORNANS GROUPE OKWIND 8 232 426,00 824 331 045 R.C.S. RENNES Société par actions simplifiée ZONE DU HAUT MONTIGNÉ 35370 TORCÉ GROUPE PAROT 10 267 806,40 349 214 825 R.C.S. BORDEAUX Société anonyme ZAC DE FIEUSAL RUE DE FIEUSAL 33520 BRUGES GROUPE PIZZORNO ENVIRONNEMENT 21 416 000,00 429 574 395 R.C.S. DRAGUIGNAN Société anonyme 109 RUE JEAN AICARD 83300 DRAGUIGNAN GROUPE SFPI 89 386 111,80 393 588 595 R.C.S. PARIS Société anonyme 20 RUE DE L'ARC DE TRIOMPHE 75017 PARIS GROUPE TERA 827 848,50 789 680 485 R.C.S. GRENOBLE Société par actions simplifiée 628 RUE CHARLES DE GAULLE 38920 CROLLES GUERBET 12 641 115,00 308 491 521  R.C.S. BOBIGNY Société anonyme 15 RUE DES VANESSES 93420 VILLEPINTE BP 57400 95943 ROISSY CDG CEDEX GUILLEMOT CORPORATION 11 771 359,60 B 414 196 758 R.C.S RENNES Société anonyme GUILLEMOT CORPORATION SA - Place du Granier 35135 CHANTEPIE HACHETTE FILIPACCHI PRESSE 201 478 800,00 582 101 424 R.C.S. NANTERRE Société anonyme 3 / 9 AVENUE ANDRE MALRAUX - IMMEUBLE SEXTANT - 92300 LEVALLOIS PERRET HAUVOIE 2 200 104,00 829 614 742 R.C.S. PARIS Société par actions simplifiée 12 COURS CHARLEMAGNE 69002 LYON HERMES INTERNATIONAL 53 840 400,12 572 076 396  R.C.S. PARIS Société en Commandite par Actions - SCA - 24 RUE DU FG SAINT-HONORE 75008 PARIS HI CAB 243 813,15 530 869 171 R.C.S. NANTERRE Société anonyme 1 PLACE PAUL VERLAINE 92100 BOULOGNE-BILLANCOURT HIGH CO 10 227 701,50 353 113 566 R.C.S. AIX-EN-PROVENCE Société anonyme 365 AVENUE ARCHIMEDE 13799 AIX-EN-PROVENCE HIPAY GROUP 19 843 896,00 810 246 421 R.C.S. PARIS Société anonyme 94 RUE DE VILLIERS - 92300 LEVALLOIS-PERRET HOFFMANN GREEN CEMENT TECHNOLOGIES 14 636 693,00 809 705 304  R.C.S. LA ROCHE-SUR-YON Société anonyme à Directoire et Conseil de Surveillance 6 LA BRETAUDIÈRE CHAILLÉ-SOUS-LES-ORMEAUX 85310 RIVES DE L'YON HOLDING CAPITAL FRANCE 2017 21 220 592,00 825 395 742 R.C.S. PARIS Société anonyme 79 RUE DE LA BOETIE 75008 PARIS HOLDING NOVAXIA ISF 2015 9 687 502,00 811 381 581 R.C.S. PARIS Société par actions simplifiée 1 / 3 RUE DES ITALIENS 75009 PARIS HOLY DIS 501 342,00 348 366 535 R.C.S. NANTERRE Société anonyme HOLY DIS - 14 RUE DE MANTES 92700 COLOMBES HOME CONCEPT FRANCE 9 286 000,00 791 827 181 R.C.S. CRETEIL Société anonyme 38 BOULEVARD DE VINCENNES 94120 FONTENAY-SOUS-BOIS HOPENING 360 478,50 349 611 921 R.C.S. NANTERRE Société anonyme 4 RUE BERNARD PALISSY 92800 PUTEAUX HOTEL DES ECRINS 3 525 923,00 802 608 604 R.C.S. GRENOBLE Société par actions simplifiée 116 COURS DE LA LIBERATION 38100 GRENOBLE HOTEL ERMITAGE 3 644 278,00 802 073 726 R.C.S. VERSAILLES Société par actions simplifiée 11 AVENUE DES LOGES 78100 SAINT-GERMAIN-EN-LAYE HOTEL JOFFRE 2 499 310,00 792 869 976 R.C.S. MULHOUSE Société par actions simplifiée 4 PLACE DU GENERAL DE GAULLE 68100 MULHOUSE HSBC ASSURANCES VIE FRANCE 115 200 000,00 338 075 062 R.C.S. NANTERRE Société anonyme 110 ESPLANADE DU GENERAL DE GAULLE - IMMEUBLE COEUR DEFENSE 92400 COURBEVOIE HSBC CONTINENTAL EUROPE 1 062 332 775,00 775 670 284 R.C.S. PARIS Société anonyme 38 AVENUE KLÉBER 75116 PARIS HSBC EPARGNE ENTREPRISE 31 000 000,00 672 049 525 R.C.S. NANTERRE Société anonyme 110 ESPLANADE DU GENERAL DE GAULLE - IMMEUBLE COEUR DEFENSE 92400 COURBEVOIE HSBC FACTORING (FRANCE) 9 240 000,00 414 141 846 R.C.S. PARIS Société anonyme 38 AVENUE KLÉBER 75116 PARIS HSBC GLOBAL ASSET MANAGEMENT (FRANCE) 8 050 320,00 421 345 489 R.C.S. NANTERRE Société anonyme COEUR DEFENSE - 110 ESPLANADE DU GENERAL DE GAULLE - LA DEFENSE 4 92400 COURBEVOIE HSBC LEASING (FRANCE) 168 527 700,00 414 885 202 R.C.S. PARIS Société anonyme 38 AVENUE KLÉBER 75116 PARIS HSBC REAL ESTATE LEASING (FRANCE) 38 255 112,72 420 933 665 R.C.S. PARIS Société anonyme 38 AVENUE KLÉBER 75116 PARIS HSBC REIM (FRANCE) 230 000,00 722 028 206 R.C.S. NANTERRE Société anonyme 110 ESPLANADE DU GENERAL DE GAULLE - IMMEUBLE COEUR DEFENSE 92400 COURBEVOIE HSBC SERVICES (FRANCE) 2 045 984,50 572 216 067 R.C.S. PARIS Société anonyme 38 AVENUE KLÉBER 75116 PARIS HSBC SFH (FRANCE) 113 250 000,00 480 034 917 R.C.S. NANTERRE Société anonyme 110 ESPLANADE DU GENERAL DE GAULLE - IMMEUBLE COEUR DEFENSE 92400 COURBEVOIE HUMENSIS 642 978,30 791 917 230  R.C.S. PARIS Société anonyme 170 BIS BOULEVARD DU MONTPARNASSE 75680 PARIS CEDEX 14 HYBRIGENICS SA 2 737 435,04 415 121 854 R.C.S. PARIS Société anonyme 9 AVENUE DU CANAL PHILIPPE LAMOUR 30660 GALLARGUES-LE-MONTUEUX HYDRO EXPLOITATIONS 1 968 000,00 775 554 595 R.C.S. PARIS Société anonyme 9 AVENUE BUGEAUD - CHEZ OPPORTUNITES 75116 PARIS HYDROGENE DE FRANCE 2 744 290,80 789 585 956 R.C.S. BORDEAUX Société anonyme 20 RUE JEAN JAURES 33310 MORMONT HYPNOS 6 791 578,00 810 548 123 R.C.S. EVRY Société par actions simplifiée 3 RUE DU RIO SALADO - ZONE D'ACTIVITE DE COURTABOEUF 91940 LES ULIS I.CERAM 590 914,00 487 597 569 R.C.S LIMOGES Société anonyme 1 RUE COLUMBIA - PARC d'ESTER - 87280 LIMOGES I2S 1 334 989,54 315 387 688 R.C.S. BORDEAUX Société anonyme 28-30 RUE JEAN PERRIN - 33608 PESSAC CEDEX ID LOGISTICS GROUP 2 843 079,50 439 418 922 R.C.S. TARASCON Société anonyme 55 CHEMIN DES ENGRANAUDS 13660 ORGON IDES INVESTISSEMENTS SA 47 162 560,00 327 645 057 R.C.S. PARIS Société anonyme 22 RUE JOUBERT 75009 PARIS IDI 51 423 020,90 328 479 753 R.C.S. PARIS Société en Commandite par Actions - SCA - 18 AVENUE MATIGNON 75008 PARIS IDINVEST EXPANSION 2015 10 411 000,00 810 668 129 R.C.S. PARIS Société anonyme 117 AVENUE DES CHAMPS ELYSEES 75008 PARIS IDINVEST EXPANSION 2016 17 706 000,00 818 911 414 R.C.S. PARIS Société anonyme 117 AVENUE DES CHAMPS ELYSEES 75008 PARIS IDINVEST EXPANSION 2017 20 922 400,00 828 343 566 R.C.S. PARIS Société anonyme 117 AVENUE DES CHAMPS ELYSEES 75008 PARIS IDRI/SORIDEC 60 944 000,00 321 969 297 R.C.S. TOULOUSE Société anonyme 18 PLACE DOMINIQUE MARTIN DUPUY - HOTEL MAZARES - 31000 TOULOUSE IDSUD 5 508 858,00 057 804 783 R.C.S. MARSEILLE Société anonyme 3 PLACE DU GENERAL DE GAULLE 13001 MARSEILLE IGE+ XAO 5 021 866,85 338 514 987 R.C.S. TOULOUSE Société anonyme 16 BOULEVARD DEODAT DE SEVERAC 31770 COLOMIERS IKONISYS 18 963 454,00 899 843 239 R.C.S. PARIS Société anonyme 62 RUE CAUMARTIN 75009 PARIS IMERYS SA 169 881 910,00 562 008 151 R.C.S. PARIS Société anonyme 43 QUAI DE GRENELLE 75015 PARIS IMMERSION 634 145,00 394 879 308 R.C.S. BORDEAUX Société anonyme 3 RUE RAYMOND LAVIGNE 33100 BORDEAUX IMMO BLOCKCHAIN 7 866 712,00 824 187 579 R.C.S. NANTERRE Société anonyme 8, rue Barthélémy d’Anjou – 92100 BOULOGNE-BILLANCOURT IMMOBILIERE DASSAULT SA 41 075 295,50 783 989 551  R.C.S. PARIS Société anonyme 9 ROND POINT DES CHAMPS ELYSEES - MARCEL DASSAULT 75008 PARIS IMMOBILIERE NATIXIS 987 498,00 351 448 758 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS IMMOFI CACIB 9 150 000,00 378 650 212 R.C.S. NANTERRE Société anonyme 12 PLACE DES ETATS UNIS - 92120 MONTROUGE IMPALA SAS 5 116 925,00 562 004 614 R.C.S. PARIS Société par actions simplifiée 4 RUE EULER - 75008 PARIS IMPLANET 311 808,38 493 845 341 R.C.S. BORDEAUX Société anonyme TECHNOPOLE BORDEAU MONTESQUIEU - ALLEE F. MAGENDIE 33650 MARTILLAC INETUM 134 695 416,00 385 365 713 R.C.S. BOBIGNY Société anonyme GFI INFORMATIQUE - 145 BOULEVARD VICTOR HUGO 93400 SAINT OUEN SUR SEINE INNELEC MULTIMEDIA 4 605 456,06 327 948 626 R.C.S. BOBIGNY Société anonyme Centre d'activité de l'Ourcq - 45 rue Delizy 93692 PANTIN Cedex INTEXA 1 619 200,00 340 453 463  R.C.S. SAINT-ETIENNE Société anonyme à Conseil d'Administration 1 COURS ANTOINE GUICHARD 42000 SAINT-ÉTIENNE INVEST ALPHA 240 000,00 352 784 151 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVEST DELTA 248 000,00 352 784 060 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 3 38 500,00 434 271 060 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 6 690 922,00 440 143 451 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 68 50 000,00 501 394 969 R.C.S. PARIS Société anonyme 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 75 50 000,00 823 893 201 R.C.S. PARIS Société à Responsabilité Limitée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 76 50 000,00 823 892 237 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 77 37 000,00 823 892 419 R.C.S. PARIS Société par actions simplifiée 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 78 37 000,00 904 578 184 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIMA 79 37 000,00 904 578 242 R.C.S. PARIS Société par actions simplifiée à associé unique (SASU) 30 AVENUE PIERRE MENDES FRANCE 75013 PARIS INVESTIPHARM 11 200 000,00 351 419 254 R.C.S. NANCY Société anonyme 5 ALLÉE DE SAINT-CLOUD 54600 VILLERS-LES-NANCY IPC PETROLEUM France 25 827 825,00 572 199 164  R.C.S. REIMS Société anonyme MACLAUNAY 51210 MONTMIRAIL ISEROISE 444 100,00 810 506 337 R.C.S. PARIS Société par actions simplifiée 9 RUE DE TEHERAN 75008 PARIS IT LINK 882 173,00 412 460 354 R.C.S. CRETEIL Société anonyme 67 AVENUE DE FONTAINEBLE 94270 LE KREMLIN-BICETRE ITESOFT 368 029,68 330 265 323 R.C.S. NIMES Société anonyme Parc d'Andron, le Sequoia - 30470 AIMARGUES IVALIS 262 076,60 381 503 531 R.C.S. VERSAILLES Société anonyme 60 AVENUE DU CENTRE 78180 MONTIGNY-LE-BRETONNEUX JACQUES BOGART SA 1 194 750,10 304 396 047 R.C.S. PARIS Société anonyme 76-78 AVENUE DES CHAMPS ELYSÉES 75008 PARIS JC DECAUX SA 3 245 684,82 307 570 747 R.C.S. VERSAILLES Société anonyme SAINTE APPOLINE 78370 PLAISIR KALRAY 61 381 870,00 507 620 557  R.C.S. GRENOBLE Société anonyme à Directoire et Conseil de Surveillance 180 AVENUE DE L'EUROPE IMMEUBLE LE SUN 38330 MONTBONNOT-SAINT-MARTIN KAUFMAN & BROAD S.A. 5 619 385,72 702 022 724 R.C.S. NANTERRE Société anonyme 127 AVENUE CHARLES DE GAULLE 92000 NEUILLY SUR SEINE KEDI ENGINE FINANCE 4 350 000,00 789 915 501  R.C.S. PARIS Société par actions simplifiée à associé unique 16 RUE DE HANOVRE 75002 PARIS KERLINK 2 008 631,79 477 840 441 R.C.S RENNES Société par actions simplifiée 1 Rue Jacqueline Auriol - 35235 THORIGNE-FOUILLARD KEYRUS 4 319 467,50 400 149 647 R.C.S. NANTERRE Société anonyme 155 rue Anatole France - 92593 LEVALLOIS PERRET CEDEX KKO INTERNATIONAL 12 197 691,30 841 862 287 R.C.S. PARIS Société anonyme 9 AVENUE BUGEAUD 75116 PARIS KONE 10 410 015,00 592 052 302 R.C.S. NICE Société anonyme ZAC DE L'ARENAS - BAT. AEROPOLE - 455 PROMENADE DES ANGLAIS 06200 NICE KORIAN 532 526 030,00 447 800 475 R.C.S. PARIS Société anonyme 21-25 RUE DE BLAZAC 75008 PARIS KUMULUS VAPE 144 843,30 752 371 237 R.C.S. LYON Société anonyme 21 RUE MARCEL MERIEUX - 69960 CORBAS LA BANQUE POSTALE IMAGE 10 6 000 000,00 818 270 282 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA BANQUE POSTALE IMAGE 11 6 000 000,00 827 647 173 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA BANQUE POSTALE IMAGE 12 6 000 000,00 835 190 885 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA BANQUE POSTALE IMAGE 13 5 370 000,00 848 181 376 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA BANQUE POSTALE IMAGE 14 5 400 000,00 881 597 611 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA BANQUE POSTALE IMAGE 15 4 500 000,00 895 024 420 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA BANQUE POSTALE IMAGE 16 4 000 000,00 910 389 162 R.C.S. PARIS Société anonyme 45 RUE BOISSY D'ANGLAS 75008 PARIS LA CHAUSSERIA 1 830 020,87 660 800 798  R.C.S. PARIS Société anonyme 68 RUE DE PASSY 75016 PARIS LA CONSTRUCTION FRANCAISE 1 950 150,00 622 042 380 R.C.S. NANTERRE Société anonyme TOUR MAJUNGA-LA DÉFENSE 9 - 6 PLACE DE LA PYRAMIDE 92800 PUTEAUX LA FONCIERE VERTE 9 450 811,50 552 051 302 R.C.S. PARIS Société anonyme 7 rue du Docteur LANCEREAUX 75008 PARIS LA FRANCAISE DES JEUX 76 400 000,00 315 065 292 R.C.S. NANTERRE Société anonyme d'économie mixte 3-7 QUAI DU POINT DU JOUR 92100 BOULOGNE-BILLANCOURT LA POSTE 5 364 851 364,00 356 000 000 R.C.S. PARIS Etablissement Public (EPIC) 44 BOULEVARD DE VAUGIRARD 75015 PARIS LA SAVONNERIE DE NYONS 225 500,00 750 286 379 R.C.S. ROMANS Société anonyme ZAC LES LAURONS II - 26110 NYONS LAFARGE 1 160 623 852,00 542 105 572  R.C.S. NANTERRE Société anonyme 14-16 BOULEVARD GARIBALDI 92130 ISSY LES MOULINEAUX LAFUMA 56 885 352,00 380 192 807 R.C.S. ANNECY Société anonyme 3 Impasse des Prairies - 74940 ANNECY LE VIEUX LAGUNE 369 219,57 318 045 069 R.C.S. PARIS Société par actions simplifiée 9 RUE DE L'AMIRAL-HAMELIN 75116 PARIS LAIROISE DE PARTICIPATIONS 10 040 000,00 420 711 715 R.C.S. PARIS Société anonyme 1 BOULEVARD HAUSSMANN 75009 PARIS LARGO 71 005,96 821 173 572 R.C.S. NANTES Société anonyme 4 RUE JEAN MERMOZ 44980 SAINTE LUCE SUR LOIRE LATECOERE 23 686 238,00 572 050 169 R.C.S. TOULOUSE Société anonyme 135 RUE DE PERIOLE - BP 25 211 31079 TOULOUSE CEDEX LAURENT PERRIER 44 200 815,83 351 306 022  R.C.S. REIMS Société par actions simplifiée 32 AVENUE DE CHAMPAGNE 51150 TOURS-SUR-MARNE LCA 1 829 388,00 349 093 427  R.C.S. NANTERRE Société anonyme à Conseil d'Administration 11 RUE S.DE ROTHSCHILD 92150 SURESNES LCL EMISSIONS 2 225 008,00 529 234 940 R.C.S. PARIS Société anonyme 91 -93 BOULEVARD PASTEUR 75015 PARIS LE PRINTEMPS IMMOBILIER 56 220 832,80 491 379 764 R.C.S. PARIS Société anonyme 102 RUE DE PROVENCE 75009 PARIS LEASE EXPANSION 1 580 000,00 352 613 103 R.C.S. PARIS Société anonyme 50 AVENUE PIERRE MENDES FRANCE 75013 PARIS LEPALAIS 3 000 117,00 829 614 890 R.C.S. ANNECY Société par actions simplifiée 13 RUE PERRIERE 74000 ANNECY LHYFE 479 004,48 850 415 290 R.C.S. NANTES Société par actions simplifiée 30 RUE JEAN JAURÈS 44000 NANTES LINEDATA SERVICES 6 060 807,00 414 945 089 R.C.S. NANTERRE Société anonyme 27 RUE D'ORLÉANS 92200 NEUILLY SUR SEINE LISI 21 645\nBulletin BALO n°36 du 24/03/2023, affaire n°2300644",
+      "EBERT SA (333 939 916)\nCité 1 fois en 2000",
+      "EBERT SA\nde la relation :"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n15,7Mds",
+      "fonds propres (%)\n3,8",
+      "Fonds propres (€)\n17,8Mds",
+      "fonds propres (%)\n0"
+    ],
+    "dettes_lines": [
+      "Dettes financières (€)\n11,6Mds",
+      "endettement (Gearing)\n0,7",
+      "Dettes financières (€)\n13,7Mds",
+      "endettement (Gearing)\n0,7"
+    ],
+    "effectif_hist": [
+      "2025",
+      "5004",
+      "2024",
+      "2024",
+      "2023",
+      "2023",
+      "2022",
+      "2022",
+      "2021"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2032",
+        "context": "Pappers partenaire de la DGE pour une IA juridique 100% française et sécurisée"
+      },
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "DANONE"
+      },
+      {
+        "year": "2023",
+        "context": "Création :"
+      },
+      {
+        "year": "2032",
+        "context": "Inscription au RCS :"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2025",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2026",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2020",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2017",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2023",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2015",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2023",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2006",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2020",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2003",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2025",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2003",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2006",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2001",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2003",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2001",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2003",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2001",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2003",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2001",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2003",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2001",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2003",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2001",
+        "context": "Date de clôture :"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "59 RUE LA FAYETTE, 75009 PARIS"
+        ],
+        [
+          "Activité :",
+          "Activités des sièges sociaux"
+        ],
+        [
+          "Effectif :",
+          "Entre 1 000 et 1 999 salariés(donnée 2023)"
+        ],
+        [
+          "Création :",
+          "01/01/1955"
+        ],
+        [
+          "Dirigeants :",
+          "Mehta Sanjiv,Kingo Lise,Ghostine Gilbert,PICAUD Géraldine,Roberts Susan-Barbara,Louvet Patrice,Chapoulaud-Floquet Valerie,Boutebba Frederic,Theissig Bettina, et2 autres."
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "552 032 534"
+        ],
+        [
+          "SIRET (siège) :",
+          "552 032 534 00703"
+        ],
+        [
+          "Numéro LEI :",
+          "969500KMUQ2B6CBAF162"
+        ],
+        [
+          "Forme juridique :",
+          "SA à conseil d'administration (s.a.i.)"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR27552032534"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de PARIS , le 01/03/1955 )"
+        ],
+        [
+          "",
+          "Voir 5 observations du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 01/03/1955)"
+        ],
+        [
+          "Numéro RCS :",
+          "552 032 534 R.C.S. Paris"
+        ],
+        [
+          "Capital social :",
+          "170 348 620,75 €"
+        ]
+      ],
+      "row_count": 10
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Industrie et commerce de tous produits alimentaires de tous produits d'emballage, réalisation de toutes opérations financières et gestion de tous droits mobilières et titres, cotés ou non, français ou...Voir plus"
+        ],
+        [
+          "Code NAF ou APE :",
+          "70.10Z(Activités des sièges sociaux)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Activités des sièges sociaux ; conseil de gestion"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "1,03Mds",
+          "699M",
+          "635",
+          "635M"
+        ],
+        [
+          "Marge brute (€)",
+          "1,14Mds",
+          "772M",
+          "700M",
+          "700M"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "-119M",
+          "-187M",
+          "-137M",
+          "-137M"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "-119M",
+          "-187M",
+          "-137M",
+          "-137M"
+        ],
+        [
+          "Résultat net (€)",
+          "592M",
+          "1,35Mds",
+          "3,67K",
+          "3,67Mds"
+        ],
+        [
+          "Croissance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "15,7",
+          "-21,5",
+          "-9,2",
+          "2,1"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "111",
+          "110",
+          "110",
+          "110"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "-11,6",
+          "-26,8",
+          "-21,6",
+          "-21,6"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "-11,6",
+          "-26,8",
+          "-21,6",
+          "-21,6"
+        ],
+        [
+          "Gestion BFR",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "BFR (€)",
+          "-5,25Mds",
+          "-4,01Mds",
+          "-1,22Mds",
+          "-1,54Mds"
+        ],
+        [
+          "BFR exploitation (€)",
+          "-305M",
+          "",
+          "",
+          ""
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-4,95Mds",
+          "-4,01Mds",
+          "-1,22Mds",
+          "-1,54Mds"
+        ],
+        [
+          "BFR (j de CA)",
+          "-1,86K",
+          "-2,09K",
+          "-701",
+          "-887"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "-108",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-1,75K",
+          "-2,09K",
+          "-701",
+          "-887"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "121",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Autonomie financière",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "592M",
+          "1,35Mds",
+          "3,67Mds",
+          "3,67Mds"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "57,5",
+          "194",
+          "579",
+          "579"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "-5,18Mds",
+          "15,9Mds",
+          "-513M",
+          "-1,25Mds"
+        ],
+        [
+          "Couverture du BFR",
+          "1",
+          "-4",
+          "0,4",
+          "0,8"
+        ],
+        [
+          "Trésorerie (€)",
+          "71M",
+          "0",
+          "33M",
+          "296M"
+        ],
+        [
+          "Dettes financières (€)",
+          "11,6Mds",
+          "",
+          "14,8Mds",
+          "14,8Mds"
+        ],
+        [
+          "Capacité de remboursement",
+          "19,4",
+          "0",
+          "4",
+          "3,9"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "0,7",
+          "0",
+          "0,9",
+          "0,9"
+        ],
+        [
+          "Autonomie financière (%)",
+          "47,5",
+          "46,2",
+          "47,2",
+          "47,2"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "-96,5",
+          "0",
+          "-108",
+          "-106"
+        ],
+        [
+          "Solvabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Couverture des dettes",
+          "2,8",
+          "",
+          "2,2",
+          "2,3"
+        ],
+        [
+          "Fonds propres (€)",
+          "15,7Mds",
+          "15,4Mds",
+          "16Mds",
+          "16Mds"
+        ],
+        [
+          "Rentabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Marge nette (%)",
+          "57,5",
+          "194",
+          "579",
+          "579"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "3,8",
+          "8,8",
+          "23",
+          "23"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "1,8",
+          "-321",
+          "11,1",
+          "10,8"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "1,03Mds",
+          "699M",
+          "635M",
+          "635M"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "100",
+          "100",
+          "100",
+          "100"
+        ],
+        [
+          "Structure d'activité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Effectif",
+          "",
+          "",
+          "1,01K",
+          ""
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "333M",
+          "282M",
+          "254M",
+          "254M"
+        ],
+        [
+          "Salaires / CA (%)",
+          "32,3",
+          "40,3",
+          "40",
+          "40"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "row_count": 45
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Performance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "27,4Mds",
+          "27,7Mds",
+          "24,3Mds",
+          "24,3Mds"
+        ],
+        [
+          "Marge brute (€)",
+          "27,4Mds",
+          "12,7Mds",
+          "11,5Mds",
+          "11,5Mds"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "3,38Mds",
+          "2,14Mds",
+          "2,26Mds",
+          "2,26Mds"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "3,38Mds",
+          "2,14Mds",
+          "2,26Mds",
+          "2,26Mds"
+        ],
+        [
+          "Résultat net (€)",
+          "",
+          "",
+          "",
+          "1,99Mds"
+        ],
+        [
+          "Croissance",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Taux de croissance du CA (%)",
+          "-0,9",
+          "0,2",
+          "-12,2",
+          "2,8"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "100",
+          "46,1",
+          "47,4",
+          "47,4"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "12,3",
+          "7,7",
+          "9,3",
+          "9,3"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "12,3",
+          "7,7",
+          "9,3",
+          "9,3"
+        ],
+        [
+          "Gestion BFR",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "BFR (€)",
+          "-2,42Mds",
+          "1,03Mds",
+          "7,4Mds",
+          "4,37Mds"
+        ],
+        [
+          "BFR exploitation (€)",
+          "5,2Mds",
+          "992M",
+          "846M",
+          "846M"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-7,62Mds",
+          "42M",
+          "6,55Mds",
+          "3,52Mds"
+        ],
+        [
+          "BFR (j de CA)",
+          "-32,3",
+          "13,7",
+          "111",
+          "65,6"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "69,3",
+          "13,1",
+          "12,7",
+          "12,7"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-102",
+          "0,6",
+          "98,5",
+          "52,9"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "39",
+          "43,2",
+          "43",
+          "43"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "0",
+          "120",
+          "69,7",
+          "114"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "30,4",
+          "34,6",
+          "29,8",
+          "29,8"
+        ],
+        [
+          "Autonomie financière",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "",
+          "",
+          "",
+          "1,99Mds"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "0",
+          "0",
+          "0",
+          "8,2"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "-1Mds",
+          "2,02Mds",
+          "69,1Mds",
+          "6,62Mds"
+        ],
+        [
+          "Couverture du BFR",
+          "0,4",
+          "1,9",
+          "9,3",
+          "1,5"
+        ],
+        [
+          "Trésorerie (€)",
+          "1,48Mds",
+          "1,05Mds",
+          "659M",
+          "659M"
+        ],
+        [
+          "Dettes financières (€)",
+          "13,7Mds",
+          "14,9Mds",
+          "16,6Mds",
+          "16,6Mds"
+        ],
+        [
+          "Capacité de remboursement",
+          "",
+          "",
+          "",
+          "8"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "0,7",
+          "0,8",
+          "0,2",
+          "0,9"
+        ],
+        [
+          "Autonomie financière (%)",
+          "39,3",
+          "39,6",
+          "174",
+          "38"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "3,6",
+          "6,4",
+          "7,1",
+          "7,1"
+        ],
+        [
+          "Solvabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Couverture des dettes",
+          "2,8",
+          "2,6",
+          "2,2",
+          "2,1"
+        ],
+        [
+          "Fonds propres (€)",
+          "17,8Mds",
+          "17,9Mds",
+          "79,1Mds",
+          "17,3Mds"
+        ],
+        [
+          "Rentabilité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Marge nette (%)",
+          "0",
+          "0",
+          "0",
+          "8,2"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "0",
+          "0",
+          "0",
+          "11,5"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "0",
+          "0",
+          "0",
+          "16,5"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "3,56Mds",
+          "12,7Mds",
+          "3,34Mds",
+          "11,5Mds"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "13",
+          "46,1",
+          "13,8",
+          "47,4"
+        ],
+        [
+          "Structure d'activité",
+          "2024",
+          "2023",
+          "2022",
+          "2021"
+        ],
+        [
+          "Salaires et charges sociales (€)",
+          "",
+          "9,27Mds",
+          "",
+          ""
+        ],
+        [
+          "Salaires / CA (%)",
+          "0",
+          "33,5",
+          "0",
+          "0"
+        ],
+        [
+          "Chiffre d'affaires à l'export (€)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "row_count": 45
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Sites internet :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "59 RUE LA FAYETTE75009 PARIS"
+        ]
+      ],
+      "row_count": 5
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n1,03Mds\n699M\n635\n635M\nMarge brute (€)\n1,14Mds\n772M\n700M\n700M\nEBITDA - EBE (€)\n-119M\n-187M\n-137M\n-137M\nRésultat d'exploitation (€)\n-119M\n-187M\n-137M\n-137M\nRésultat net (€)\n592M\n1,35Mds\n3,67K\n3,67Mds\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n15,7\n-21,5\n-9,2\n2,1\nTaux de marge brute (%)\n111\n110\n110\n110\nTaux de marge d'EBITDA (%)\n-11,6\n-26,8\n-21,6\n-21,6\nTaux de marge opérationnelle (%)\n-11,6\n-26,8\n-21,6\n-21,6\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n-5,25Mds\n-4,01Mds\n-1,22Mds\n-1,54Mds\nBFR exploitation (€)\n-305M\nBFR hors exploitation (€)\n-4,95Mds\n-4,01Mds\n-1,22Mds\n-1,54Mds\nBFR (j de CA)\n-1,86K\n-2,09K\n-701\n-887\nBFR exploitation (j de CA)\n-108\n0\n0\n0\nBFR hors exploitation (j de CA)\n-1,75K\n-2,09K\n-701\n-887\nDélai de paiement clients (j)\n121\n0\n0\n0\nRatio des stocks / CA (j)\n0\n0\n0\n0\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n592M\n1,35Mds\n3,67Mds\n3,67Mds\nCapacité d'autofinancement / CA (%)\n57,5\n194\n579\n579\nFonds de roulement net global (€)\n-5,18Mds\n15,9Mds\n-513M\n-1,25Mds\nCouverture du BFR\n1\n-4\n0,4\n0,8\nTrésorerie (€)\n71M\n0\n33M\n296M\nDettes financières (€)\n11,6Mds\n14,8Mds\n14,8Mds\nCapacité de remboursement\n19,4\n0\n4\n3,9\nRatio d'endettement (Gearing)\n0,7\n0\n0,9\n0,9\nAutonomie financière (%)\n47,5\n46,2\n47,2\n47,2\nTaux de levier (DFN/EBITDA)\n-96,5\n0\n-108\n-106\nSolvabilité\n2024\n2023\n2022\n2021\nCouverture des dettes\n2,8\n2,2\n2,3\nFonds propres (€)\n15,7Mds\n15,4Mds\n16Mds\n16Mds\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n57,5\n194\n579\n579\nRentabilité sur fonds propres (%)\n3,8\n8,8\n23\n23\nRentabilité économique (%)\n1,8\n-321\n11,1\n10,8\nValeur ajoutée (€)\n1,03Mds\n699M\n635M\n635M\nValeur ajoutée / CA (%)\n100\n100\n100\n100\nStructure d'activité\n2024\n2023\n2022\n2021\nEffectif\n1,01K\nSalaires et charges sociales (€)\n333M\n282M\n254M\n254M\nSalaires / CA (%)\n32,3\n40,3\n40\n40\nChiffre d'affaires à l'export (€)\n0\n0\n0\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n27,4Mds\n27,7Mds\n24,3Mds\n24,3Mds\nMarge brute (€)\n27,4Mds\n12,7Mds\n11,5Mds\n11,5Mds\nEBITDA - EBE (€)\n3,38Mds\n2,14Mds\n2,26Mds\n2,26Mds\nRésultat d'exploitation (€)\n3,38Mds\n2,14Mds\n2,26Mds\n2,26Mds\nRésultat net (€)\n1,99Mds\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n-0,9\n0,2\n-12,2\n2,8\nTaux de marge brute (%)\n100\n46,1\n47,4\n47,4\nTaux de marge d'EBITDA (%)\n12,3\n7,7\n9,3\n9,3\nTaux de marge opérationnelle (%)\n12,3\n7,7\n9,3\n9,3\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n-2,42Mds\n1,03Mds\n7,4Mds\n4,37Mds\nBFR exploitation (€)\n5,2Mds\n992M\n846M\n846M\nBFR hors exploitation (€)\n-7,62Mds\n42M\n6,55Mds\n3,52Mds\nBFR (j de CA)\n-32,3\n13,7\n111\n65,6\nBFR exploitation (j de CA)\n69,3\n13,1\n12,7\n12,7\nBFR hors exploitation (j de CA)\n-102\n0,6\n98,5\n52,9\nDélai de paiement clients (j)\n39\n43,2\n43\n43\nDélai de paiement fournisseurs (j)\n0\n120\n69,7\n114\nRatio des stocks / CA (j)\n30,4\n34,6\n29,8\n29,8\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n1,99Mds\nCapacité d'autofinancement / CA (%)\n0\n0\n0\n8,2\nFonds de roulement net global (€)\n-1Mds\n2,02Mds\n69,1Mds\n6,62Mds\nCouverture du BFR\n0,4\n1,9\n9,3\n1,5\nTrésorerie (€)\n1,48Mds\n1,05Mds\n659M\n659M\nDettes financières (€)\n13,7Mds\n14,9Mds\n16,6Mds\n16,6Mds\nCapacité de remboursement\n8\nRatio d'endettement (Gearing)\n0,7\n0,8\n0,2\n0,9\nAutonomie financière (%)\n39,3\n39,6\n174\n38\nTaux de levier (DFN/EBITDA)\n3,6\n6,4\n7,1\n7,1\nSolvabilité\n2024\n2023\n2022\n2021\nCouverture des dettes\n2,8\n2,6\n2,2\n2,1\nFonds propres (€)\n17,8Mds\n17,9Mds\n79,1Mds\n17,3Mds\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n0\n0\n0\n8,2\nRentabilité sur fonds propres (%)\n0\n0\n0\n11,5\nRentabilité économique (%)\n0\n0\n0\n16,5\nValeur ajoutée (€)\n3,56Mds\n12,7Mds\n3,34Mds\n11,5Mds\nValeur ajoutée / CA (%)\n13\n46,1\n13,8\n47,4\nStructure d'activité\n2024\n2023\n2022\n2021\nSalaires et charges sociales (€)\n9,27Mds\nSalaires / CA (%)\n0\n33,5\n0\n0\nChiffre d'affaires à l'export (€)\n0\n0\n0\n0\nComptes sociaux\nComptes consolidés"
+    ],
+    "id_finances": "Finances de DANONE\nChiffre d'affaires\nRésultat net\nEffectif\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n1,03Mds\n699M\n635\n635M\nMarge brute (€)\n1,14Mds\n772M\n700M\n700M\nEBITDA - EBE (€)\n-119M\n-187M\n-137M\n-137M\nRésultat d'exploitation (€)\n-119M\n-187M\n-137M\n-137M\nRésultat net (€)\n592M\n1,35Mds\n3,67K\n3,67Mds\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n15,7\n-21,5\n-9,2\n2,1\nTaux de marge brute (%)\n111\n110\n110\n110\nTaux de marge d'EBITDA (%)\n-11,6\n-26,8\n-21,6\n-21,6\nTaux de marge opérationnelle (%)\n-11,6\n-26,8\n-21,6\n-21,6\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n-5,25Mds\n-4,01Mds\n-1,22Mds\n-1,54Mds\nBFR exploitation (€)\n-305M\nBFR hors exploitation (€)\n-4,95Mds\n-4,01Mds\n-1,22Mds\n-1,54Mds\nBFR (j de CA)\n-1,86K\n-2,09K\n-701\n-887\nBFR exploitation (j de CA)\n-108\n0\n0\n0\nBFR hors exploitation (j de CA)\n-1,75K\n-2,09K\n-701\n-887\nDélai de paiement clients (j)\n121\n0\n0\n0\nRatio des stocks / CA (j)\n0\n0\n0\n0\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n592M\n1,35Mds\n3,67Mds\n3,67Mds\nCapacité d'autofinancement / CA (%)\n57,5\n194\n579\n579\nFonds de roulement net global (€)\n-5,18Mds\n15,9Mds\n-513M\n-1,25Mds\nCouverture du BFR\n1\n-4\n0,4\n0,8\nTrésorerie (€)\n71M\n0\n33M\n296M\nDettes financières (€)\n11,6Mds\n14,8Mds\n14,8Mds\nCapacité de remboursement\n19,4\n0\n4\n3,9\nRatio d'endettement (Gearing)\n0,7\n0\n0,9\n0,9\nAutonomie financière (%)\n47,5\n46,2\n47,2\n47,2\nTaux de levier (DFN/EBITDA)\n-96,5\n0\n-108\n-106\nSolvabilité\n2024\n2023\n2022\n2021\nCouverture des dettes\n2,8\n2,2\n2,3\nFonds propres (€)\n15,7Mds\n15,4Mds\n16Mds\n16Mds\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n57,5\n194\n579\n579\nRentabilité sur fonds propres (%)\n3,8\n8,8\n23\n23\nRentabilité économique (%)\n1,8\n-321\n11,1\n10,8\nValeur ajoutée (€)\n1,03Mds\n699M\n635M\n635M\nValeur ajoutée / CA (%)\n100\n100\n100\n100\nStructure d'activité\n2024\n2023\n2022\n2021\nEffectif\n1,01K\nSalaires et charges sociales (€)\n333M\n282M\n254M\n254M\nSalaires / CA (%)\n32,3\n40,3\n40\n40\nChiffre d'affaires à l'export (€)\n0\n0\n0\nPerformance\n2024\n2023\n2022\n2021\nChiffre d'affaires (€)\n27,4Mds\n27,7Mds\n24,3Mds\n24,3Mds\nMarge brute (€)\n27,4Mds\n12,7Mds\n11,5Mds\n11,5Mds\nEBITDA - EBE (€)\n3,38Mds\n2,14Mds\n2,26Mds\n2,26Mds\nRésultat d'exploitation (€)\n3,38Mds\n2,14Mds\n2,26Mds\n2,26Mds\nRésultat net (€)\n1,99Mds\nCroissance\n2024\n2023\n2022\n2021\nTaux de croissance du CA (%)\n-0,9\n0,2\n-12,2\n2,8\nTaux de marge brute (%)\n100\n46,1\n47,4\n47,4\nTaux de marge d'EBITDA (%)\n12,3\n7,7\n9,3\n9,3\nTaux de marge opérationnelle (%)\n12,3\n7,7\n9,3\n9,3\nGestion BFR\n2024\n2023\n2022\n2021\nBFR (€)\n-2,42Mds\n1,03Mds\n7,4Mds\n4,37Mds\nBFR exploitation (€)\n5,2Mds\n992M\n846M\n846M\nBFR hors exploitation (€)\n-7,62Mds\n42M\n6,55Mds\n3,52Mds\nBFR (j de CA)\n-32,3\n13,7\n111\n65,6\nBFR exploitation (j de CA)\n69,3\n13,1\n12,7\n12,7\nBFR hors exploitation (j de CA)\n-102\n0,6\n98,5\n52,9\nDélai de paiement clients (j)\n39\n43,2\n43\n43\nDélai de paiement fournisseurs (j)\n0\n120\n69,7\n114\nRatio des stocks / CA (j)\n30,4\n34,6\n29,8\n29,8\nAutonomie financière\n2024\n2023\n2022\n2021\nCapacité d'autofinancement (€)\n1,99Mds\nCapacité d'autofinancement / CA (%)\n0\n0\n0\n8,2\nFonds de roulement net global (€)\n-1Mds\n2,02Mds\n69,1Mds\n6,62Mds\nCouverture du BFR\n0,4\n1,9\n9,3\n1,5\nTrésorerie (€)\n1,48Mds\n1,05Mds\n659M\n659M\nDettes financières (€)\n13,7Mds\n14,9Mds\n16,6Mds\n16,6Mds\nCapacité de remboursement\n8\nRatio d'endettement (Gearing)\n0,7\n0,8\n0,2\n0,9\nAutonomie financière (%)\n39,3\n39,6\n174\n38\nTaux de levier (DFN/EBITDA)\n3,6\n6,4\n7,1\n7,1\nSolvabilité\n2024\n2023\n2022\n2021\nCouverture des dettes\n2,8\n2,6\n2,2\n2,1\nFonds propres (€)\n17,8Mds\n17,9Mds\n79,1Mds\n17,3Mds\nRentabilité\n2024\n2023\n2022\n2021\nMarge nette (%)\n0\n0\n0\n8,2\nRentabilité sur fonds propres (%)\n0\n0\n0\n11,5\nRentabilité économique (%)\n0\n0\n0\n16,5\nValeur ajoutée (€)\n3,56Mds\n12,7Mds\n3,34Mds\n11,5Mds\nValeur ajoutée / CA (%)\n13\n46,1\n13,8\n47,4\nStructure d'activité\n2024\n2023\n2022\n2021\nSalaires et charges sociales (€)\n9,27Mds\nSalaires / CA (%)\n0\n33,5\n0\n0\nChiffre d'affaires à l'export (€)\n0\n0\n0\n0\nComptes sociaux\nComptes consolidés"
+  },
+  "full_text_length": 637040,
+  "full_text_preview": "Société DANONE (552032534) : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos différentes solutions selon vos besoins\nDécouvrez les autres services Pappers\nFormalités d’entreprise\nAnnonces légales, création d'entreprise, registres dématérialisés\nPappers Services\nL'actualité institutionnelle\nTextes de lois, amendements, questions et députés\nPappers Politique\nVotre\nveille juridique\nConsultez la jurisprudence et activez une veille personnalisée\nPappers Justice\nToute la donnée immobilière\nProspectez et détecter des opportunités immobilières\nPappers Immobilier\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nDANONE\n552 032 534\n·\nActive\nCotée en bourse\n(CAC 40)\nAdresse :\n59 RUE LA FAYETTE, 75009 PARIS\nActivité :\nActivités des sièges sociaux"
+}

@@ -1,0 +1,88 @@
+{
+    "company_name": "ASM (All Soft Multimédia)",
+    "services": [
+        "ingénierie logicielle",
+        "création de sites Web",
+        "systèmes de points de vente",
+        "Comptable et expert comptable",
+        "Société de service et négoce",
+        "Menuiserie aluminium",
+        "Industrie de béton",
+        "Abattage industriels",
+        "Cabinet médical",
+        "Gestion des RDVs",
+        "Gestion des fiches patients",
+        "Statistiques détaillées",
+        "Business Shaped Solutions",
+        "Business Consultations",
+        "marketing strategy"
+    ],
+    "clients": null,
+    "technologies": [
+        "Web 2.0 (Ajax, HTML, RSS, etc.)",
+        "PHP/MySQL",
+        "CMS : WordPress, Joomla, Typo3, Typolight",
+        "MS Sharepoint",
+        "ASP.Net",
+        "Framework JQuerey, Laravel, Symfony, extJS, Zend Framework",
+        "J2EE (hibernate, struts, spring, JSF)",
+        "J2ME (applications mobiles)",
+        "iPhone Objectif-C",
+        "dotNet C#",
+        "Oracle",
+        "SQL Server",
+        "DB2",
+        "MySQL",
+        "Postgres"
+    ],
+    "founded_year": "2007",
+    "company_size": "4500",
+    "email": "contact@asm.com.tn",
+    "phone": "+216 92 022 808",
+    "linkedin": "https://www.linkedin.com/company/asm-tunisie",
+    "logo_url": "https://asm-tunisie.com/wp-content/uploads/2023/07/logo-asm-2020.png",
+    "address": "[Sfax: Av. Of freedom Im. El Itkan 3 rd floor Bur. 11 - Sfax 3027](https://asm-tunisie.com/contacts/)",
+    "country": "Tunisie",
+    "_source_page": "welcome",
+    "scored_navigation": {
+        "contact": {
+            "url": "https://asm-tunisie.com/contacts",
+            "text": "CONTACT",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://asm-tunisie.com/societe-de-service-negoce",
+            "text": "Société de service et négoce",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "partners": {
+            "url": "https://asm-tunisie.com/certification-iso-90012015",
+            "text": "Voir plus",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://asm-tunisie.com/a-propos",
+            "text": "A propos",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://asm-tunisie.com/promed",
+            "text": "Cabinet médical",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://asm-tunisie.com/our-values",
+            "text": "Développement Web",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.asm-tunisie.com",
+    "region": "MENA"
+}

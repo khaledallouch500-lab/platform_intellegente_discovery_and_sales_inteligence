@@ -1,0 +1,448 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/loreal-produits-de-luxe-international-309064947",
+    "scraped_at": "2026-03-31T17:13:57.058784+00:00",
+    "match_score": 0,
+    "match_detail": "",
+    "match_level": "❌ Faible"
+  },
+  "identite": {
+    "company_name_raw": "L'OREAL PRODUITS DE LUXE INTERNATIONAL(URBAN DECAY COSMETICS)",
+    "main_bloc_pairs": {
+      "Adresse ": "62 QUAI CHARLES PASQUA, 92300 LEVALLOIS-PERRET",
+      "Activité ": "Commerce de gros (commerce interentreprises) de parfumerie et de produits de beauté",
+      "Effectif ": "Entre 1 000 et 1 999 salariés",
+      "Création ": "01/01/1977",
+      "Dirigeants ": "Morin Arnaud"
+    },
+    "siren_raw": "309 064 947",
+    "siret_raw": "309 064 947 00141",
+    "vat_raw": "FR80309064947",
+    "naf_raw": "9009N",
+    "capital_raw": "98 040,00 €",
+    "legal_form_raw": "Société en nom collectif",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "Entre 1 000 et 1 999 salariés",
+    "adresse_raw": "62 QUAI CHARLES PASQUA, 92300 LEVALLOIS-PERRET",
+    "activite_raw": "Commerce de gros (commerce interentreprises) de parfumerie et de produits de beauté"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Morin Arnaud",
+        "Autre",
+        "55 ans - 07/1970",
+        "Depuis le 27/06/2022",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/arnaud_morin_1970-07\"> Morin Arnaud </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span> 55 ans - 07/1970 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 27/06/2022 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div class=\"el"
+    },
+    {
+      "parts_raw": [
+        "DELOITTE & ASSOCIES",
+        "Commissaire aux comptes titulaire",
+        "SIREN :",
+        "572028041",
+        "Depuis le 03/10/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"deloitte-associes-572028041\"> DELOITTE &amp; ASSOCIES </a></div><span class=\"qualite\"> Commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"deloitte-associes-572028041\">572028041</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 03/10/2019 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"mar"
+    },
+    {
+      "parts_raw": [
+        "Chapuy Cyrille",
+        "Gérant",
+        "56 ans - 03/1970",
+        "Depuis le 26/12/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/cyrille_chapuy_1970-03\"> Chapuy Cyrille </a></div><span class=\"qualite\"> Gérant </span><div class=\"age-siren\"><span> 56 ans - 03/1970 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 26/12/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div clas"
+    },
+    {
+      "parts_raw": [
+        "L'OREAL SA",
+        "Autre",
+        "Depuis le 16/01/2017"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"#\"> L'OREAL SA </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 16/01/2017 </span></span></li>"
+    },
+    {
+      "parts_raw": [
+        "HOLDIAL",
+        "Autre",
+        "SIREN :",
+        "324084698",
+        "Depuis le 16/01/2017",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"holdial-324084698\"> HOLDIAL </a></div><span class=\"qualite\"> Autre </span><div class=\"age-siren\"><span>SIREN : <a href=\"holdial-324084698\">324084698</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 16/01/2017 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><di"
+    },
+    {
+      "parts_raw": [
+        "BEAS",
+        "Ancien commissaire aux comptes suppléant",
+        "SIREN :",
+        "315172445",
+        "Du 03/10/2019 au 15/06/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"beas-315172445\"> BEAS </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span>SIREN : <a href=\"beas-315172445\">315172445</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 03/10/2019 au 15/06/2020 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-t"
+    },
+    {
+      "parts_raw": [
+        "GEORGHIOU Jean",
+        "Ancien commissaire aux comptes suppléant",
+        "60 ans - 05/1965",
+        "Du 16/01/2017 au 03/10/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/jean_georghiou_1965-05\"> GEORGHIOU Jean </a></div><span class=\"qualite\"> Ancien commissaire aux comptes suppléant </span><div class=\"age-siren\"><span> 60 ans - 05/1965 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 16/01/2017 au 03/10/2019 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin"
+    },
+    {
+      "parts_raw": [
+        "PRICEWATERHOUSECOOPERS AUDIT",
+        "Ancien commissaire aux comptes titulaire",
+        "SIREN :",
+        "672006483",
+        "Du 16/01/2017 au 03/10/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"pricewaterhousecoopers-audit-672006483\"> PRICEWATERHOUSECOOPERS AUDIT </a></div><span class=\"qualite\"> Ancien commissaire aux comptes titulaire </span><div class=\"age-siren\"><span>SIREN : <a href=\"pricewaterhousecoopers-audit-672006483\">672006483</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 16/01/2017 au 03/10/2019 </span><div class=\"notification\"><a class=\"short-label button-white-"
+    },
+    {
+      "parts_raw": [
+        "LANCOME PARFUMS ET BEAUTE & CIE",
+        "Ancien associé",
+        "SIREN :",
+        "302387196",
+        "Du 16/01/2017 au 26/09/2019",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"lancome-parfums-et-beaute-cie-302387196\"> LANCOME PARFUMS ET BEAUTE &amp; CIE </a></div><span class=\"qualite\"> Ancien associé </span><div class=\"age-siren\"><span>SIREN : <a href=\"lancome-parfums-et-beaute-cie-302387196\">302387196</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 16/01/2017 au 26/09/2019 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i"
+    },
+    {
+      "parts_raw": [
+        "HIERONIMUS Nicolas",
+        "Ancien gérant",
+        "62 ans - 01/1964",
+        "Du 12/04/2018 au 26/12/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/nicolas_hieronimus_1964-01\"> HIERONIMUS Nicolas </a></div><span class=\"qualite\"> Ancien gérant </span><div class=\"age-siren\"><span> 62 ans - 01/1964 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 12/04/2018 au 26/12/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><sp"
+    },
+    {
+      "parts_raw": [
+        "DONNARD Christian",
+        "Ancien gérant",
+        "71 ans - 10/1954",
+        "Du 16/01/2017 au 11/04/2018",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/christian_donnard_1954-10\"> DONNARD Christian </a></div><span class=\"qualite\"> Ancien gérant </span><div class=\"age-siren\"><span> 71 ans - 10/1954 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 16/01/2017 au 11/04/2018 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span"
+    },
+    {
+      "parts_raw": [
+        "FAU Philippe",
+        "Ancien autre",
+        "57 ans - 02/1969",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/philippe_fau_1969-02\"> FAU Philippe </a></div><span class=\"qualite\"> Ancien autre </span><div class=\"age-siren\"><span> 57 ans - 02/1969 </span></div></span><span class=\"dirigeant-right\"><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></a><div class=\"el-overlay\" style=\"z-index: 2028; di"
+    },
+    {
+      "parts_raw": [
+        "L'OREAL TRAVEL RETAIL",
+        "Autre",
+        "SIREN :",
+        "919435602",
+        "Depuis le 31/03/2023",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"loreal-travel-retail-919435602\" rel=\"nofollow\" title=\"L'OREAL TRAVEL RETAIL\"> L'OREAL TRAVEL RETAIL </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"loreal-travel-retail-919435602\">919435602</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 31/03/2023 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far "
+    },
+    {
+      "parts_raw": [
+        "L'OREAL FRANCE",
+        "Autre",
+        "SIREN :",
+        "919434894",
+        "Du 31/10/2023 au 21/02/2024",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"loreal-france-919434894\" rel=\"nofollow\" title=\"L'OREAL FRANCE\"> L'OREAL FRANCE </a></div><span class=\"qualite\">Autre</span><div class=\"age-siren\"><span>SIREN : <a href=\"loreal-france-919434894\">919434894</a></span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Du 31/10/2023 au 21/02/2024 </span><div class=\"notification\"><a class=\"short-label button-white-blue\" href=\"#\"><i class=\"far fa-bell\" style"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "chiffre d'affaires\ndes entreprises par résultat net"
+    ],
+    "resultat_lines": [
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "effectif_hist": [
+      "1947"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "L'OREAL PRODUITS DE LUXE INTERNATIONAL"
+      },
+      {
+        "year": "2022",
+        "context": "Création :"
+      },
+      {
+        "year": "2026",
+        "context": "Touchez vos premiers intérêts dès demain"
+      },
+      {
+        "year": "2017",
+        "context": "Nom commercial :"
+      },
+      {
+        "year": "2016",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2013",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2016",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2011",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2016",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2002",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2016",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2001",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2002",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2000",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2007",
+        "context": "Activité distincte :"
+      },
+      {
+        "year": "2000",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2018",
+        "context": "Établissement secondaire"
+      },
+      {
+        "year": "2000",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2009",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2017",
+        "context": "un autre établissement"
+      },
+      {
+        "year": "2022",
+        "context": "Suivre"
+      },
+      {
+        "year": "2028",
+        "context": "Depuis le 03/10/2019"
+      },
+      {
+        "year": "2018",
+        "context": "Suivre"
+      },
+      {
+        "year": "2017",
+        "context": "HOLDIAL"
+      },
+      {
+        "year": "2017",
+        "context": "Suivre"
+      },
+      {
+        "year": "2019",
+        "context": "Suivre"
+      },
+      {
+        "year": "2017",
+        "context": "Suivre"
+      },
+      {
+        "year": "2006",
+        "context": "Du 16/01/2017 au 03/10/2019"
+      },
+      {
+        "year": "2017",
+        "context": "Suivre"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "62 QUAI CHARLES PASQUA, 92300 LEVALLOIS-PERRET"
+        ],
+        [
+          "Activité :",
+          "Commerce de gros (commerce interentreprises) de parfumerie et de produits de beauté"
+        ],
+        [
+          "Effectif :",
+          "Entre 1 000 et 1 999 salariés(donnée 2022)"
+        ],
+        [
+          "Création :",
+          "01/01/1977"
+        ],
+        [
+          "Dirigeants :",
+          "Morin Arnaud,Chapuy Cyrille,L'OREAL SA,HOLDIAL"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "309 064 947"
+        ],
+        [
+          "SIRET (siège) :",
+          "309 064 947 00141"
+        ],
+        [
+          "Numéro LEI :",
+          "5299009NQB3KZ0UGY805"
+        ],
+        [
+          "Forme juridique :",
+          "Société en nom collectif"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR80309064947"
+        ],
+        [
+          "Inscription au RCS :",
+          "INSCRIT(au greffe de NANTERRE , le 19/06/1998 )"
+        ],
+        [
+          "",
+          "Voir 1 observation du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "INSCRIT(le 19/06/1998)"
+        ],
+        [
+          "Numéro RCS :",
+          "309 064 947 R.C.S. Nanterre"
+        ],
+        [
+          "Capital social :",
+          "98 040,00 €"
+        ]
+      ],
+      "row_count": 10
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "COMMERCE DE GROS DE PARFUMERIE ET DE PRODUITS DE BEAUTE"
+        ],
+        [
+          "Code NAF ou APE :",
+          "46.45Z(Commerce de gros (commerce interentreprises) de parfumerie et de produits de beauté)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Commerce de gros, à l'exception des automobiles et des motocycles"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collective :",
+          "Industries chimiques et connexes - IDCC 44"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31/12/2026"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "62 QUAI CHARLES PASQUA92300 LEVALLOIS-PERRET"
+        ]
+      ],
+      "row_count": 5
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Aucune information financière disponible."
+    ],
+    "id_finances": "Finances de L'OREAL PRODUITS DE LUXE INTERNATIONAL\nAucune information financière disponible."
+  },
+  "full_text_length": 43844,
+  "full_text_preview": "Société L'OREAL PRODUITS DE LUXE INTERNATIONAL : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos différentes solutions selon vos besoins\nDécouvrez les autres services Pappers\nFormalités d’entreprise\nAnnonces légales, création d'entreprise, registres dématérialisés\nPappers Services\nL'actualité institutionnelle\nTextes de lois, amendements, questions et députés\nPappers Politique\nVotre\nveille juridique\nConsultez la jurisprudence et activez une veille personnalisée\nPappers Justice\nToute la donnée immobilière\nProspectez et détecter des opportunités immobilières\nPappers Immobilier\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nL'OREAL PRODUITS DE LUXE INTERNATIONAL\n(URBAN DECAY COSMETICS)\n309 064 947\n·\nActive\nAdresse :\n62 QUAI CHARLES PAS"
+}

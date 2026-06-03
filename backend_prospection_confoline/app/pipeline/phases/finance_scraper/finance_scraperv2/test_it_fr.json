@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Theodo",
+    "address": "Paris 75009",
+    "country": "France",
+    "url": "https://www.theodo.fr",
+    "cas": "ESN agile — startup tech parisienne"
+  },
+  {
+    "name": "Octo Technology",
+    "address": "Paris 75002",
+    "country": "France",
+    "url": "https://www.octo.com",
+    "cas": "Cabinet conseil IT — filiale Accenture"
+  },
+  {
+    "name": "Ippon Technologies",
+    "address": "Paris 75009",
+    "country": "France",
+    "url": "https://www.ippon.fr",
+    "cas": "ESN Java / cloud"
+  },
+  {
+    "name": "Xebia",
+    "address": "Levallois-Perret 92300",
+    "country": "France",
+    "url": "https://www.xebia.com",
+    "cas": "Cabinet conseil DevOps / cloud"
+  },
+  {
+    "name": "Ekino",
+    "address": "Paris 75010",
+    "country": "France",
+    "url": "https://www.ekino.com",
+    "cas": "Agence digitale / conseil tech"
+  },
+  {
+    "name": "Wattamate",
+    "address": "Paris 75011",
+    "country": "France",
+    "url": "https://www.wattamate.com",
+    "cas": "Startup SaaS B2B — petit effectif"
+  },
+  {
+    "name": "Malt",
+    "address": "Paris 75009",
+    "country": "France",
+    "url": "https://www.malt.fr",
+    "cas": "Plateforme freelance — scale-up FR"
+  },
+  {
+    "name": "Invivoo",
+    "address": "Levallois-Perret 92300",
+    "country": "France",
+    "url": "https://www.invivoo.com",
+    "cas": "ESN finance / trading"
+  },
+  {
+    "name": "Sword Group",
+    "address": "Paris 75008",
+    "country": "France",
+    "url": "https://www.sword-group.com",
+    "cas": "ESN cotée — transformation digitale"
+  },
+  {
+    "name": "Wavestone",
+    "address": "Paris 75008",
+    "country": "France",
+    "url": "https://www.wavestone.com",
+    "cas": "Cabinet conseil stratégie & IT coté"
+  },
+  {
+    "name": "Devoteam",
+    "address": "Levallois-Perret 92300",
+    "country": "France",
+    "url": "https://www.devoteam.com",
+    "cas": "ESN cloud / cybersécurité cotée"
+  },
+  {
+    "name": "Alten",
+    "address": "Boulogne-Billancourt 92100",
+    "country": "France",
+    "url": "https://www.alten.com",
+    "cas": "Grande ESN cotée — ingénierie & IT"
+  },
+  {
+    "name": "Aubay",
+    "address": "Paris 75008",
+    "country": "France",
+    "url": "https://www.aubay.com",
+    "cas": "ESN cotée — secteur banque assurance"
+  },
+  {
+    "name": "Hardis Group",
+    "address": "Grenoble 38000",
+    "country": "France",
+    "url": "https://www.hardis-group.com",
+    "cas": "ESN province — logistique & retail"
+  },
+  {
+    "name": "Infeeny",
+    "address": "Levallois-Perret 92300",
+    "country": "France",
+    "url": "https://www.infeeny.com",
+    "cas": "ESN Microsoft — filiale Econocom"
+  },
+  {
+    "name": "Micropole",
+    "address": "Paris 75008",
+    "country": "France",
+    "url": "https://www.micropole.com",
+    "cas": "Cabinet conseil data & BI coté"
+  },
+  {
+    "name": "Extia",
+    "address": "Paris 75008",
+    "country": "France",
+    "url": "https://www.extia.fr",
+    "cas": "ESN à taille humaine — bien notée"
+  },
+  {
+    "name": "Coexya",
+    "address": "Lyon 69003",
+    "country": "France",
+    "url": "https://www.coexya.eu",
+    "cas": "ESN région — industrie & santé"
+  },
+  {
+    "name": "Néosoft",
+    "address": "Paris 75002",
+    "country": "France",
+    "url": "https://www.neosoft.fr",
+    "cas": "ESN cotée — digital & data"
+  },
+  {
+    "name": "Scaleway",
+    "address": "Paris 75002",
+    "country": "France",
+    "url": "https://www.scaleway.com",
+    "cas": "Cloud provider FR — filiale Iliad"
+  }
+]

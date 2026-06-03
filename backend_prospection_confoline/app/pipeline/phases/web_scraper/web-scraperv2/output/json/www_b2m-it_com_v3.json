@@ -1,0 +1,82 @@
+{
+    "company_name": "B2M-IT",
+    "services": [
+        "ERP D365 BC",
+        "DMS (Dealer Management System)",
+        "AgriConnect",
+        "Mobile Sales",
+        "WMS",
+        "Business Analytics",
+        "Modern workplace",
+        "Infrastructure et sécurité",
+        "Développement logiciel et outsourcing",
+        "MS DYNAMICS 365 BUSINESS CENTRAL",
+        "AgriConnect​",
+        "Cloud solutions",
+        "Dealer Management System (DMS)",
+        "Gestion des ventes",
+        "Gestion des stocks"
+    ],
+    "clients": [
+        "FASO COTON",
+        "CCP",
+        "SN SOSUCO",
+        "IVOIRE COTON"
+    ],
+    "technologies": [
+        "Power BI",
+        "Microsoft Dynamics 365 Business Central",
+        "Cloud solutions",
+        "Microsoft",
+        "DMS (Dealer Management System)",
+        "AgriConnect",
+        "Mobile Sales",
+        "WMS",
+        "Business Analytics",
+        "Modern workplace"
+    ],
+    "founded_year": 2008,
+    "company_size": null,
+    "email": "info@b2m-it.com",
+    "country": "Tunisia",
+    "_source_page": "welcome",
+    "phone": "+225 0767056038",
+    "linkedin": null,
+    "logo_url": null,
+    "address": null,
+    "scored_navigation": {
+        "contact": {
+            "url": "https://b2m-it.com/contactez-nous",
+            "text": "Contact",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://b2m-it.com/presentation",
+            "text": "Qui sommes-nous ?",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://b2m-it.com/dms-dealer-management-system",
+            "text": "DMS (Dealer Management System)",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://b2m-it.com/solution-mobile",
+            "text": "Solutions Mobiles",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://b2m-it.com/references",
+            "text": "Références",
+            "score": 1.08,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.b2m-it.com",
+    "region": "MENA"
+}

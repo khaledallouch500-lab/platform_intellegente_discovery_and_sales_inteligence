@@ -1,0 +1,51 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\alten_services_480115898_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T16:31:50.351146+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/alten-services-480115898",
+      "scraped_at": "2026-03-31T16:31:50.081822+00:00",
+      "match_score": 65,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "ALTEN SERVICES",
+      "siren": "480115898",
+      "siret": "48011589800011",
+      "vat_number": "FR41480115898",
+      "naf_code": null,
+      "legal_form": "SARL, société à responsabilité limitée",
+      "capital_raw": "70.22"
+    },
+    "localisation": {
+      "adresse_raw": "40 AV ANDRE MORIZET, 92100 BOULOGNE-BILLANCOURT",
+      "code_postal": "92100",
+      "ville": "BOULOGNE-BILLANCOURT",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Conseil pour les affaires et autres conseils de gestion",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "0 salarié",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [],
+    "finances": {
+      "source": "regex_fallback",
+      "annees_disponibles": [],
+      "historique": {},
+      "derniere_annee": null,
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 49.4
+}

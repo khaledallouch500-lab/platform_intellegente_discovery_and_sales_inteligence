@@ -1,0 +1,51 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\flashbay_494488182_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-05-01T01:28:41.858415+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/flashbay-494488182",
+      "scraped_at": "2026-05-01T01:28:41.556968+00:00",
+      "match_score": 60,
+      "match_level": "⚠️ Moyen"
+    },
+    "identite": {
+      "company_name": "FLASHBAY",
+      "siren": "494488182",
+      "siret": "49448818200010",
+      "vat_number": "FR05494488182",
+      "naf_code": null,
+      "legal_form": "Société étrangère non immatriculée au RCS",
+      "capital_raw": null
+    },
+    "localisation": {
+      "adresse_raw": "SUITE 6 THE FOUNTAIN CENTRE, IMPERIAL WHARF, LONDON SW62TW ROYAUME-UNI",
+      "code_postal": null,
+      "ville": null,
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Adresse :",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "0 salarié",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [],
+    "finances": {
+      "source": "regex_fallback",
+      "annees_disponibles": [],
+      "historique": {},
+      "derniere_annee": null,
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 14.8
+}

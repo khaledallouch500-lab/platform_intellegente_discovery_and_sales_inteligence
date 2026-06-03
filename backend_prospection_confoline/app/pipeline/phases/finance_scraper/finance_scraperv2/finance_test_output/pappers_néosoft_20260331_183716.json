@@ -1,0 +1,51 @@
+{
+  "source": "pappers",
+  "raw_path": "raw\\neosoft_433679545_raw.json",
+  "processed": {
+    "_meta": {
+      "processed_at": "2026-03-31T16:37:16.461051+00:00",
+      "source_url": "https://www.pappers.fr/entreprise/neosoft-433679545",
+      "scraped_at": "2026-03-31T16:36:40.434616+00:00",
+      "match_score": 40,
+      "match_level": "❌ Faible"
+    },
+    "identite": {
+      "company_name": "NEOSOFT",
+      "siren": "433679545",
+      "siret": "43367954500031",
+      "vat_number": "FR54433679545",
+      "naf_code": null,
+      "legal_form": "SARL, société à responsabilité limitée",
+      "capital_raw": "62.02"
+    },
+    "localisation": {
+      "adresse_raw": "33 RUE VIVIENNE, 75002 PARIS 2",
+      "code_postal": "75002",
+      "ville": "PARIS",
+      "pays": "France"
+    },
+    "activite": {
+      "secteur": "Conseil en systèmes et logiciels informatiques",
+      "naf_code": null,
+      "creation_year": null,
+      "anciennete_ans": null
+    },
+    "effectif": {
+      "raw": "0 salarié",
+      "min": 0,
+      "max": 0,
+      "label": "holding_ou_vide"
+    },
+    "dirigeants": [],
+    "finances": {
+      "source": "regex_fallback",
+      "annees_disponibles": [],
+      "historique": {},
+      "derniere_annee": null,
+      "indicateurs_cles": {}
+    },
+    "sales_score": {}
+  },
+  "error": null,
+  "_elapsed_s": 68.5
+}

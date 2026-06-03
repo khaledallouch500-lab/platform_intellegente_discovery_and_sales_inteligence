@@ -1,0 +1,545 @@
+{
+  "_meta": {
+    "source": "pappers.fr",
+    "url": "https://www.pappers.fr/entreprise/wattamate-811452796",
+    "scraped_at": "2026-03-31T16:26:18.227020+00:00",
+    "match_score": 60,
+    "match_detail": "nom exact +40",
+    "match_level": "⚠️ Moyen"
+  },
+  "identite": {
+    "company_name_raw": "WATTAMATE",
+    "main_bloc_pairs": {
+      "Adresse ": "5 CHE DE LA COMBE OLLAGNIER, 38640 CLAIX",
+      "Activité ": "Portails Internet",
+      "Effectif ": "0 salarié",
+      "Création ": "23/04/2015",
+      "Dirigeant ": "Melchilsen Morgan"
+    },
+    "siren_raw": "811 452 796",
+    "siret_raw": "811 452 796 00014",
+    "vat_raw": "FR34811452796",
+    "capital_raw": "1 000,00 €",
+    "legal_form_raw": "SAS, société par actions simplifiée",
+    "creation_raw": "Pappers partenaire de la DGE p",
+    "effectif_raw": "0 salarié",
+    "adresse_raw": "5 CHE DE LA COMBE OLLAGNIER, 38640 CLAIX",
+    "activite_raw": "Portails Internet"
+  },
+  "dirigeants": [
+    {
+      "parts_raw": [
+        "Melchilsen Morgan",
+        "Liquidateur",
+        "36 ans - 05/1989",
+        "Depuis le 02/10/2020",
+        "Suivre"
+      ],
+      "html_raw": "<li class=\"dirigeant\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/dirigeant/morgan_melchilsen_1989-05\"> Melchilsen Morgan </a></div><span class=\"qualite\"> Liquidateur </span><div class=\"age-siren\"><span> 36 ans - 05/1989 </span></div></span><span class=\"dirigeant-right\"><span class=\"date\"> Depuis le 02/10/2020 </span><div class=\"notification\"><a class=\"short-label button-white-green\" href=\"#\"><i class=\"far fa-bell\" style=\"margin-right: 7px; margin-top: 1px;\"></i><span>Suivre</span></"
+    },
+    {
+      "parts_raw": [
+        "TSIGRIS Alexandre",
+        "Ancien directeur général"
+      ],
+      "html_raw": "<li class=\"dirigeant ancien\"><span class=\"dirigeant-left\"><div class=\"nom\"><a href=\"/recherche-dirigeants?q=Alexandre+Dimitri+Constantin+Georges+TSIGRIS\"> TSIGRIS Alexandre </a></div><span class=\"qualite\"> Ancien directeur général </span><div class=\"age-siren\"></div></span><span class=\"dirigeant-right\"><!-- --></span></li>"
+    }
+  ],
+  "finances_raw": {
+    "ca_lines": [
+      "Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée",
+      "Chiffre d'affaires\nRésultat net",
+      "Chiffre d'affaires (€)\n7,05K",
+      "CA)\n-286",
+      "CA)\n-104",
+      "CA)\n-182",
+      "CA (j)\n0",
+      "CA (%)\n-67,1",
+      "CA (%)\n-52,3",
+      "CA (%)\n0"
+    ],
+    "resultat_lines": [
+      "Résultat net\nPerformance",
+      "Résultat net (€)\n-5,01K",
+      "résultat net\ndes entreprises par effectif"
+    ],
+    "ebitda_lines": [
+      "EBITDA - EBE (€)\n-4,72K",
+      "EBITDA (%)\n-67,1",
+      "EBITDA)\n0"
+    ],
+    "capitaux_lines": [
+      "Fonds propres (€)\n-4,01K",
+      "fonds propres (%)\n125",
+      "Capitaux propres inférieurs à la moitié du capital social\nDate :"
+    ],
+    "dettes_lines": [
+      "endettement (Gearing)\n0"
+    ],
+    "year_contexts_raw": [
+      {
+        "year": "2026",
+        "context": "Mise à jour RNE : le 31/03/2026"
+      },
+      {
+        "year": "2026",
+        "context": "WATTAMATE"
+      },
+      {
+        "year": "2022",
+        "context": "Une alerte enregistrée"
+      },
+      {
+        "year": "2019",
+        "context": "Création :"
+      },
+      {
+        "year": "2015",
+        "context": "Dirigeant :"
+      },
+      {
+        "year": "2022",
+        "context": "Voir 2 observations du greffe"
+      },
+      {
+        "year": "2022",
+        "context": "Numéro RCS :"
+      },
+      {
+        "year": "2015",
+        "context": "Date de clôture :"
+      },
+      {
+        "year": "2019",
+        "context": "Nom commercial :"
+      },
+      {
+        "year": "2017",
+        "context": "Chiffre d'affaires (€)"
+      },
+      {
+        "year": "2017",
+        "context": "Taux de marge brute (%)"
+      },
+      {
+        "year": "2017",
+        "context": "BFR (€)"
+      },
+      {
+        "year": "2017",
+        "context": "Capacité d'autofinancement (€)"
+      },
+      {
+        "year": "2017",
+        "context": "Couverture des dettes"
+      },
+      {
+        "year": "2017",
+        "context": "Marge nette (%)"
+      },
+      {
+        "year": "2017",
+        "context": "Salaires / CA (%)"
+      },
+      {
+        "year": "2020",
+        "context": "Suivre"
+      },
+      {
+        "year": "2022",
+        "context": "Procès-verbal d'assemblée générale extraordinaire"
+      },
+      {
+        "year": "2020",
+        "context": "Procès-verbal d'assemblée générale"
+      },
+      {
+        "year": "2017",
+        "context": "Attestation de dépôt des fonds et liste des souscripteurs"
+      },
+      {
+        "year": "2015",
+        "context": "Rechercher dans les documents"
+      },
+      {
+        "year": "2017",
+        "context": "25/06/2019"
+      },
+      {
+        "year": "2016",
+        "context": "09/11/2017"
+      },
+      {
+        "year": "2015",
+        "context": "10/02/2017"
+      },
+      {
+        "year": "2017",
+        "context": "Source :"
+      },
+      {
+        "year": "2022",
+        "context": "RCS de Grenoble"
+      },
+      {
+        "year": "2022",
+        "context": "CLÔTURE DE LIQUIDATION"
+      },
+      {
+        "year": "2022",
+        "context": "Dénomination :"
+      },
+      {
+        "year": "2019",
+        "context": "MODIFICATION"
+      },
+      {
+        "year": "2020",
+        "context": "RCS de Grenoble"
+      }
+    ]
+  },
+  "html_tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Adresse :",
+          "5 CHE DE LA COMBE OLLAGNIER, 38640 CLAIX"
+        ],
+        [
+          "Activité :",
+          "Portails Internet"
+        ],
+        [
+          "Effectif :",
+          "0 salarié(donnée 2019)"
+        ],
+        [
+          "Création :",
+          "23/04/2015"
+        ],
+        [
+          "Dirigeant :",
+          "Melchilsen Morgan"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "SIREN :",
+          "811 452 796"
+        ],
+        [
+          "SIRET (siège) :",
+          "811 452 796 00014"
+        ],
+        [
+          "Forme juridique :",
+          "SAS, société par actions simplifiée"
+        ],
+        [
+          "Numéro de TVA :",
+          "FR34811452796"
+        ],
+        [
+          "Inscription au RCS :",
+          "RADIÉ(du greffe de GRENOBLE, le 11/02/2022)"
+        ],
+        [
+          "",
+          "Voir 2 observations du greffe"
+        ],
+        [
+          "Inscription au RNE :",
+          "RADIÉ(le 11/02/2022)"
+        ],
+        [
+          "Numéro RCS :",
+          "811 452 796 R.C.S. Grenoble"
+        ],
+        [
+          "Capital social :",
+          "1 000,00 €"
+        ]
+      ],
+      "row_count": 9
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Activité principale déclarée :",
+          "Tout service de réseautage en ligne et services internet."
+        ],
+        [
+          "Code NAF ou APE :",
+          "63.12Z(Portails Internet)"
+        ],
+        [
+          "Domaine d’activité :",
+          "Services d'information"
+        ],
+        [
+          "Forme d'exercice :",
+          "Commerciale"
+        ],
+        [
+          "Convention collectivesupposéeNous avonsestimécette convention collective statistiquement : il se peut que la convention collective que WATTAMATE applique soit différente.:",
+          "Bureaux d'études techniques et sociétés de conseils - IDCC 1486"
+        ],
+        [
+          "Date de clôture d'exercice comptable :",
+          "31 Décembre"
+        ]
+      ],
+      "row_count": 6
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Performance",
+          "2017"
+        ],
+        [
+          "Chiffre d'affaires (€)",
+          "7,05K"
+        ],
+        [
+          "Marge brute (€)",
+          "7,05K"
+        ],
+        [
+          "EBITDA - EBE (€)",
+          "-4,72K"
+        ],
+        [
+          "Résultat d'exploitation (€)",
+          "-5,01K"
+        ],
+        [
+          "Résultat net (€)",
+          "-5,01K"
+        ],
+        [
+          "Croissance",
+          "2017"
+        ],
+        [
+          "Taux de marge brute (%)",
+          "100"
+        ],
+        [
+          "Taux de marge d'EBITDA (%)",
+          "-67,1"
+        ],
+        [
+          "Taux de marge opérationnelle (%)",
+          "-71,2"
+        ],
+        [
+          "Gestion BFR",
+          "2017"
+        ],
+        [
+          "BFR (€)",
+          "-5,51K"
+        ],
+        [
+          "BFR exploitation (€)",
+          "-2K"
+        ],
+        [
+          "BFR hors exploitation (€)",
+          "-3,51K"
+        ],
+        [
+          "BFR (j de CA)",
+          "-286"
+        ],
+        [
+          "BFR exploitation (j de CA)",
+          "-104"
+        ],
+        [
+          "BFR hors exploitation (j de CA)",
+          "-182"
+        ],
+        [
+          "Délai de paiement clients (j)",
+          "0"
+        ],
+        [
+          "Délai de paiement fournisseurs (j)",
+          "68"
+        ],
+        [
+          "Ratio des stocks / CA (j)",
+          "0"
+        ],
+        [
+          "Autonomie financière",
+          "2017"
+        ],
+        [
+          "Capacité d'autofinancement (€)",
+          "-4,72K"
+        ],
+        [
+          "Capacité d'autofinancement / CA (%)",
+          "-67,1"
+        ],
+        [
+          "Fonds de roulement net global (€)",
+          "-5,44K"
+        ],
+        [
+          "Couverture du BFR",
+          "1"
+        ],
+        [
+          "Trésorerie (€)",
+          "72"
+        ],
+        [
+          "Capacité de remboursement",
+          "0"
+        ],
+        [
+          "Ratio d'endettement (Gearing)",
+          "0"
+        ],
+        [
+          "Autonomie financière (%)",
+          "-260"
+        ],
+        [
+          "Taux de levier (DFN/EBITDA)",
+          "0"
+        ],
+        [
+          "Solvabilité",
+          "2017"
+        ],
+        [
+          "Couverture des dettes",
+          "-19,8"
+        ],
+        [
+          "Fonds propres (€)",
+          "-4,01K"
+        ],
+        [
+          "Rentabilité",
+          "2017"
+        ],
+        [
+          "Marge nette (%)",
+          "-71,2"
+        ],
+        [
+          "Rentabilité sur fonds propres (%)",
+          "125"
+        ],
+        [
+          "Rentabilité économique (%)",
+          "-325"
+        ],
+        [
+          "Valeur ajoutée (€)",
+          "-3,69K"
+        ],
+        [
+          "Valeur ajoutée / CA (%)",
+          "-52,3"
+        ],
+        [
+          "Structure d'activité",
+          "2017"
+        ],
+        [
+          "Salaires / CA (%)",
+          "0"
+        ],
+        [
+          "Impôts et taxes (€)",
+          "184"
+        ]
+      ],
+      "row_count": 42
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Téléphone :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Email :",
+          "Réservé aux utilisateurs connectés"
+        ],
+        [
+          "Site internet :",
+          "Non disponible"
+        ],
+        [
+          "Réseaux sociaux :",
+          ""
+        ],
+        [
+          "Adresse complète :",
+          "5 CHE DE LA COMBE OLLAGNIER38640 CLAIX"
+        ]
+      ],
+      "row_count": 5
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Prestataire",
+          "Service"
+        ],
+        [
+          "",
+          "Expert-comptable",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Logiciel de gestion français",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Domiciliation",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Comptabilité",
+          "En savoir plus"
+        ],
+        [
+          "",
+          "Financement innovation",
+          "En savoir plus"
+        ]
+      ],
+      "row_count": 6
+    }
+  ],
+  "texte_brut_sections": {
+    "finances_bloc": [
+      "Chiffre d'affaires\nRésultat net\nPerformance\n2017\nChiffre d'affaires (€)\n7,05K\nMarge brute (€)\n7,05K\nEBITDA - EBE (€)\n-4,72K\nRésultat d'exploitation (€)\n-5,01K\nRésultat net (€)\n-5,01K\nCroissance\n2017\nTaux de marge brute (%)\n100\nTaux de marge d'EBITDA (%)\n-67,1\nTaux de marge opérationnelle (%)\n-71,2\nGestion BFR\n2017\nBFR (€)\n-5,51K\nBFR exploitation (€)\n-2K\nBFR hors exploitation (€)\n-3,51K\nBFR (j de CA)\n-286\nBFR exploitation (j de CA)\n-104\nBFR hors exploitation (j de CA)\n-182\nDélai de paiement clients (j)\n0\nDélai de paiement fournisseurs (j)\n68\nRatio des stocks / CA (j)\n0\nAutonomie financière\n2017\nCapacité d'autofinancement (€)\n-4,72K\nCapacité d'autofinancement / CA (%)\n-67,1\nFonds de roulement net global (€)\n-5,44K\nCouverture du BFR\n1\nTrésorerie (€)\n72\nCapacité de remboursement\n0\nRatio d'endettement (Gearing)\n0\nAutonomie financière (%)\n-260\nTaux de levier (DFN/EBITDA)\n0\nSolvabilité\n2017\nCouverture des dettes\n-19,8\nFonds propres (€)\n-4,01K\nRentabilité\n2017\nMarge nette (%)\n-71,2\nRentabilité sur fonds propres (%)\n125\nRentabilité économique (%)\n-325\nValeur ajoutée (€)\n-3,69K\nValeur ajoutée / CA (%)\n-52,3\nStructure d'activité\n2017\nSalaires / CA (%)\n0\nImpôts et taxes (€)\n184"
+    ],
+    "id_finances": "Finances de WATTAMATE\nChiffre d'affaires\nRésultat net\nPerformance\n2017\nChiffre d'affaires (€)\n7,05K\nMarge brute (€)\n7,05K\nEBITDA - EBE (€)\n-4,72K\nRésultat d'exploitation (€)\n-5,01K\nRésultat net (€)\n-5,01K\nCroissance\n2017\nTaux de marge brute (%)\n100\nTaux de marge d'EBITDA (%)\n-67,1\nTaux de marge opérationnelle (%)\n-71,2\nGestion BFR\n2017\nBFR (€)\n-5,51K\nBFR exploitation (€)\n-2K\nBFR hors exploitation (€)\n-3,51K\nBFR (j de CA)\n-286\nBFR exploitation (j de CA)\n-104\nBFR hors exploitation (j de CA)\n-182\nDélai de paiement clients (j)\n0\nDélai de paiement fournisseurs (j)\n68\nRatio des stocks / CA (j)\n0\nAutonomie financière\n2017\nCapacité d'autofinancement (€)\n-4,72K\nCapacité d'autofinancement / CA (%)\n-67,1\nFonds de roulement net global (€)\n-5,44K\nCouverture du BFR\n1\nTrésorerie (€)\n72\nCapacité de remboursement\n0\nRatio d'endettement (Gearing)\n0\nAutonomie financière (%)\n-260\nTaux de levier (DFN/EBITDA)\n0\nSolvabilité\n2017\nCouverture des dettes\n-19,8\nFonds propres (€)\n-4,01K\nRentabilité\n2017\nMarge nette (%)\n-71,2\nRentabilité sur fonds propres (%)\n125\nRentabilité économique (%)\n-325\nValeur ajoutée (€)\n-3,69K\nValeur ajoutée / CA (%)\n-52,3\nStructure d'activité\n2017\nSalaires / CA (%)\n0\nImpôts et taxes (€)\n184"
+  },
+  "full_text_length": 13785,
+  "full_text_preview": "Société WATTAMATE : Chiffre d'affaires, statuts, extrait d'immatriculation\nPappers partenaire de la DGE pour une IA juridique 100% française et sécurisée\nLauréat du programme France Legaltech, l’IA juridique de Pappers Justice s'impose comme une solution de confiance pour la transformation numérique des professions du droit.\nEn savoir plus\nTester l'IA juridique de Pappers Justice\nNos offres\nEntreprises\nJustice\nPolitique\nServices\nNos offres\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos offres\nAller sur Pappers Justice\nMoteur de recherche\nsur la loi et la jurisprudence\nPappers Justice +\nla version premium de Pappers Justice\nIA juridique\nvotre assistant juridique\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Politique\nMoteur de recherche\namendements, projets de loi, questions...\nVeille intelligente\npar mots-clés, thématiques...\nOffre Influence\ncartographies, suivi temps réel...\nBase territoire\ndélibérations des communes, arrêtés...\nAPI\npour connecter vos outils\nNos offres\nAller sur Pappers Services\nCréation d'entreprise\nétape par étape\nModification et dissolution\nd'entreprise\nAnnonces légales\navec attestation de parution\nAssurances professionnelles\ndevis immédiat\nRegistres légaux\ndématérialisés\nDiagnostic de conformité\nObligations légales de votre société\nAPI\npour connecter vos outils\nPappers Pro\nla version avancée de Pappers Entreprises\nSurveillance\ndes entreprises et des dirigeants\nExports\nde vos résultats de recherche\nEnrichissement\nde toutes vos données entreprise\nCRM\npour enrichir vos fîches\nScoring\nanticiper les défaillances\nDépôt d'annonces légales\navec attestation de parution\nConformité\nKYC et LCB-FT\nVeille\nidentifier des opportunités commerciales\nNos sites\nEntreprises\nDonnées entreprises\nPolitique\nInformation institutionnelle\nJustice\nDécisions de justice\nServices\nDépôt d'annonces légales & formalités d'entreprise\nImmobilier\nDonnées immobilières\nConnexion\nMise à jour RCS : le 31/03/2026\nMise à jour RNE : le 31/03/2026\nMise à jour INSEE : le 31/03/2026\nWATTAMATE\n811 452 796\n·\nRadiée depuis le 11/02/2022\nUne alerte enregistrée\nAdresse :\n5 CHE DE LA COMBE OLLAGNIER, 38640 CLAIX\nActivité :\nPortails Internet\nEffectif :\n0 salarié\n(donnée 2019)\nCréation :\n23/04/2015\nDirigeant :\nMelchilsen Morgan\nSuivre cette entreprise\nVoir les statuts\nVoir les comptes\nInformations juridiques de WATTAMATE\nSIREN :\n811 452 796\nSIRET (siège) :\n811 452 796 00014\nForme juridique :\nSAS, société par actions simplifiée\nNuméro de TVA :\nFR34811452796\nInscription au RCS :\nRADIÉ\n(du greffe de GRENOBLE, le 11/02/2022)\nVoir 2 observations du greffe\nInscription au RNE :\nRADIÉ\n(le 11/02/2022)\nNuméro RCS :\n811"
+}

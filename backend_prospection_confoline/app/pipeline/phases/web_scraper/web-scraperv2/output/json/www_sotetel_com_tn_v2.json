@@ -1,0 +1,33 @@
+{
+    "company_id": "74d96691-d72d-4cf6-8a7d-2cbdf202c21e",
+    "company_name": null,
+    "website_url": "https://www.sotetel.com.tn",
+    "logo_url": "https://www.sotetel.com.tn/images/logo.png",
+    "linkedin_url": null,
+    "email": null,
+    "phone": null,
+    "address": null,
+    "region": null,
+    "country": null,
+    "services": null,
+    "partners": null,
+    "clients": null,
+    "team_members": null,
+    "founded_year": null,
+    "company_size": null,
+    "finance": {
+        "revenue": null,
+        "chiffre_affaire": {
+            "how_much": null,
+            "year": null
+        }
+    },
+    "technologies": null,
+    "raw_markdown": "| ![hosting-logo](https://www.sotetel.com.tn/images/logo.png)  | [![kloxo-mr-logo](https://www.sotetel.com.tn/images/kloxo-mr.png)](http://mratwork.com/work/ \"Go to Kloxo-MR website\")  |  \n| --- | --- |  \n|   |    \n  \n  \n |  If you are seeing this page, it means that web has not been configured for this domain on this server.  \n  \nThis could be due to the following causes:   \n\n  * Kloxo has not restarted the web server yet after you added the domain. Please wait for the web server to restart.  \n\n  * The domain is pointing to the wrong Kloxo server. Ping the domain and make sure that the IP matches one of the IPaddress seen in **admin home - > ipaddresses **  \n\n  * If you are seeing this page when you try to access an IP like http://192.168.1.1, then that means that the IP has not yet been mapped to a domain. Go to **client home - > ipaddresses -> ipaddress home -> domain config **and map an IP to a domain.  \n\n  * Once you map an IP to a domain, then you have to make sure that the domain pings back to the same IP. Otherwise, if you try to access the domain, you will get this page. So IP -> domain.com should mean that domain.com pings to the same IP.  \n\n\n |  \n| --- |  \n|   |\n",
+    "welcome_paragraphs": [
+        "| | | | --- | --- | | | | If you are seeing this page, it means that web has not been configured for this domain on this server. This could be due to the following causes: * Kloxo has not restarted the web server yet after you added the domain. Please wait for the web server to restart. * The domain is pointing to the wrong Kloxo server. Ping the domain and make sure that the IP matches one of the IPaddress seen in **admin home - > ipaddresses ** * If you are seeing this page when you try to access an IP like http://192.168.1.1, then that means that the IP has not yet been mapped to a domain. Go to **client home - > ipaddresses -> ipaddress home -> domain config **and map an IP to a domain. * Once you map an IP to a domain, then you have to make sure that the domain pings back to the same IP. Otherwise, if you try to access the domain, you will get this page. So IP -> domain.com should mean that domain.com pings to the same IP. | | --- | | |"
+    ],
+    "_welcome_clean_text": "| | | | --- | --- | | | | If you are seeing this page, it means that web has not been configured for this domain on this server. This could be due to the following causes: Kloxo has not restarted the web server yet after you added the domain. Please wait for the web server to restart. The domain is pointing to the wrong Kloxo server. Ping the domain and make sure that the IP matches one of the IPaddress seen in admin home - > ipaddresses If you are seeing this page when you try to access an IP like http://192.168.1.1, then that means that the IP has not yet been mapped to a domain. Go to client home - > ipaddresses -> ipaddress home -> domain config and map an IP to a domain. Once you map an IP to a domain, then you have to make sure that the domain pings back to the same IP. Otherwise, if you try to access the domain, you will get this page. So IP -> domain.com should mean that domain.com pings to the same IP. | | --- | | |",
+    "source_file": "www_sotetel_com_tn.md",
+    "scrape_method": "crawl4ai"
+}

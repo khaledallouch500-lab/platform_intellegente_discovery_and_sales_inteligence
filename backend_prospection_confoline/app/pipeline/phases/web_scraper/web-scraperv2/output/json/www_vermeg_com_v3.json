@@ -1,0 +1,144 @@
+{
+    "company_name": "VERMEG",
+    "services": [
+        "collateral management",
+        "post-trade processing and optimization",
+        "collateral email channel automation",
+        "easy agreement",
+        "digital commercial agreement",
+        "easy collateral for ECB",
+        "easy collateral for CB & CCP",
+        "easy collateral platform",
+        "individual health & protection insurance",
+        "individual life insurance",
+        "money for life",
+        "xchanger for payments",
+        "collective health & protection insurance",
+        "Post Trade",
+        "Cash & Securities Settlement & asset Servicing"
+    ],
+    "clients": [
+        "A major G7 central bank",
+        "A European central bank",
+        "suravenir",
+        "Banque privé",
+        "zurich",
+        "cardif",
+        "stateStreet",
+        "Caceis",
+        "bank of england",
+        "La parisienne",
+        "assurone",
+        "Nordea",
+        "Societe Generale",
+        "ageas",
+        "natixis wealth management"
+    ],
+    "technologies": [
+        "colline",
+        "megara",
+        "optimizer",
+        "solife",
+        "soliam",
+        "vermeg",
+        "cookies",
+        "Megara platform",
+        "Eurosystem Collateral Management System (ECMS)",
+        "SWIFT Certification label",
+        "Xchanger"
+    ],
+    "founded_year": 2016,
+    "company_size": null,
+    "email": "communication@vermeg.com",
+    "linkedin_url": "https://www.linkedin.com/company/vermeg",
+    "_source_page": "welcome",
+    "phone": "+216 71 160 600",
+    "logo_url": null,
+    "address": "Rue du Lac Biwa, Tunis 1053",
+    "country": "Tunisia",
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_vermeg_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_vermeg_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_vermeg_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_vermeg_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_vermeg_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_vermeg_com_clients.md"
+    ],
+    "team_members": [
+        {
+            "name": "Soundes MEJDOUB",
+            "title": "Legal"
+        },
+        {
+            "name": "Francisco JARREGA",
+            "title": "Europe & UK"
+        },
+        {
+            "name": "Joseph KUBEYKA APAC",
+            "title": "& Middle East"
+        },
+        {
+            "name": "Tarak ACHICH CEO",
+            "title": "LinkedIn ###### Mousser JERBI Operations, Compliance & Risk"
+        },
+        {
+            "name": "Eric GUILHOU",
+            "title": "Finance"
+        },
+        {
+            "name": "Khaled BEN ABDELJELIL",
+            "title": "Europe & UK"
+        },
+        {
+            "name": "Imed BEN MIMOUN",
+            "title": "Market Operations"
+        },
+        {
+            "name": "Brahim HALMAOUI",
+            "title": "Americas"
+        },
+        {
+            "name": "Anis LOUKIL",
+            "title": "Market Operations"
+        },
+        {
+            "name": "Tarak ACHICH",
+            "title": "CEO"
+        }
+    ],
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.vermeg.com/contact-us",
+            "text": "",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.vermeg.com/about-us",
+            "text": "About us",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.vermeg.com/careers",
+            "text": "Careers",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.vermeg.com/banks-asset-servicers",
+            "text": "",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.vermeg.com/our-resources/case-studies",
+            "text": "Case Studies",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.vermeg.com",
+    "region": "MENA"
+}

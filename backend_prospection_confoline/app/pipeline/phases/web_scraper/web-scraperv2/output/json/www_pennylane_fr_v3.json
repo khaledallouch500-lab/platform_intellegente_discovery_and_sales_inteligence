@@ -1,0 +1,32 @@
+{
+    "company_name": "PENNYLANE",
+    "services": [
+        "facturation électronique",
+        "gestion des achats",
+        "trésorerie en temps réel",
+        "comptabilité complète",
+        "compte & carte pro"
+    ],
+    "clients": [
+        "Forme de séparation",
+        "Séparateur de contenu",
+        "Interface de pilotage Pennylane"
+    ],
+    "technologies": null,
+    "founded_year": null,
+    "company_size": null,
+    "email": "https://www.tiktok.com/@pennylane.fr",
+    "linkedin_url": "https://www.linkedin.com/company/pennylaneaccounting",
+    "logo_url": "https://www.pennylane.com/_nuxt/logo-white.BdAS5uKh.png",
+    "_source_page": "welcome",
+    "phone": null,
+    "address": null,
+    "country": "France",
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_pennylane_fr.md"
+    ],
+    "region": "Europe",
+    "scored_navigation": {},
+    "scrape_method": "crawl4ai",
+    "website_url": "https://www.pennylane.fr"
+}

@@ -1,0 +1,51 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_pennylane_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_pennylane_com_contact.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_pennylane_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_pennylane_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_pennylane_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_pennylane_com_about.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://www.pennylane.com/fr/contact",
+        "team": "https://www.pennylane.com/fr/carrieres",
+        "services": "https://www.pennylane.com/fr/expert-comptable",
+        "clients": "https://www.pennylane.com/fr/expert-comptable/temoignages",
+        "about": "https://www.pennylane.com/fr/fiches-pratiques/facture-electronique/reforme-facturation-electronique"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.pennylane.com/fr/contact",
+            "text": "Contactez-nous !",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.pennylane.com/fr/carrieres",
+            "text": "On recrute !",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.pennylane.com/fr/expert-comptable",
+            "text": "Cabinet expertise comptable",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.pennylane.com/fr/expert-comptable/temoignages",
+            "text": "Témoignages cabinets",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.pennylane.com/fr/fiches-pratiques/facture-electronique/reforme-facturation-electronique",
+            "text": "Comprendre la facture électronique",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_pennylane_com.html"
+}

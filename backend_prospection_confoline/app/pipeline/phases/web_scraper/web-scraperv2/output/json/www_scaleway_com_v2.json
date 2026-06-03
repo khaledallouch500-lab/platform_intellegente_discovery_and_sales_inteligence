@@ -1,0 +1,50 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_scaleway_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_scaleway_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_scaleway_com_services.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_scaleway_com_clients.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_scaleway_com_about.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "contact": "https://www.scaleway.com/en/contact",
+        "team": "https://www.scaleway.com/en/file-storage",
+        "services": "https://www.scaleway.com/en/model-as-a-service",
+        "clients": "https://www.scaleway.com/en/customer-testimonials",
+        "about": "https://www.scaleway.com/en/dedibox/core"
+    },
+    "scored_navigation": {
+        "contact": {
+            "url": "https://www.scaleway.com/en/contact",
+            "text": "ContactEastShortIconEastShortIcon",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://www.scaleway.com/en/file-storage",
+            "text": "File StorageEmpower your teams to collaborate and share files with a fully managed, scalable file system. ArrowRightIcon",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "services": {
+            "url": "https://www.scaleway.com/en/model-as-a-service",
+            "text": "Discover Model-as-a-ServiceEastShortIconEastShortIcon",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "clients": {
+            "url": "https://www.scaleway.com/en/customer-testimonials",
+            "text": "Customer Testimonials ArrowRightIcon",
+            "score": 1.08,
+            "source": "regex"
+        },
+        "about": {
+            "url": "https://www.scaleway.com/en/dedibox/core",
+            "text": "CoreThe high performance backbone of your mission-critical infrastructure ArrowRightIcon",
+            "score": 1.03,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_scaleway_com.html"
+}

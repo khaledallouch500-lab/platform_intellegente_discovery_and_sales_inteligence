@@ -1,0 +1,194 @@
+[
+    {
+        "company_id": null,
+        "company_name": "Vermeg",
+        "website_url": "https://www.vermeg.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/vermeg",
+        "email": "communication@vermeg.com",
+        "phone": "+216 71 160 600",
+        "address": "Rue du Lac Biwa, Tunis 1053",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Collateral management",
+            "Post trade",
+            "Optimization",
+            "Capital Markets Overview",
+            "Insurance Overview",
+            "Digital Commercial Agreement",
+            "Group Insurance Member Enrolment",
+            "Individual Health & Protection Insurance",
+            "Individual Life Insurance",
+            "Collective Health & Protection Insurance"
+        ],
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Megara",
+            "Colline",
+            "Optimizer",
+            "Solife",
+            "Soliam",
+            "Xchanger",
+            "Easy Agreement",
+            "Default Management",
+            "Fast Track"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "Proxym",
+        "website_url": "https://www.proxym-group.com",
+        "logo_url": "https://www.proxym-group.com/wp-content/uploads/2024/10/allianz-logo-300x150.png",
+        "linkedin_url": "https://www.linkedin.com/company/proxym",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Retail Banking",
+            "Corporate Banking",
+            "Microfinance",
+            "Non-Life Insurance",
+            "Life Insurance",
+            "Digital Engagement Platform",
+            "Omnichannel Experience",
+            "Digital Engage",
+            "Digital Branch",
+            "Digital Onboarding"
+        ],
+        "partners": null,
+        "clients": [
+            "Arab Bank",
+            "Allianz",
+            "BSIC",
+            "Adib",
+            "Star Assurance",
+            "Societe Generale",
+            "QIIB",
+            "OPEC"
+        ],
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": null
+    },
+    {
+        "company_id": null,
+        "company_name": "OneTech Group",
+        "website_url": "https://www.onetech-group.com",
+        "logo_url": "https://onetech-group.com/wp-content/uploads/2025/02/logo-onetech-org.png",
+        "linkedin_url": "https://www.linkedin.com/company/onetech-group/?viewAsMember=true",
+        "email": "Contact.onetech@onetech-group.com",
+        "phone": "+216 39 140 000",
+        "address": "rue des Entrepreneurs Z.I. Charguia II - 2035 Tunis - Tunis",
+        "region": "MENA",
+        "country": "Tunisia",
+        "services": [
+            "Tailor-made manufacturing solutions",
+            "Plastic Injection & Moulding",
+            "Cables manufacturing",
+            "Design & Development",
+            "Electronics Manufacturing Services",
+            "Wire harnesses",
+            "Assembly Services",
+            "Printed circuit boards",
+            "Electronic manufacturing services",
+            "Wire & harness"
+        ],
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": "700",
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "Component placement accuracy: 30–50µm",
+            "Full traceability at each production step",
+            "In-line AOI (2D & 3D) and SPI inspection",
+            "SMT packages, exotic components, and LED binning management",
+            "Electronic Design / PCB / PCBA",
+            "Embedded Software Design",
+            "Mechanical Design",
+            "Wiring & Cable Design"
+        ]
+    },
+    {
+        "company_id": null,
+        "company_name": "SATORIPOP",
+        "website_url": "https://www.satoripop.com",
+        "logo_url": null,
+        "linkedin_url": "https://www.linkedin.com/company/satoripop",
+        "email": null,
+        "phone": null,
+        "address": null,
+        "region": "MENA",
+        "country": "Tunisie",
+        "services": [
+            "Convergence",
+            "RetailOps",
+            "InsureFlow",
+            "Bridge",
+            "ClickBooks",
+            "AvidCRM",
+            "DocFlow",
+            "AI & Advanced Technologies",
+            "Data Management & ETL",
+            "Custom Software Development"
+        ],
+        "partners": null,
+        "clients": null,
+        "team_members": null,
+        "founded_year": null,
+        "company_size": null,
+        "finance": {
+            "revenue": null,
+            "chiffre_affaire": {
+                "how_much": null,
+                "year": null
+            }
+        },
+        "technologies": [
+            "AI",
+            "Microsoft Cloud Licensing (CSP)",
+            "Agentic AI & Autonomous Workflows",
+            "Generative AI & Virtual Assistants",
+            "AI & Machine Learning Solutions",
+            "Data Architecture & Infrastructure",
+            "ETL & Data Integration",
+            "Business Intelligence & Dashboards",
+            "Data Security & Compliance",
+            "Agentic AI",
+            "Generative AI",
+            "Virtual Assistants",
+            "AI Machine Learning",
+            "Microsoft 365",
+            "End-to-End Project Delivery"
+        ]
+    }
+]

@@ -1,0 +1,35 @@
+{
+    "md_paths": [
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_aubay_com.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_aubay_com_about.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_aubay_com_team.md",
+        "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\md\\www_aubay_com_technology.md"
+    ],
+    "scrape_method": "crawl4ai",
+    "internal_urls": {
+        "about": "https://aubay.com/investisseurs/gouvernance",
+        "team": "https://aubay.com/aubay-x-0",
+        "technology": "https://aubay.com/declaration-accessibilite"
+    },
+    "scored_navigation": {
+        "about": {
+            "url": "https://aubay.com/investisseurs/gouvernance",
+            "text": "3-Gouvernance",
+            "score": 1.03,
+            "source": "regex"
+        },
+        "team": {
+            "url": "https://aubay.com/aubay-x-0",
+            "text": "Aubay Life",
+            "score": 0.92,
+            "source": "regex"
+        },
+        "technology": {
+            "url": "https://aubay.com/declaration-accessibilite",
+            "text": "Déclaration d’accessibilité",
+            "score": 0.92,
+            "source": "regex"
+        }
+    },
+    "html_path": "C:\\Users\\khaled\\Contacts Script\\scarper\\scraping\\web-scraperv2\\output\\html\\www_aubay_com.html"
+}
